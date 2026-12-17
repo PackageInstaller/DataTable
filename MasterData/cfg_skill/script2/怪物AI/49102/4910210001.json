@@ -1,0 +1,75 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "transform_49102;=;1",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "处于状态"
+    },
+    {
+      "value": "4910210001",
+      "ii": 1,
+      "term": "and",
+      "id": -1,
+      "codeType": 1,
+      "t": 1,
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "监听消息"
+    }
+  ],
+  "others_id": 0,
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "hp|49102_reduce_hp_a|0;-100;2000;200;85000_4910210_2_a;0;0;5;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 7,
+      "index": 0,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "hp|49102_reduce_hp_b|0;0;2000;200;85000_4910210_2_b;0;0;2;0;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 7,
+      "index": 1,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "hp|49102_add_hp|0;20;2000;200;;0;0;5;0;0;0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "临时属性"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 32,
+  "name": "",
+  "elses": [],
+  "triggerName": "消息事件"
+}

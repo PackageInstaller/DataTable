@@ -1,0 +1,121 @@
+{
+  "triggerName": "蓄力事件",
+  "ifs": [
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ptype": "判断",
+      "value": "4920207_hold;1",
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "ii": 0,
+      "type": "蓄力事件"
+    },
+    {
+      "target": 1,
+      "value": "49202",
+      "t": 1,
+      "ptype": "判断",
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 1,
+      "ii": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "name": "",
+  "others": [
+    null,
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "codeType": 1,
+          "id": 1,
+          "t": 3,
+          "ptype": "判断",
+          "value": "0#-90#90",
+          "term": "and",
+          "index": 0,
+          "ii": 0,
+          "type": "目标方位"
+        }
+      ],
+      "elses": [
+        {
+          "target": 1,
+          "codeType": 3,
+          "t": 3,
+          "id": 1,
+          "value": ";0;300;0;30;0;0;0",
+          "ptype": "否",
+          "index": 0,
+          "ii": 1,
+          "type": "动作移动"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "codeType": 2,
+          "t": 3,
+          "id": 1,
+          "value": ";0;300;3#1#-90#90#30;30;0;0;0",
+          "ptype": "是",
+          "index": 0,
+          "ii": 1,
+          "type": "动作移动"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    }
+  ],
+  "trigger": 30,
+  "others_id": 1,
+  "others_num": 1,
+  "actions": [
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "target": 1,
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "value": "0#0;300;0;0;85000_4920107_1_b;4920207_hurt;0;0;;0;0;",
+      "ptype": "是",
+      "index": 1,
+      "ii": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "value": "0#0;300;0;1;85000_4920107_1_a;4920207_hurt;0;0;;0;0;",
+      "ptype": "是",
+      "index": 2,
+      "ii": 3,
+      "type": "场景特效"
+    }
+  ],
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ]
+}

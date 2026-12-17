@@ -1,0 +1,84 @@
+{
+  "ifs": [
+    {
+      "value": "502080201",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "target": 1,
+      "term": "and",
+      "ii": 0,
+      "index": 0,
+      "ptype": "判断",
+      "type": "监听消息"
+    }
+  ],
+  "others_id": 0,
+  "ifs_and": [
+    0
+  ],
+  "name": "",
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;10;208;0",
+          "target": 1,
+          "t": 3,
+          "codeType": 1,
+          "index": 0,
+          "term": "and",
+          "ii": 0,
+          "id": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": ";1;1;0;1;1000;0;84000_5020802_2_a;1;0;role_5020802_hurt;0;0;0;500;1;0;",
+          "t": 3,
+          "codeType": 2,
+          "id": 0,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "target": 1,
+          "type": "生成标记特效"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1,
+      "id": 0
+    }
+  ],
+  "actions": [
+    {
+      "value": "1#0;0;0;1;84000_5020802_2_a;role_5020802_hurt;0;0;;0",
+      "index": 0,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ii": 1,
+      "codeType": 2,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": 0,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 32,
+  "triggerName": "消息事件",
+  "others_num": 1
+}

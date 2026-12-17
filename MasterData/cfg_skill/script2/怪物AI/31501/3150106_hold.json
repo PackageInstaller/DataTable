@@ -1,0 +1,66 @@
+{
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "ifs_or": [],
+  "elses": [],
+  "name": "3150106_hold",
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "3150106_hold;1",
+      "t": 1,
+      "codeType": 1,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 0,
+      "id": -1,
+      "index": 0,
+      "type": "蓄力事件"
+    },
+    {
+      "value": "1",
+      "t": 1,
+      "codeType": 1,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 1,
+      "id": -1,
+      "index": 1,
+      "type": "调试模式"
+    },
+    {
+      "value": "31501",
+      "t": 1,
+      "codeType": 1,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 2,
+      "id": -1,
+      "index": 2,
+      "type": "怪物bid"
+    }
+  ],
+  "others_id": 0,
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "others": [],
+  "actions": [
+    {
+      "value": "0#0;0;0;1#0#20#1;82000_3150106_1_a;3150106_hurt;0;0;;0;0;400",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 1,
+      "target": 1,
+      "index": 0,
+      "type": "场景特效"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "others_num": 2,
+  "ifs": [
+    {
+      "value": "282013",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "282013",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "monsterType;<;2",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "对象属性"
+        }
+      ],
+      "elses": [],
+      "id": 0,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "-1000|0|3|13|-1000|-1300|-1300|-1600|-1600|-2000",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 7,
+          "index": 0,
+          "ptype": "是",
+          "type": "恢复眩晕值"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "ifs": [
+        {
+          "value": "monsterType;>=;2",
+          "ii": 0,
+          "t": 3,
+          "id": 1,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "对象属性"
+        }
+      ],
+      "elses": [],
+      "id": 1,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "-500|0|3|13|-500|-650|-650|-800|-800|-1000;0",
+          "ii": 1,
+          "t": 3,
+          "id": 1,
+          "codeType": 2,
+          "target": 7,
+          "index": 0,
+          "ptype": "是",
+          "type": "恢复眩晕值"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    }
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": 1,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": "1#0;0;0;5;86200_282013_1;0;0;0;;0;0;",
+      "ii": 3,
+      "t": 1,
+      "index": 2,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "282013;10000;0;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "ptype": "是",
+      "type": "设置CD"
+    }
+  ],
+  "trigger": 25,
+  "others_id": 1,
+  "triggerName": "玩家主动技能"
+}

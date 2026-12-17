@@ -1,0 +1,137 @@
+{
+  "others_id": 0,
+  "actions": [
+    {
+      "value": "4920301;300000;360000;0",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "ptype": "是",
+      "target": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "设置CD"
+    },
+    {
+      "value": "spell_2;0;0;0;0;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "ptype": "是",
+      "target": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "动作移动"
+    },
+    {
+      "value": "4920301_hold;0;0;500;4;4920301_hold;;500;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "ptype": "是",
+      "target": 1,
+      "index": 2,
+      "codeType": 2,
+      "type": "蓄力"
+    },
+    {
+      "value": "5000;500;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "ptype": "是",
+      "target": 1,
+      "index": 3,
+      "codeType": 2,
+      "type": "恢复血量"
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "triggerName": "怪物警觉",
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "ifs": [
+    {
+      "value": "4920301",
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "ptype": "判断",
+      "target": 1,
+      "index": 0,
+      "codeType": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "5",
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "ptype": "判断",
+      "target": 1,
+      "index": 1,
+      "codeType": 1,
+      "type": "AI优先级"
+    },
+    {
+      "value": "49203",
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "ptype": "判断",
+      "target": 1,
+      "index": 2,
+      "codeType": 1,
+      "type": "怪物bid"
+    },
+    {
+      "value": "<;5000",
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "ptype": "判断",
+      "target": 1,
+      "index": 3,
+      "codeType": 1,
+      "type": "生命比例"
+    },
+    {
+      "value": "1000",
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "ptype": "判断",
+      "target": 1,
+      "index": 4,
+      "codeType": 1,
+      "type": "概率"
+    },
+    {
+      "value": "1",
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "ii": 5,
+      "ptype": "判断",
+      "target": 1,
+      "index": 5,
+      "codeType": 1,
+      "type": "调试模式"
+    }
+  ],
+  "others_num": 0,
+  "trigger": 26,
+  "others": []
+}

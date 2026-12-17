@@ -1,0 +1,223 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "task_id",
+    "refresh",
+    "activity_id",
+    "guide",
+    "gift",
+    "jcond"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "name": "每日·登录游戏",
+      "task_id": "87|1|0",
+      "refresh": 1,
+      "activity_id": 2001,
+      "gift": "128;20"
+    },
+    {
+      "id": 2,
+      "name": "每日·领取2次神躯挂机收益",
+      "task_id": "98|2|0",
+      "refresh": 1,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像领取神躯挂机收益",
+      "gift": "128;10"
+    },
+    {
+      "id": 3,
+      "name": "每日·谒魂者诞生10次",
+      "task_id": "26|10|0",
+      "refresh": 1,
+      "activity_id": 2001,
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": "128;10",
+      "jcond": "reputationlevel;>=;2"
+    },
+    {
+      "id": 4,
+      "name": "每日·进行3次神格召唤",
+      "task_id": "29|3|0",
+      "refresh": 1,
+      "activity_id": 2001,
+      "guide": "2;前往;evt_godhoodKachi2",
+      "gift": "128;20",
+      "jcond": "talkwith_X;10000201;=;1"
+    },
+    {
+      "id": 5,
+      "name": "每日·开启宝箱5个",
+      "task_id": "12|5|0",
+      "refresh": 1,
+      "activity_id": 2001,
+      "guide": "1;前往;请开启终焉地或者无昼回响的宝箱",
+      "gift": "128;20"
+    },
+    {
+      "id": 6,
+      "name": "每日·击败首领敌人2个",
+      "task_id": "10|2|0",
+      "refresh": 1,
+      "activity_id": 2001,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
+      "gift": "128;30"
+    },
+    {
+      "id": 7,
+      "name": "每日·挑战无昼回响1次",
+      "task_id": "90|1|0",
+      "refresh": 1,
+      "activity_id": 2001,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": "128;30",
+      "jcond": "reputationlevel;>=;4"
+    },
+    {
+      "id": 8,
+      "name": "消耗神躯碎片30000个",
+      "task_id": "85|30000|0",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像使用神躯碎片",
+      "gift": "128;20"
+    },
+    {
+      "id": 9,
+      "name": "消耗神躯碎片50000个",
+      "task_id": "85|50000|0",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像使用神躯碎片",
+      "gift": "128;40"
+    },
+    {
+      "id": 10,
+      "name": "消耗神躯碎片80000个",
+      "task_id": "85|80000|0",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像使用神躯碎片",
+      "gift": "128;60"
+    },
+    {
+      "id": 11,
+      "name": "消耗神躯碎片100000个",
+      "task_id": "85|100000|0",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像使用神躯碎片",
+      "gift": "128;60"
+    },
+    {
+      "id": 12,
+      "name": "获得神躯碎片34000个",
+      "task_id": "100|34000|109",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像使用神躯碎片",
+      "gift": "128;20"
+    },
+    {
+      "id": 13,
+      "name": "获得神躯碎片68000个",
+      "task_id": "100|68000|109",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像使用神躯碎片",
+      "gift": "128;40"
+    },
+    {
+      "id": 14,
+      "name": "获得神躯碎片114000个",
+      "task_id": "100|114000|109",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像使用神躯碎片",
+      "gift": "128;60"
+    },
+    {
+      "id": 15,
+      "name": "获得神躯碎片182400个",
+      "task_id": "100|182400|109",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;请前往神像使用神躯碎片",
+      "gift": "128;60"
+    },
+    {
+      "id": 16,
+      "name": "消耗198赐福结晶",
+      "task_id": "99|198|104",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;累计消费对应赐福结晶后可领取奖励",
+      "gift": "128;20"
+    },
+    {
+      "id": 17,
+      "name": "消耗400赐福结晶",
+      "task_id": "99|400|104",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;累计消费对应赐福结晶后可领取奖励",
+      "gift": "128;40"
+    },
+    {
+      "id": 18,
+      "name": "消耗700赐福结晶",
+      "task_id": "99|700|104",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;累计消费对应赐福结晶后可领取奖励",
+      "gift": "128;60"
+    },
+    {
+      "id": 19,
+      "name": "消耗1000赐福结晶",
+      "task_id": "99|1000|104",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "1;前往;累计消费对应赐福结晶后可领取奖励",
+      "gift": "128;60"
+    },
+    {
+      "id": 20,
+      "name": "消耗100个神诞魂种",
+      "task_id": "99|100|1202",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": "128;20"
+    },
+    {
+      "id": 21,
+      "name": "消耗200个神诞魂种",
+      "task_id": "99|200|1202",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": "128;40"
+    },
+    {
+      "id": 22,
+      "name": "消耗300个神诞魂种",
+      "task_id": "99|300|1202",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": "128;60"
+    },
+    {
+      "id": 23,
+      "name": "消耗500个神诞魂种",
+      "task_id": "99|500|1202",
+      "refresh": 2,
+      "activity_id": 2001,
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": "128;60"
+    }
+  ]
+}

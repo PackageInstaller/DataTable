@@ -1,111 +1,56 @@
 {
-  "triggerName": "怪物警觉",
-  "ifs": [
-    {
-      "value": "1",
-      "term": "and",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "ii": 0,
-      "target": 1,
-      "index": 0,
-      "type": "调试模式"
-    },
-    {
-      "value": ">;35",
-      "term": "and",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "ii": 1,
-      "index": 1,
-      "target": 1,
-      "type": "玩家距离"
-    },
-    {
-      "value": "0",
-      "term": "and",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "ii": 2,
-      "target": 1,
-      "index": 2,
-      "type": "玩家喝药中"
-    },
-    {
-      "value": "40901",
-      "term": "and",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "ii": 3,
-      "target": 1,
-      "index": 3,
-      "type": "怪物bid"
-    },
-    {
-      "value": "2",
-      "term": "and",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "ii": 4,
-      "target": 1,
-      "index": 4,
-      "type": "AI优先级"
-    }
+  "others_num": 1,
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
   ],
   "name": "",
   "actions": [
     {
       "value": "spell_1;0;0;3#0;0.01;0;;",
+      "target": 1,
       "t": 1,
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
       "ii": 1,
+      "codeType": 2,
       "index": 0,
-      "target": 1,
+      "ptype": "是",
       "type": "动作移动"
     },
     {
       "value": "4090107;4000;8000",
+      "target": 1,
       "t": 1,
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
       "ii": 2,
-      "target": 1,
+      "codeType": 2,
       "index": 1,
+      "ptype": "是",
       "type": "设置CD"
     },
     {
       "value": "0#0#15;1#0#-45#45;1000;-1;0#0;1;150;99999;150;85000_4080107_1#85000_4080107_2;4090107_hurt;",
+      "target": 1,
       "t": 1,
       "id": -1,
-      "index": 2,
-      "codeType": 2,
       "ii": 3,
+      "codeType": 2,
+      "index": 2,
       "ptype": "是",
-      "target": 1,
       "type": "发射特效"
     },
     {
       "value": "4090107;0;0;1000;7;4090107_hold_finish;;;;0",
+      "target": 1,
       "t": 1,
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
       "ii": 4,
+      "codeType": 2,
       "index": 3,
-      "target": 1,
+      "ptype": "是",
       "type": "蓄力"
     },
     {
@@ -116,38 +61,93 @@
       "type": "分支"
     }
   ],
-  "others_num": 1,
-  "ifs_and": [
-    0,
-    1,
-    2,
-    3,
-    4
+  "others_id": 2,
+  "ifs_or": [],
+  "trigger": 26,
+  "ifs": [
+    {
+      "value": "1",
+      "target": 1,
+      "t": 1,
+      "type": "调试模式",
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": ">;35",
+      "target": 1,
+      "t": 1,
+      "type": "玩家距离",
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "0",
+      "target": 1,
+      "t": 1,
+      "type": "玩家喝药中",
+      "id": -1,
+      "ii": 2,
+      "codeType": 1,
+      "index": 2,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "40901",
+      "target": 1,
+      "t": 1,
+      "type": "怪物bid",
+      "id": -1,
+      "ii": 3,
+      "codeType": 1,
+      "index": 3,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "5",
+      "target": 1,
+      "t": 1,
+      "type": "AI优先级",
+      "id": -1,
+      "ii": 4,
+      "codeType": 1,
+      "index": 4,
+      "ptype": "判断",
+      "term": "and"
+    }
   ],
+  "triggerName": "怪物警觉",
   "others": [
     {
-      "codeType": 0,
-      "elses": [],
-      "ifs": [],
       "id": 0,
+      "elses": [],
       "actions": [],
-      "ifs_and": [],
       "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
       "ifs_or": []
     },
     {
-      "codeType": 0,
-      "elses": [],
-      "ifs": [],
       "id": 1,
+      "elses": [],
       "actions": [],
-      "ifs_and": [],
       "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
       "ifs_or": []
     },
     null
-  ],
-  "trigger": 26,
-  "others_id": 2,
-  "ifs_or": []
+  ]
 }

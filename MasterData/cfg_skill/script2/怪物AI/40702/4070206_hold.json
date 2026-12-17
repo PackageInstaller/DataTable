@@ -1,0 +1,122 @@
+{
+  "ifs_and": [
+    0,
+    1
+  ],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "others": [
+    null,
+    {
+      "id": 1,
+      "ifs_and": [
+        0,
+        1
+      ],
+      "codeType": 0,
+      "parentid": -1,
+      "actions": [
+        {
+          "target": 1,
+          "value": "134;4070207;0;",
+          "t": 3,
+          "ptype": "是",
+          "id": 1,
+          "ii": 1,
+          "index": 0,
+          "codeType": 2,
+          "type": "发送消息"
+        }
+      ],
+      "elses": [],
+      "ifs_or": [],
+      "ifs": [
+        {
+          "target": 1,
+          "id": 1,
+          "t": 3,
+          "ptype": "判断",
+          "value": "<;5000",
+          "ii": 0,
+          "term": "and",
+          "index": 0,
+          "codeType": 1,
+          "type": "生命比例"
+        },
+        {
+          "target": 1,
+          "id": 1,
+          "t": 3,
+          "ptype": "判断",
+          "value": "5000",
+          "ii": 1,
+          "term": "and",
+          "index": 1,
+          "codeType": 1,
+          "type": "概率"
+        }
+      ]
+    }
+  ],
+  "others_id": 1,
+  "actions": [
+    {
+      "target": 1,
+      "value": "0#0;0;0;1#15#0;85000_4070206_1_a;4070206_hurt;0;0;;0",
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "value": "0#0;0;0;0#15#0;85000_4070206_1_b;4070206_hurt;0;0;;0",
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "ii": 2,
+      "index": 1,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "value": 1,
+      "t": 1,
+      "index": 2,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "trigger": 30,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "target": 1,
+      "value": "4070206_hold;1",
+      "t": 1,
+      "ptype": "判断",
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "index": 0,
+      "codeType": 1,
+      "type": "蓄力事件"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ptype": "判断",
+      "value": "40702",
+      "ii": 1,
+      "term": "and",
+      "index": 1,
+      "codeType": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "others_num": 1
+}

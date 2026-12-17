@@ -4,33 +4,33 @@
   "actions": [
     {
       "target": 1,
-      "id": -1,
+      "value": "10000;200;550;0;2;0;0;0;0;1",
       "t": 1,
-      "codeType": 2,
-      "value": "10000;200;550;0;3;0;0;0;0;1",
-      "ii": 1,
       "index": 0,
-      "ptype": "是",
-      "type": "持续伤害"
+      "codeType": 2,
+      "id": -1,
+      "type": "持续伤害",
+      "ii": 1,
+      "ptype": "是"
     }
   ],
   "ifs_and": [
     0
   ],
   "trigger": 29,
+  "ifs_or": [],
   "ifs": [
     {
       "target": 1,
-      "id": -1,
-      "t": 1,
-      "codeType": 1,
       "value": "4040206_hurt",
+      "t": 1,
       "term": "and",
+      "codeType": 1,
+      "id": -1,
+      "type": "伤害事件",
       "ii": 0,
       "index": 0,
-      "ptype": "判断",
-      "type": "伤害事件"
+      "ptype": "判断"
     }
-  ],
-  "ifs_or": []
+  ]
 }

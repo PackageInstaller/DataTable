@@ -1,0 +1,107 @@
+{
+  "ifs_and": [
+    0,
+    1
+  ],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "others": [],
+  "ifs": [
+    {
+      "target": 1,
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "value": "4910103_hold;1",
+      "term": "and",
+      "index": 0,
+      "codeType": 1,
+      "type": "蓄力事件"
+    },
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "value": "49101",
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "index": 1,
+      "codeType": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "others_id": 0,
+  "actions": [
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "value": "4910103_hold1;0;0;1066;9;;;0;0;0",
+      "index": 0,
+      "codeType": 2,
+      "type": "蓄力"
+    },
+    {
+      "target": 1,
+      "ii": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "value": "attack_3_2;0;0;6#-180#180#5#5;80;0;0;0",
+      "index": 1,
+      "codeType": 2,
+      "type": "动作移动"
+    },
+    {
+      "target": 1,
+      "ii": 3,
+      "t": 1,
+      "ptype": "是",
+      "value": "0#0;1066;0;0#-12;85000_4910101_1_b;4910103_hurt1;0;0;;0",
+      "id": -1,
+      "index": 2,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "ii": 4,
+      "t": 1,
+      "ptype": "是",
+      "value": "0#0;1066;0;1;85000_4910103_1_a;4910103_hurt1;0;0;;0",
+      "id": -1,
+      "index": 3,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "ii": 5,
+      "t": 1,
+      "ptype": "是",
+      "value": "0;1#1;1066;5000;0#0;1;25;1;5;85000_4910102_1_a;4910103_hurt2;;1",
+      "id": -1,
+      "index": 4,
+      "codeType": 2,
+      "type": "发射特效"
+    },
+    {
+      "target": 1,
+      "ii": 6,
+      "t": 1,
+      "ptype": "是",
+      "value": "0;1#1;1066;5000;0#0;1;25;1;5;85000_4910102_1_b;4910103_hurt2;;1;1",
+      "id": -1,
+      "index": 5,
+      "codeType": 2,
+      "type": "发射特效"
+    }
+  ],
+  "trigger": 30,
+  "others_num": 0,
+  "ifs_or": []
+}

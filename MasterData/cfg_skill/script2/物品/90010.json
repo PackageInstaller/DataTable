@@ -1,39 +1,50 @@
 {
+  "triggerName": "使用道具",
+  "others": [],
+  "name": "",
   "others_num": 0,
   "ifs_or": [],
-  "name": "",
+  "others_id": 0,
+  "trigger": 28,
+  "ifs_and": [
+    0
+  ],
   "actions": [
     {
-      "value": "2000",
-      "target": 1,
+      "value": "atking_damage_sub|90010|0;1500;120000;0;eat_ef1_buff;0;0;5;0",
+      "ptype": "是",
       "t": 1,
       "id": -1,
       "ii": 1,
       "codeType": 2,
+      "target": 1,
       "index": 0,
+      "type": "临时属性"
+    },
+    {
+      "value": "2000",
       "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
       "type": "恢复血量"
     }
   ],
   "ifs": [
     {
       "value": "90010",
-      "target": 1,
+      "ptype": "判断",
       "t": 1,
-      "index": 0,
       "id": -1,
       "ii": 0,
       "codeType": 1,
       "term": "and",
-      "ptype": "判断",
+      "target": 1,
+      "index": 0,
       "type": "使用物品id"
     }
-  ],
-  "ifs_and": [
-    0
-  ],
-  "trigger": 28,
-  "others_id": 0,
-  "triggerName": "使用道具",
-  "others": []
+  ]
 }

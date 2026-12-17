@@ -1,0 +1,34 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "time_limited",
+    "time_open",
+    "music_name",
+    "remake"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "name": "涅芙莉丝的梦境",
+      "time_limited": 28,
+      "time_open": 1,
+      "music_name": 9204006,
+      "remake": "开服30天活动"
+    },
+    {
+      "id": 2,
+      "name": "希雅的星海回响",
+      "time_limited": 28,
+      "time_open": 29,
+      "remake": "第二版本活动"
+    },
+    {
+      "id": 3,
+      "name": "我妻胧月的神狩",
+      "time_limited": 28,
+      "time_open": 57,
+      "remake": "第三版本活动"
+    }
+  ]
+}

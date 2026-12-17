@@ -1,57 +1,61 @@
 {
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "spell_ad4;0;1000;0;0;0;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 1,
+      "index": 0,
+      "target": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;170;0;1#8#2;83100_201023_1;201023a;0;0;;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 2,
+      "index": 1,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;220;0;1#16#2;83100_201023_2;201023b;0;0;;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 3,
+      "index": 2,
+      "target": 1,
+      "type": "场景特效"
+    }
+  ],
+  "name": "",
   "ifs": [
     {
       "value": "201023a;1",
       "t": 1,
       "id": -1,
       "codeType": 1,
-      "ii": 0,
       "ptype": "判断",
-      "index": 0,
-      "type": "蓄力事件",
       "term": "and",
-      "target": 1
-    }
-  ],
-  "trigger": 30,
-  "actions": [
-    {
-      "value": "spell_ad4;0;0;0;0;0",
-      "t": 1,
-      "target": 1,
-      "codeType": 2,
-      "ptype": "是",
+      "ii": 0,
       "index": 0,
-      "type": "动作移动",
-      "ii": 1,
-      "id": -1
-    },
-    {
-      "value": "0;0;0;3;83100_201023_1;201023a",
-      "t": 1,
-      "id": -1,
-      "codeType": 2,
-      "ptype": "是",
-      "index": 1,
-      "type": "场景特效",
-      "ii": 2,
-      "target": 1
-    },
-    {
-      "value": "1;1;300;0;0;1;40;1;100;83100_201023_2;201023b",
-      "t": 1,
-      "id": -1,
-      "codeType": 2,
-      "ptype": "是",
-      "index": 2,
-      "type": "发射特效",
-      "ii": 3,
-      "target": 1
+      "target": 1,
+      "type": "蓄力事件"
     }
   ],
-  "ifs_or": [],
+  "triggerName": "蓄力事件",
+  "others": [],
+  "others_num": 0,
   "ifs_and": [
     0
   ],
-  "name": ""
+  "others_id": 0,
+  "trigger": 30
 }

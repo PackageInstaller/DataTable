@@ -1,0 +1,61 @@
+{
+  "others": [],
+  "name": "无敌！(编织命定冰刃)",
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs": [
+    {
+      "value": "400211",
+      "ptype": "判断",
+      "index": 0,
+      "t": 1,
+      "ii": 0,
+      "target": 1,
+      "codeType": 1,
+      "id": -1,
+      "term": "and",
+      "type": "技能ID"
+    }
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "5000;0;0;;",
+      "ptype": "是",
+      "t": 1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "无敌时刻"
+    },
+    {
+      "value": "0#0;0;5000;5;83600_211_1_a;;0;0;;0;0;",
+      "ptype": "是",
+      "t": 1,
+      "ii": 2,
+      "id": -1,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;5000;2;83600_211_1_b;;0;0;;0;0;",
+      "ptype": "是",
+      "t": 1,
+      "ii": 3,
+      "index": 2,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "场景特效"
+    }
+  ],
+  "trigger": 25,
+  "others_num": 0,
+  "others_id": 0
+}

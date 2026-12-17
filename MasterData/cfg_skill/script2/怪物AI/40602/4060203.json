@@ -1,0 +1,360 @@
+{
+  "trigger": 26,
+  "triggerName": "怪物警觉",
+  "name": "",
+  "ifs": [
+    {
+      "value": "40602",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "type": "怪物bid",
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "<;40",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "玩家距离",
+      "term": "and",
+      "index": 1,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "1",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "type": "AI优先级",
+      "term": "and",
+      "index": 2,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "4060203",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "type": "检查CD",
+      "term": "and",
+      "index": 3,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "2000",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "type": "概率",
+      "term": "and",
+      "index": 4,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "0;0;750;3#0#-70#70;120;0;1500;",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "动作移动",
+      "index": 0,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "attack_3;0;0;3#0;0.01;0;;",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "type": "动作移动",
+      "index": 1,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "type": "分支",
+      "index": 2,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "0#0;366;0;3;85000_4060203_1_a;4060203_hurt;",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "type": "场景特效",
+      "index": 3,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "4060203;5000;10000;0",
+      "t": 1,
+      "id": -1,
+      "ii": 5,
+      "type": "设置CD",
+      "index": 4,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "4060203;0;0;1500;7;4060203_hold_finish;;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 6,
+      "type": "蓄力",
+      "index": 5,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "ii": 7,
+      "type": "分支",
+      "index": 6,
+      "codeType": 2
+    }
+  ],
+  "elses": [],
+  "others": [
+    {
+      "parentid": -1,
+      "id": 0,
+      "ifs": [],
+      "ifs_and": [],
+      "ifs_or": [],
+      "actions": [],
+      "elses": [],
+      "codeType": 0
+    },
+    {
+      "parentid": -1,
+      "id": 1,
+      "ifs": [],
+      "ifs_and": [],
+      "ifs_or": [],
+      "actions": [],
+      "elses": [],
+      "codeType": 0
+    },
+    {
+      "parentid": -1,
+      "id": 2,
+      "ifs": [
+        {
+          "value": "6000",
+          "t": 3,
+          "id": 2,
+          "ii": 0,
+          "type": "概率",
+          "term": "and",
+          "index": 0,
+          "target": 1,
+          "codeType": 1,
+          "ptype": "判断"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": 3,
+          "t": 3,
+          "id": 2,
+          "ii": 1,
+          "type": "分支",
+          "index": 0,
+          "target": 1,
+          "codeType": 2,
+          "ptype": "是"
+        }
+      ],
+      "elses": [
+        {
+          "value": 5,
+          "t": 3,
+          "id": 2,
+          "ii": 0,
+          "type": "分支",
+          "index": 0,
+          "target": 1,
+          "codeType": 3,
+          "ptype": "否"
+        }
+      ],
+      "codeType": 0
+    },
+    {
+      "parentid": -1,
+      "id": 3,
+      "ifs": [
+        {
+          "value": "3333",
+          "t": 3,
+          "id": 3,
+          "ii": 0,
+          "type": "概率",
+          "term": "and",
+          "index": 0,
+          "target": 1,
+          "codeType": 1,
+          "ptype": "判断"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "1000;4060204;0;0",
+          "t": 3,
+          "id": 3,
+          "ii": 1,
+          "type": "发送消息",
+          "index": 0,
+          "target": 1,
+          "codeType": 2,
+          "ptype": "是"
+        }
+      ],
+      "elses": [
+        {
+          "value": 4,
+          "t": 3,
+          "id": 3,
+          "ii": 0,
+          "type": "分支",
+          "index": 0,
+          "target": 1,
+          "codeType": 3,
+          "ptype": "否"
+        }
+      ],
+      "codeType": 0
+    },
+    {
+      "parentid": -1,
+      "id": 4,
+      "ifs": [
+        {
+          "value": "5000",
+          "t": 3,
+          "id": 4,
+          "ii": 0,
+          "type": "概率",
+          "term": "and",
+          "index": 0,
+          "target": 1,
+          "codeType": 1,
+          "ptype": "判断"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "1000;4060205;0;0",
+          "t": 3,
+          "id": 4,
+          "ii": 1,
+          "type": "发送消息",
+          "index": 0,
+          "target": 1,
+          "codeType": 2,
+          "ptype": "是"
+        }
+      ],
+      "elses": [
+        {
+          "value": "1000;4060206;0;0",
+          "t": 3,
+          "id": 4,
+          "ii": 1,
+          "type": "发送消息",
+          "index": 0,
+          "target": 1,
+          "codeType": 3,
+          "ptype": "否"
+        }
+      ],
+      "codeType": 0
+    },
+    {
+      "parentid": -1,
+      "id": 5,
+      "ifs": [
+        {
+          "value": "1500",
+          "t": 5,
+          "id": 5,
+          "ii": 0,
+          "type": "概率",
+          "term": "and",
+          "index": 0,
+          "target": 1,
+          "codeType": 1,
+          "ptype": "判断"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "1000;4060207;0;0",
+          "t": 5,
+          "id": 5,
+          "ii": 1,
+          "type": "发送消息",
+          "index": 0,
+          "target": 1,
+          "codeType": 2,
+          "ptype": "是"
+        }
+      ],
+      "elses": [],
+      "codeType": 0
+    }
+  ],
+  "others_num": 6,
+  "others_id": 5
+}

@@ -1,0 +1,129 @@
+{
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "name": "",
+  "others_num": 2,
+  "ifs": [
+    {
+      "value": "282006",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 1,
+  "others": [
+    {
+      "parentid": -1,
+      "ifs_or": [],
+      "id": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;6;6;11",
+          "ptype": "判断",
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "type": "角色属性"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "all_damage_res|282006|2|5;-200;6000;0;;0;0;0;0;0;0",
+          "ptype": "是",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 7,
+          "type": "临时属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "elses": []
+    },
+    {
+      "parentid": -1,
+      "ifs_or": [],
+      "id": 1,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;2;6;11",
+          "ptype": "判断",
+          "term": "and",
+          "id": 1,
+          "ii": 0,
+          "codeType": 1,
+          "t": 3,
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "damage_sub|282006|2|5;-300;6000;0;86200_282006_1;0;0;0;0;0;-300|0|3|6|-300|-300|-300|-400|-400|-400",
+          "ptype": "是",
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "临时属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "elses": [
+        {
+          "value": "damage_sub|282006|2|3;-300;6000;0;86200_282006_1;0;0;0;0;0;-300|0|3|6|-300|-300|-300|-400|-400|-400",
+          "ptype": "否",
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "codeType": 3,
+          "index": 0,
+          "target": 1,
+          "type": "临时属性"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "trigger": 25
+}

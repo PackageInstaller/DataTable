@@ -9,7 +9,8 @@
     "discount‌",
     "unlock",
     "txt",
-    "payid"
+    "payid",
+    "remark"
   ],
   "rows": [
     {
@@ -18,33 +19,38 @@
       "name": "丰饶礼包日礼包1",
       "gift": 70001,
       "number": 1,
-      "discount‌": 10000
+      "discount‌": 10000,
+      "remark": "神躯碎片1小时"
     },
     {
       "id": 2,
       "giftpack_id": 1,
       "name": "丰饶礼包日礼包2",
       "gift": 70002,
-      "number": 5,
-      "cost": "1|103;50",
-      "discount‌": 5000
+      "number": 1,
+      "cost": "1|104;432",
+      "discount‌": 2000,
+      "remark": "神躯碎片6小时"
     },
     {
       "id": 3,
       "giftpack_id": 1,
       "name": "丰饶礼包日礼包3",
       "gift": 70003,
-      "number": 5,
-      "cost": "1|103;750",
-      "discount‌": 2500
+      "number": 2,
+      "cost": "1|104;480",
+      "discount‌": 2000,
+      "remark": "神诞魂种"
     },
     {
       "id": 4,
       "giftpack_id": 1,
       "name": "丰饶礼包日礼包4",
       "gift": 70004,
-      "number": 5,
-      "cost": "1|103;100"
+      "number": 1,
+      "cost": "1|104;100",
+      "discount‌": 5000,
+      "remark": "无主的噩魂"
     },
     {
       "id": 5,
@@ -52,40 +58,49 @@
       "name": "丰饶礼包日礼包5",
       "gift": 70005,
       "number": 5,
-      "cost": "1|103;100"
+      "cost": "1|104;840",
+      "discount‌": 4000,
+      "remark": "神扉之钥"
     },
     {
       "id": 6,
       "giftpack_id": 1,
       "name": "丰饶礼包日礼包6",
       "gift": 70006,
-      "number": 5,
-      "cost": "1|103;100"
+      "number": 2,
+      "cost": "1|104;216",
+      "discount‌": 4000,
+      "remark": "永恒星光"
     },
     {
       "id": 7,
       "giftpack_id": 1,
       "name": "丰饶礼包日礼包7",
       "gift": 70007,
-      "number": 5,
-      "cost": "1|103;100"
+      "number": 2,
+      "cost": "1|104;225",
+      "discount‌": 1000,
+      "remark": "瞬逝星光"
     },
     {
       "id": 8,
       "giftpack_id": 1,
       "name": "丰饶礼包日礼包8",
-      "gift": 70008,
-      "number": 5,
-      "cost": "1|103;100"
+      "gift": 70009,
+      "number": 3,
+      "cost": "1|104;200",
+      "discount‌": 5000,
+      "remark": "寄魂之叶"
     },
     {
       "id": 9,
       "giftpack_id": 2,
       "name": "丰饶礼包周礼包1",
       "gift": 70101,
-      "number": 5,
-      "cost": "1|103;50",
-      "discount‌": 5000
+      "number": 3,
+      "cost": "1|104;200",
+      "discount‌": 6000,
+      "remark": "失色神扉之钥"
     },
     {
       "id": 10,
@@ -93,26 +108,29 @@
       "name": "丰饶礼包周礼包2",
       "gift": 70102,
       "number": 5,
-      "cost": "1|103;50",
-      "discount‌": 5000
+      "cost": "1|104;360",
+      "discount‌": 5000,
+      "remark": "永恒星光"
     },
     {
       "id": 11,
       "giftpack_id": 2,
       "name": "丰饶礼包周礼包3",
       "gift": 70103,
-      "number": 5,
-      "cost": "1|103;750",
-      "discount‌": 2500,
-      "unlock": "2|3"
+      "number": 2,
+      "cost": "1|104;1050",
+      "discount‌": 3000,
+      "remark": "神诞魂种"
     },
     {
       "id": 12,
       "giftpack_id": 2,
       "name": "丰饶礼包周礼包4",
       "gift": 70104,
-      "number": 5,
-      "cost": "1|103;100"
+      "number": 3,
+      "cost": "1|104;1800",
+      "discount‌": 4000,
+      "remark": "神诞魂种"
     },
     {
       "id": 13,
@@ -120,7 +138,9 @@
       "name": "丰饶礼包周礼包5",
       "gift": 70105,
       "number": 5,
-      "cost": "1|103;100"
+      "cost": "1|104;1400",
+      "discount‌": 5000,
+      "remark": "神扉之钥"
     },
     {
       "id": 14,
@@ -128,129 +148,249 @@
       "name": "丰饶礼包周礼包6",
       "gift": 70106,
       "number": 5,
-      "cost": "1|103;100"
+      "cost": "1|104;2240",
+      "discount‌": 6000,
+      "remark": "神扉之钥"
     },
     {
       "id": 15,
       "giftpack_id": 2,
       "name": "丰饶礼包周礼包7",
       "gift": 70107,
-      "number": 5,
-      "cost": "1|103;100"
+      "number": 3,
+      "cost": "1|104;480",
+      "discount‌": 4000,
+      "remark": "神躯碎片12小时"
     },
     {
       "id": 16,
       "giftpack_id": 2,
       "name": "丰饶礼包周礼包8",
       "gift": 70108,
-      "number": 5,
-      "cost": "1|103;100"
+      "number": 3,
+      "cost": "1|104;400",
+      "discount‌": 2000,
+      "remark": "瞬逝星光"
     },
     {
       "id": 17,
-      "giftpack_id": 3,
-      "name": "丰饶礼包月礼包1",
-      "gift": 70201,
-      "number": 5,
-      "cost": "1|103;50",
-      "discount‌": 5000
+      "giftpack_id": 2,
+      "name": "丰饶礼包周礼包9",
+      "gift": 70110,
+      "number": 1,
+      "cost": "1|104;500",
+      "discount‌": 5000,
+      "remark": "无主的噩魂"
     },
     {
       "id": 18,
-      "giftpack_id": 3,
-      "name": "丰饶礼包月礼包2",
-      "gift": 70202,
+      "giftpack_id": 2,
+      "name": "丰饶礼包周礼包10",
+      "gift": 70111,
       "number": 5,
-      "cost": "1|103;50",
-      "discount‌": 5000
+      "cost": "1|104;200",
+      "discount‌": 4000,
+      "remark": "英灵魂屑"
     },
     {
       "id": 19,
-      "giftpack_id": 3,
-      "name": "丰饶礼包月礼包3",
-      "gift": 70203,
+      "giftpack_id": 2,
+      "name": "丰饶礼包周礼包11",
+      "gift": 70112,
       "number": 5,
-      "cost": "1|103;750",
-      "discount‌": 2500,
-      "unlock": "3|4"
+      "cost": "1|104;200",
+      "discount‌": 4000,
+      "remark": "远古晶核"
     },
     {
       "id": 20,
-      "giftpack_id": 3,
-      "name": "丰饶礼包月礼包4",
-      "gift": 70204,
-      "number": 5,
-      "cost": "1|103;100"
+      "giftpack_id": 2,
+      "name": "丰饶礼包周礼包12",
+      "gift": 70113,
+      "number": 10,
+      "cost": "1|104;320",
+      "discount‌": 6000,
+      "remark": "寄魂之叶"
     },
     {
       "id": 21,
       "giftpack_id": 3,
-      "name": "丰饶礼包月礼包5",
-      "gift": 70205,
-      "number": 5,
-      "cost": "1|103;100"
+      "name": "丰饶礼包月礼包1",
+      "gift": 70201,
+      "number": 3,
+      "cost": "1|104;150",
+      "discount‌": 7000,
+      "remark": "失色神扉之钥"
     },
     {
       "id": 22,
       "giftpack_id": 3,
-      "name": "丰饶礼包月礼包6",
-      "gift": 70206,
-      "number": 5,
-      "cost": "1|103;100"
+      "name": "丰饶礼包月礼包2",
+      "gift": 70202,
+      "number": 2,
+      "cost": "1|104;400",
+      "discount‌": 6000,
+      "remark": "失色神扉之钥"
     },
     {
       "id": 23,
       "giftpack_id": 3,
-      "name": "丰饶礼包月礼包7",
-      "gift": 70207,
-      "number": 5,
-      "cost": "1|103;100"
+      "name": "丰饶礼包月礼包3",
+      "gift": 70203,
+      "number": 1,
+      "cost": "1|104;1400",
+      "discount‌": 7000,
+      "remark": "无主的噩魂"
     },
     {
       "id": 24,
       "giftpack_id": 3,
-      "name": "丰饶礼包月礼包8",
-      "gift": 70208,
-      "number": 5,
-      "cost": "1|103;100"
+      "name": "丰饶礼包月礼包4",
+      "gift": 70204,
+      "number": 2,
+      "cost": "1|104;750",
+      "discount‌": 5000,
+      "remark": "神诞魂种"
     },
     {
       "id": 25,
-      "giftpack_id": 4,
-      "name": "免费福利",
-      "gift": 71101,
-      "number": 1,
-      "txt": "返利2500%"
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包5",
+      "gift": 70205,
+      "number": 2,
+      "cost": "1|104;3600",
+      "discount‌": 4000,
+      "remark": "神诞魂种"
     },
     {
       "id": 26,
-      "giftpack_id": 4,
-      "name": "超值礼包",
-      "gift": 71102,
-      "number": 1,
-      "cost": "2|1",
-      "txt": "返利2500%",
-      "payid": 701
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包6",
+      "gift": 70206,
+      "number": 3,
+      "cost": "1|104;840",
+      "discount‌": 7000,
+      "remark": "神扉之钥"
     },
     {
       "id": 27,
-      "giftpack_id": 4,
-      "name": "臻选礼包",
-      "gift": 71103,
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包7",
+      "gift": 70208,
       "number": 1,
-      "cost": "2|6",
-      "txt": "返利2500%",
-      "payid": 702
+      "cost": "1|104;3120",
+      "discount‌": 6000,
+      "remark": "永恒星光"
     },
     {
       "id": 28,
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包8",
+      "gift": 70209,
+      "number": 3,
+      "cost": "1|104;900",
+      "discount‌": 5000,
+      "remark": "永恒星光"
+    },
+    {
+      "id": 29,
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包9",
+      "gift": 70210,
+      "number": 3,
+      "cost": "1|104;4480",
+      "discount‌": 6000,
+      "remark": "神扉之钥"
+    },
+    {
+      "id": 30,
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包10",
+      "gift": 70211,
+      "number": 1,
+      "cost": "1|104;1500",
+      "discount‌": 9000,
+      "remark": "随机史诗神格宝箱"
+    },
+    {
+      "id": 31,
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包11",
+      "gift": 70212,
+      "number": 1,
+      "cost": "1|104;1500",
+      "discount‌": 9000,
+      "remark": "随机传说神格宝箱"
+    },
+    {
+      "id": 32,
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包12",
+      "gift": 70213,
+      "number": 1,
+      "cost": "1|104;4500",
+      "discount‌": 9000,
+      "remark": "随机神话神格宝箱"
+    },
+    {
+      "id": 33,
+      "giftpack_id": 3,
+      "name": "丰饶礼包月礼包13",
+      "gift": 70215,
+      "number": 10,
+      "cost": "1|104;600",
+      "discount‌": 7000,
+      "remark": "寄魂之叶"
+    },
+    {
+      "id": 34,
       "giftpack_id": 4,
-      "name": "尊享礼包",
+      "name": "lbbfb_1",
+      "gift": 71101,
+      "number": 1
+    },
+    {
+      "id": 35,
+      "giftpack_id": 4,
+      "name": "lbbfb_4",
+      "gift": 71102,
+      "number": 1,
+      "cost": "2|1",
+      "txt": "超值",
+      "payid": 701,
+      "remark": "免费福利"
+    },
+    {
+      "id": 36,
+      "giftpack_id": 4,
+      "name": "lbbfb_3",
+      "gift": 71103,
+      "number": 1,
+      "cost": "2|6",
+      "txt": "超值",
+      "payid": 702,
+      "remark": "超值礼包"
+    },
+    {
+      "id": 37,
+      "giftpack_id": 4,
+      "name": "lbbfb_2",
       "gift": 71104,
       "number": 1,
       "cost": "2|18",
-      "txt": "返利2500%",
-      "payid": 703
+      "txt": "超值",
+      "payid": 703,
+      "remark": "优选礼包"
+    },
+    {
+      "id": 38,
+      "giftpack_id": 4,
+      "name": "一键全购",
+      "gift": 71105,
+      "number": 1,
+      "cost": "2|18",
+      "payid": 704,
+      "remark": "尊享礼包"
     }
   ]
 }

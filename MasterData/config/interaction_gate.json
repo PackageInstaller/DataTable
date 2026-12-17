@@ -3,7 +3,9 @@
     "id",
     "type",
     "incline",
+    "spineFlipX",
     "face",
+    "animation",
     "spine",
     "scaling"
   ],
@@ -12,55 +14,296 @@
       "id": 6002003,
       "type": 2,
       "incline": 1,
+      "spineFlipX": 1,
       "face": 2,
+      "animation": "-click2;-stand;-stand2",
       "scaling": 11000
     },
     {
       "id": 6002004,
       "type": 2,
       "incline": 2,
+      "spineFlipX": 1,
       "face": 2,
+      "animation": "-click2;-stand;-stand2",
       "scaling": 14500
     },
     {
       "id": 6002005,
       "type": 2,
       "incline": 1,
+      "spineFlipX": 1,
       "face": 1,
+      "animation": "-click1;-stand;-stand1",
       "scaling": 15000
     },
     {
       "id": 6002006,
       "type": 2,
       "incline": 1,
+      "spineFlipX": 1,
       "face": 2,
+      "animation": "-click2;-stand;-stand2",
       "scaling": 16000
     },
     {
       "id": 6002007,
       "type": 2,
       "incline": 1,
+      "spineFlipX": 1,
       "face": 2,
+      "animation": "-click1;-stand;-stand1",
       "scaling": 20000
     },
     {
       "id": 6002008,
       "type": 1,
       "incline": 1,
+      "spineFlipX": 1,
+      "animation": "click1;stand;stand1",
       "scaling": 11500
-    },
-    {
-      "id": 6002009,
-      "type": 1,
-      "incline": 1,
-      "scaling": 20000
     },
     {
       "id": 6003022,
       "type": 2,
       "incline": 1,
+      "spineFlipX": 1,
       "face": 1,
+      "animation": "-click1;-stand;-stand1",
       "scaling": 20000
+    },
+    {
+      "id": 6005018,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "click;stand1;0",
+      "spine": 22012,
+      "scaling": 17000
+    },
+    {
+      "id": 6005020,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": -1,
+      "face": 2,
+      "animation": "click;stand1;0",
+      "spine": 22012,
+      "scaling": 14000
+    },
+    {
+      "id": 6005021,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 2,
+      "animation": "click;stand1;0",
+      "spine": 22012,
+      "scaling": 17000
+    },
+    {
+      "id": 6005024,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "click;stand1;0",
+      "spine": 22012,
+      "scaling": 14000
+    },
+    {
+      "id": 6005026,
+      "type": 1,
+      "incline": 1,
+      "spineFlipX": 1,
+      "animation": "click;stand1;0",
+      "spine": 22012,
+      "scaling": 14000
+    },
+    {
+      "id": 6005028,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "click;stand1;0",
+      "spine": 22012,
+      "scaling": 14000
+    },
+    {
+      "id": 6005029,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "click;stand1;0",
+      "spine": 22012,
+      "scaling": 17000
+    },
+    {
+      "id": 6005030,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "click;stand1;0",
+      "spine": 22012,
+      "scaling": 17000
+    },
+    {
+      "id": 6009021,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": 1,
+      "face": 1,
+      "animation": "-click1;-stand;stand1",
+      "scaling": 16000
+    },
+    {
+      "id": 6010013,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": 1,
+      "face": 1,
+      "animation": "-click1;-stand;-stand1",
+      "scaling": 18000
+    },
+    {
+      "id": 6011034,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": 1,
+      "face": 1,
+      "animation": "-click1;-stand;-stand1",
+      "scaling": 16000
+    },
+    {
+      "id": 6011035,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "click1;stand1;stand2",
+      "spine": 22003,
+      "scaling": 13000
+    },
+    {
+      "id": 6011036,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "click1;stand1;stand2",
+      "spine": 22003,
+      "scaling": 14000
+    },
+    {
+      "id": 6011037,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": 1,
+      "face": 1,
+      "animation": "-click1;-stand;-stand2",
+      "scaling": 18000
+    },
+    {
+      "id": 6011038,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "click1;stand1;stand1",
+      "spine": 22003,
+      "scaling": 15000
+    },
+    {
+      "id": 6011039,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 2,
+      "animation": "-click1;-stand1;0",
+      "spine": 22073,
+      "scaling": 12000
+    },
+    {
+      "id": 6011040,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "-click1;-stand1;-stand2",
+      "spine": 22054,
+      "scaling": 13000
+    },
+    {
+      "id": 6011041,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "-click1;-stand1;-stand2",
+      "spine": 22054,
+      "scaling": 13000
+    },
+    {
+      "id": 6011042,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": -1,
+      "face": 2,
+      "animation": "-click1;-stand1;-stand2",
+      "spine": 22054,
+      "scaling": 10000
+    },
+    {
+      "id": 6011043,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "-click1;-stand1;-stand2",
+      "spine": 22054,
+      "scaling": 20000
+    },
+    {
+      "id": 6011044,
+      "type": 2,
+      "incline": 2,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "-click1;-stand1;-stand2",
+      "spine": 22054,
+      "scaling": 12000
+    },
+    {
+      "id": 6011045,
+      "type": 2,
+      "incline": 1,
+      "spineFlipX": 1,
+      "face": 1,
+      "animation": "-click2;-stand;-stand2",
+      "scaling": 15000
+    },
+    {
+      "id": 6011046,
+      "type": 1,
+      "incline": 2,
+      "spineFlipX": 1,
+      "animation": "-click1;-stand1;-stand2",
+      "spine": 22054,
+      "scaling": 11000
+    },
+    {
+      "id": 6014001,
+      "type": 2,
+      "incline": -1,
+      "spineFlipX": -1,
+      "face": 1,
+      "animation": "-click1;-stand1;0",
+      "spine": 22074,
+      "scaling": 10000
     }
   ]
 }

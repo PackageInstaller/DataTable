@@ -1,58 +1,63 @@
 {
-  "ifs": [
-    {
-      "value": "202024a;1",
-      "ptype": "判断",
-      "t": 1,
-      "index": 0,
-      "id": -1,
-      "term": "and",
-      "target": 1,
-      "codeType": 1,
-      "ii": 0,
-      "type": "蓄力事件"
-    }
-  ],
-  "ifs_or": [],
-  "name": "",
-  "trigger": 29,
-  "triggerName": "伤害事件",
+  "others": [],
   "actions": [
     {
-      "value": "spell_ap1;0;0;0;0;0",
-      "ptype": "是",
+      "value": "202024;3000",
       "t": 1,
-      "index": 0,
       "id": -1,
-      "target": 1,
       "codeType": 2,
+      "ptype": "是",
       "ii": 1,
-      "type": "动作移动"
+      "target": 1,
+      "index": 0,
+      "type": "设置CD"
     },
     {
-      "value": "0;0;0;3;83100_202024_1;202024a",
-      "ptype": "是",
+      "value": "202024_hold;0;accumulate_1_0;450;6;202024_hold;hold_ap1b;500;0;0",
       "t": 1,
-      "index": 1,
       "id": -1,
-      "target": 1,
       "codeType": 2,
+      "ptype": "是",
       "ii": 2,
-      "type": "场景特效"
-    },
-    {
-      "value": "0;0#2#202024a;0;0#-10#-4;83100_202024_2;202024b",
-      "ptype": "是",
-      "t": 1,
-      "index": 2,
-      "id": -1,
       "target": 1,
-      "codeType": 2,
-      "ii": 3,
-      "type": "场景特效"
+      "index": 1,
+      "type": "蓄力"
     }
   ],
+  "name": "",
   "ifs_and": [
-    0
-  ]
+    0,
+    1
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "others_num": 0,
+  "trigger": 25,
+  "ifs": [
+    {
+      "value": "202024",
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "ptype": "判断",
+      "ii": 0,
+      "index": 0,
+      "target": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "202024",
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "ptype": "判断",
+      "ii": 1,
+      "index": 1,
+      "target": 1,
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 0
 }

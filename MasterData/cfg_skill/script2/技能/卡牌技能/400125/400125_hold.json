@@ -1,0 +1,86 @@
+{
+  "trigger": 25,
+  "others": [],
+  "name": "",
+  "elses": [],
+  "triggerName": "玩家主动技能",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "400125;1000;0;",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "是",
+      "target": 1,
+      "ii": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "0;-1000;0;0;0;1",
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "id": -1,
+      "ptype": "是",
+      "target": 1,
+      "ii": 2,
+      "type": "设置CD"
+    },
+    {
+      "value": "0;-1000;0;0;0;2",
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "id": -1,
+      "ptype": "是",
+      "target": 1,
+      "ii": 3,
+      "type": "设置CD"
+    },
+    {
+      "value": "0;-1000;0;0;0;3",
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "id": -1,
+      "ptype": "是",
+      "target": 1,
+      "ii": 4,
+      "type": "设置CD"
+    }
+  ],
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "400125",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "ptype": "判断",
+      "target": 1,
+      "ii": 0,
+      "type": "技能ID"
+    },
+    {
+      "value": "400125",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 1,
+      "ptype": "判断",
+      "target": 1,
+      "ii": 1,
+      "type": "检查CD"
+    }
+  ],
+  "others_id": -1
+}

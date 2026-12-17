@@ -1,0 +1,82 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "4901905001",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "监听消息",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "49019",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "怪物bid",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "name": "",
+  "triggerName": "消息事件",
+  "trigger": 32,
+  "others": [],
+  "actions": [
+    {
+      "value": "4901905;0;0;600;6;4901905_hold;attack_4_2;1500;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": "4901905;5000;10000;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 2,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": ";0;0;3#0#0#0#0;0;0;0;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 3,
+      "target": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    }
+  ],
+  "ifs_or": [],
+  "others_id": 0,
+  "elses": [],
+  "ifs_and": [
+    0,
+    1
+  ]
+}

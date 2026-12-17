@@ -1,0 +1,199 @@
+{
+  "others_num": 4,
+  "ifs": [
+    {
+      "value": "<=;50",
+      "codeType": 1,
+      "t": 1,
+      "index": 0,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "type": "玩家距离"
+    },
+    {
+      "value": "9000",
+      "codeType": 1,
+      "t": 1,
+      "index": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 1,
+      "type": "概率"
+    },
+    {
+      "value": "0",
+      "codeType": 1,
+      "t": 1,
+      "index": 2,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 2,
+      "type": "目标方位"
+    },
+    {
+      "value": "49102",
+      "codeType": 1,
+      "t": 1,
+      "index": 3,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 3,
+      "type": "怪物bid"
+    },
+    {
+      "value": "1",
+      "codeType": 1,
+      "t": 1,
+      "index": 4,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 4,
+      "type": "AI优先级"
+    },
+    {
+      "value": "1",
+      "codeType": 1,
+      "t": 1,
+      "index": 5,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 5,
+      "type": "调试模式"
+    }
+  ],
+  "name": "连续四垫步连劈",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "4000",
+          "codeType": 1,
+          "t": 3,
+          "index": 0,
+          "target": 1,
+          "id": 0,
+          "ptype": "判断",
+          "term": "and",
+          "ii": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "value": ";4910202001;0;",
+          "codeType": 3,
+          "t": 3,
+          "target": 1,
+          "id": 0,
+          "ptype": "否",
+          "index": 0,
+          "ii": 1,
+          "type": "发送消息"
+        }
+      ],
+      "actions": [
+        {
+          "value": "4910201;0;0;800;8;4910201_hold;attack_1_1;2500;0;0",
+          "codeType": 2,
+          "t": 3,
+          "target": 1,
+          "id": 0,
+          "ptype": "是",
+          "index": 0,
+          "ii": 1,
+          "type": "蓄力"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 0
+    },
+    {
+      "id": 2,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": -1
+    },
+    {
+      "id": 3,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 0
+    }
+  ],
+  "others_id": 3,
+  "elses": [],
+  "triggerName": "怪物警觉",
+  "actions": [
+    {
+      "value": ";0;0;3#0#0#0#0;0;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 0,
+      "ii": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    },
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "trigger": 26
+}

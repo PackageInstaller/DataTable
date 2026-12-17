@@ -82,7 +82,7 @@
     },
     {
       "id": 16,
-      "type": "累计和X个NPC进行交谈",
+      "type": "累计和X个NPC完成交谈",
       "conditions": "1|talkwith_eventtype3"
     },
     {
@@ -132,12 +132,12 @@
     },
     {
       "id": 26,
-      "type": "累计进行角色招募X次",
+      "type": "累计进行谒魂者诞生X次",
       "conditions": "1|role_recruitment"
     },
     {
       "id": 27,
-      "type": "单日累计进行角色招募X次",
+      "type": "单日累计进行谒魂者诞生X次",
       "conditions": "1|todayrole_recruitment"
     },
     {
@@ -147,17 +147,17 @@
     },
     {
       "id": 29,
-      "type": "累计洗炼神格(涤魂)X次",
-      "conditions": "1|godhood_refining"
+      "type": "单日进行神格召唤的X次",
+      "conditions": "1|todaygodhood_recruitment"
     },
     {
       "id": 30,
-      "type": "累计重铸神格（转生）X次",
+      "type": "累计重铸神格X次",
       "conditions": "1|godhood_remould"
     },
     {
       "id": 31,
-      "type": "累计进行神格合成（升格）X次",
+      "type": "累计进行神格共鸣X次",
       "conditions": "1|godhood_synthesis"
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "id": 71,
-      "type": "玩家在指定期间内挑战大秘境的次数",
+      "type": "玩家在指定期间内挑战无昼回响的次数",
       "conditions": "1|dmj_count"
     },
     {
@@ -452,13 +452,188 @@
     },
     {
       "id": 90,
-      "type": "玩家单日挑战大秘境玩法的次数",
+      "type": "玩家单日挑战无昼回响玩法的次数",
       "conditions": "1|todaydmj_count"
     },
     {
       "id": 91,
-      "type": "玩家指定时间内累计充值金额",
+      "type": "玩家累计挑战无昼回响玩法的次数",
+      "conditions": "1|maxdmj_count"
+    },
+    {
+      "id": 92,
+      "type": "无昼回响宝箱经验",
+      "conditions": "1|dmjbox_exp"
+    },
+    {
+      "id": 93,
+      "type": "玩家是否持有过对应道具",
+      "conditions": "1|getitem_X"
+    },
+    {
+      "id": 94,
+      "type": "玩家通关大秘境次数\n（挑战成功才算通关）",
+      "conditions": "1|complete_dmj"
+    },
+    {
+      "id": 95,
+      "type": "在大世界击败BOSS（无昼回响不计入）",
+      "conditions": "1|killdashijie_boss"
+    },
+    {
+      "id": 96,
+      "type": "在大世界开启宝箱（无昼回响不计入）",
+      "conditions": "1|opendashijie_box"
+    },
+    {
+      "id": 97,
+      "type": "单日谒魂者六祗纹提升次数",
+      "conditions": "1|todayrole_liuqiwen"
+    },
+    {
+      "id": 98,
+      "type": "单日神躯挂机累计领取次数",
+      "conditions": "1|todayfyzx_gift"
+    },
+    {
+      "id": 99,
+      "type": "活动期间内，玩家消耗指定道具的数量",
+      "conditions": "1|costitem_X"
+    },
+    {
+      "id": 100,
+      "type": "活动期间内，玩家获得指定道具的数量",
+      "conditions": "1|gainitem_X"
+    },
+    {
+      "id": 101,
+      "type": "在大世界开启宝箱或者拾取战利品（无昼回响不计入）",
+      "conditions": "1|opendashijie_boxordrop"
+    },
+    {
+      "id": 102,
+      "type": "没有死亡并通关过了无昼回响X层",
+      "conditions": "1|dmj_mission_maxhp"
+    },
+    {
+      "id": 103,
+      "type": "玩家指定期间内累计充值金额",
       "conditions": "1|recharge_amount"
+    },
+    {
+      "id": 104,
+      "type": "寻找任务目标对话",
+      "conditions": "1|talkwith_X"
+    },
+    {
+      "id": 105,
+      "type": "事件完成触发",
+      "conditions": "1|event_X"
+    },
+    {
+      "id": 106,
+      "type": "在大世界击败任意怪物（无昼回响不计入）",
+      "conditions": "1|killdashijie_monster"
+    },
+    {
+      "id": 107,
+      "type": "和指定NPC对话固定次数",
+      "conditions": "1|talkfrequency_X"
+    },
+    {
+      "id": 108,
+      "type": "判断玩家获取六祗纹冲刺积分的数量",
+      "conditions": "1|rolesixvein_point"
+    },
+    {
+      "id": 109,
+      "type": "判断玩家是否通关了three_mission表对应id字段参数的副本",
+      "conditions": "1|threecompletion_X"
+    },
+    {
+      "id": 110,
+      "type": "判断玩家是否通关（S评级）了three_mission表任意副本对应次数",
+      "conditions": "1|threecompletion_count"
+    },
+    {
+      "id": 111,
+      "type": "判断玩家是否挑战了three_mission表任意副本对应次数",
+      "conditions": "1|threechallenge_count"
+    },
+    {
+      "id": 112,
+      "type": "判断玩家团队在三魂巡礼玩法中，累计击败魂主数量是否达到指定数量（按小队计算，任意成员击杀所有人增加）",
+      "conditions": "1|threebossdefeat_count"
+    },
+    {
+      "id": 113,
+      "type": "判断玩家是否通关了三魂巡礼任意困难难度（three_mission表raid_level字段参数=2）的副本指定次数",
+      "conditions": "1|threecompletion_hardcount"
+    },
+    {
+      "id": 114,
+      "type": "判断玩家是否通关了三魂巡礼任意噩梦难度（three_mission表raid_level字段参数=3）的副本指定次数",
+      "conditions": "1|threecompletion_nightmarecount"
+    },
+    {
+      "id": 115,
+      "type": "判断玩家是否已完成首次充值",
+      "conditions": "1|firstrecharge‌"
+    },
+    {
+      "id": 116,
+      "type": "判断玩家累计开启美德卡牌的次数是否达到指定次数",
+      "conditions": "1|virtuecards_use"
+    },
+    {
+      "id": 117,
+      "type": "判断玩家累计通过积攒美德，获取的美德宝箱数量是否达到指定数量",
+      "conditions": "1|virtuebox_get"
+    },
+    {
+      "id": 118,
+      "type": "判断玩家是否无成员死亡情况下通关了三魂巡礼任意副本指定次数",
+      "conditions": "1|threecompletion_nodeadcount"
+    },
+    {
+      "id": 119,
+      "type": "在三魂巡礼中寻找裂缝并击败魂主爪牙",
+      "conditions": "1|killthree_zhuaya"
+    },
+    {
+      "id": 120,
+      "type": "在三魂巡礼中击败魂主",
+      "conditions": "1|killthree_hunzhu"
+    },
+    {
+      "id": 121,
+      "type": "在无昼回响第一天寻找裂缝并击败夜魇",
+      "conditions": "1|killthree_yeyan1"
+    },
+    {
+      "id": 122,
+      "type": "在无昼回响第二天寻找裂缝并击败夜魇",
+      "conditions": "1|killthree_yeyan2"
+    },
+    {
+      "id": 123,
+      "type": "在无昼回响中击败蚀主",
+      "conditions": "1|killthree_shizhu"
+    },
+    {
+      "id": 124,
+      "type": "判断玩家是否通关了三魂巡礼任意炼狱难度（three_mission表raid_level字段参数=4）的副本指定次数",
+      "conditions": "1|threecompletion_lianyucount"
+    },
+    {
+      "id": 125,
+      "type": "判断玩家以队员的身份（2P和3P），挑战了三魂巡礼任意副本指定次数",
+      "conditions": "1|threechallenge_assist"
+    },
+    {
+      "id": 126,
+      "type": "判断玩家累计触发对话的NPC数量\n（触发即计算，不用走完完整对话）",
+      "conditions": "1|talkonce_eventtype3"
     },
     {
       "id": 9998,

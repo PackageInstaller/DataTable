@@ -1,0 +1,199 @@
+{
+  "others": [
+    {
+      "id": 0,
+      "elses": [
+        {
+          "value": "0#0;0;0;5#0#16;83600_105_4_a;;0;0;;0;0;",
+          "target": 1,
+          "t": 3,
+          "type": "场景特效",
+          "id": 0,
+          "ii": 1,
+          "index": 0,
+          "codeType": 3,
+          "ptype": "否"
+        },
+        {
+          "value": "0#0;1500;0;5#0#0;83600_105_2_a;;0;0;;0;0;",
+          "target": 1,
+          "t": 3,
+          "type": "场景特效",
+          "id": 0,
+          "ii": 2,
+          "index": 1,
+          "codeType": 3,
+          "ptype": "否"
+        },
+        {
+          "value": "-5000;1500;0;0#1;0",
+          "id": 0,
+          "t": 3,
+          "type": "恢复血量",
+          "target": 1,
+          "ii": 3,
+          "index": 2,
+          "codeType": 3,
+          "ptype": "否"
+        }
+      ],
+      "actions": [
+        {
+          "value": "0#0;0;0;5#0#16;83600_105_1_a;;0;0;;0;0;",
+          "target": 1,
+          "t": 3,
+          "type": "场景特效",
+          "id": 0,
+          "ii": 1,
+          "index": 0,
+          "codeType": 2,
+          "ptype": "是"
+        },
+        {
+          "value": "0#0;1500;0;5#0#0;83600_105_3_a;;0;0;;0;0;",
+          "target": 1,
+          "t": 3,
+          "type": "场景特效",
+          "id": 0,
+          "ii": 2,
+          "index": 1,
+          "codeType": 2,
+          "ptype": "是"
+        },
+        {
+          "value": "10000;1500;0;0;0",
+          "id": 0,
+          "t": 3,
+          "type": "恢复血量",
+          "target": 1,
+          "ii": 3,
+          "index": 2,
+          "codeType": 2,
+          "ptype": "是"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "7000",
+          "target": 1,
+          "t": 3,
+          "term": "and",
+          "id": 0,
+          "ii": 0,
+          "type": "概率",
+          "index": 0,
+          "codeType": 1,
+          "ptype": "判断"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "elses": [],
+      "actions": [],
+      "parentid": 0,
+      "ifs_and": [],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs": []
+    },
+    {
+      "id": 2,
+      "elses": [],
+      "actions": [],
+      "parentid": 0,
+      "ifs_and": [],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs": []
+    },
+    {
+      "id": 3,
+      "elses": [],
+      "actions": [],
+      "parentid": 0,
+      "ifs_and": [],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs": []
+    },
+    {
+      "id": 4,
+      "elses": [],
+      "actions": [],
+      "parentid": 0,
+      "ifs_and": [],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs": []
+    },
+    {
+      "id": 5,
+      "elses": [],
+      "actions": [],
+      "parentid": 0,
+      "ifs_and": [],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs": []
+    },
+    {
+      "id": 6,
+      "elses": [],
+      "actions": [],
+      "parentid": 0,
+      "ifs_and": [],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs": []
+    },
+    {
+      "id": 7,
+      "elses": [],
+      "actions": [],
+      "parentid": 0,
+      "ifs_and": [],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs": []
+    }
+  ],
+  "trigger": 25,
+  "others_id": 7,
+  "name": "幸运硬币",
+  "others_num": 8,
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "400105",
+      "target": 1,
+      "t": 1,
+      "term": "and",
+      "id": -1,
+      "ii": 0,
+      "type": "技能ID",
+      "index": 0,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "others_num": 0,
+  "name": "",
+  "actions": [
+    {
+      "value": "1;9;2;46800;10000;10000;0;0;0;1;200;;;;;;;",
+      "target": 1,
+      "t": 1,
+      "ii": 1,
+      "codeType": 2,
+      "id": -1,
+      "index": 0,
+      "ptype": "是",
+      "type": "造成伤害"
+    },
+    {
+      "value": "fire_damage_res|320016|0;-2500;10000;0;83500_320016_4_a;0;0;5;0",
+      "id": -1,
+      "t": 1,
+      "ii": 2,
+      "codeType": 2,
+      "target": 7,
+      "index": 1,
+      "ptype": "是",
+      "type": "临时属性"
+    }
+  ],
+  "others_id": 0,
+  "ifs_or": [],
+  "ifs_and": [
+    0
+  ],
+  "trigger": 29,
+  "ifs": [
+    {
+      "value": "320016_hurt",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "ii": 0,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "伤害事件"
+    }
+  ],
+  "triggerName": "伤害事件",
+  "others": []
+}

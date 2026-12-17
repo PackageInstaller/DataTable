@@ -1,0 +1,72 @@
+{
+  "trigger": 30,
+  "others": [],
+  "actions": [
+    {
+      "value": "0#0;420;0;0;84000_5020502_2_b;0;0;0;;;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "ptype": "是",
+      "target": 1,
+      "index": 0,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;420;0;1;84000_5020502_2_a;role_5020502_hurt;0;0;;;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "ptype": "是",
+      "index": 1,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "fire_3|5020502|0;1;10000;0;84000_5020502_4_a;0;0;5;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "ptype": "是",
+      "index": 2,
+      "target": 1,
+      "type": "临时属性"
+    },
+    {
+      "value": "fire_damage_add|5020502|0;3000;10000;0;;0;0;5;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "ptype": "是",
+      "index": 3,
+      "target": 1,
+      "type": "临时属性"
+    }
+  ],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "ifs_or": [],
+  "others_num": 0,
+  "ifs_and": [
+    0
+  ],
+  "ifs": [
+    {
+      "value": "5020502a;1",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "ptype": "判断",
+      "index": 0,
+      "target": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "others_id": 0
+}

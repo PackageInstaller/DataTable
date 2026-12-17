@@ -1,0 +1,50 @@
+{
+  "others": [],
+  "others_id": 0,
+  "name": "猥琐发育",
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "mp_add|400147|2|9999|1;50;0;;0;0;0;0;0;;0",
+      "target": 1,
+      "t": 1,
+      "type": "临时属性",
+      "id": -1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "50;0#0;1;0",
+      "target": 1,
+      "t": 1,
+      "type": "恢复专注值",
+      "id": -1,
+      "ii": 2,
+      "index": 1,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs_and": [
+    0
+  ],
+  "trigger": 25,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "400147",
+      "target": 1,
+      "t": 1,
+      "term": "and",
+      "id": -1,
+      "ii": 0,
+      "type": "技能ID",
+      "index": 0,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ]
+}

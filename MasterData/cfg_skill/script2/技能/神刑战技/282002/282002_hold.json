@@ -1,0 +1,129 @@
+{
+  "others_num": 2,
+  "ifs": [
+    {
+      "value": "282002",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "ii": 0,
+      "type": "技能ID"
+    }
+  ],
+  "name": "",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;6;2;11",
+          "codeType": 1,
+          "ptype": "判断",
+          "t": 3,
+          "target": 1,
+          "id": 0,
+          "term": "and",
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [],
+      "actions": [
+        {
+          "value": "xiaoguai_damage_add|282002|2|4;600;60000;0;;0;0;0;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "ptype": "是",
+          "id": 0,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "临时属性"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;4;2;11",
+          "codeType": 1,
+          "ptype": "判断",
+          "t": 3,
+          "target": 1,
+          "id": 1,
+          "term": "and",
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": "boss_damage_add|282002|2|3;400;60000;0;86200_282002_1;0;0;0;0;0;400|0|3|2|400|500|500|500|600|600",
+          "codeType": 3,
+          "t": 3,
+          "ptype": "否",
+          "id": 1,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "临时属性"
+        }
+      ],
+      "actions": [
+        {
+          "value": "boss_damage_add|282002|2|4;400;60000;0;86200_282002_1;0;0;0;0;0;400|0|3|2|400|500|500|500|600|600",
+          "codeType": 2,
+          "t": 3,
+          "ptype": "是",
+          "id": 1,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "临时属性"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "others_id": 1,
+  "triggerName": "玩家主动技能",
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 25
+}

@@ -1,0 +1,436 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "explain1",
+    "explain2",
+    "attribute",
+    "icon"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "name": "缚足",
+      "explain1": "闪避无敌时间[color=#ca505c]缩短50%[/color]",
+      "explain2": 1,
+      "attribute": 4001,
+      "icon": 1
+    },
+    {
+      "id": 2,
+      "name": "破绽",
+      "explain1": "闪避冷却时间[color=#ca505c]延长50%[/color]",
+      "explain2": 1,
+      "attribute": 4002,
+      "icon": 2
+    },
+    {
+      "id": 3,
+      "name": "迟刃",
+      "explain1": "属性异常持续时间[color=#ca505c]延长100%[/color]",
+      "explain2": 1,
+      "attribute": 4003,
+      "icon": 3
+    },
+    {
+      "id": 4,
+      "name": "停滞",
+      "explain1": "闪避距离加成[color=#ca505c]减少50%[/color]",
+      "explain2": 1,
+      "attribute": 4004,
+      "icon": 4
+    },
+    {
+      "id": 5,
+      "name": "坚壁",
+      "explain1": "敌人半血后，受到的伤害[color=#ca505c]减少25%[/color]",
+      "explain2": 1,
+      "attribute": 4005,
+      "icon": 5
+    },
+    {
+      "id": 6,
+      "name": "不屈",
+      "explain1": "受到伤害后，增伤率[color=#ca505c]减少25%[/color]，持续5秒。",
+      "explain2": 1,
+      "attribute": 4006,
+      "icon": 6
+    },
+    {
+      "id": 7,
+      "name": "贪刃",
+      "explain1": "攻击动作期间内受到伤害[color=#ca505c]提升60%[/color]",
+      "explain2": 1,
+      "attribute": 4007,
+      "icon": 7
+    },
+    {
+      "id": 8,
+      "name": "挫锐",
+      "explain1": "敌人的抗冲击[color=#ca505c]提升50%[/color]",
+      "explain2": 1,
+      "attribute": 4008,
+      "icon": 8
+    },
+    {
+      "id": 9,
+      "name": "恐惧",
+      "explain1": "专注值增加量[color=#ca505c]减少50%[/color]",
+      "explain2": 1,
+      "attribute": 4009,
+      "icon": 9
+    },
+    {
+      "id": 10,
+      "name": "失神",
+      "explain1": "受到伤害后，[color=#ca505c]每秒减少2.5%[/color]专注值，持续5秒",
+      "explain2": 1,
+      "attribute": 4010,
+      "icon": 10
+    },
+    {
+      "id": 11,
+      "name": "诅咒",
+      "explain1": "击败敌人[color=#ca505c]减少2.5%[/color]专注值",
+      "explain2": 1,
+      "attribute": 4011,
+      "icon": 11
+    },
+    {
+      "id": 12,
+      "name": "破魔",
+      "explain1": "专注值[color=#ca505c]减少25%[/color]",
+      "explain2": 1,
+      "attribute": 4012,
+      "icon": 12
+    },
+    {
+      "id": 13,
+      "name": "暗箭",
+      "explain1": "受到敌人的背后伤害时，该伤害[color=#ca505c]提升100%[/color]",
+      "explain2": 1,
+      "attribute": 4013,
+      "icon": 13
+    },
+    {
+      "id": 14,
+      "name": "沉重",
+      "explain1": "蓄力时间[color=#ca505c]延长50%[/color]",
+      "explain2": 1,
+      "attribute": 4014,
+      "icon": 14
+    },
+    {
+      "id": 15,
+      "name": "疾病",
+      "explain1": "敌人的属性异常持续时间[color=#ca505c]缩短75%[/color]",
+      "explain2": 1,
+      "attribute": 4015,
+      "icon": 15
+    },
+    {
+      "id": 16,
+      "name": "灭气",
+      "explain1": "击败敌人[color=#ca505c]减少2.5%[/color]生命值",
+      "explain2": 1,
+      "attribute": 4016,
+      "icon": 16
+    },
+    {
+      "id": 17,
+      "name": "无畏",
+      "explain1": "敌人的韧性值[color=#ca505c]提升50%[/color]",
+      "explain2": 1,
+      "attribute": 4017,
+      "icon": 17
+    },
+    {
+      "id": 18,
+      "name": "浑浊",
+      "explain1": "契泪圣露瓶的恢复生命值[color=#ca505c]减少25%[/color]",
+      "explain2": 1,
+      "attribute": 4018,
+      "icon": 18
+    },
+    {
+      "id": 19,
+      "name": "失神",
+      "explain1": "饮用契泪圣露瓶时专注值[color=#ca505c]减少25%[/color]",
+      "explain2": 1,
+      "attribute": 4019,
+      "icon": 19
+    },
+    {
+      "id": 20,
+      "name": "钝锋",
+      "explain1": "削韧值[color=#ca505c]减少50%[/color]",
+      "explain2": 1,
+      "attribute": 4020,
+      "icon": 20
+    },
+    {
+      "id": 21,
+      "name": "剥甲",
+      "explain1": "生命值低于35%时，减伤率[color=#ca505c]减少100%[/color]",
+      "explain2": 1,
+      "attribute": 4021,
+      "icon": 21
+    },
+    {
+      "id": 22,
+      "name": "虚弱",
+      "explain1": "生命值低于35%时，增伤率[color=#ca505c]减少50%[/color]",
+      "explain2": 1,
+      "attribute": 4022,
+      "icon": 22
+    },
+    {
+      "id": 23,
+      "name": "蚀命",
+      "explain1": "生命值低于35%时，[color=#ca505c]每秒损失1%[/color]生命值",
+      "explain2": 1,
+      "attribute": 4023,
+      "icon": 23
+    },
+    {
+      "id": 24,
+      "name": "衰老",
+      "explain1": "生命值[color=#ca505c]减少25%[/color]",
+      "explain2": 1,
+      "attribute": 4024,
+      "icon": 24
+    },
+    {
+      "id": 25,
+      "name": "汲魂",
+      "explain1": "魂纹值增加量[color=#ca505c]减少50%[/color]",
+      "explain2": 1,
+      "attribute": 4025,
+      "icon": 25
+    },
+    {
+      "id": 26,
+      "name": "魂滞",
+      "explain1": "魂纹战技冷却[color=#ca505c]延长50%[/color]",
+      "explain2": 1,
+      "attribute": 4026,
+      "icon": 26
+    },
+    {
+      "id": 27,
+      "name": "损耗",
+      "explain1": "武器/余烬战技消耗[color=#ca505c]提升50%[/color]",
+      "explain2": 1,
+      "attribute": 4027,
+      "icon": 27
+    },
+    {
+      "id": 28,
+      "name": "技滞",
+      "explain1": "武器/余烬战技冷却[color=#ca505c]延长50%[/color]",
+      "explain2": 1,
+      "attribute": 4028,
+      "icon": 28
+    },
+    {
+      "id": 101,
+      "name": "匕首强化",
+      "explain1": "匕首的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];匕首",
+      "attribute": 4101,
+      "icon": 101
+    },
+    {
+      "id": 102,
+      "name": "拳套强化",
+      "explain1": "拳套的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];拳套",
+      "attribute": 4102,
+      "icon": 102
+    },
+    {
+      "id": 103,
+      "name": "长枪强化",
+      "explain1": "长枪的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];长枪",
+      "attribute": 4103,
+      "icon": 103
+    },
+    {
+      "id": 104,
+      "name": "刺剑强化",
+      "explain1": "刺剑的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];刺剑",
+      "attribute": 4104,
+      "icon": 104
+    },
+    {
+      "id": 105,
+      "name": "双剑强化",
+      "explain1": "双剑的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];双剑",
+      "attribute": 4105,
+      "icon": 105
+    },
+    {
+      "id": 106,
+      "name": "双斧强化",
+      "explain1": "双斧的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];双斧",
+      "attribute": 4106,
+      "icon": 106
+    },
+    {
+      "id": 107,
+      "name": "直剑强化",
+      "explain1": "直剑的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];直剑",
+      "attribute": 4107,
+      "icon": 107
+    },
+    {
+      "id": 108,
+      "name": "武士刀强化",
+      "explain1": "武士刀的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];武士刀",
+      "attribute": 4108,
+      "icon": 108
+    },
+    {
+      "id": 109,
+      "name": "镰刀强化",
+      "explain1": "镰刀的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];镰刀",
+      "attribute": 4109,
+      "icon": 109
+    },
+    {
+      "id": 110,
+      "name": "巨剑强化",
+      "explain1": "巨剑的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];巨剑",
+      "attribute": 4110,
+      "icon": 110
+    },
+    {
+      "id": 111,
+      "name": "野太刀强化",
+      "explain1": "野太刀的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];野太刀",
+      "attribute": 4111,
+      "icon": 111
+    },
+    {
+      "id": 112,
+      "name": "大斧强化",
+      "explain1": "大斧的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];大斧",
+      "attribute": 4112,
+      "icon": 112
+    },
+    {
+      "id": 113,
+      "name": "巨镰刀强化",
+      "explain1": "巨镰刀的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];巨镰刀",
+      "attribute": 4113,
+      "icon": 113
+    },
+    {
+      "id": 114,
+      "name": "魔棒强化",
+      "explain1": "魔棒的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];魔棒",
+      "attribute": 4114,
+      "icon": 114
+    },
+    {
+      "id": 115,
+      "name": "大法仗强化",
+      "explain1": "大法仗的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];大法仗",
+      "attribute": 4115,
+      "icon": 115
+    },
+    {
+      "id": 116,
+      "name": "手炮强化",
+      "explain1": "手炮的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];手炮",
+      "attribute": 4116,
+      "icon": 116
+    },
+    {
+      "id": 117,
+      "name": "弩强化",
+      "explain1": "弩的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];弩",
+      "attribute": 4117,
+      "icon": 117
+    },
+    {
+      "id": 118,
+      "name": "弓强化",
+      "explain1": "弓的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];弓",
+      "attribute": 4118,
+      "icon": 118
+    },
+    {
+      "id": 119,
+      "name": "大炮强化",
+      "explain1": "大炮的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];大炮",
+      "attribute": 4119,
+      "icon": 119
+    },
+    {
+      "id": 120,
+      "name": "法杖强化",
+      "explain1": "法杖的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];法杖",
+      "attribute": 4120,
+      "icon": 120
+    },
+    {
+      "id": 121,
+      "name": "符咒强化",
+      "explain1": "符咒的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];符咒",
+      "attribute": 4121,
+      "icon": 121
+    },
+    {
+      "id": 122,
+      "name": "魔法书强化",
+      "explain1": "魔法书的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];魔法书",
+      "attribute": 4122,
+      "icon": 122
+    },
+    {
+      "id": 123,
+      "name": "头强化",
+      "explain1": "头的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];头",
+      "attribute": 4123,
+      "icon": 123
+    },
+    {
+      "id": 124,
+      "name": "刀盾强化",
+      "explain1": "刀盾的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];刀盾",
+      "attribute": 4124,
+      "icon": 124
+    },
+    {
+      "id": 125,
+      "name": "？？？强化",
+      "explain1": "？？？的攻击力[color=#fac174]提升100%[/color]",
+      "explain2": "2|1;$$的攻击力[color=#fac174]提升100%[/color];？？？",
+      "attribute": 4125,
+      "icon": 125
+    }
+  ]
+}

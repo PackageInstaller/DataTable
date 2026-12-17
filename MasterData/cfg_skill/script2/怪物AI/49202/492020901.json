@@ -1,0 +1,135 @@
+{
+  "triggerName": "消息事件",
+  "ifs": [
+    {
+      "value": "492020901",
+      "codeType": 1,
+      "t": 1,
+      "ii": 0,
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "term": "and",
+      "type": "监听消息"
+    },
+    {
+      "value": "49202",
+      "codeType": 1,
+      "t": 1,
+      "ii": 1,
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "term": "and",
+      "type": "怪物bid"
+    }
+  ],
+  "name": "",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": -1
+    },
+    {
+      "id": 2,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "codeType": 1,
+          "t": 3,
+          "ii": 0,
+          "ptype": "判断",
+          "value": "7500",
+          "id": 2,
+          "index": 0,
+          "term": "and",
+          "type": "概率"
+        }
+      ],
+      "elses": [],
+      "actions": [
+        {
+          "target": 1,
+          "codeType": 2,
+          "t": 3,
+          "ptype": "是",
+          "value": "1566;492020903;0;",
+          "id": 2,
+          "index": 0,
+          "ii": 1,
+          "type": "发送消息"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    }
+  ],
+  "others_id": 2,
+  "others_num": 1,
+  "actions": [
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "target": 1,
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "value": "4920209_hold;0;0;666;7;4920209_hold;;2000;0;0",
+      "index": 1,
+      "ii": 2,
+      "type": "蓄力"
+    },
+    {
+      "target": 1,
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "value": "spell_4_1;0;0;3#0;0;0;0;0",
+      "ptype": "是",
+      "index": 2,
+      "ii": 3,
+      "type": "动作移动"
+    },
+    {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 32,
+  "ifs_and": [
+    0,
+    1
+  ]
+}

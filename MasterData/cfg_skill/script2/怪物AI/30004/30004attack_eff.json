@@ -1,52 +1,110 @@
 {
-  "ifs": [
-    {
-      "target": 1,
-      "id": -1,
-      "t": 1,
-      "term": "and",
-      "value": "30004",
-      "ii": 0,
-      "codeType": 1,
-      "ptype": "判断",
-      "index": 0,
-      "type": "怪物bid"
-    },
-    {
-      "target": 1,
-      "id": -1,
-      "t": 1,
-      "term": "and",
-      "value": "30004attack",
-      "ii": 1,
-      "codeType": 1,
-      "ptype": "判断",
-      "index": 1,
-      "type": "蓄力事件"
-    }
-  ],
-  "others_id": 0,
+  "others_num": 1,
   "name": "",
   "actions": [
     {
       "target": 1,
       "id": -1,
       "t": 1,
-      "codeType": 2,
       "value": "0#0;0;230;1#0#0;82000_30004_1_atk;30004attack#0",
       "ii": 1,
-      "ptype": "是",
+      "codeType": 2,
       "index": 0,
+      "ptype": "是",
       "type": "场景特效"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
     }
   ],
-  "triggerName": "蓄力事件",
-  "others": [],
-  "ifs_or": [],
+  "ifs": [
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "value": "30004",
+      "ii": 0,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "value": "30004attack",
+      "ii": 1,
+      "codeType": 1,
+      "term": "and",
+      "index": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "others_id": 1,
   "trigger": 30,
-  "others_num": 0,
   "ifs_and": [
     0,
     1
+  ],
+  "ifs_or": [],
+  "triggerName": "蓄力事件",
+  "others": [
+    null,
+    {
+      "id": 1,
+      "elses": [
+        {
+          "target": 1,
+          "value": "0;0;200;0;20;0;0;0",
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "codeType": 3,
+          "index": 0,
+          "ptype": "否",
+          "type": "动作移动"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "value": "0;0;100;3#0#-60#60#0;10;0;0;0",
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "ptype": "是",
+          "type": "动作移动"
+        }
+      ],
+      "parentid": -1,
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs_and": [
+        0
+      ],
+      "ifs": [
+        {
+          "target": 1,
+          "term": "and",
+          "t": 3,
+          "value": "0",
+          "ii": 0,
+          "codeType": 1,
+          "id": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "目标方位"
+        }
+      ]
+    }
   ]
 }

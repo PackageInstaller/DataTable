@@ -6,7 +6,8 @@
     "refresh",
     "trial_id",
     "guide",
-    "gift"
+    "gift",
+    "jcond"
   ],
   "rows": [
     {
@@ -15,25 +16,27 @@
       "task_id": "87|1|0",
       "refresh": 1,
       "trial_id": 1101,
-      "gift": "115;1"
+      "gift": "132;1"
     },
     {
       "id": 2,
-      "name": "每日·在处刑神的神躯进行洗炼1次",
-      "task_id": "88|1|0",
+      "name": "每日·洗炼神躯5次",
+      "task_id": "88|5|0",
       "refresh": 1,
       "trial_id": 1101,
-      "guide": "2;前往;evt_openFuyaheart",
-      "gift": "115;1"
+      "guide": "1;前往;请前往神像使用神躯碎片进行神躯洗炼",
+      "gift": "132;1",
+      "jcond": "getitem_X;1900;>=;1"
     },
     {
       "id": 3,
-      "name": "每日·进行10次神格招募",
+      "name": "每日·神格召唤10次",
       "task_id": "89|10|0",
       "refresh": 1,
       "trial_id": 1101,
-      "guide": "2;前往;evt_godhoodKachi",
-      "gift": "115;1"
+      "guide": "2;前往;evt_godhoodKachi2",
+      "gift": "132;1",
+      "jcond": "talkwith_X;10000201;=;1"
     },
     {
       "id": 4,
@@ -41,42 +44,119 @@
       "task_id": "10|3|0",
       "refresh": 1,
       "trial_id": 1101,
-      "gift": "115;1"
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
+      "gift": "132;1"
     },
     {
       "id": 5,
-      "name": "每日·发布谏言2条",
-      "task_id": "14|2|0",
+      "name": "每日·发布谏言1条",
+      "task_id": "14|1|0",
       "refresh": 1,
       "trial_id": 1101,
-      "guide": "1;通过随身包裹使用忆痕翎羽可发布留言",
-      "gift": "115;1"
+      "guide": "1;前往;通过随身包裹使用忆痕翎羽可发布留言",
+      "gift": "132;1"
     },
     {
       "id": 6,
-      "name": "每日·挑战大秘境2次",
-      "task_id": "90|2|0",
+      "name": "每日·挑战无昼回响1次",
+      "task_id": "90|1|0",
       "refresh": 1,
       "trial_id": 1101,
-      "gift": "115;2"
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": "132;2",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 7,
-      "name": "每日·进行50次谒魂者诞生",
+      "name": "每日·谒魂者诞生50次",
       "task_id": "27|50|0",
       "refresh": 1,
       "trial_id": 1101,
       "guide": "2;前往;evt_clickKachiBtn",
-      "gift": "115;2"
+      "gift": "132;2"
     },
     {
       "id": 8,
-      "name": "活动期间累计充值30元",
-      "task_id": "91|30|0",
+      "name": "活动期间累计充值100元",
+      "task_id": "103|100|0",
       "refresh": 2,
       "trial_id": 1101,
       "guide": "2;前往;zuanshi",
-      "gift": "115;10"
+      "gift": "132;10"
+    },
+    {
+      "id": 9,
+      "name": "每日·登录游戏",
+      "task_id": "87|1|0",
+      "refresh": 1,
+      "trial_id": 1102,
+      "gift": "132;1"
+    },
+    {
+      "id": 10,
+      "name": "每日·洗炼神躯5次",
+      "task_id": "88|5|0",
+      "refresh": 1,
+      "trial_id": 1102,
+      "guide": "1;前往;请前往神像使用神躯碎片进行神躯洗炼",
+      "gift": "132;1",
+      "jcond": "getitem_X;1900;>=;1"
+    },
+    {
+      "id": 11,
+      "name": "每日·神格召唤10次",
+      "task_id": "89|10|0",
+      "refresh": 1,
+      "trial_id": 1102,
+      "guide": "2;前往;evt_godhoodKachi2",
+      "gift": "132;1",
+      "jcond": "talkwith_X;10000201;=;1"
+    },
+    {
+      "id": 12,
+      "name": "每日·击败首领怪物3个",
+      "task_id": "10|3|0",
+      "refresh": 1,
+      "trial_id": 1102,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
+      "gift": "132;1"
+    },
+    {
+      "id": 13,
+      "name": "每日·发布谏言1条",
+      "task_id": "14|1|0",
+      "refresh": 1,
+      "trial_id": 1102,
+      "guide": "1;前往;通过随身包裹使用忆痕翎羽可发布留言",
+      "gift": "132;1"
+    },
+    {
+      "id": 14,
+      "name": "每日·挑战无昼回响1次",
+      "task_id": "90|1|0",
+      "refresh": 1,
+      "trial_id": 1102,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": "132;2",
+      "jcond": "reputationlevel;>=;4"
+    },
+    {
+      "id": 15,
+      "name": "每日·谒魂者诞生50次",
+      "task_id": "27|50|0",
+      "refresh": 1,
+      "trial_id": 1102,
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": "132;2"
+    },
+    {
+      "id": 16,
+      "name": "活动期间累计充值100元",
+      "task_id": "103|100|0",
+      "refresh": 2,
+      "trial_id": 1102,
+      "guide": "2;前往;zuanshi",
+      "gift": "132;10"
     }
   ]
 }

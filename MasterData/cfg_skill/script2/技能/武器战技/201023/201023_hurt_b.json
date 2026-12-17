@@ -1,0 +1,207 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "201023b",
+      "ii": 0,
+      "term": "and",
+      "id": -1,
+      "codeType": 1,
+      "t": 1,
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "伤害事件"
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "201023_heal;<;2500",
+          "ii": 0,
+          "term": "and",
+          "id": 0,
+          "codeType": 1,
+          "t": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "局部变量"
+        }
+      ],
+      "ifs_or": [],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": 1,
+          "t": 3,
+          "index": 0,
+          "codeType": 2,
+          "type": "分支"
+        }
+      ],
+      "elses": [],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [
+        {
+          "value": "monsterType;>=;2",
+          "ii": 0,
+          "term": "and",
+          "id": 1,
+          "codeType": 1,
+          "t": 5,
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "对象属性"
+        }
+      ],
+      "ifs_or": [],
+      "id": 1,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": 2,
+          "t": 5,
+          "index": 0,
+          "codeType": 2,
+          "type": "分支"
+        }
+      ],
+      "elses": [
+        {
+          "value": "201023_heal;+;500",
+          "ii": 1,
+          "t": 5,
+          "id": 1,
+          "codeType": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "否",
+          "type": "局部变量"
+        },
+        {
+          "value": "500;0;0",
+          "ii": 2,
+          "t": 5,
+          "id": 1,
+          "codeType": 3,
+          "target": 1,
+          "index": 1,
+          "ptype": "否",
+          "type": "恢复血量"
+        }
+      ],
+      "parentid": 0,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [
+        {
+          "value": "201023_heal;<=;1500",
+          "ii": 0,
+          "term": "and",
+          "id": 2,
+          "codeType": 1,
+          "t": 7,
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "局部变量"
+        }
+      ],
+      "ifs_or": [],
+      "id": 2,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "201023_heal;+;1000",
+          "ii": 1,
+          "t": 7,
+          "id": 2,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "局部变量"
+        },
+        {
+          "value": "1000;0;0",
+          "ii": 2,
+          "t": 7,
+          "id": 2,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "恢复血量"
+        }
+      ],
+      "elses": [
+        {
+          "value": "201023_heal;+;500",
+          "ii": 1,
+          "t": 7,
+          "id": 2,
+          "codeType": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "否",
+          "type": "局部变量"
+        },
+        {
+          "value": "500;0;0",
+          "ii": 2,
+          "t": 7,
+          "id": 2,
+          "codeType": 3,
+          "target": 1,
+          "index": 1,
+          "ptype": "否",
+          "type": "恢复血量"
+        }
+      ],
+      "parentid": 1,
+      "ifs_and": [
+        0
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "value": "5;7;2;8160;10000;10000;0;0;0;1;200;0;0;;;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "造成伤害"
+    },
+    {
+      "value": 0,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "trigger": 29,
+  "others_id": 2,
+  "triggerName": "伤害事件",
+  "ifs_and": [
+    0
+  ]
+}

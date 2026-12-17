@@ -1,0 +1,153 @@
+{
+  "triggerName": "玩家主动技能",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs": [
+    {
+      "value": "400159",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 0,
+      "ii": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "400159",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 1,
+      "ii": 1,
+      "type": "技能ID"
+    }
+  ],
+  "name": "",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "time159add;>=;1000",
+          "codeType": 1,
+          "t": 3,
+          "term": "and",
+          "target": 1,
+          "id": 0,
+          "ptype": "判断",
+          "index": 0,
+          "ii": 0,
+          "type": "局部变量"
+        }
+      ],
+      "elses": [],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "400159;30000;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ptype": "是",
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "设置CD"
+        },
+        {
+          "value": "5;300;50;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ptype": "是",
+          "target": 1,
+          "index": 1,
+          "ii": 2,
+          "type": "屏幕抖动"
+        },
+        {
+          "value": "0#0;0;0;1;83600_159_1_a;400159_hurt;0;0;;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ptype": "是",
+          "target": 1,
+          "index": 2,
+          "ii": 3,
+          "type": "场景特效"
+        },
+        {
+          "value": "9301039;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ptype": "是",
+          "target": 1,
+          "index": 3,
+          "ii": 4,
+          "type": "播放音效"
+        }
+      ],
+      "parentid": -1
+    }
+  ],
+  "others_id": 0,
+  "elses": [],
+  "others_num": 1,
+  "actions": [
+    {
+      "value": "400159;2000;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "target": 1,
+      "index": 0,
+      "ii": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "time159add;=;timer|0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "target": 1,
+      "index": 1,
+      "ii": 2,
+      "type": "局部变量"
+    },
+    {
+      "value": "time159add;-;lastOpTime|0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "target": 1,
+      "index": 2,
+      "ii": 3,
+      "type": "局部变量"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "type": "分支"
+    }
+  ],
+  "trigger": 25,
+  "ifs_or": []
+}

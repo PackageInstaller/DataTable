@@ -1,0 +1,33 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "sort",
+    "url",
+    "icon",
+    "enum_name"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "name": "加入群聊",
+      "sort": 1,
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=UyzAZCWOqL0XdZmSrfIfUP7QbubPihYteL5GgLu0qY2MWWuC2xgnRvSvdFoe34ud&busi_data=eyJncm91cENvZGUiOiI5NzE1NjE3NTIiLCJ0b2tlbiI6ImFiZjRwSUF6MVN3RGRZMGQ3ejN3ejFyWFFGU0lCcGFXemg0WG92K3RXWUl1TS9lUE5uUzNpcGprcFkzdW9ybUUiLCJ1aW4iOiI0MjQyOTMzMTQifQ%3D%3D&data=MVswfKcMM1PGM6HX_lQjNj9eJIlzg-TvAw6WimLWlAzOclHpuwkjqZEBZqzf0e6WNyseDPe4PeHYoJcx7dokNQ&svctype=4&tempid=h5_group_info",
+      "enum_name": "join_group"
+    },
+    {
+      "id": 2,
+      "name": "联系客服",
+      "sort": 2,
+      "url": "https://qm.qq.com/q/u4gK8lhSVk",
+      "enum_name": "contact_cs"
+    },
+    {
+      "id": 3,
+      "name": "调查问卷",
+      "sort": 3,
+      "url": "https://hicnhm.wjx.cn/vm/OrZ6IDx.aspx#",
+      "enum_name": "survey"
+    }
+  ]
+}

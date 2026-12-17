@@ -1,0 +1,39 @@
+{
+  "others_id": 0,
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "0#0;0;0;5;83600_121_1_a;400121_hurt;0;0;;0;0;",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "ii": 1,
+      "type": "场景特效"
+    }
+  ],
+  "name": "我一个滑铲",
+  "trigger": 25,
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "400121",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "term": "and",
+      "codeType": 1,
+      "ptype": "判断",
+      "target": 1,
+      "ii": 0,
+      "type": "技能ID"
+    }
+  ],
+  "others": [],
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "玩家主动技能"
+}

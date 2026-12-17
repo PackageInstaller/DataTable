@@ -1,0 +1,86 @@
+{
+  "ifs": [
+    {
+      "value": "4910202_hurt1",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "伤害事件",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "elses": [],
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "transform_49102;=;1",
+          "ii": 0,
+          "t": 1,
+          "id": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "处于状态"
+        }
+      ],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1;6;6;25000;10000;10000;0;0;0;1;200;0;0;4910210001;;0;0;0",
+          "ii": 0,
+          "t": 1,
+          "id": -1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "造成伤害"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "1;6;2;25000;10000;10000;0;0;0;1;200;0;0;4910210001;;0;0;0",
+          "ii": 0,
+          "t": 1,
+          "id": -1,
+          "codeType": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "否",
+          "type": "造成伤害"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    }
+  ],
+  "others_id": 0,
+  "others_num": 1,
+  "name": "",
+  "trigger": 29,
+  "triggerName": "伤害事件"
+}

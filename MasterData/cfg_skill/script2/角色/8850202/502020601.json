@@ -2,29 +2,29 @@
   "triggerName": "消息事件",
   "name": "",
   "others_num": 1,
+  "ifs_or": [],
   "ifs": [
     {
       "value": "502020601",
       "t": 1,
       "id": -1,
       "ii": 0,
-      "type": "监听消息",
+      "term": "and",
       "codeType": 1,
       "target": 1,
       "index": 0,
       "ptype": "判断",
-      "term": "and"
+      "type": "监听消息"
     }
   ],
   "others_id": 1,
-  "ifs_and": [
-    0
-  ],
+  "trigger": 32,
   "others": [
     null,
     {
       "elses": [],
       "parentid": -1,
+      "ifs_or": [],
       "id": 1,
       "ifs": [
         {
@@ -32,21 +32,18 @@
           "ptype": "判断",
           "id": 1,
           "ii": 0,
-          "type": "角色属性",
+          "term": "and",
           "codeType": 1,
           "target": 1,
           "index": 0,
           "t": 3,
-          "term": "and"
+          "type": "角色属性"
         }
-      ],
-      "ifs_and": [
-        0
       ],
       "codeType": 0,
       "actions": [
         {
-          "value": "role_anger;0;20;0;0",
+          "value": "role_anger;0;30;0;0",
           "t": 3,
           "id": 1,
           "ii": 1,
@@ -57,7 +54,9 @@
           "type": "角色属性"
         }
       ],
-      "ifs_or": []
+      "ifs_and": [
+        0
+      ]
     }
   ],
   "actions": [
@@ -69,6 +68,7 @@
       "type": "分支"
     }
   ],
-  "trigger": 32,
-  "ifs_or": []
+  "ifs_and": [
+    0
+  ]
 }

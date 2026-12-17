@@ -1,54 +1,37 @@
 {
-  "triggerName": "玩家主动技能",
-  "name": "",
-  "others_num": 3,
   "trigger": 25,
-  "ifs": [
-    {
-      "value": "5020302",
-      "ptype": "判断",
-      "id": -1,
-      "term": "and",
-      "t": 1,
-      "codeType": 1,
-      "index": 0,
-      "target": 1,
-      "ii": 0,
-      "type": "检查CD"
-    },
-    {
-      "value": "5020302",
-      "ptype": "判断",
-      "id": -1,
-      "term": "and",
-      "t": 1,
-      "codeType": 1,
-      "index": 1,
-      "target": 1,
-      "ii": 1,
-      "type": "技能ID"
-    }
-  ],
-  "others_id": 2,
-  "ifs_or": [],
   "others": [
     {
-      "elses": [
+      "codeType": 0,
+      "actions": [
         {
-          "value": "fire_3|5020302|0;1;10000;0;84000_5020302_1_a;0;0;5;1#50203022#0#1;0",
+          "value": "fire_3|5020302|0;1;15000;0;84000_5020302_1_a;0;0;5;1#50203022#0#1;0",
+          "codeType": 2,
           "t": 3,
           "id": 0,
-          "ii": 1,
-          "codeType": 3,
-          "index": 0,
           "target": 1,
-          "ptype": "否",
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
           "type": "临时属性"
         }
       ],
-      "parentid": -1,
-      "ifs_or": [],
       "id": 0,
+      "elses": [
+        {
+          "value": "fire_3|5020302|0;1;10000;0;84000_5020302_1_a;0;0;5;1#50203022#0#1;0",
+          "codeType": 3,
+          "t": 3,
+          "id": 0,
+          "target": 1,
+          "ptype": "否",
+          "ii": 1,
+          "index": 0,
+          "type": "临时属性"
+        }
+      ],
+      "ifs_or": [],
+      "parentid": -1,
       "ifs_and": [
         0,
         1
@@ -56,156 +39,173 @@
       "ifs": [
         {
           "value": "role_skill_level;>=;1;203;4",
+          "codeType": 1,
           "t": 3,
           "id": 0,
           "term": "and",
-          "ptype": "判断",
-          "codeType": 1,
           "index": 0,
-          "target": 1,
+          "ptype": "判断",
           "ii": 0,
+          "target": 1,
           "type": "角色属性"
         },
         {
-          "value": "weaponType;in;3|4|7|9;0;0",
+          "value": "weaponType;in;3|4|7|8|9;0;0",
+          "codeType": 1,
           "t": 3,
           "id": 0,
           "term": "and",
-          "ptype": "判断",
-          "codeType": 1,
           "index": 1,
-          "target": 1,
+          "ptype": "判断",
           "ii": 1,
+          "target": 1,
           "type": "角色属性"
-        }
-      ],
-      "codeType": 0,
-      "actions": [
-        {
-          "value": "fire_3|5020302|0;1;15000;0;84000_5020302_1_a;0;0;5;1#50203022#0#1;0",
-          "t": 3,
-          "id": 0,
-          "ii": 1,
-          "codeType": 2,
-          "index": 0,
-          "target": 1,
-          "ptype": "是",
-          "type": "临时属性"
         }
       ]
     },
     {
-      "elses": [
+      "codeType": 0,
+      "actions": [
         {
-          "value": "5020302;30000;0;0",
+          "value": "5020302;15000;0;0",
+          "codeType": 2,
           "t": 3,
           "id": 1,
-          "ii": 1,
-          "codeType": 3,
-          "index": 0,
           "target": 1,
-          "ptype": "否",
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
           "type": "设置CD"
         }
       ],
-      "parentid": -1,
-      "ifs_or": [],
       "id": 1,
+      "elses": [
+        {
+          "value": "5020302;30000;0;0",
+          "codeType": 3,
+          "t": 3,
+          "id": 1,
+          "target": 1,
+          "ptype": "否",
+          "ii": 1,
+          "index": 0,
+          "type": "设置CD"
+        }
+      ],
+      "ifs_or": [],
+      "parentid": -1,
       "ifs_and": [
         0
       ],
       "ifs": [
         {
           "value": "ming_yun_level;>=;10;203;0",
+          "codeType": 1,
           "t": 3,
           "id": 1,
           "term": "and",
+          "index": 0,
           "ptype": "判断",
-          "codeType": 1,
-          "index": 0,
-          "target": 1,
           "ii": 0,
-          "type": "角色属性"
-        }
-      ],
-      "codeType": 0,
-      "actions": [
-        {
-          "value": "5020302;20000;0;0",
-          "t": 3,
-          "id": 1,
-          "ii": 1,
-          "codeType": 2,
-          "index": 0,
           "target": 1,
-          "ptype": "是",
-          "type": "设置CD"
+          "type": "角色属性"
         }
       ]
     },
     {
-      "elses": [],
-      "parentid": -1,
-      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "crit|5020302|0;0;10000;0;;0;0;0;1#50203023#0#0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 2,
+          "target": 1,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "type": "临时属性"
+        }
+      ],
       "id": 2,
+      "elses": [],
+      "ifs_or": [],
+      "parentid": -1,
       "ifs_and": [
         0
       ],
       "ifs": [
         {
-          "value": "ming_yun_level;>=;20;203;0",
+          "value": "ming_yun_level;>=;15;203;0",
+          "codeType": 1,
+          "target": 1,
           "t": 3,
           "id": 2,
           "ii": 0,
           "ptype": "判断",
-          "codeType": 1,
-          "target": 1,
           "index": 0,
           "term": "and",
           "type": "角色属性"
         }
-      ],
-      "codeType": 0,
-      "actions": [
-        {
-          "value": "crit|5020302|0;0;10000;0;;0;0;0;1#50203023#0#0;0",
-          "t": 3,
-          "id": 2,
-          "ii": 1,
-          "codeType": 2,
-          "index": 0,
-          "target": 1,
-          "ptype": "是",
-          "type": "临时属性"
-        }
       ]
     }
   ],
+  "name": "",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "玩家主动技能",
   "actions": [
     {
       "value": 1,
+      "codeType": 2,
       "t": 1,
       "index": 0,
-      "codeType": 2,
       "type": "分支"
     },
     {
       "value": 0,
+      "codeType": 2,
       "t": 1,
       "index": 1,
-      "codeType": 2,
       "type": "分支"
     },
     {
       "value": 2,
+      "codeType": 2,
       "t": 1,
       "index": 2,
-      "codeType": 2,
       "type": "分支"
     }
   ],
-  "ifs_and": [
-    0,
-    1
-  ]
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "5020302",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "ptype": "判断",
+      "ii": 0,
+      "target": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "5020302",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 1,
+      "ptype": "判断",
+      "ii": 1,
+      "target": 1,
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 2,
+  "ifs_or": []
 }

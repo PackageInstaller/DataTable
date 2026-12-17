@@ -1,0 +1,157 @@
+{
+  "triggerName": "怪物警觉",
+  "ifs": [
+    {
+      "value": "4920211",
+      "codeType": 1,
+      "t": 1,
+      "ii": 0,
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "term": "and",
+      "type": "检查CD"
+    },
+    {
+      "value": "<;7500",
+      "codeType": 1,
+      "t": 1,
+      "ii": 1,
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "term": "and",
+      "type": "生命比例"
+    },
+    {
+      "value": "4",
+      "codeType": 1,
+      "t": 1,
+      "ii": 2,
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 2,
+      "term": "and",
+      "type": "AI优先级"
+    },
+    {
+      "value": "49202",
+      "codeType": 1,
+      "t": 1,
+      "ii": 3,
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 3,
+      "term": "and",
+      "type": "怪物bid"
+    },
+    {
+      "value": "2500",
+      "codeType": 1,
+      "t": 1,
+      "ii": 4,
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 4,
+      "term": "and",
+      "type": "概率"
+    }
+  ],
+  "name": "",
+  "others": [],
+  "others_id": 0,
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "4920211;20000;30000;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "4920211_hold1;1;0;2516;10;4920211_hold1;;5000;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "ii": 2,
+      "type": "蓄力"
+    },
+    {
+      "value": "spell_6;0;0;3#0;0;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 2,
+      "ii": 3,
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;2516;0;2;85000_4920111_1_b;4920211_hurt;0;0;;0;0;",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 3,
+      "ii": 4,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;2516;0;5;85000_4920111_1_a;4920211_hurt;0;0;;0;0;",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 4,
+      "ii": 5,
+      "type": "场景特效"
+    },
+    {
+      "value": "speed_add|4920211|0;-10000;500;0;;0;0;0;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 5,
+      "ii": 6,
+      "type": "临时属性"
+    },
+    {
+      "value": "speed_add|4920211|0;-5000;2016;0;;0;500;0;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 6,
+      "ii": 7,
+      "type": "临时属性"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 26,
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

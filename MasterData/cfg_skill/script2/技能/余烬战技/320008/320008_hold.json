@@ -1,0 +1,107 @@
+{
+  "ifs_and": [
+    0,
+    1
+  ],
+  "trigger": 25,
+  "name": "",
+  "triggerName": "玩家主动技能",
+  "others_id": 0,
+  "others": [],
+  "actions": [
+    {
+      "value": "320008;2000;2000",
+      "ptype": "是",
+      "t": 1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "320008;3;0;1000;8;;guide_ad3a;500;0;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 2,
+      "index": 1,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "蓄力"
+    },
+    {
+      "value": "0#0;0;0;5;83500_320008_2;320008_hurt_1|320008_hurt_2;;1;;83500_320008_1",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "type": "场景特效"
+    },
+    {
+      "value": "1.125;150;50;250",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "codeType": 2,
+      "ii": 4,
+      "index": 3,
+      "type": "屏幕抖动"
+    },
+    {
+      "value": "1.125;150;50;700",
+      "ptype": "是",
+      "t": 1,
+      "ii": 5,
+      "index": 4,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "屏幕抖动"
+    },
+    {
+      "value": "speed_add|320008_move|0;-5000;1000;0;;0;0;5;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 6,
+      "index": 5,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "临时属性"
+    }
+  ],
+  "ifs_or": [],
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "320008",
+      "ptype": "判断",
+      "target": 1,
+      "t": 1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "id": -1,
+      "index": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "320008",
+      "ptype": "判断",
+      "target": 1,
+      "t": 1,
+      "ii": 1,
+      "term": "and",
+      "codeType": 1,
+      "id": -1,
+      "index": 1,
+      "type": "技能ID"
+    }
+  ]
+}

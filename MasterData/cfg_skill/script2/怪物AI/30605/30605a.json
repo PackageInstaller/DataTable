@@ -1,47 +1,38 @@
 {
+  "others_num": 0,
+  "name": "怪物警觉",
   "actions": [
-    {
-      "target": 1,
-      "value": "0;;150;0;5;;1100;",
-      "t": 1,
-      "ii": 1,
-      "id": -1,
-      "ptype": "是",
-      "codeType": 2,
-      "index": 0,
-      "type": "动作移动"
-    },
     {
       "target": 1,
       "value": "0#0;1250;0;3;82000_30605_1_atk;30605a_hurt;",
       "t": 1,
-      "ii": 2,
       "id": -1,
-      "ptype": "是",
+      "ii": 1,
       "codeType": 2,
-      "index": 1,
+      "index": 0,
+      "ptype": "是",
       "type": "场景特效"
     },
     {
       "target": 1,
       "id": -1,
       "t": 1,
-      "ii": 3,
       "value": "30605a_hold;0;3;1250;5;30605a_hold;attack_1;1000;;",
-      "ptype": "是",
+      "ii": 2,
       "codeType": 2,
-      "index": 2,
+      "index": 1,
+      "ptype": "是",
       "type": "蓄力"
     },
     {
       "target": 1,
       "value": "30605a;0;2000",
       "t": 1,
-      "ii": 4,
       "id": -1,
-      "ptype": "是",
+      "ii": 3,
       "codeType": 2,
-      "index": 3,
+      "index": 2,
+      "ptype": "是",
       "type": "设置CD"
     }
   ],
@@ -54,10 +45,7 @@
     5
   ],
   "triggerName": "怪物警觉",
-  "name": "怪物警觉",
-  "others_num": 0,
-  "others": [],
-  "others_id": 0,
+  "trigger": 26,
   "ifs_or": [],
   "ifs": [
     {
@@ -66,23 +54,23 @@
       "t": 1,
       "term": "and",
       "ii": 0,
-      "value": "0",
-      "ptype": "判断",
       "codeType": 1,
+      "value": "0",
       "index": 0,
+      "ptype": "判断",
       "type": "目标方位"
     },
     {
       "target": 1,
       "value": "30605a",
       "t": 1,
-      "type": "检查CD",
-      "ii": 1,
       "id": -1,
-      "ptype": "判断",
+      "ii": 1,
       "codeType": 1,
+      "term": "and",
       "index": 1,
-      "term": "and"
+      "ptype": "判断",
+      "type": "检查CD"
     },
     {
       "target": 1,
@@ -90,48 +78,49 @@
       "t": 1,
       "term": "and",
       "ii": 2,
-      "value": "8000",
-      "ptype": "判断",
       "codeType": 1,
+      "value": "8000",
       "index": 2,
+      "ptype": "判断",
       "type": "概率"
     },
     {
       "target": 1,
       "id": -1,
       "t": 1,
-      "type": "怪物bid",
-      "ii": 3,
       "value": "30605",
-      "ptype": "判断",
+      "ii": 3,
       "codeType": 1,
+      "term": "and",
       "index": 3,
-      "term": "and"
+      "ptype": "判断",
+      "type": "怪物bid"
     },
     {
       "target": 1,
       "id": -1,
       "t": 1,
-      "type": "玩家距离",
-      "ii": 4,
       "value": "<=;30",
-      "ptype": "判断",
+      "ii": 4,
       "codeType": 1,
+      "term": "and",
       "index": 4,
-      "term": "and"
+      "ptype": "判断",
+      "type": "玩家距离"
     },
     {
       "target": 1,
       "id": -1,
       "t": 1,
-      "type": "AI优先级",
-      "ii": 5,
       "value": "2",
-      "ptype": "判断",
+      "ii": 5,
       "codeType": 1,
+      "term": "and",
       "index": 5,
-      "term": "and"
+      "ptype": "判断",
+      "type": "AI优先级"
     }
   ],
-  "trigger": 26
+  "others_id": 0,
+  "others": []
 }

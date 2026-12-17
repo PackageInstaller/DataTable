@@ -1,0 +1,307 @@
+{
+  "columns": [
+    "id",
+    "key",
+    "sub_key",
+    "type",
+    "value",
+    "dec"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "key": "TJ_EXP_LEVEL",
+      "sub_key": "挑战战令等级经验",
+      "type": 1,
+      "value": 10,
+      "dec": "挑战战令每级升级所需经验"
+    },
+    {
+      "id": 2,
+      "key": "WZHX_EXP_LEVEL",
+      "sub_key": "无昼回响战令等级经验",
+      "type": 1,
+      "value": 60,
+      "dec": "无昼回响战令每级升级所需经验"
+    },
+    {
+      "id": 3,
+      "key": "TJ_EXP_GET",
+      "sub_key": "挑战战令每次获得经验",
+      "type": 1,
+      "value": 5,
+      "dec": "挑战战令每次击杀boss获取经验"
+    },
+    {
+      "id": 4,
+      "key": "WZHX_EXP_GET",
+      "sub_key": "无昼回响战令每次获得经验",
+      "type": 1,
+      "value": 100,
+      "dec": "无昼回响战令每次通关获取经验"
+    },
+    {
+      "id": 5,
+      "key": "TJ_EXP_LIMIT",
+      "sub_key": "挑战战令每日获取经验上限",
+      "type": 1,
+      "value": 60,
+      "dec": "挑战战令每天可获得的经验值上限"
+    },
+    {
+      "id": 6,
+      "key": "WZHX_EXP_LIMIT",
+      "sub_key": "无昼回响战令每日获取经验上限",
+      "type": 1,
+      "value": 1000,
+      "dec": "无昼回响战令每天可获得的经验值上限"
+    },
+    {
+      "id": 7,
+      "key": "TJ_EXP_LOOP",
+      "sub_key": "挑战战令循环奖励所需经验",
+      "type": 1,
+      "value": 10,
+      "dec": "挑战战令循环奖励所需经验"
+    },
+    {
+      "id": 8,
+      "key": "WZHX_EXP_LOOP",
+      "sub_key": "无昼回响战令循环奖励所需经验",
+      "type": 1,
+      "value": 60,
+      "dec": "无昼回响战令循环奖励所需经验"
+    },
+    {
+      "id": 9,
+      "key": "TJ_LEVELUP_COST",
+      "sub_key": "购买挑战战令每1等级所需消耗",
+      "type": 2,
+      "value": "104;100",
+      "dec": "购买挑战战令每1等级所需消耗"
+    },
+    {
+      "id": 10,
+      "key": "WZHX_LEVELUP_COST",
+      "sub_key": "购买无昼回响战令每1等级所需消耗",
+      "type": 2,
+      "value": "104;100",
+      "dec": "购买无昼回响战令每1等级所需消耗"
+    },
+    {
+      "id": 11,
+      "key": "ZK_COST",
+      "sub_key": "周卡补签所需消耗",
+      "type": 2,
+      "value": "104;20",
+      "dec": "周卡补签所需消耗"
+    },
+    {
+      "id": 12,
+      "key": "ASYLUM_ENTRY_LEVEL",
+      "sub_key": "神躯淬炼取最高相对词条等级",
+      "type": 1,
+      "value": 10,
+      "dec": "神躯淬炼取最高相对词条等级"
+    },
+    {
+      "id": 13,
+      "key": "dmj_unlock_npc",
+      "sub_key": "大秘境解锁NPC",
+      "type": 1,
+      "dec": "对话完成后，解锁大秘境"
+    },
+    {
+      "id": 14,
+      "key": "godhoodrecruit_unlock_npc",
+      "sub_key": "神格抽卡解锁NPC",
+      "type": 1,
+      "value": 10000201,
+      "dec": "对话完成后，神格抽卡解锁"
+    },
+    {
+      "id": 15,
+      "key": "paidactivity_check_cost",
+      "sub_key": "版本签到补签所需消耗",
+      "type": 2,
+      "value": "104;20",
+      "dec": "版本签到补签所需消耗"
+    },
+    {
+      "id": 16,
+      "key": "JossAutoUnlock_dmj",
+      "sub_key": "永夜裂隙同步解锁神像",
+      "type": 1,
+      "value": 1030001,
+      "dec": "玩家进入永夜裂隙地图区域后（map表id=30对应的mapkey），同步解锁该神像"
+    },
+    {
+      "id": 17,
+      "key": "paidactivity_mfcj_number",
+      "sub_key": "版本活动每日免费抽奖次数",
+      "type": 1,
+      "value": 1,
+      "dec": "版本活动每日免费抽奖次数"
+    },
+    {
+      "id": 18,
+      "key": "paidactivity_djcj_cost",
+      "sub_key": "版本活动道具抽奖转化抽奖道具消耗",
+      "type": 2,
+      "value": "104;60",
+      "dec": "版本活动道具抽奖转化抽奖道具所需消耗的道具数"
+    },
+    {
+      "id": 19,
+      "key": "paidactivity_qfjd_goods",
+      "sub_key": "版本活动单次掉落全服进度道具",
+      "type": 2,
+      "value": "310010;1",
+      "dec": "版本活动单次掉落全服进度道具"
+    },
+    {
+      "id": 20,
+      "key": "paidactivity_qfjd_goal",
+      "sub_key": "版本活动全服进度100%目标数值",
+      "type": 1,
+      "value": 75000,
+      "dec": "版本活动全服进度100%目标数值"
+    },
+    {
+      "id": 21,
+      "key": "paidactivity_misttreasure_floor",
+      "sub_key": "迷雾宝藏保底奖励层数",
+      "type": 1,
+      "value": 20,
+      "dec": "迷雾宝藏保底奖励层数"
+    },
+    {
+      "id": 22,
+      "key": "paidactivity_misttreasure_taskreload",
+      "sub_key": "迷雾宝藏任务刷新时间",
+      "type": 1,
+      "value": 7,
+      "dec": "迷雾宝藏任务刷新时间"
+    },
+    {
+      "id": 23,
+      "key": "paidactivity_misttreasure_cost",
+      "sub_key": "迷雾宝藏开格子消耗道具",
+      "type": 2,
+      "value": "310007;1",
+      "dec": "迷雾宝藏开格子消耗道具"
+    },
+    {
+      "id": 24,
+      "key": "GamePlayList_unlock_npc",
+      "sub_key": "玩法列表入口解锁NPC",
+      "type": 1,
+      "value": 10000102,
+      "dec": "对话完成后，解锁位于战斗界面右上角的，玩法列表入口"
+    },
+    {
+      "id": 25,
+      "key": "channel_chat_max",
+      "sub_key": "好友聊天功能单次输入字数上限",
+      "type": 1,
+      "value": 150,
+      "dec": "好友聊天功能单次输入字数上限"
+    },
+    {
+      "id": 26,
+      "key": "channel_number_max",
+      "sub_key": "玩家好友数上限",
+      "type": 1,
+      "value": 150,
+      "dec": "玩家好友数上限"
+    },
+    {
+      "id": 27,
+      "key": "channel_gifts",
+      "sub_key": "玩家赠送友情币奖励",
+      "type": 1,
+      "value": 50006,
+      "dec": "玩家赠送友情币奖励"
+    },
+    {
+      "id": 28,
+      "key": "channel_gifts_max",
+      "sub_key": "玩家领取友情币奖励次数上限",
+      "type": 1,
+      "value": 100,
+      "dec": "玩家领取友情币奖励次数上限"
+    },
+    {
+      "id": 29,
+      "key": "channel_antinumber_max",
+      "sub_key": "玩家黑名单上限",
+      "type": 1,
+      "value": 150,
+      "dec": "玩家黑名单上限"
+    },
+    {
+      "id": 30,
+      "key": "dailyboss_max",
+      "sub_key": "每日boss生成数上限",
+      "type": 1,
+      "value": 3,
+      "dec": "每日boss生成数上限"
+    },
+    {
+      "id": 31,
+      "key": "dailyboss_gift",
+      "sub_key": "每日boss挑战完成奖励",
+      "type": 1,
+      "value": 93501,
+      "dec": "每日boss挑战完成奖励"
+    },
+    {
+      "id": 32,
+      "key": "three_unlock_npc",
+      "sub_key": "三魂巡礼解锁NPC",
+      "type": 1,
+      "value": 10000102,
+      "dec": "对话完成后，解锁三魂巡礼玩法"
+    },
+    {
+      "id": 33,
+      "key": "chouka_up_exp1",
+      "sub_key": "不朽英雄up池单次获取卡池经验",
+      "type": 1,
+      "value": 6,
+      "dec": "不朽英雄up池单次获取卡池经验"
+    },
+    {
+      "id": 34,
+      "key": "chouka_up_pointgift",
+      "sub_key": "不朽英雄up池抽取积分奖励",
+      "type": 1,
+      "value": 75299,
+      "dec": "不朽英雄up池抽取积分奖励"
+    },
+    {
+      "id": 35,
+      "key": "chouka_up_restrict1",
+      "sub_key": "不朽英雄up池限定抽取等级",
+      "type": 1,
+      "value": 4,
+      "dec": "不朽英雄up池限定抽取等级"
+    },
+    {
+      "id": 36,
+      "key": "chouka_up_refresh1",
+      "sub_key": "不朽英雄礼包任务限购刷新天数",
+      "type": 1,
+      "value": 10,
+      "dec": "不朽英雄礼包任务限购刷新天数"
+    },
+    {
+      "id": 37,
+      "key": "chouka_up_eternal_cost",
+      "sub_key": "不朽英雄up池转化抽奖道具消耗",
+      "type": 2,
+      "value": "104;150",
+      "dec": "不朽英雄up池转化抽奖道具消耗"
+    }
+  ]
+}

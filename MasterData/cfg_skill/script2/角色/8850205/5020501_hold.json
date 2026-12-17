@@ -1,0 +1,229 @@
+{
+  "trigger": 25,
+  "others": [
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "time20501;+;2000",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "target": 1,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "type": "局部变量"
+        }
+      ],
+      "id": 0,
+      "elses": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;25;205;0",
+          "codeType": 1,
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "term": "and",
+          "ptype": "判断",
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_or": []
+    },
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "time20501;+;role205_1|2",
+          "codeType": 2,
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "ptype": "是",
+          "index": 0,
+          "target": 1,
+          "type": "局部变量"
+        }
+      ],
+      "id": 1,
+      "elses": [],
+      "ifs_or": [],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "role205_1;>;0",
+          "codeType": 1,
+          "target": 1,
+          "t": 3,
+          "id": 1,
+          "ii": 0,
+          "ptype": "判断",
+          "index": 0,
+          "term": "and",
+          "type": "战斗属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "add20501;=;5000",
+          "codeType": 2,
+          "t": 3,
+          "id": 2,
+          "ii": 1,
+          "ptype": "是",
+          "index": 0,
+          "target": 1,
+          "type": "局部变量"
+        }
+      ],
+      "id": 2,
+      "elses": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "role205_2;>;0",
+          "codeType": 1,
+          "term": "and",
+          "t": 3,
+          "id": 2,
+          "index": 0,
+          "ptype": "判断",
+          "target": 1,
+          "ii": 0,
+          "type": "战斗属性"
+        }
+      ],
+      "ifs_or": []
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "triggerName": "玩家主动技能",
+  "actions": [
+    {
+      "value": "time20501;=;3000",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "是",
+      "target": 1,
+      "ii": 1,
+      "type": "局部变量"
+    },
+    {
+      "value": "5020501;30000;0;30000|-15000|2|25|205",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ptype": "是",
+      "index": 1,
+      "ii": 2,
+      "type": "设置CD"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "type": "分支"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "type": "分支"
+    },
+    {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 4,
+      "type": "分支"
+    },
+    {
+      "value": "5020501;3;3;3000|time20501|0|1;9;5020501a;hunwen_spell;500;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 6,
+      "ptype": "是",
+      "index": 5,
+      "target": 1,
+      "type": "蓄力"
+    },
+    {
+      "value": "damage_sub|5020501|0;5000;3000|time20501|0|1;0;;0;0;0;0;4|add20501|0|0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 6,
+      "ptype": "是",
+      "target": 1,
+      "ii": 7,
+      "type": "临时属性"
+    },
+    {
+      "value": "all_damage_res|5020501|0;5000;3000|time20501|0|1;0;;0;0;0;0;4|add20501|0|0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 7,
+      "ptype": "是",
+      "target": 1,
+      "ii": 8,
+      "type": "临时属性"
+    }
+  ],
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "5020501",
+      "codeType": 1,
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "index": 0,
+      "target": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "5020501",
+      "codeType": 1,
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "index": 1,
+      "target": 1,
+      "type": "技能ID"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others_id": 2
+}

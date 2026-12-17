@@ -1,0 +1,61 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "400145",
+      "ii": 0,
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "name": "菈妮的勇士",
+  "ifs_and": [
+    0
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "0#0;0;0;1;83600_145_1_a;;0;0;;0;0;",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;0;83600_145_1_b;;0;0;;0;0;",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "9301040",
+      "ii": 3,
+      "t": 1,
+      "index": 2,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "播放音效"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 25,
+  "others_id": 0,
+  "triggerName": "玩家主动技能"
+}

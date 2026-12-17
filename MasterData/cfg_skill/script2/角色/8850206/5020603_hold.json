@@ -1,0 +1,231 @@
+{
+  "triggerName": "玩家主动技能",
+  "trigger": 25,
+  "name": "",
+  "others_num": 4,
+  "ifs": [
+    {
+      "value": "5020603",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 3,
+  "ifs_or": [],
+  "others": [
+    {
+      "parentid": -1,
+      "id": 0,
+      "ifs": [
+        {
+          "value": "role_anger;<;100;;0",
+          "ptype": "判断",
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "term": "and",
+          "codeType": 1,
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "role_anger;;3;0;2",
+          "ptype": "是",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        },
+        {
+          "value": 2,
+          "codeType": 2,
+          "t": 3,
+          "index": 1,
+          "type": "分支"
+        }
+      ],
+      "elses": []
+    },
+    {
+      "parentid": -1,
+      "id": 1,
+      "ifs": [
+        {
+          "value": "role_anger;<;100;;0",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 0,
+          "term": "and",
+          "codeType": 1,
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        },
+        {
+          "value": "weaponType;in;14|15|20|21|22;0;0",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "term": "and",
+          "codeType": 1,
+          "index": 1,
+          "target": 1,
+          "type": "角色属性"
+        },
+        {
+          "value": "role_skill_level;>=;1;206;4",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 2,
+          "term": "and",
+          "codeType": 1,
+          "index": 2,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs_and": [
+        0,
+        1,
+        2
+      ],
+      "actions": [
+        {
+          "value": "role_anger;;2;0;2;0",
+          "ptype": "是",
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        },
+        {
+          "value": 3,
+          "codeType": 2,
+          "t": 3,
+          "index": 1,
+          "type": "分支"
+        }
+      ],
+      "elses": []
+    },
+    {
+      "parentid": 0,
+      "id": 2,
+      "ifs": [
+        {
+          "value": "role_anger;>=;100;;0",
+          "ptype": "判断",
+          "t": 5,
+          "id": 2,
+          "ii": 0,
+          "term": "and",
+          "codeType": 1,
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "0;502060102;0;",
+          "ptype": "是",
+          "t": 5,
+          "id": 2,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "发送消息"
+        }
+      ],
+      "elses": []
+    },
+    {
+      "parentid": 1,
+      "id": 3,
+      "ifs": [
+        {
+          "value": "role_anger;>=;100;;0",
+          "ptype": "判断",
+          "t": 5,
+          "id": 3,
+          "ii": 0,
+          "term": "and",
+          "codeType": 1,
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_or": [],
+      "codeType": 0,
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "0;502060102;0;",
+          "ptype": "是",
+          "t": 5,
+          "id": 3,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "发送消息"
+        }
+      ],
+      "elses": []
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ]
+}

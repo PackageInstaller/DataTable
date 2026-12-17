@@ -4,13 +4,24 @@
   "name": "",
   "actions": [
     {
-      "value": "4000",
+      "value": "atking_damage_sub|90020|0;2250;120000;0;eat_ef1_buff;0;0;5;0",
       "target": 1,
       "t": 1,
       "id": -1,
       "ii": 1,
       "codeType": 2,
       "index": 0,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "4000",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
       "ptype": "是",
       "type": "恢复血量"
     }
@@ -20,11 +31,11 @@
       "value": "90020",
       "target": 1,
       "t": 1,
-      "index": 0,
       "id": -1,
       "ii": 0,
       "codeType": 1,
       "term": "and",
+      "index": 0,
       "ptype": "判断",
       "type": "使用物品id"
     }

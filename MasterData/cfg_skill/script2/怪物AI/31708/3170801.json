@@ -1,0 +1,129 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "3170801",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "31708",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": ">=;40",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 2,
+      "ptype": "判断",
+      "type": "玩家距离"
+    },
+    {
+      "value": "0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 3,
+      "ptype": "判断",
+      "type": "目标方位"
+    },
+    {
+      "value": "3300",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 4,
+      "ptype": "判断",
+      "type": "概率"
+    },
+    {
+      "value": "1",
+      "ii": 5,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 5,
+      "ptype": "判断",
+      "type": "AI优先级"
+    },
+    {
+      "value": "1",
+      "ii": 6,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 6,
+      "ptype": "判断",
+      "type": "调试模式"
+    }
+  ],
+  "name": "",
+  "triggerName": "怪物警觉",
+  "trigger": 26,
+  "others": [],
+  "actions": [
+    {
+      "value": "3170801_hold;1;3;1500;7;3170801_hold;spell_1;3000;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": "3170801;5000;7500;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "设置CD"
+    }
+  ],
+  "ifs_or": [],
+  "others_id": 0,
+  "elses": [],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

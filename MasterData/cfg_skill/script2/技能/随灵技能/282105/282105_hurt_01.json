@@ -1,0 +1,39 @@
+{
+  "triggerName": "伤害事件",
+  "ifs_and": [
+    0
+  ],
+  "ifs": [
+    {
+      "value": "282105_hurt_01",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 0,
+      "type": "伤害事件"
+    }
+  ],
+  "name": "",
+  "others": [],
+  "others_id": 0,
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "1;3;3;15000;0;0;0;0;0;1;200;0;0;;;0;0;15000|0|4|5|15000|17500|17500|17500|20000|20000",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 0,
+      "ii": 1,
+      "type": "造成伤害"
+    }
+  ],
+  "trigger": 29,
+  "others_num": 0
+}

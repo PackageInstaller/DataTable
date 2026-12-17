@@ -1,0 +1,53 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "group",
+    "sort",
+    "icon",
+    "enum_name",
+    "prohibit",
+    "prohibit_yinghe"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "name": "引导开关",
+      "group": 1,
+      "sort": 8,
+      "icon": "func_1",
+      "enum_name": "evt_clickDituBtn",
+      "prohibit": 1,
+      "prohibit_yinghe": 1
+    },
+    {
+      "id": 2,
+      "name": "引导-引路标识",
+      "group": 1,
+      "sort": 8,
+      "icon": "func_1",
+      "enum_name": "evt_clickDituBtn",
+      "prohibit": 1,
+      "prohibit_yinghe": 1
+    },
+    {
+      "id": 3,
+      "name": "引导-引路图标",
+      "group": 1,
+      "sort": 8,
+      "icon": "func_1",
+      "enum_name": "evt_clickDituBtn",
+      "prohibit": 1,
+      "prohibit_yinghe": 1
+    },
+    {
+      "id": 4,
+      "name": "引导-引路距离",
+      "group": 1,
+      "sort": 8,
+      "icon": "func_1",
+      "enum_name": "evt_clickDituBtn",
+      "prohibit_yinghe": 1
+    }
+  ]
+}

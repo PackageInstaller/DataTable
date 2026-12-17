@@ -1,0 +1,142 @@
+{
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "name": "",
+  "others_num": 0,
+  "ifs_or": [],
+  "others_id": -1,
+  "actions": [
+    {
+      "value": "4901805;0;0;1600;9;4901805_hold;spell_1;2250;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "type": "蓄力"
+    },
+    {
+      "value": "4901805;15000;30000",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "type": "设置CD"
+    }
+  ],
+  "others": [],
+  "trigger": 26,
+  "elses": [],
+  "triggerName": "怪物警觉",
+  "ifs": [
+    {
+      "value": "4901805",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "<=;50",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "type": "玩家距离"
+    },
+    {
+      "value": "<;5000",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 2,
+      "type": "生命比例"
+    },
+    {
+      "value": "49018",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 3,
+      "type": "怪物bid"
+    },
+    {
+      "value": "4",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 4,
+      "type": "AI优先级"
+    },
+    {
+      "value": "2000",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 5,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 5,
+      "type": "概率"
+    },
+    {
+      "value": "1",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 6,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 6,
+      "type": "调试模式"
+    },
+    {
+      "value": "0#-45#45",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 7,
+      "codeType": 1,
+      "term": "and",
+      "index": 7,
+      "target": 1,
+      "type": "目标方位"
+    }
+  ]
+}

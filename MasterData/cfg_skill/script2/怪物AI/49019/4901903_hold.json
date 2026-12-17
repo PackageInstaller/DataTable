@@ -1,0 +1,196 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "49019",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "4901903_hold;1",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "others_id": 2,
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "4000",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "概率"
+        }
+      ],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0#15;1#0#-45#45;0;-1;0#0;1;150;99999;150;85000_4901903_1_a#85000_4901903_5_a;4901903_hurt1;;",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "发射特效"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": 1,
+          "t": 3,
+          "index": 0,
+          "codeType": 3,
+          "type": "分支"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [
+        {
+          "value": "5000",
+          "ii": 0,
+          "t": 5,
+          "id": 1,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "概率"
+        }
+      ],
+      "id": 1,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0#15;1#0#-45#45;0;-1;0#0;1;150;99999;150;85000_4901903_2_a#85000_4901903_5_a;4901903_hurt2;;0;0",
+          "ii": 1,
+          "t": 5,
+          "id": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "发射特效"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": 2,
+          "t": 5,
+          "index": 0,
+          "codeType": 3,
+          "type": "分支"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [
+        {
+          "value": "6667",
+          "ii": 0,
+          "t": 7,
+          "id": 2,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "概率"
+        }
+      ],
+      "id": 2,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0#15;1#0#-45#45;0;-1;0#0;1;150;99999;150;85000_4901903_3_a#85000_4901903_5_a;4901903_hurt3;;0;0",
+          "ii": 1,
+          "t": 7,
+          "id": 2,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "发射特效"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "0#0#15;1#0#-45#45;0;-1;0#0;1;150;99999;150;85000_4901903_4_a#85000_4901903_5_a;4901903_hurt4;;0;0",
+          "ii": 1,
+          "t": 7,
+          "id": 2,
+          "codeType": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "否",
+          "type": "发射特效"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "elses": [],
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "ifs_and": [
+    0,
+    1
+  ]
+}

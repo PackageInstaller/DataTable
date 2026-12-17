@@ -1,0 +1,115 @@
+{
+  "actions": [
+    {
+      "target": 1,
+      "value": "4910109;10000;20000;0",
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "id": -1,
+      "type": "设置CD",
+      "ii": 1,
+      "ptype": "是"
+    },
+    {
+      "target": 1,
+      "value": "0;491010901;0;",
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "id": -1,
+      "type": "发送消息",
+      "ii": 2,
+      "ptype": "是"
+    }
+  ],
+  "triggerName": "怪物警觉",
+  "ifs_or": [],
+  "name": "",
+  "others_id": 0,
+  "others": [],
+  "trigger": 26,
+  "ifs": [
+    {
+      "target": 1,
+      "term": "and",
+      "t": 1,
+      "index": 0,
+      "codeType": 1,
+      "value": "transform_49101;=;1",
+      "type": "处于状态",
+      "id": -1,
+      "ii": 0,
+      "ptype": "判断"
+    },
+    {
+      "target": 1,
+      "term": "and",
+      "t": 1,
+      "index": 1,
+      "codeType": 1,
+      "value": "4910109",
+      "type": "检查CD",
+      "id": -1,
+      "ii": 1,
+      "ptype": "判断"
+    },
+    {
+      "target": 1,
+      "term": "and",
+      "t": 1,
+      "index": 2,
+      "codeType": 1,
+      "value": ">;50",
+      "type": "玩家距离",
+      "id": -1,
+      "ii": 2,
+      "ptype": "判断"
+    },
+    {
+      "target": 1,
+      "term": "and",
+      "t": 1,
+      "index": 3,
+      "codeType": 1,
+      "id": -1,
+      "type": "AI优先级",
+      "value": "5",
+      "ii": 3,
+      "ptype": "判断"
+    },
+    {
+      "target": 1,
+      "term": "and",
+      "t": 1,
+      "index": 4,
+      "codeType": 1,
+      "value": "49101",
+      "type": "怪物bid",
+      "id": -1,
+      "ii": 4,
+      "ptype": "判断"
+    },
+    {
+      "target": 1,
+      "term": "and",
+      "t": 1,
+      "index": 5,
+      "codeType": 1,
+      "value": "7500",
+      "type": "概率",
+      "id": -1,
+      "ii": 5,
+      "ptype": "判断"
+    }
+  ],
+  "others_num": 0,
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

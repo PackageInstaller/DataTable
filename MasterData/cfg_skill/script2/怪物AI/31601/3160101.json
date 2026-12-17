@@ -1,0 +1,115 @@
+{
+  "trigger": 26,
+  "name": "3160101剑劈地上",
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "31601",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "2",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "type": "AI优先级"
+    },
+    {
+      "value": "<=;60",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 2,
+      "type": "玩家距离"
+    },
+    {
+      "value": "4000",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 3,
+      "type": "概率"
+    },
+    {
+      "value": "1",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 4,
+      "type": "调试模式"
+    },
+    {
+      "value": "0#-30#30",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 5,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 5,
+      "type": "目标方位"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "3160101;0;82000_3160101_1_b;1600;9;3160101_hold;spell_1;0;;",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "target": 1,
+      "type": "蓄力"
+    },
+    {
+      "value": "3160101;4000;8000",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "index": 1,
+      "codeType": 2,
+      "target": 1,
+      "type": "设置CD"
+    }
+  ],
+  "triggerName": "怪物警觉",
+  "ifs_or": [],
+  "others_id": 0
+}

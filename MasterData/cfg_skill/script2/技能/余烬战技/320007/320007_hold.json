@@ -1,0 +1,50 @@
+{
+  "others": [],
+  "ifs_or": [],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "ifs": [
+    {
+      "value": "320007_hold",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": "1.5;150;50;200",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "type": "屏幕抖动"
+    },
+    {
+      "value": "spell_ad8;0;0;0;0;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "type": "动作移动"
+    }
+  ],
+  "trigger": 30,
+  "others_num": 0,
+  "others_id": 0
+}

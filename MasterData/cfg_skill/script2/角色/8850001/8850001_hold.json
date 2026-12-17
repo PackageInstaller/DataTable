@@ -1,63 +1,63 @@
 {
+  "triggerName": "玩家主动技能",
+  "name": "",
+  "ifs_or": [],
+  "others_num": 0,
   "ifs": [
     {
       "value": "8850001",
-      "ii": 0,
+      "codeType": 1,
       "t": 1,
       "id": -1,
+      "ii": 0,
       "term": "and",
-      "type": "检查CD",
       "ptype": "判断",
       "index": 0,
       "target": 1,
-      "codeType": 1
+      "type": "检查CD"
     },
     {
       "value": "8850001",
-      "ii": 1,
+      "codeType": 1,
       "t": 1,
       "id": -1,
+      "ii": 1,
       "term": "and",
-      "type": "技能ID",
       "ptype": "判断",
       "target": 1,
       "index": 1,
-      "codeType": 1
+      "type": "技能ID"
     }
   ],
-  "name": "",
-  "others_num": 0,
-  "triggerName": "玩家主动技能",
+  "others_id": 0,
+  "others": [],
   "ifs_and": [
     0,
     1
   ],
-  "others": [],
   "trigger": 25,
-  "others_id": 0,
   "actions": [
     {
       "value": "8850001;5000;5000",
+      "codeType": 2,
+      "ptype": "是",
+      "id": -1,
       "ii": 1,
       "t": 1,
-      "id": -1,
-      "type": "设置CD",
-      "ptype": "是",
       "target": 1,
       "index": 0,
-      "codeType": 2
+      "type": "设置CD"
     },
     {
-      "value": "8850001;3;0;2000;5;8850001_hold_finish;hunwen_spell;0;0;0",
+      "value": "8850001;3;0;2000;9;8850001_hold_finish;hunwen_spell;0;0;0",
+      "codeType": 2,
+      "ptype": "是",
+      "id": -1,
       "ii": 2,
       "t": 1,
-      "id": -1,
-      "type": "蓄力",
-      "ptype": "是",
       "target": 1,
       "index": 1,
-      "codeType": 2
+      "type": "蓄力"
     }
-  ],
-  "ifs_or": []
+  ]
 }

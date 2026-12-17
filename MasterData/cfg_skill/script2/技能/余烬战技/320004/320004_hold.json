@@ -1,0 +1,50 @@
+{
+  "trigger": 30,
+  "ifs": [
+    {
+      "value": "320004_hold",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "index": 0,
+      "target": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "others": [],
+  "name": "",
+  "others_id": 0,
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "spell_ap7;0;0;0;0;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 1,
+      "target": 1,
+      "index": 0,
+      "type": "动作移动"
+    },
+    {
+      "value": "83500_320004_1_a;1;1;0#0#0;0;;0;83500_320004_2_a;1;320004_hurt;320004_hurt1;0;0;0;0;1;0;",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 2,
+      "target": 1,
+      "index": 1,
+      "type": "生成标记特效"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "蓄力事件",
+  "others_num": 0
+}

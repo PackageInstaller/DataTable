@@ -1,46 +1,63 @@
 {
+  "others": [],
+  "actions": [
+    {
+      "value": "201019;6000;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 1,
+      "target": 1,
+      "index": 0,
+      "type": "设置CD"
+    },
+    {
+      "value": "201019_hold;0;0;600;7;201019_hold;hold_ap4b;500;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 2,
+      "target": 1,
+      "index": 1,
+      "type": "蓄力"
+    }
+  ],
+  "name": "",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "others_num": 0,
   "ifs": [
     {
       "value": "201019",
-      "term": "and",
       "t": 1,
       "id": -1,
-      "ptype": "判断",
-      "type": "技能ID",
       "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
       "ii": 0,
       "index": 0,
-      "target": 1
-    }
-  ],
-  "ifs_and": [
-    0
-  ],
-  "name": "",
-  "actions": [
-    {
-      "value": "1;1;0;0;0;1;0;1;100;83100_201019_1;201019a",
-      "type": "发射特效",
-      "t": 1,
-      "id": -1,
-      "ptype": "是",
-      "codeType": 2,
-      "ii": 1,
-      "index": 0,
-      "target": 1
+      "target": 1,
+      "type": "检查CD"
     },
     {
-      "value": "0;0;500;1;10",
-      "type": "动作移动",
+      "value": "201019",
       "t": 1,
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
-      "ii": 2,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 1,
       "index": 1,
-      "target": 1
+      "target": 1,
+      "type": "技能ID"
     }
   ],
-  "ifs_or": [],
+  "others_id": 0,
   "trigger": 25
 }

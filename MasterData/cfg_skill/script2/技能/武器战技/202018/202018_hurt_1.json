@@ -1,0 +1,61 @@
+{
+  "others": [],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "伤害事件",
+  "others_id": 0,
+  "actions": [
+    {
+      "value": "1;1;1;6100;10000;10000;0;0;0;1;200;0;0;;;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "造成伤害"
+    },
+    {
+      "value": "ability_damage_res|202018|2|20;-100;30000;0;83100_202018_4_a;0;0;5;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 2,
+      "id": -1,
+      "codeType": 2,
+      "index": 1,
+      "target": 7,
+      "type": "临时属性"
+    },
+    {
+      "value": "debuff_fx_202018|202018|2|20;0;30000;0;83100_202018_4_b;0;0;2;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 3,
+      "index": 2,
+      "codeType": 2,
+      "id": -1,
+      "target": 7,
+      "type": "临时属性"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 29,
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "202018_hurt_1",
+      "ptype": "判断",
+      "target": 1,
+      "t": 1,
+      "ii": 0,
+      "index": 0,
+      "codeType": 1,
+      "id": -1,
+      "term": "and",
+      "type": "伤害事件"
+    }
+  ]
+}

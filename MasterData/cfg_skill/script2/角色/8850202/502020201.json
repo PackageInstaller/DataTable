@@ -1,150 +1,194 @@
 {
-  "triggerName": "消息事件",
-  "name": "",
-  "others_num": 1,
-  "ifs": [
-    {
-      "value": "502020201",
-      "codeType": 1,
-      "ptype": "判断",
-      "id": -1,
-      "ii": 0,
-      "t": 1,
-      "target": 1,
-      "index": 0,
-      "term": "and",
-      "type": "监听消息"
-    }
-  ],
-  "others_id": 0,
   "trigger": 32,
-  "ifs_and": [
-    0
-  ],
-  "ifs_or": [],
   "others": [
     {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "crit|5020202|0;0;10000;0;84000_5020209_1_b;0;0;2;5#1000#25#502020204#electric_damage_res_5020202",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "target": 1,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "type": "临时属性"
+        }
+      ],
+      "id": 0,
       "elses": [],
       "parentid": -1,
       "ifs_or": [],
-      "id": 0,
       "ifs": [
         {
-          "value": "ming_yun_level;>=;20;201;0",
+          "value": "ming_yun_level;>=;15;201;0",
           "codeType": 1,
+          "term": "and",
           "t": 3,
           "id": 0,
-          "ii": 0,
-          "ptype": "判断",
-          "target": 1,
           "index": 0,
-          "term": "and",
+          "ptype": "判断",
+          "ii": 0,
+          "target": 1,
           "type": "角色属性"
         }
       ],
       "ifs_and": [
         0
-      ],
-      "codeType": 0,
-      "actions": [
-        {
-          "value": "crit|5020202|0;0;10000;0;84000_5020209_1_b;0;0;2;5#1000#25#502020204#electric_damage_res_5020202",
-          "t": 3,
-          "id": 0,
-          "ii": 1,
-          "codeType": 2,
-          "index": 0,
-          "target": 1,
-          "ptype": "是",
-          "type": "临时属性"
-        }
       ]
     },
     {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0;0;0;1;0#84000_5020202_2;0;0;0;;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 1,
+          "target": 1,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "type": "场景特效"
+        }
+      ],
+      "id": 1,
       "elses": [],
       "parentid": -1,
       "ifs_or": [],
-      "id": 1,
       "ifs": [
         {
-          "value": "atk_add_5020202;=;0",
+          "value": "buff_res_5020202;=;0",
           "codeType": 1,
-          "ptype": "判断",
-          "id": 1,
-          "ii": 0,
-          "t": 3,
-          "target": 1,
-          "index": 0,
           "term": "and",
+          "t": 3,
+          "id": 1,
+          "index": 0,
+          "ptype": "判断",
+          "ii": 0,
+          "target": 1,
           "type": "处于状态"
         }
       ],
       "ifs_and": [
         0
-      ],
+      ]
+    },
+    {
       "codeType": 0,
       "actions": [
         {
-          "value": "0#0;0;0;1;0#84000_5020202_2;0;0;0;;0",
-          "t": 3,
-          "id": 1,
-          "ii": 1,
+          "value": "normal_speed|5020202|0;0;10000;0;;0;0;2;0;4|role201_1|2|1;0",
           "codeType": 2,
-          "index": 0,
+          "t": 3,
+          "id": 2,
           "target": 1,
           "ptype": "是",
-          "type": "场景特效"
+          "ii": 1,
+          "index": 0,
+          "type": "临时属性"
         }
+      ],
+      "id": 2,
+      "elses": [],
+      "parentid": -1,
+      "ifs_or": [],
+      "ifs": [
+        {
+          "value": "role201_1;>;0",
+          "codeType": 1,
+          "term": "and",
+          "t": 3,
+          "id": 2,
+          "index": 0,
+          "ptype": "判断",
+          "ii": 0,
+          "target": 1,
+          "type": "战斗属性"
+        }
+      ],
+      "ifs_and": [
+        0
       ]
     }
   ],
+  "name": "",
+  "others_num": 3,
+  "triggerName": "消息事件",
   "actions": [
     {
       "value": 1,
+      "codeType": 2,
       "t": 1,
       "index": 0,
-      "codeType": 2,
       "type": "分支"
     },
     {
-      "value": "atk_add|5020202|0;0|2|2000|20|201;10000;0;84000_5020202_3_b;0;0;2;3#502020601#0",
+      "value": "buff_res|5020202|0;0;10000;0;84000_5020202_3_b;0;0;2;3#502020601#0;0;0",
+      "codeType": 2,
       "t": 1,
       "id": -1,
-      "ii": 2,
-      "codeType": 2,
-      "index": 1,
       "target": 1,
       "ptype": "是",
+      "ii": 2,
+      "index": 1,
       "type": "临时属性"
     },
     {
       "value": "electric_3|5020202|0;1;10000;0;;0;0;0;0",
+      "codeType": 2,
       "t": 1,
       "id": -1,
-      "ii": 3,
-      "codeType": 2,
-      "index": 2,
       "target": 1,
       "ptype": "是",
+      "ii": 3,
+      "index": 2,
       "type": "临时属性"
     },
     {
       "value": 0,
+      "codeType": 2,
       "t": 1,
       "index": 3,
-      "codeType": 2,
       "type": "分支"
     },
     {
-      "value": "electric_damage_add|5020202|0;0|2|2000|20|201;10000;0;84000_5020202_3_a;0;0;5;0",
+      "value": "electric_damage_add|5020202|0;0|2|3000|10|201;10000;0;84000_5020202_3_a;0;0;5;0;0;0",
+      "codeType": 2,
       "t": 1,
       "id": -1,
-      "ii": 5,
-      "codeType": 2,
-      "index": 4,
       "target": 1,
       "ptype": "是",
+      "ii": 5,
+      "index": 4,
       "type": "临时属性"
+    },
+    {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 5,
+      "type": "分支"
     }
+  ],
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "502020201",
+      "codeType": 1,
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "判断",
+      "ii": 0,
+      "target": 1,
+      "type": "监听消息"
+    }
+  ],
+  "others_id": 2,
+  "ifs_and": [
+    0
   ]
 }

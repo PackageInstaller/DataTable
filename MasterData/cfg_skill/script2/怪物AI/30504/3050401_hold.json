@@ -1,0 +1,58 @@
+{
+  "actions": [
+    {
+      "value": "0#0;0;1500;5#0#0;82000_3050401_1;3050401_hurt;0;0;1,7,3,27500,10000,10000;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "是",
+      "target": 1,
+      "ii": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "0;0;1500;0;50;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 1,
+      "ptype": "是",
+      "target": 1,
+      "ii": 2,
+      "type": "动作移动"
+    },
+    {
+      "value": "3050401;3000;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 2,
+      "ptype": "是",
+      "target": 1,
+      "ii": 3,
+      "type": "设置CD"
+    }
+  ],
+  "triggerName": "蓄力事件",
+  "name": "",
+  "ifs": [
+    {
+      "value": "3050401_hold;1",
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "判断",
+      "codeType": 1,
+      "ii": 0,
+      "target": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_or": [],
+  "ifs_and": [
+    0
+  ],
+  "trigger": 30
+}

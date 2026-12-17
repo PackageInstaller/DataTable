@@ -1,0 +1,57 @@
+{
+  "ifs": [
+    {
+      "value": "4060201_hold;1",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "ptype": "判断",
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "actions": [
+    {
+      "value": "0;;0;3#0;0;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "ptype": "是",
+      "index": 0,
+      "target": 1,
+      "codeType": 2,
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;0;0;5;85000_4060201_1_a;4060201_hurt;0;0;;85000_4060101_2_a",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "ptype": "是",
+      "index": 1,
+      "target": 1,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "value": "1000;40602011;1;0",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "type": "发送消息",
+      "index": 2,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": []
+}

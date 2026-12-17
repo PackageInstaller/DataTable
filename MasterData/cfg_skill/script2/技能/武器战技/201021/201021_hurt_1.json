@@ -1,0 +1,50 @@
+{
+  "ifs_and": [
+    0
+  ],
+  "name": "",
+  "triggerName": "伤害事件",
+  "actions": [
+    {
+      "value": "5;4;1;5200;10000;10000;0;0;0;1;200;0;0;;;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "造成伤害"
+    },
+    {
+      "value": "damage_add|201021|0;-1500;30000;0;83100_201021_3_a;0;0;5;0;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 8,
+      "index": 1,
+      "ptype": "是",
+      "type": "临时属性"
+    }
+  ],
+  "others_num": 0,
+  "ifs_or": [],
+  "others": [],
+  "others_id": 0,
+  "trigger": 29,
+  "ifs": [
+    {
+      "value": "201021_hurt_1",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "伤害事件"
+    }
+  ]
+}

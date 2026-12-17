@@ -1,0 +1,63 @@
+{
+  "others_num": 0,
+  "trigger": 25,
+  "name": "script2/技能/武器战技/201013/201013",
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "201013;5000;5000;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 0,
+      "target": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "201013_hold;2;0;1500;7;201013_hold;guide_ad3b;500;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 1,
+      "target": 1,
+      "type": "蓄力"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "201013",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "检查CD",
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "201013",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "index": 1,
+      "target": 1,
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 0,
+  "triggerName": "玩家主动技能"
+}

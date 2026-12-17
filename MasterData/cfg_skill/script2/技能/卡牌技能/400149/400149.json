@@ -1,0 +1,85 @@
+{
+  "others": [],
+  "others_id": 0,
+  "name": "你这瓜保熟吗",
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "400149;10000;;",
+      "id": -1,
+      "t": 1,
+      "ptype": "是",
+      "target": 1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "设置CD"
+    },
+    {
+      "value": "5000;1000;5000;0;2;0;0;0;0;0;0;0",
+      "id": -1,
+      "t": 1,
+      "ptype": "是",
+      "target": 7,
+      "ii": 2,
+      "index": 1,
+      "codeType": 2,
+      "type": "持续伤害"
+    },
+    {
+      "value": "hp|400149|0;100;5000;1000;0;0;0;0;0;0;0",
+      "id": -1,
+      "t": 1,
+      "ptype": "是",
+      "target": 1,
+      "ii": 3,
+      "index": 2,
+      "codeType": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": "bleed149|400149|0;;5000;;83600_149_1_a;0;0;5;0;0;0",
+      "id": -1,
+      "t": 1,
+      "ptype": "是",
+      "target": 7,
+      "ii": 4,
+      "index": 3,
+      "codeType": 2,
+      "type": "临时属性"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "400149",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 0,
+      "ptype": "判断",
+      "index": 0,
+      "codeType": 1,
+      "type": "技能ID"
+    },
+    {
+      "value": "400149",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 1,
+      "ptype": "判断",
+      "index": 1,
+      "codeType": 1,
+      "type": "检查CD"
+    }
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "trigger": 25,
+  "ifs_or": []
+}

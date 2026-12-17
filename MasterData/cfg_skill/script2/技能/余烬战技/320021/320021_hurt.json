@@ -1,0 +1,105 @@
+{
+  "ifs_or": [],
+  "others_num": 2,
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "others": [
+    {
+      "ifs_or": [],
+      "elses": [],
+      "id": 0,
+      "codeType": 0,
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "0;320021001;1;",
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "ptype": "是",
+          "ii": 1,
+          "target": 7,
+          "index": 0,
+          "type": "发送消息"
+        }
+      ],
+      "ifs": [
+        {
+          "value": "320021mp;<;50",
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "ptype": "判断",
+          "term": "and",
+          "ii": 0,
+          "target": 1,
+          "index": 0,
+          "type": "局部变量"
+        }
+      ]
+    },
+    {
+      "ifs_or": [],
+      "elses": [],
+      "id": 1,
+      "codeType": 0,
+      "parentid": 0,
+      "ifs_and": [],
+      "actions": [],
+      "ifs": []
+    }
+  ],
+  "trigger": 29,
+  "triggerName": "伤害事件",
+  "ifs": [
+    {
+      "value": "320021_hurt",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "index": 0,
+      "target": 1,
+      "type": "伤害事件"
+    }
+  ],
+  "actions": [
+    {
+      "value": "1.5;150;50;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 1,
+      "index": 0,
+      "target": 1,
+      "type": "屏幕抖动"
+    },
+    {
+      "value": "1;7;3;33700;10000;10000;0;0;0;1;200;0;0;;;0;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 2,
+      "target": 1,
+      "index": 1,
+      "type": "造成伤害"
+    },
+    {
+      "value": 0,
+      "t": 1,
+      "index": 2,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "others_id": 1
+}

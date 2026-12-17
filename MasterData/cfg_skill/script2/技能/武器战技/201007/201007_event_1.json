@@ -1,0 +1,223 @@
+{
+  "others": [
+    {
+      "codeType": 0,
+      "id": 0,
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": 3,
+          "codeType": 2,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "201007hp;+;5",
+          "ptype": "否",
+          "t": 3,
+          "id": 0,
+          "target": 1,
+          "codeType": 3,
+          "ii": 1,
+          "index": 0,
+          "type": "局部变量"
+        },
+        {
+          "value": "5;1;2;0",
+          "ptype": "否",
+          "t": 3,
+          "ii": 2,
+          "index": 1,
+          "codeType": 3,
+          "id": 0,
+          "target": 1,
+          "type": "恢复专注值"
+        }
+      ],
+      "ifs": [
+        {
+          "value": "monsterType;>=;2",
+          "ptype": "判断",
+          "t": 3,
+          "ii": 0,
+          "term": "and",
+          "index": 0,
+          "codeType": 1,
+          "id": 0,
+          "target": 1,
+          "type": "对象属性"
+        }
+      ]
+    },
+    {
+      "codeType": 0,
+      "id": 1,
+      "parentid": 0,
+      "ifs_and": [],
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs": []
+    },
+    {
+      "codeType": 0,
+      "id": 2,
+      "parentid": -1,
+      "ifs_and": [],
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs": []
+    },
+    {
+      "codeType": 0,
+      "id": 3,
+      "parentid": 0,
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "201007hp;+;10",
+          "ptype": "是",
+          "t": 5,
+          "index": 0,
+          "id": 3,
+          "codeType": 2,
+          "ii": 1,
+          "target": 1,
+          "type": "局部变量"
+        },
+        {
+          "value": "10;1;2;0",
+          "ptype": "是",
+          "t": 5,
+          "ii": 2,
+          "id": 3,
+          "codeType": 2,
+          "index": 1,
+          "target": 1,
+          "type": "恢复专注值"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "201007hp;+;5",
+          "ptype": "否",
+          "t": 5,
+          "id": 3,
+          "ii": 1,
+          "codeType": 3,
+          "index": 0,
+          "target": 1,
+          "type": "局部变量"
+        },
+        {
+          "value": "5;1;2;0",
+          "ptype": "否",
+          "t": 5,
+          "ii": 2,
+          "target": 1,
+          "codeType": 3,
+          "id": 3,
+          "index": 1,
+          "type": "恢复专注值"
+        }
+      ],
+      "ifs": [
+        {
+          "value": "201007hp;<=;15",
+          "ptype": "判断",
+          "t": 5,
+          "ii": 0,
+          "term": "and",
+          "index": 0,
+          "codeType": 1,
+          "id": 3,
+          "target": 1,
+          "type": "局部变量"
+        }
+      ]
+    },
+    {
+      "codeType": 0,
+      "id": 4,
+      "parentid": 3,
+      "ifs_and": [],
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs": []
+    },
+    {
+      "codeType": 0,
+      "id": 5,
+      "parentid": 3,
+      "ifs_and": [],
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs": []
+    },
+    {
+      "codeType": 0,
+      "id": 6,
+      "parentid": 3,
+      "ifs_and": [],
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs": []
+    },
+    {
+      "codeType": 0,
+      "id": 7,
+      "parentid": 0,
+      "ifs_and": [],
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs": []
+    }
+  ],
+  "name": "",
+  "ifs": [
+    {
+      "value": "201007001",
+      "ptype": "判断",
+      "t": 1,
+      "ii": 0,
+      "term": "and",
+      "index": 0,
+      "codeType": 1,
+      "id": -1,
+      "target": 1,
+      "type": "监听消息"
+    }
+  ],
+  "triggerName": "消息事件",
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 32,
+  "others_num": 8,
+  "others_id": 7
+}

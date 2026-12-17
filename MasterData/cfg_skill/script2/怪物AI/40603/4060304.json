@@ -1,0 +1,98 @@
+{
+  "actions": [
+    {
+      "value": "0;4060308;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "index": 0,
+      "type": "发送消息"
+    },
+    {
+      "value": "0;1100;1",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "index": 1,
+      "type": "延时"
+    }
+  ],
+  "name": "",
+  "others_num": 1,
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others_id": 0,
+  "elses": [],
+  "trigger": 32,
+  "others": [
+    {
+      "parentid": -1,
+      "actions": [
+        {
+          "value": ";0;0;3#0;0;0;",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "ptype": "是",
+          "index": 0,
+          "target": 1,
+          "type": "动作移动"
+        },
+        {
+          "value": "4060304_hold;0;5;500;7;4060304_hold;special_attack_1;2000;0;0",
+          "ii": 2,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "ptype": "是",
+          "index": 1,
+          "target": 1,
+          "type": "蓄力"
+        }
+      ],
+      "id": 0,
+      "ifs_and": [],
+      "elses": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
+    }
+  ],
+  "ifs": [
+    {
+      "value": "40603",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "index": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "4060304",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "index": 3,
+      "codeType": 1,
+      "ptype": "判断",
+      "target": 1,
+      "term": "and",
+      "type": "监听消息"
+    }
+  ],
+  "ifs_or": [],
+  "triggerName": "消息事件"
+}

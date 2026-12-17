@@ -1,0 +1,147 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "transform_49102;=;1",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "处于状态"
+    },
+    {
+      "value": "4910212",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "2500",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 2,
+      "ptype": "判断",
+      "type": "概率"
+    },
+    {
+      "value": "0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 3,
+      "ptype": "判断",
+      "type": "目标方位"
+    },
+    {
+      "value": "49102",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 4,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "4",
+      "ii": 5,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 5,
+      "ptype": "判断",
+      "type": "AI优先级"
+    },
+    {
+      "value": "1",
+      "ii": 6,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 6,
+      "ptype": "判断",
+      "type": "调试模式"
+    }
+  ],
+  "others_id": 0,
+  "name": "全屏爆圣炎",
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": ";0;0;3#0#0#0#0;0;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "4910212;0;0;600;8;4910212_hold;spell_2;2250;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": "4910212;20000;30000;0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 3,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "elses": [],
+  "triggerName": "怪物警觉",
+  "trigger": 26
+}

@@ -1,0 +1,36 @@
+{
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "ifs": [
+    {
+      "value": "400226",
+      "term": "and",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "type": "技能ID"
+    }
+  ],
+  "trigger": 25,
+  "actions": [
+    {
+      "value": "400226;10000;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "type": "设置CD"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "亵渎契约",
+  "trigger": 25,
+  "triggerName": "玩家主动技能",
+  "others": [],
+  "others_num": 0,
+  "others_id": 0,
+  "ifs": [
+    {
+      "type": "检查CD",
+      "value": "320014",
+      "target": 1,
+      "t": 1,
+      "index": 0,
+      "codeType": 1,
+      "id": -1,
+      "ii": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "type": "技能ID",
+      "value": "320014",
+      "target": 1,
+      "t": 1,
+      "index": 1,
+      "codeType": 1,
+      "id": -1,
+      "ii": 1,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "type": "设置CD",
+      "value": "320014;60000;60000",
+      "target": 1,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "id": -1,
+      "ii": 1,
+      "ptype": "是"
+    },
+    {
+      "type": "场景特效",
+      "value": "0#0;0;0;1#0#0#0;83500_320014_1;0;0;0;0;0",
+      "target": 1,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "id": -1,
+      "ii": 2,
+      "ptype": "是"
+    },
+    {
+      "type": "蓄力",
+      "value": "320014;0;-1;750;5;320014_hold;hold_ad5b;500;0;0",
+      "target": 1,
+      "t": 1,
+      "index": 2,
+      "codeType": 2,
+      "id": -1,
+      "ii": 3,
+      "ptype": "是"
+    }
+  ],
+  "elses": []
+}

@@ -1,0 +1,39 @@
+{
+  "others_num": 0,
+  "trigger": 29,
+  "name": "script2/技能/武器战技/201013/201013",
+  "ifs_or": [],
+  "ifs_and": [
+    0
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "1;6;5;19700;10000;10000;0;0;0;1;1000;0;0;;;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "type": "造成伤害",
+      "index": 0,
+      "target": 1,
+      "ptype": "是"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "201013_hurt_1",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "伤害事件",
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断"
+    }
+  ],
+  "others_id": 0,
+  "triggerName": "伤害事件"
+}

@@ -1,0 +1,39 @@
+{
+  "others_num": 0,
+  "ifs_or": [],
+  "ifs_and": [
+    0
+  ],
+  "name": "",
+  "others": [],
+  "actions": [
+    {
+      "value": "1;0;7500",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "ptype": "是",
+      "type": "触发debuff异常"
+    }
+  ],
+  "trigger": 32,
+  "others_id": 0,
+  "triggerName": "消息事件",
+  "ifs": [
+    {
+      "value": "320005001",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "监听消息"
+    }
+  ]
+}

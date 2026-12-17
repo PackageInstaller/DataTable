@@ -1,60 +1,108 @@
 {
-  "triggerName": "玩家主动技能",
+  "trigger": 25,
+  "others": [
+    {
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "2000;0;0;;",
+          "codeType": 2,
+          "t": 3,
+          "index": 0,
+          "id": 0,
+          "ptype": "是",
+          "target": 1,
+          "ii": 1,
+          "type": "无敌时刻"
+        }
+      ],
+      "id": 0,
+      "elses": [],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "ifs": [
+        {
+          "value": "role201_2;>;0",
+          "codeType": 1,
+          "t": 3,
+          "index": 0,
+          "id": 0,
+          "term": "and",
+          "ptype": "判断",
+          "target": 1,
+          "ii": 0,
+          "type": "战斗属性"
+        }
+      ]
+    }
+  ],
   "name": "",
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
   "ifs_and": [
     0,
     1
   ],
-  "ifs": [
-    {
-      "value": "5020201",
-      "ptype": "判断",
-      "id": -1,
-      "term": "and",
-      "ii": 0,
-      "index": 0,
-      "t": 1,
-      "codeType": 1,
-      "target": 1,
-      "type": "检查CD"
-    },
-    {
-      "value": "5020201",
-      "ptype": "判断",
-      "id": -1,
-      "term": "and",
-      "ii": 1,
-      "index": 1,
-      "t": 1,
-      "codeType": 1,
-      "target": 1,
-      "type": "技能ID"
-    }
-  ],
-  "ifs_or": [],
-  "trigger": 25,
   "actions": [
     {
       "value": "5020201;30000;30000;0",
-      "ptype": "是",
-      "id": -1,
       "codeType": 2,
       "t": 1,
+      "id": -1,
+      "ii": 1,
+      "ptype": "是",
       "target": 1,
       "index": 0,
-      "ii": 1,
       "type": "设置CD"
     },
     {
       "value": "5020201;0;5;2000;9;5020201a;hunwen_spell;1000;0;0",
-      "ptype": "是",
-      "id": -1,
       "codeType": 2,
       "t": 1,
+      "id": -1,
+      "ii": 2,
+      "ptype": "是",
       "target": 1,
       "index": 1,
-      "ii": 2,
       "type": "蓄力"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "type": "分支"
     }
-  ]
+  ],
+  "others_num": 1,
+  "ifs": [
+    {
+      "value": "5020201",
+      "term": "and",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ptype": "判断",
+      "ii": 0,
+      "index": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "5020201",
+      "term": "and",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ptype": "判断",
+      "ii": 1,
+      "index": 1,
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 0
 }

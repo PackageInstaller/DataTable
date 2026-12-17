@@ -20,8 +20,8 @@
       "attributesort": 2,
       "shuxing_name": "力量",
       "shuxing_type": "str",
-      "model": 1,
-      "explain": "攻击力提升2点、减伤率提升0.2%、冲击抗性提升0.3%、生命值提升10点",
+      "explain": "攻击力提升2点、减伤率提升0.2%、治疗效果提升0.1%、生命值提升10点",
+      "visibility": 1,
       "icon": 1,
       "limit": 500,
       "txt": "初值根据创角时选择的职业而定"
@@ -31,8 +31,8 @@
       "attributesort": 2,
       "shuxing_name": "敏捷",
       "shuxing_type": "agi",
-      "model": 1,
-      "explain": "攻击力提升2点、暴击率提升0.1%、攻击速度提升0.2%、生命值提升5点",
+      "explain": "攻击力提升2点、暴击率提升0.1%、攻击速度提升0.1%、生命值提升5点",
+      "visibility": 1,
       "icon": 2,
       "limit": 500,
       "txt": "初值根据创角时选择的职业而定"
@@ -42,8 +42,8 @@
       "attributesort": 2,
       "shuxing_name": "智力",
       "shuxing_type": "int",
-      "model": 1,
-      "explain": "攻击力提升2点、法术伤害提升0.25%、蓄力时间减少0.2%、生命值提升5点",
+      "explain": "攻击力提升2点、法术伤害提升0.15%、所有战技伤害提升0.1%、生命值提升5点",
+      "visibility": 1,
       "icon": 3,
       "limit": 500,
       "txt": "初值根据创角时选择的职业而定"
@@ -53,8 +53,8 @@
       "attributesort": 2,
       "shuxing_name": "信仰",
       "shuxing_type": "fai",
-      "model": 1,
       "explain": "攻击力提升2点、专注值提升0.5点、专注值增加量提升0.2%、生命值提升5点",
+      "visibility": 1,
       "icon": 4,
       "limit": 500,
       "txt": "初值根据创角时选择的职业而定"
@@ -66,6 +66,7 @@
       "shuxing_type": "atk",
       "model": 2,
       "explain": "影响普攻/法术造成的伤害",
+      "visibility": 1,
       "icon": 5,
       "txt": "一切伤害公式的基础"
     },
@@ -76,6 +77,7 @@
       "shuxing_type": "damage_sub",
       "unit": 1,
       "explain": "减伤的比例，最高减少受到60%的伤害。\n堆叠有衰减机制，减伤率越高，减少的伤害越少。",
+      "visibility": 1,
       "icon": 6,
       "txt": "游戏没有设计防御力\n①1-10%，100%加成\n②11-20%，55%加成\n③21-30%，40%加成\n④31-40%，30%加成\n⑤41-50%，20%加成\n⑥51-60%，10%加成\n一共需求200%减伤率才能达到60%减伤"
     },
@@ -86,6 +88,7 @@
       "shuxing_type": "maxhp",
       "model": 5,
       "explain": "生命值为0时就会死亡。",
+      "visibility": 1,
       "icon": 7,
       "limit": 10000,
       "txt": "最大上限为10000生命值(超出无效)"
@@ -96,6 +99,7 @@
       "shuxing_name": "专注值",
       "shuxing_type": "maxmp",
       "explain": "释放武器战技、余烬战技时所需要消耗的专注值。\n可通过普通攻击来进行恢复。",
+      "visibility": 1,
       "icon": 8,
       "limit": 1000,
       "txt": "出生时默认为0点，专注值存在小数点\n主角获得专注值时，所有配角必定会获得其专注值的一半"
@@ -127,6 +131,7 @@
       "shuxing_type": "crit_hurt",
       "unit": 1,
       "explain": "触发暴击时，追加对敌人追加单次伤害*暴击伤害的伤害",
+      "visibility": 1,
       "icon": 11,
       "txt": "默认自带50%暴击伤害"
     },
@@ -188,7 +193,7 @@
       "shuxing_name": "攻击速度",
       "shuxing_type": "normal_speed",
       "unit": 1,
-      "explain": "减少攻击的前摇时间比例，最高减少50%",
+      "explain": "减少攻击的前摇时间比例，最高减少60%\n堆叠有衰减机制，减伤率越高，减少的伤害越少。",
       "icon": 17
     },
     {
@@ -197,7 +202,7 @@
       "shuxing_name": "魂纹战技伤害",
       "shuxing_type": "soul_skill_damage",
       "unit": 1,
-      "explain": "影响所有谒魂者的魂纹战技造成的伤害万分比",
+      "explain": "影响所有谒魂者的魂纹战技造成的伤害",
       "icon": 18,
       "txt": "影响该数值的伤害系数，在计算伤害倍率得环节上，未进入到增伤率环节"
     },
@@ -207,7 +212,7 @@
       "shuxing_name": "武器战技伤害",
       "shuxing_type": "weapon_skill_damage",
       "unit": 1,
-      "explain": "影响武器战技造成的伤害万分比",
+      "explain": "影响武器战技造成的伤害",
       "icon": 19,
       "txt": "影响该数值的伤害系数，在计算伤害倍率得环节上，未进入到增伤率环节"
     },
@@ -217,7 +222,7 @@
       "shuxing_name": "余烬战技伤害",
       "shuxing_type": "skill_damage",
       "unit": 1,
-      "explain": "影响余烬战技造成的伤害万分比",
+      "explain": "影响余烬战技造成的伤害",
       "icon": 20,
       "txt": "影响该数值的伤害系数，在计算伤害倍率得环节上，未进入到增伤率环节"
     },
@@ -274,7 +279,7 @@
       "shuxing_name": "治疗效果加成",
       "shuxing_type": "heal_add",
       "unit": 1,
-      "explain": "影响受到治疗效果的比例，比如契泪圣露瓶、莺歌魂纹战技、食物等途径产生的治疗效果。",
+      "explain": "影响受到治疗效果的比例，比如契泪圣露瓶、食物等途径产生的治疗效果。",
       "icon": 26
     },
     {
@@ -321,7 +326,7 @@
       "shuxing_name": "生命值低于35%时，每秒恢复生命值",
       "shuxing_type": "restore_hp",
       "unit": 1,
-      "explain": "生命值低于35%时，每秒恢复万分比生命值",
+      "explain": "生命值低于35%时，每秒恢复生命值",
       "icon": 31
     },
     {
@@ -330,7 +335,7 @@
       "shuxing_name": "专注值低于35%时，每秒恢复专注值",
       "shuxing_type": "restore_mp",
       "unit": 1,
-      "explain": "专注值低于35%时，每秒恢复万分比专注值",
+      "explain": "专注值低于35%时，每秒恢复专注值",
       "icon": 32
     },
     {
@@ -339,7 +344,7 @@
       "shuxing_name": "魂纹值低于35%时，每秒恢复魂纹值",
       "shuxing_type": "restore_soulmp",
       "unit": 1,
-      "explain": "魂纹值低于35%时，每秒恢复万分比魂纹值",
+      "explain": "魂纹值低于35%时，每秒恢复魂纹值",
       "icon": 33
     },
     {
@@ -363,7 +368,7 @@
     },
     {
       "id": 36,
-      "attributesort": 3,
+      "attributesort": 4,
       "shuxing_name": "抗冲击值",
       "shuxing_type": "impact_pass",
       "unit": 1,
@@ -374,19 +379,19 @@
     {
       "id": 37,
       "attributesort": 3,
-      "shuxing_name": "属性异常状态持续时间",
+      "shuxing_name": "施加的属性异常持续时间提升",
       "shuxing_type": "debuff_add",
       "unit": 1,
-      "explain": "延长属性异常状态时的持续时间\n延长施加给敌人的灼烧、冻伤、感电、剧毒、惩戒属性异常状态持续时间。",
+      "explain": "延长属性异常状态时的持续时间\n延长施加给敌人的灼烧、冻伤、缠雷、剧毒、惩戒属性异常状态持续时间。",
       "icon": 38
     },
     {
       "id": 38,
       "attributesort": 3,
-      "shuxing_name": "减少属性异常状态持续时间",
+      "shuxing_name": "受到的属性异常持续时间减少",
       "shuxing_type": "buff_res",
       "unit": 1,
-      "explain": "减少受到属性异常状态时的持续时间\n缩短敌人施加给自身的灼烧、冻伤、感电、剧毒、惩戒属性异常状态持续时间。",
+      "explain": "受到属性异常状态时的持续时间减少\n缩短敌人施加给自身的灼烧、冻伤、缠雷、剧毒、惩戒属性异常状态持续时间。",
       "icon": 38
     },
     {
@@ -395,7 +400,7 @@
       "shuxing_name": "物理增伤率",
       "shuxing_type": "physical_damage_add",
       "unit": 1,
-      "explain": "影响对应属性的伤害比例,游戏一共有七种属性类型,与增伤率为加法叠加",
+      "explain": "影响对应属性的伤害比例,与增伤率为加法叠加",
       "icon": 39
     },
     {
@@ -404,7 +409,7 @@
       "shuxing_name": "魔力增伤率",
       "shuxing_type": "ability_damage_add",
       "unit": 1,
-      "explain": "影响对应属性的伤害比例,游戏一共有七种属性类型,与增伤率为加法叠加",
+      "explain": "影响对应属性的伤害比例,与增伤率为加法叠加",
       "icon": 40
     },
     {
@@ -413,7 +418,7 @@
       "shuxing_name": "火属性增伤率",
       "shuxing_type": "fire_damage_add",
       "unit": 1,
-      "explain": "影响对应属性的伤害比例,游戏一共有七种属性类型,与增伤率为加法叠加",
+      "explain": "影响对应属性的伤害比例,与增伤率为加法叠加",
       "icon": 41
     },
     {
@@ -422,7 +427,7 @@
       "shuxing_name": "冰属性增伤率",
       "shuxing_type": "ice_damage_add",
       "unit": 1,
-      "explain": "影响对应属性的伤害比例,游戏一共有七种属性类型,与增伤率为加法叠加",
+      "explain": "影响对应属性的伤害比例,与增伤率为加法叠加",
       "icon": 42
     },
     {
@@ -431,7 +436,7 @@
       "shuxing_name": "雷属性增伤率",
       "shuxing_type": "electric_damage_add",
       "unit": 1,
-      "explain": "影响对应属性的伤害比例,游戏一共有七种属性类型,与增伤率为加法叠加",
+      "explain": "影响对应属性的伤害比例,与增伤率为加法叠加",
       "icon": 43
     },
     {
@@ -440,7 +445,7 @@
       "shuxing_name": "毒属性增伤率",
       "shuxing_type": "poison_damage_add",
       "unit": 1,
-      "explain": "影响对应属性的伤害比例,游戏一共有七种属性类型,与增伤率为加法叠加",
+      "explain": "影响对应属性的伤害比例,与增伤率为加法叠加",
       "icon": 44
     },
     {
@@ -449,7 +454,7 @@
       "shuxing_name": "圣属性增伤率",
       "shuxing_type": "holy_damage_add",
       "unit": 1,
-      "explain": "影响对应属性的伤害比例,游戏一共有七种属性类型,与增伤率为加法叠加",
+      "explain": "影响对应属性的伤害比例,与增伤率为加法叠加",
       "icon": 45
     },
     {
@@ -540,10 +545,10 @@
     {
       "id": 55,
       "attributesort": 3,
-      "shuxing_name": "召唤物继承主角的基础属性比例",
+      "shuxing_name": "召唤物继承出战角色的基础属性比例",
       "shuxing_type": "summon_inherit_add",
       "unit": 1,
-      "explain": "影响召唤物获得主角的攻击力、生命值",
+      "explain": "影响召唤物获得出战角色的攻击力、生命值",
       "visibility": 1,
       "icon": 55,
       "txt": "禁忌属性，默认不投产"
@@ -551,11 +556,10 @@
     {
       "id": 56,
       "attributesort": 3,
-      "shuxing_name": "召唤物持续时间加成",
-      "shuxing_type": "summon_time_add",
+      "shuxing_name": "神躯挂机时间延长",
+      "shuxing_type": "godtime_add",
       "unit": 1,
-      "explain": "影响召唤物的持续时间比例",
-      "visibility": 1,
+      "explain": "神躯挂机时间延长",
       "icon": 56,
       "txt": "召唤时进行一次快照机制"
     },
@@ -655,20 +659,29 @@
     {
       "id": 66,
       "attributesort": 4,
-      "shuxing_name": "远程普攻射距加成",
-      "shuxing_type": "remotenormal_distance_add",
+      "shuxing_name": "无昼回响最终专注值",
+      "shuxing_type": "dmj_last_mp_add",
       "unit": 1,
-      "explain": "影响远程普攻的射距万分比，最高提升100%",
-      "icon": 65,
-      "txt": "远程武器自带攻击射距数值，例如500，再受该值加成\n影响远程普攻范围包含六种类型：弹幕·群体、弹幕·贯穿、单体·弹幕、光束·单体、光束·贯穿、瞬发"
+      "explain": "在当前专注值+额外专注值加成之后，提升专注值。",
+      "icon": 63
     },
     {
       "id": 67,
       "attributesort": 4,
+      "shuxing_name": "推荐战斗力增伤率",
+      "shuxing_type": "fight_last_damage_add",
+      "unit": 1,
+      "explain": "在推荐战斗力增伤率之后，提升造成的所有伤害",
+      "icon": 62,
+      "txt": "先计算完最终增伤率，再计算多一次增伤率，无昼回响才会产出的属性。"
+    },
+    {
+      "id": 68,
+      "attributesort": 4,
       "shuxing_name": "近程战技范围加成",
       "shuxing_type": "meleeskill_range_add",
       "unit": 1,
-      "explain": "影响所有近战战技的伤害范围万分比",
+      "explain": "影响所有近战战技的伤害范围",
       "icon": 66,
       "txt": "战技自带伤害范围数值，例如300，再受该值加成"
     },
@@ -678,22 +691,22 @@
       "shuxing_name": "远程战技范围加成",
       "shuxing_type": "remoteskill_range_add",
       "unit": 1,
-      "explain": "影响所有远程战技的伤害范围万分比",
+      "explain": "影响所有远程战技的伤害范围",
       "icon": 67,
       "txt": "战技自带伤害范围数值，例如300，再受该值加成"
     },
     {
       "id": 69,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "闪避距离加成",
       "shuxing_type": "roll_distance_add",
       "unit": 1,
-      "explain": "影响闪避的位移距离万分比，最高提升100%",
+      "explain": "影响闪避的位移距离，最高提升100%",
       "icon": 68
     },
     {
       "id": 70,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "闪避冷却时间缩短",
       "shuxing_type": "roll_cd_add",
       "unit": 1,
@@ -702,11 +715,11 @@
     },
     {
       "id": 71,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "闪避无敌时间延长",
       "shuxing_type": "roll_time_add",
       "unit": 1,
-      "explain": "影响闪避免疫伤害的万分比时间，最高提升50%",
+      "explain": "影响闪避免疫伤害的时间，最高提升50%",
       "icon": 70
     },
     {
@@ -721,17 +734,17 @@
     },
     {
       "id": 73,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "蓄力时间减少",
       "shuxing_type": "chargetime_sub",
       "unit": 1,
-      "explain": "减少所有战技的蓄力时间，最高减少50%",
+      "explain": "减少所有战技的蓄力时间，最高减少50%\n会加同时速所有战技的蓄力动画播放速度。",
       "icon": 72,
       "txt": "只会影响有蓄力时间机制的战技，包括定位蓄力和移动蓄力\n也会按照比例加快角色的蓄力动作的动画播放速度"
     },
     {
       "id": 74,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "无伤时增伤率",
       "shuxing_type": "maxhp_damage_add",
       "unit": 1,
@@ -741,7 +754,7 @@
     },
     {
       "id": 75,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "无伤时减伤率",
       "shuxing_type": "maxhp_damage_sub",
       "unit": 1,
@@ -764,7 +777,7 @@
       "shuxing_name": "弹幕速度加成",
       "shuxing_type": "barrage_speed_add",
       "unit": 1,
-      "explain": "影响所有弹幕的速度比例",
+      "explain": "影响所有弹幕的速度",
       "icon": 76,
       "txt": "属于独立乘区，最低减少至10%，上不封顶;\n默认弹幕速率100%=1秒/4格位移速度"
     },
@@ -841,7 +854,6 @@
       "attributesort": 4,
       "shuxing_name": "魂纹战技等级提升",
       "shuxing_type": "soul_skill_lv_add",
-      "unit": 1,
       "explain": "提升所有谒魂者的魂纹技能等级",
       "icon": 84,
       "txt": "即技能等级的极限为40级,每个技能等级提升10%的技能系数"
@@ -851,7 +863,6 @@
       "attributesort": 4,
       "shuxing_name": "战斗天赋等级提升",
       "shuxing_type": "lead_skill_lv_add",
-      "unit": 1,
       "explain": "提升所有谒魂者的战斗天赋等级",
       "icon": 85,
       "txt": "即技能等级的极限为40级,每个技能等级提升10%的技能系数"
@@ -861,7 +872,6 @@
       "attributesort": 4,
       "shuxing_name": "支援天赋等级提升",
       "shuxing_type": "supe_skill_lv_add",
-      "unit": 1,
       "explain": "提升所有谒魂者的支援天赋等级",
       "icon": 86,
       "txt": "即技能等级的极限为40级,每个技能等级提升10%的技能系数"
@@ -956,7 +966,7 @@
     },
     {
       "id": 97,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "普通攻击时，根据其伤害倍率的X%转化为当前的生命值",
       "shuxing_type": "normal_suckhp",
       "unit": 1,
@@ -967,7 +977,7 @@
     {
       "id": 98,
       "attributesort": 4,
-      "shuxing_name": "技能伤害时，根据其伤害倍率的1%转化为当前的生命值",
+      "shuxing_name": "技能伤害时，根据其伤害倍率的X%转化为当前的生命值",
       "shuxing_type": "magic_suckhp",
       "unit": 1,
       "explain": "基于当前法术给予的伤害倍率，按比例转化为自身生命值",
@@ -976,7 +986,7 @@
     },
     {
       "id": 99,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "对首领增伤率",
       "shuxing_type": "boss_damage_add",
       "unit": 1,
@@ -986,7 +996,7 @@
     },
     {
       "id": 100,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "对非首领增伤率",
       "shuxing_type": "xiaoguai_damage_add",
       "unit": 1,
@@ -996,7 +1006,7 @@
     },
     {
       "id": 101,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "对首领减伤率",
       "shuxing_type": "boss_damage_sub",
       "unit": 1,
@@ -1006,7 +1016,7 @@
     },
     {
       "id": 102,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "对非首领减伤率",
       "shuxing_type": "xiaoguai_damage_sub",
       "unit": 1,
@@ -1016,86 +1026,86 @@
     },
     {
       "id": 103,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "专注值增加量",
       "shuxing_type": "eff_mp",
       "unit": 1,
-      "explain": "提升攻击敌人获取专注值的万分比",
+      "explain": "提升攻击敌人获取专注值的比例",
       "icon": 102
     },
     {
       "id": 104,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "魂纹值增加量",
       "shuxing_type": "eff_soulmp",
       "unit": 1,
-      "explain": "提升攻击敌人获取魂纹值的万分比",
+      "explain": "提升攻击敌人获取魂纹值的比例",
       "icon": 103
     },
     {
       "id": 105,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "击败敌人恢复生命值",
       "shuxing_type": "kill_hp",
       "unit": 1,
-      "explain": "击败任意敌人恢复万分比生命值",
+      "explain": "击败任意敌人恢复生命值",
       "icon": 104
     },
     {
       "id": 106,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "击败敌人恢复专注值",
       "shuxing_type": "kill_mp",
       "unit": 1,
-      "explain": "击败任意敌人恢复万分比专注值",
+      "explain": "击败任意敌人恢复专注值",
       "icon": 105
     },
     {
       "id": 107,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "击败敌人恢复魂纹值",
       "shuxing_type": "kill_soulmp",
       "unit": 1,
-      "explain": "击败任意敌人恢复万分比魂纹值",
+      "explain": "击败任意敌人恢复魂纹值",
       "icon": 106
     },
     {
       "id": 108,
-      "attributesort": 4,
-      "shuxing_name": "攻击力",
+      "attributesort": 3,
+      "shuxing_name": "攻击力提升",
       "shuxing_type": "atk_add",
       "unit": 1,
-      "explain": "影响攻击力的万分比，提供额外攻击力",
+      "explain": "影响攻击力的，提供额外攻击力",
       "icon": 107,
       "txt": "默认不投产"
     },
     {
       "id": 109,
-      "attributesort": 4,
-      "shuxing_name": "生命值",
+      "attributesort": 3,
+      "shuxing_name": "生命值提升",
       "shuxing_type": "hp_add",
       "unit": 1,
-      "explain": "影响生命值的万分比，提供额外生命值",
+      "explain": "影响生命值的，提供额外生命值",
       "icon": 108,
       "txt": "默认不投产"
     },
     {
       "id": 110,
-      "attributesort": 4,
-      "shuxing_name": "专注值",
+      "attributesort": 3,
+      "shuxing_name": "专注值提升",
       "shuxing_type": "mp_add",
       "unit": 1,
-      "explain": "影响专注值的万分比，提供额外专注值",
+      "explain": "影响专注值的，提供额外专注值",
       "icon": 109,
       "txt": "默认不投产"
     },
     {
       "id": 111,
       "attributesort": 4,
-      "shuxing_name": "魂纹值",
+      "shuxing_name": "魂纹值提升",
       "shuxing_type": "soulmp_add",
       "unit": 1,
-      "explain": "影响魂纹值的万分比，提供额外魂纹值",
+      "explain": "影响魂纹值的，提供额外魂纹值",
       "icon": 110,
       "txt": "默认不投产"
     },
@@ -1105,7 +1115,7 @@
       "shuxing_name": "力量",
       "shuxing_type": "str_add",
       "unit": 1,
-      "explain": "影响力量的万分比，提供额外力量",
+      "explain": "影响力量的，提供额外力量",
       "icon": 111
     },
     {
@@ -1114,7 +1124,7 @@
       "shuxing_name": "敏捷",
       "shuxing_type": "agi_add",
       "unit": 1,
-      "explain": "影响敏捷的万分比，提供额外敏捷",
+      "explain": "影响敏捷的，提供额外敏捷",
       "icon": 112
     },
     {
@@ -1123,7 +1133,7 @@
       "shuxing_name": "智力",
       "shuxing_type": "int_add",
       "unit": 1,
-      "explain": "影响智力的万分比，提供额外智力",
+      "explain": "影响智力的，提供额外智力",
       "icon": 113
     },
     {
@@ -1132,7 +1142,7 @@
       "shuxing_name": "信仰",
       "shuxing_type": "fai_add",
       "unit": 1,
-      "explain": "影响信仰的万分比，提供额外信仰",
+      "explain": "影响信仰的，提供额外信仰",
       "icon": 114
     },
     {
@@ -1219,11 +1229,11 @@
     },
     {
       "id": 126,
-      "attributesort": 4,
-      "shuxing_name": "奔跑状态下，增加移动速度",
+      "attributesort": 3,
+      "shuxing_name": "冲刺状态时，移动速度提升",
       "shuxing_type": "speed_add_rest",
       "unit": 1,
-      "explain": "奔跑状态下，影响移动速度的比例，最高提升100%",
+      "explain": "冲刺状态下，影响移动速度的比例，最高提升100%",
       "icon": 125,
       "txt": "与speed_add为同个乘区"
     },
@@ -1393,7 +1403,7 @@
       "shuxing_name": "魔力异常累积值加成",
       "shuxing_type": "ability_damage_debuff_add",
       "unit": 1,
-      "explain": "造成对应属性的伤害时，异常累积值加成",
+      "explain": "造成对应属性的伤害时，异常累积值加成\n满足异常累积值时，对敌人造成【魔爆】，造成攻击力*150%的魔力属性伤害",
       "icon": 143
     },
     {
@@ -1402,7 +1412,7 @@
       "shuxing_name": "火属性异常累积值加成",
       "shuxing_type": "fire_damage_debuff_add",
       "unit": 1,
-      "explain": "造成对应属性的伤害时，异常累积值加成",
+      "explain": "造成对应属性的伤害时，异常累积值加成\n满足异常累积值时，对敌人造成【灼烧】，每秒受到攻击力*40%的火属性伤害，持续5秒",
       "icon": 144
     },
     {
@@ -1411,7 +1421,7 @@
       "shuxing_name": "冰属性异常累积值加成",
       "shuxing_type": "ice_damage_debuff_add",
       "unit": 1,
-      "explain": "造成对应属性的伤害时，异常累积值加成",
+      "explain": "造成对应属性的伤害时，异常累积值加成\n满足异常累积值时，对敌人造成【冻伤】，移动速度降低至当前的70%，持续10秒",
       "icon": 145
     },
     {
@@ -1420,7 +1430,7 @@
       "shuxing_name": "雷属性异常累积值加成",
       "shuxing_type": "electric_damage_debuff_add",
       "unit": 1,
-      "explain": "造成对应属性的伤害时，异常累积值加成",
+      "explain": "造成对应属性的伤害时，异常累积值加成\n满足异常累积值时，对敌人造成【缠雷】，受到的最终伤害增加15%，持续10秒",
       "icon": 146
     },
     {
@@ -1429,7 +1439,7 @@
       "shuxing_name": "毒属性异常累积值加成",
       "shuxing_type": "poison_damage_debuff_add",
       "unit": 1,
-      "explain": "造成对应属性的伤害时，异常累积值加成",
+      "explain": "造成对应属性的伤害时，异常累积值加成\n满足异常累积值时，对敌人造成【剧毒】，每秒受到攻击力*15%的毒属性伤害，持续20秒",
       "icon": 147
     },
     {
@@ -1438,7 +1448,7 @@
       "shuxing_name": "圣属性异常累积值加成",
       "shuxing_type": "holy_damage_debuff_add",
       "unit": 1,
-      "explain": "造成对应属性的伤害时，异常累积值加成",
+      "explain": "造成对应属性的伤害时，异常累积值加成\n满足异常累积值时，对敌人造成【惩戒】，受到的任何治疗效果降低至当前的50%，持续15秒",
       "icon": 148
     },
     {
@@ -1447,7 +1457,7 @@
       "shuxing_name": "魔力异常累积值抗性",
       "shuxing_type": "ability_damage_debuff_res",
       "unit": 1,
-      "explain": "受到对应属性的伤害时，异常累积值减少",
+      "explain": "受到对应属性的伤害时，异常累积值减少\n满足异常累积值时，将触发【魔爆】，受到最大15%生命值的魔力属性伤害",
       "icon": 149
     },
     {
@@ -1456,7 +1466,7 @@
       "shuxing_name": "火属性异常累积值抗性",
       "shuxing_type": "fire_damage_debuff_res",
       "unit": 1,
-      "explain": "受到对应属性的伤害时，异常累积值减少",
+      "explain": "受到对应属性的伤害时，异常累积值减少\n满足异常累积值时，将触发【灼烧】，每秒损失4%生命值，持续5秒",
       "icon": 150
     },
     {
@@ -1465,7 +1475,7 @@
       "shuxing_name": "冰属性异常累积值抗性",
       "shuxing_type": "ice_damage_debuff_res",
       "unit": 1,
-      "explain": "受到对应属性的伤害时，异常累积值减少",
+      "explain": "受到对应属性的伤害时，异常累积值减少\n满足异常累积值时，将触发【冻伤】，移动速度降低至当前的70%，闪避冷却时间增加50%，闪避距离减少50%，持续10秒",
       "icon": 151
     },
     {
@@ -1474,7 +1484,7 @@
       "shuxing_name": "雷属性异常累积值抗性",
       "shuxing_type": "electric_damage_debuff_res",
       "unit": 1,
-      "explain": "受到对应属性的伤害时，异常累积值减少",
+      "explain": "受到对应属性的伤害时，异常累积值减少\n满足异常累积值时，将触发【缠雷】，受到的最终伤害增加30%，持续10秒",
       "icon": 152
     },
     {
@@ -1483,7 +1493,7 @@
       "shuxing_name": "毒属性异常累积值抗性",
       "shuxing_type": "poison_damage_debuff_res",
       "unit": 1,
-      "explain": "受到对应属性的伤害时，异常累积值减少",
+      "explain": "受到对应属性的伤害时，异常累积值减少\n满足异常累积值时，将触发【剧毒】，每秒损失1.5%生命值，持续20秒",
       "icon": 153
     },
     {
@@ -1492,7 +1502,7 @@
       "shuxing_name": "圣属性异常累积值抗性",
       "shuxing_type": "holy_damage_debuff_res",
       "unit": 1,
-      "explain": "受到对应属性的伤害时，异常累积值减少",
+      "explain": "受到对应属性的伤害时，异常累积值减少\n满足异常累积值时，将触发【惩戒】，受到的任何治疗效果降低至当前的50%，持续15秒",
       "icon": 154
     },
     {
@@ -1547,21 +1557,21 @@
     },
     {
       "id": 161,
-      "attributesort": 4,
-      "shuxing_name": "残血时增伤率",
+      "attributesort": 3,
+      "shuxing_name": "生命值低于35%时，增伤率提升",
       "shuxing_type": "hpdown_damage_add",
       "unit": 1,
-      "explain": "生命值低于25%时，提升增伤率",
+      "explain": "生命值低于35%时，提升增伤率",
       "icon": 160,
       "txt": "与增伤率同个乘区"
     },
     {
       "id": 162,
-      "attributesort": 4,
-      "shuxing_name": "残血时减伤率",
+      "attributesort": 3,
+      "shuxing_name": "生命值低于35%时，减伤率提升",
       "shuxing_type": "hpdown_damage_sub",
       "unit": 1,
-      "explain": "生命值低于25%时，提升减伤率",
+      "explain": "生命值低于35%时，提升减伤率",
       "icon": 161,
       "txt": "与减伤率同个乘区"
     },
@@ -1577,15 +1587,15 @@
     {
       "id": 164,
       "attributesort": 4,
-      "shuxing_name": "残血时移动速度提升",
-      "shuxing_type": "hpdown_speed_add",
+      "shuxing_name": "生命值为满时法术伤害",
+      "shuxing_type": "hpmax_magic_hurt",
       "unit": 1,
-      "explain": "生命值低于25%时，提升移动速度",
+      "explain": "生命值等于100%时，提升法术伤害",
       "icon": 163
     },
     {
       "id": 165,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "专注值为满时法术伤害",
       "shuxing_type": "mpmax_magic_hurt",
       "unit": 1,
@@ -1595,8 +1605,8 @@
     {
       "id": 166,
       "attributesort": 4,
-      "shuxing_name": "契泪圣露瓶为0时，增伤率提升",
-      "shuxing_type": "drug_damage_add",
+      "shuxing_name": "废案1",
+      "shuxing_type": "feian1",
       "unit": 1,
       "explain": "契泪圣露瓶使用次数为0时，增伤率提升",
       "icon": 165
@@ -1604,8 +1614,8 @@
     {
       "id": 167,
       "attributesort": 4,
-      "shuxing_name": "契泪圣露瓶为0时，减伤率提升",
-      "shuxing_type": "drug_damage_sub",
+      "shuxing_name": "废案2",
+      "shuxing_type": "feian2",
       "unit": 1,
       "explain": "契泪圣露瓶使用次数为0时，减伤率提升",
       "icon": 166
@@ -1640,7 +1650,7 @@
     },
     {
       "id": 171,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "暴击伤害总加成",
       "shuxing_type": "crit_hurt_add",
       "unit": 1,
@@ -1649,7 +1659,7 @@
     },
     {
       "id": 172,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "法术伤害总加成",
       "shuxing_type": "magic_hurt_add",
       "unit": 1,
@@ -1734,7 +1744,7 @@
     },
     {
       "id": 181,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "魔力属性抗性穿刺",
       "shuxing_type": "normal_ability_puncture",
       "unit": 1,
@@ -1744,7 +1754,7 @@
     },
     {
       "id": 182,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "火属性抗性穿刺",
       "shuxing_type": "magic_fire_puncture",
       "unit": 1,
@@ -1754,7 +1764,7 @@
     },
     {
       "id": 183,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "冰属性抗性穿刺",
       "shuxing_type": "normal_ice_puncture",
       "unit": 1,
@@ -1764,7 +1774,7 @@
     },
     {
       "id": 184,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "雷属性抗性穿刺",
       "shuxing_type": "normal_electric_puncture",
       "unit": 1,
@@ -1774,7 +1784,7 @@
     },
     {
       "id": 185,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "毒属性抗性穿刺",
       "shuxing_type": "normal_poison_puncture",
       "unit": 1,
@@ -1784,7 +1794,7 @@
     },
     {
       "id": 186,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "圣属性抗性穿刺",
       "shuxing_type": "magic_holy_puncture",
       "unit": 1,
@@ -1831,7 +1841,7 @@
       "shuxing_name": "毒属性异常状态【剧毒】的伤害提升",
       "shuxing_type": "extremely_poison_damage_add",
       "unit": 1,
-      "explain": "影响毒属性异常状态【剧毒】的伤害比例",
+      "explain": "影响毒属性异常状态【剧毒】的伤害",
       "visibility": 1,
       "icon": 189
     },
@@ -1841,26 +1851,26 @@
       "shuxing_name": "火属性异常状态【灼烧】的伤害提升",
       "shuxing_type": "fire_poison_damage_add",
       "unit": 1,
-      "explain": "影响火属性异常状态【灼烧】的伤害比例",
+      "explain": "影响火属性异常状态【灼烧】的伤害",
       "visibility": 1,
       "icon": 190
     },
     {
       "id": 192,
       "attributesort": 3,
-      "shuxing_name": "当敌人处于【剧毒】状态时，攻击力提升",
+      "shuxing_name": "当敌人处于【剧毒】状态时，增伤率提升",
       "shuxing_type": "extremely_buffatk_add",
       "unit": 1,
-      "explain": "当攻击的敌人正处于剧毒属性异常状态时，攻击力提升",
+      "explain": "当攻击的敌人正处于剧毒属性异常状态时，增伤率提升",
       "icon": 191
     },
     {
       "id": 193,
       "attributesort": 3,
-      "shuxing_name": "当敌人处于【灼烧】状态时，攻击力提升",
+      "shuxing_name": "当敌人处于【灼烧】状态时，增伤率提升",
       "shuxing_type": "fire_buffatk_add",
       "unit": 1,
-      "explain": "当攻击的敌人正处于灼烧属性异常状态时，攻击力提升",
+      "explain": "当攻击的敌人正处于灼烧属性异常状态时，增伤率提升",
       "icon": 192
     },
     {
@@ -1997,7 +2007,7 @@
     },
     {
       "id": 208,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "对无伤敌人时增伤率",
       "shuxing_type": "enemy_hpmax_damage_add",
       "unit": 1,
@@ -2007,7 +2017,7 @@
     },
     {
       "id": 209,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "对半血敌人时增伤率",
       "shuxing_type": "enemy_hpdwon_damage_add",
       "unit": 1,
@@ -2038,20 +2048,20 @@
     {
       "id": 212,
       "attributesort": 4,
-      "shuxing_name": "连续普攻时攻击力提升",
+      "shuxing_name": "连续普攻时增伤率提升",
       "shuxing_type": "perpetual_normal_atk_add",
       "unit": 1,
-      "explain": "普攻命中敌人时，攻击力提升X%，最多提升15次。（效果持续10秒，每次命中敌人刷新效果持续时间）",
+      "explain": "普攻命中敌人时，增伤率提升X%，最多提升15次。（效果持续10秒，每次命中敌人刷新效果持续时间）",
       "icon": 211,
       "txt": "与增伤率同个乘区"
     },
     {
       "id": 213,
       "attributesort": 4,
-      "shuxing_name": "连续释放战技时攻击力提升",
+      "shuxing_name": "连续释放战技时增伤率提升",
       "shuxing_type": "perpetual_skill_atk_add",
       "unit": 1,
-      "explain": "释放任意战技时，攻击力提升X%，最多提升至5次。（效果持续20秒，每次释放战技刷新效果持续时间）",
+      "explain": "释放任意战技时，增伤率提升X%，最多提升至5次。（效果持续20秒，每次释放战技刷新效果持续时间）",
       "icon": 212,
       "txt": "与增伤率同个乘区"
     },
@@ -2161,11 +2171,11 @@
     },
     {
       "id": 225,
-      "attributesort": 4,
-      "shuxing_name": "触发精准闪避时攻击力提升",
+      "attributesort": 3,
+      "shuxing_name": "触发精准闪避时增伤率提升",
       "shuxing_type": "roll_atk_add",
       "unit": 1,
-      "explain": "触发精准闪避后，在10秒内攻击力提升X%。（重复触发刷新效果持续时间）",
+      "explain": "触发精准闪避后，在10秒内增伤率提升X%。（重复触发刷新效果持续时间）",
       "icon": 224,
       "txt": "与增伤率同个乘区"
     },
@@ -2189,34 +2199,34 @@
     },
     {
       "id": 228,
-      "attributesort": 4,
-      "shuxing_name": "受到伤害后，攻击力提升",
+      "attributesort": 3,
+      "shuxing_name": "受到伤害后，增伤率提升",
       "shuxing_type": "hit_atk_add",
       "unit": 1,
-      "explain": "受到任意伤害后，攻击力增加X%，持续5秒。（重复触发刷新效果持续时间）",
+      "explain": "受到任意伤害后，增伤率增加X%，持续5秒。（重复触发刷新效果持续时间）",
       "icon": 227
     },
     {
       "id": 229,
-      "attributesort": 4,
-      "shuxing_name": "残血时专注值增加量",
+      "attributesort": 3,
+      "shuxing_name": "生命值低于35%时，专注值增加量",
       "shuxing_type": "hpdown_eff_mp_add",
       "unit": 1,
-      "explain": "生命值低于25%时，提升专注值增加量",
+      "explain": "生命值低于35%时，提升专注值增加量",
       "icon": 228
     },
     {
       "id": 230,
-      "attributesort": 4,
-      "shuxing_name": "残血时魂纹值增加量",
+      "attributesort": 3,
+      "shuxing_name": "生命值低于35%时，魂纹值增加量",
       "shuxing_type": "hpdown_eff_soulmp_sub",
       "unit": 1,
-      "explain": "生命值低于25%时，提升魂纹值增加量",
+      "explain": "生命值低于35%时，提升魂纹值增加量",
       "icon": 229
     },
     {
       "id": 231,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "从背后攻击敌人时增伤率提升",
       "shuxing_type": "sneakatk_damage_add",
       "unit": 1,
@@ -2225,7 +2235,7 @@
     },
     {
       "id": 232,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "攻击动作期间内减伤率提升",
       "shuxing_type": "atking_damage_sub",
       "unit": 1,
@@ -2234,35 +2244,35 @@
     },
     {
       "id": 233,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "释放魂纹战技有概率不消耗魂纹值",
-      "shuxing_type": "soul_skill_res",
+      "shuxing_type": "soul_skillnocost_res",
       "unit": 1,
       "explain": "释放魂纹战技有概率不消耗魂纹值",
       "icon": 232
     },
     {
       "id": 234,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "释放武器战技有概率不消耗专注值",
-      "shuxing_type": "weapon_skill_res",
+      "shuxing_type": "weapon_skillnocost_res",
       "unit": 1,
       "explain": "武器战技消耗有概率不消耗专注值",
       "icon": 233
     },
     {
       "id": 235,
-      "attributesort": 4,
+      "attributesort": 3,
       "shuxing_name": "释放余烬战技有概率不消耗专注值",
-      "shuxing_type": "skill_res",
+      "shuxing_type": "skillnocost_res",
       "unit": 1,
       "explain": "余烬战技消耗有概率不消耗专注值",
       "icon": 234
     },
     {
       "id": 236,
-      "attributesort": 4,
-      "shuxing_name": "受到来自背后的伤害时减少率提升",
+      "attributesort": 3,
+      "shuxing_name": "受到来自背后的伤害时减伤率提升",
       "shuxing_type": "sneakatk1_damage_sub",
       "unit": 1,
       "explain": "受到敌人的伤害时，若敌人在自身的背后，提升减伤率",
@@ -2270,8 +2280,8 @@
     },
     {
       "id": 237,
-      "attributesort": 4,
-      "shuxing_name": "受到来自正面的伤害时减少率提升",
+      "attributesort": 3,
+      "shuxing_name": "受到来自正面的伤害时减伤率提升",
       "shuxing_type": "sneakatk2_damage_sub",
       "unit": 1,
       "explain": "受到敌人的伤害时，若敌人在自身的前面，提升减伤率",
@@ -2280,16 +2290,535 @@
     {
       "id": 238,
       "attributesort": 4,
-      "shuxing_name": "饮用契泪圣露瓶时，为附近队友恢复其回复量的一定比例",
-      "shuxing_type": "drug_aoe",
+      "shuxing_name": "『一期一会』成功触发时，还有X%概率触发『一期一会·极』：再次提升一个品质",
+      "shuxing_type": "equip_up2",
       "unit": 1,
-      "explain": "饮用契泪圣露瓶时，为附近队友恢复其回复量的X%",
+      "explain": "『一期一会』成功触发时，还有X%概率触发『一期一会·极』：再次提升一个品质(不能超过7品质)",
       "icon": 235
+    },
+    {
+      "id": 239,
+      "attributesort": 4,
+      "shuxing_name": "移动直接进入冲刺状态",
+      "shuxing_type": "fast_move",
+      "unit": 1,
+      "explain": "设为等于或大于1，移动直接进入冲刺状态",
+      "icon": 227
+    },
+    {
+      "id": 240,
+      "attributesort": 4,
+      "shuxing_name": "战斗时，也能通过移动进入冲刺状态",
+      "shuxing_type": "fast_fightmove",
+      "unit": 1,
+      "explain": "设为等于或大于1，战斗时，也能通过移动进入冲刺状态",
+      "icon": 227
+    },
+    {
+      "id": 241,
+      "attributesort": 4,
+      "shuxing_name": "靠近掉落物、宝箱时，自动拾取/开启",
+      "shuxing_type": "auto_pickup",
+      "unit": 1,
+      "explain": "设为等于或大于1，靠近掉落物、宝箱时，自动触发拾取/开启",
+      "icon": 227
+    },
+    {
+      "id": 242,
+      "attributesort": 3,
+      "shuxing_name": "攻击力总加成",
+      "shuxing_type": "atk_hurt_add",
+      "unit": 1,
+      "explain": "攻击力总加成，公式：1+1*X",
+      "icon": 171
+    },
+    {
+      "id": 243,
+      "attributesort": 4,
+      "shuxing_name": "无昼回响生命值",
+      "shuxing_type": "dmj_maxhp",
+      "model": 5,
+      "explain": "无昼回响里加的生命值，不会受到任何加成",
+      "icon": 7,
+      "limit": 10000,
+      "txt": "最大上限为10000生命值(超出无效)"
+    },
+    {
+      "id": 244,
+      "attributesort": 4,
+      "shuxing_name": "无昼回响专注值",
+      "shuxing_type": "dmj_maxmp",
+      "model": 5,
+      "explain": "无昼回响里加的专注值，不会受到任何加成",
+      "icon": 7,
+      "limit": 10000,
+      "txt": "最大上限为10000生命值(超出无效)"
+    },
+    {
+      "id": 245,
+      "attributesort": 3,
+      "shuxing_name": "对冰属性异常的敌人暴击率提升",
+      "shuxing_type": "ice_damage_debuff_crit_add",
+      "unit": 1,
+      "explain": "对陷入冻伤异常状态的敌人造成伤害时，提供的暴击率",
+      "icon": 156,
+      "txt": "与增伤率同个乘区"
+    },
+    {
+      "id": 246,
+      "attributesort": 4,
+      "shuxing_name": "全员美德增加量",
+      "shuxing_type": "team_virtue",
+      "unit": 1,
+      "explain": "三魂巡礼里所有队友都会增加美德增加量",
+      "icon": 7,
+      "limit": 10000,
+      "txt": "最大上限为10000生命值(超出无效)"
+    },
+    {
+      "id": 247,
+      "attributesort": 4,
+      "shuxing_name": "美德增加量",
+      "shuxing_type": "virtue",
+      "unit": 1,
+      "explain": "三魂巡礼里的自己会增加美德增加量",
+      "icon": 7,
+      "limit": 10000,
+      "txt": "最大上限为10000生命值(超出无效)"
+    },
+    {
+      "id": 248,
+      "attributesort": 4,
+      "shuxing_name": "复活队友效率",
+      "shuxing_type": "revive_speed",
+      "unit": 1,
+      "explain": "攻击增加复活条的倍率增加对应比例",
+      "icon": 7,
+      "limit": 10000,
+      "txt": "最大上限为10000生命值(超出无效)"
+    },
+    {
+      "id": 249,
+      "attributesort": 4,
+      "shuxing_name": "攻击时/冲刺时使用闪避，会变更为滑铲动作",
+      "shuxing_type": "tackle",
+      "unit": 1,
+      "explain": "设为等于或大于1，攻击时/冲刺时使用闪避，会变更为滑铲动作",
+      "icon": 227
+    },
+    {
+      "id": 250,
+      "attributesort": 4,
+      "shuxing_name": "滑铲时，减少闪避X秒冷却时间",
+      "shuxing_type": "tackle_cd",
+      "unit": 1,
+      "explain": "触发滑铲动作时，减少闪避X秒的冷却时间（1000为1秒）",
+      "icon": 227
+    },
+    {
+      "id": 251,
+      "attributesort": 4,
+      "shuxing_name": "群体拾取范围",
+      "shuxing_type": "range_pickup",
+      "unit": 1,
+      "explain": "提升群体拾取范围",
+      "icon": 227
+    },
+    {
+      "id": 252,
+      "attributesort": 4,
+      "shuxing_name": "无昼回响每天可以领取X次双倍奖励",
+      "shuxing_type": "dmj_double",
+      "explain": "无昼回响每天可以领取X次双倍奖励",
+      "icon": 227
+    },
+    {
+      "id": 253,
+      "attributesort": 4,
+      "shuxing_name": "三魂巡礼每天可以领取X次双倍奖励",
+      "shuxing_type": "thr_double",
+      "explain": "三魂巡礼每天可以领取X次双倍奖励"
+    },
+    {
+      "id": 254,
+      "attributesort": 4,
+      "shuxing_name": "获取传说品质以上的武器或装备时，有X%概率提升1个品质",
+      "shuxing_type": "equip_up",
+      "unit": 1,
+      "explain": "获取传说品质以上的武器或装备时，有X%概率触发『一期一会』：使其装备提升1个品质(除非已经是最高品质)\n机制：获取1001~1005类型的装备时，有对应概率将其quality提升1个级别，若掉落装备为7级时，不会再生效该效果。"
+    },
+    {
+      "id": 255,
+      "attributesort": 4,
+      "shuxing_name": "神躯提供的最终伤害总效果提升",
+      "shuxing_type": "god_last_damage_add",
+      "unit": 1,
+      "explain": "神躯提供的最终伤害总效果提升"
+    },
+    {
+      "id": 256,
+      "attributesort": 4,
+      "shuxing_name": "头部大小提升",
+      "shuxing_type": "headscale",
+      "unit": 1,
+      "explain": "提升出战角色的头部模型大小"
+    },
+    {
+      "id": 257,
+      "attributesort": 4,
+      "shuxing_name": "武器模型提升",
+      "shuxing_type": "weaponscale",
+      "unit": 1,
+      "explain": "提升出战角色的武器模型大小"
+    },
+    {
+      "id": 258,
+      "attributesort": 4,
+      "shuxing_name": "取消闪避距离上限",
+      "shuxing_type": "roll_distance_open",
+      "explain": "填1即可取消闪避最大距离为50%的限制"
+    },
+    {
+      "id": 259,
+      "attributesort": 4,
+      "shuxing_name": "无法使用契泪圣露瓶",
+      "shuxing_type": "drug_close",
+      "explain": "填1即可取屏蔽契泪圣露瓶的按钮显示"
+    },
+    {
+      "id": 260,
+      "attributesort": 4,
+      "shuxing_name": "无法使用闪避",
+      "shuxing_type": "roll_close",
+      "explain": "填1即可取屏蔽闪避按钮的按钮显示"
+    },
+    {
+      "id": 261,
+      "attributesort": 4,
+      "shuxing_name": "无法使用魂纹战技",
+      "shuxing_type": "soul_skill_close",
+      "explain": "填1即可取屏蔽出战角色的魂纹战技的按钮显示"
+    },
+    {
+      "id": 262,
+      "attributesort": 4,
+      "shuxing_name": "每秒恢复X%生命值",
+      "shuxing_type": "free_restore_hp",
+      "unit": 1,
+      "explain": "每秒恢复X%生命值"
+    },
+    {
+      "id": 263,
+      "attributesort": 4,
+      "shuxing_name": "每秒恢复X%专注值",
+      "shuxing_type": "free_restore_mp",
+      "unit": 1,
+      "explain": "每秒恢复X%专注值"
+    },
+    {
+      "id": 264,
+      "attributesort": 4,
+      "shuxing_name": "每秒恢复X%魂纹值",
+      "shuxing_type": "free_restore_soulmp",
+      "unit": 1,
+      "explain": "每秒恢复X%魂纹值"
+    },
+    {
+      "id": 265,
+      "attributesort": 4,
+      "shuxing_name": "普攻命中敌人时，有X%概率立刻刷新你的闪避",
+      "shuxing_type": "atk_roll",
+      "unit": 1,
+      "explain": "普攻命中敌人时，有50%概率立刻刷新你的闪避时间"
+    },
+    {
+      "id": 266,
+      "attributesort": 4,
+      "shuxing_name": "闪避时会对触碰到你的敌人造成X%的魔力属性伤害",
+      "shuxing_type": "roll_aoe",
+      "unit": 1,
+      "explain": "闪避时会对触碰到你的敌人造成X%的魔力属性伤害（冲击值为3级）"
+    },
+    {
+      "id": 267,
+      "attributesort": 4,
+      "shuxing_name": "切换武器的冷却时间变为X秒",
+      "shuxing_type": "swap_cd",
+      "unit": 1,
+      "explain": "切换武器的冷却时间变为X秒，1000为1秒"
+    },
+    {
+      "id": 268,
+      "attributesort": 4,
+      "shuxing_name": "切换武器时，增伤率提升X%，持续10秒",
+      "shuxing_type": "swap_damage_add",
+      "unit": 1,
+      "explain": "切换武器时，增伤率提升X%，持续10秒"
+    },
+    {
+      "id": 269,
+      "attributesort": 4,
+      "shuxing_name": "普攻命中敌人时，减少X秒所有战技的冷却时间，存在1秒的冷却时间",
+      "shuxing_type": "atk_skill_cd",
+      "unit": 1,
+      "explain": "普攻命中敌人时，减少X秒所有战技的冷却时间，存在1秒的冷却时间。每1000为1秒"
+    },
+    {
+      "id": 270,
+      "attributesort": 4,
+      "shuxing_name": "每次饮用契泪圣露瓶后，增伤率提升X%",
+      "shuxing_type": "drug_damage_add",
+      "unit": 1,
+      "explain": "每次饮用契泪圣露瓶后，增伤率提升X%，持续30秒，该效果可以无限叠加。"
+    },
+    {
+      "id": 271,
+      "attributesort": 4,
+      "shuxing_name": "每次饮用契泪圣露瓶后，对周围敌人造成X%冰属性伤害",
+      "shuxing_type": "drug_damage_aoe",
+      "unit": 1,
+      "explain": "每次饮用契泪圣露瓶后，对周围敌人造成X%冰属性伤害（冲击值为7级）"
+    },
+    {
+      "id": 272,
+      "attributesort": 4,
+      "shuxing_name": "普攻命中敌人后，会增加X%移动速度，持续60秒，该效果可以无限叠加",
+      "shuxing_type": "atk_speed",
+      "unit": 1,
+      "explain": "普攻命中敌人后，会增加X%移动速度，持续60秒，该效果可以无限叠加"
+    },
+    {
+      "id": 273,
+      "attributesort": 4,
+      "shuxing_name": "当使用魂纹战技后，15秒内减伤率提升X%，增伤率提升X%",
+      "shuxing_type": "soul_damage_add",
+      "unit": 1,
+      "explain": "当使用魂纹战技后，15秒内减伤率提升X%，增伤率提升X%"
+    },
+    {
+      "id": 274,
+      "attributesort": 4,
+      "shuxing_name": "使用任意战技后，有20%概率在原地产生一次高能爆炸，对半径40格以内的敌人造成X%雷属性伤害。",
+      "shuxing_type": "skill_aoe",
+      "unit": 1,
+      "explain": "使用任意战技后，有20%概率在原地产生一次高能爆炸，对半径40格以内的敌人造成冲击值为8级且伤害倍率为X%雷属性伤害。"
+    },
+    {
+      "id": 275,
+      "attributesort": 4,
+      "shuxing_name": "进入濒死状态时，对周围敌人造成X%火属性伤害",
+      "shuxing_type": "die_aoe",
+      "unit": 1,
+      "explain": "进入濒死状态时，对周围敌人造成X%火属性伤害（冲击值为10级）\n在三魂巡礼以外玩法中，机制会改为死亡时触发。"
+    },
+    {
+      "id": 276,
+      "attributesort": 4,
+      "shuxing_name": "生命值低于25%时，出战角色和支援角色的魂纹战技重置冷却时间，并恢复X%魂纹值，该效果存在180秒的冷却时间。",
+      "shuxing_type": "soul_re",
+      "explain": "生命值低于25%时，出战角色和支援角色的魂纹战技重置冷却时间，并恢复X%魂纹值，该效果存在180秒的冷却时间。"
+    },
+    {
+      "id": 277,
+      "attributesort": 4,
+      "shuxing_name": "每减少1%生命值，增伤率提升X%",
+      "shuxing_type": "hp_damage_add",
+      "unit": 1,
+      "explain": "每减少1%生命值，增伤率提升X%"
+    },
+    {
+      "id": 278,
+      "attributesort": 4,
+      "shuxing_name": "每减少1%生命值，减伤率提升X%",
+      "shuxing_type": "hp_damage_res",
+      "unit": 1,
+      "explain": "每减少1%生命值，减伤率提升X%"
+    },
+    {
+      "id": 279,
+      "attributesort": 4,
+      "shuxing_name": "从正面攻击敌人时增伤率提升X%",
+      "shuxing_type": "front_damage_add",
+      "unit": 1,
+      "explain": "从正面攻击敌人时增伤率提升X%"
+    },
+    {
+      "id": 280,
+      "attributesort": 4,
+      "shuxing_name": "体型变大X%",
+      "shuxing_type": "body",
+      "unit": 1,
+      "explain": "体型变大X%"
+    },
+    {
+      "id": 281,
+      "attributesort": 4,
+      "shuxing_name": "每消耗1点专注值，恢复X%生命值",
+      "shuxing_type": "mp_hp",
+      "unit": 1,
+      "explain": "每消耗1点专注值，恢复X%生命值"
+    },
+    {
+      "id": 282,
+      "attributesort": 4,
+      "shuxing_name": "每次触发精准闪避后，恢复X%生命值",
+      "shuxing_type": "roll_hp",
+      "unit": 1,
+      "explain": "每次触发精准闪避后，恢复X%生命值。"
+    },
+    {
+      "id": 283,
+      "attributesort": 4,
+      "shuxing_name": "每次触发精准闪避后，在5秒内提升X%移动速度",
+      "shuxing_type": "roll_speed",
+      "unit": 1,
+      "explain": "每次触发精准闪避后，在5秒内提升X%移动速度（重新触发会重置持续时间）。"
+    },
+    {
+      "id": 284,
+      "attributesort": 4,
+      "shuxing_name": "受到伤害时，获得X%减伤率和X%全属性抗性率",
+      "shuxing_type": "hit_res",
+      "unit": 1,
+      "explain": "受到伤害时，获得X%减伤率和X%全属性抗性率，持续5秒。（上限3层）"
+    },
+    {
+      "id": 285,
+      "attributesort": 4,
+      "shuxing_name": "每有一个处于濒死状态的队友，你增伤率提升X%",
+      "shuxing_type": "help_speed",
+      "unit": 1,
+      "explain": "每有一个处于濒死状态的队友，你增伤率提升X%"
+    },
+    {
+      "id": 286,
+      "attributesort": 4,
+      "shuxing_name": "释放任意战技时，在5秒内攻击速度提升X%",
+      "shuxing_type": "skill_normal_speed",
+      "unit": 1,
+      "explain": "释放任意战技时，在5秒内攻击速度提升X%（重新触发会重置持续时间）"
+    },
+    {
+      "id": 287,
+      "attributesort": 4,
+      "shuxing_name": "释放任意战技时会对自身恢复X%生命值",
+      "shuxing_type": "skill_hp",
+      "unit": 1,
+      "explain": "释放任意战技时会对自身恢复X%生命值"
+    },
+    {
+      "id": 288,
+      "attributesort": 4,
+      "shuxing_name": "魂纹战技冷却缩减上限取消",
+      "shuxing_type": "soul_skill_cd_off",
+      "unit": 1,
+      "explain": "设为1后，影响魂纹战技的冷却时间上限取消",
+      "icon": 21
+    },
+    {
+      "id": 289,
+      "attributesort": 4,
+      "shuxing_name": "武器战技冷却缩减上限取消",
+      "shuxing_type": "weapon_skill_cd_off",
+      "unit": 1,
+      "explain": "设为1后，影响武器战技的冷却时间上限取消",
+      "icon": 22
+    },
+    {
+      "id": 290,
+      "attributesort": 4,
+      "shuxing_name": "余烬战技冷却缩减上限取消",
+      "shuxing_type": "skill_cd_off",
+      "unit": 1,
+      "explain": "设为1后，影响余烬战技的冷却时间上限取消",
+      "icon": 23
+    },
+    {
+      "id": 291,
+      "attributesort": 4,
+      "shuxing_name": "在跌到50%生命值以下时，在3秒里每秒回复X%最大生命值",
+      "shuxing_type": "hpup50",
+      "unit": 1,
+      "explain": "在跌到50%生命值以下时，在3秒里每秒回复X%最大生命值。该效果存在120秒的冷却时间。",
+      "icon": 23
+    },
+    {
+      "id": 292,
+      "attributesort": 4,
+      "shuxing_name": "3秒不进行移动后，获得[心如止水]增益状态：专注值增加量提升X%，持续60秒",
+      "shuxing_type": "move_off_damage_add",
+      "unit": 1,
+      "explain": "3秒不进行移动后，获得[心如止水]增益状态：专注值增加量提升X%，持续60秒",
+      "icon": 23
+    },
+    {
+      "id": 293,
+      "attributesort": 4,
+      "shuxing_name": "暴击率固定为X%",
+      "shuxing_type": "crit_fixed",
+      "unit": 1,
+      "explain": "暴击率固定为X%，不受任何手段影响",
+      "icon": 23
+    },
+    {
+      "id": 294,
+      "attributesort": 4,
+      "shuxing_name": "受到任意伤害就会死亡",
+      "shuxing_type": "dead",
+      "unit": 1,
+      "explain": "设为1后，受到任意伤害就会死亡",
+      "icon": 23
+    },
+    {
+      "id": 295,
+      "attributesort": 4,
+      "shuxing_name": "每秒获得X点美德值",
+      "shuxing_type": "virtue_add",
+      "unit": 1,
+      "explain": "每秒获得X点美德值",
+      "icon": 23
+    },
+    {
+      "id": 296,
+      "attributesort": 4,
+      "shuxing_name": "获得移动速度，相当于你的X%攻击速度",
+      "shuxing_type": "normal_speed_speed_add",
+      "unit": 1,
+      "explain": "获得移动速度，相当于你的X%攻击速度",
+      "icon": 23
+    },
+    {
+      "id": 297,
+      "attributesort": 4,
+      "shuxing_name": "普通攻击会获取X点美德",
+      "shuxing_type": "normal_virtue",
+      "unit": 1,
+      "explain": "该效果存在10秒的冷却时间。",
+      "icon": 23
+    },
+    {
+      "id": 298,
+      "attributesort": 4,
+      "shuxing_name": "饮用契泪圣露瓶时，每秒恢复X生命值，持续10秒",
+      "shuxing_type": "drug_free_restore_hp",
+      "unit": 1,
+      "explain": "饮用契泪圣露瓶时，每秒恢复X生命值，持续10秒",
+      "visibility": 12
+    },
+    {
+      "id": 299,
+      "attributesort": 3,
+      "shuxing_name": "所有战技伤害",
+      "shuxing_type": "all_skill_damage",
+      "unit": 1,
+      "explain": "影响所有谒魂者的魂纹战技、武器战技、余烬战技造成的伤害",
+      "icon": 18,
+      "txt": "影响该数值的伤害系数，在计算伤害倍率得环节上，未进入到增伤率环节"
     },
     {
       "id": 301,
       "attributesort": 4,
-      "shuxing_name": "直线·双",
+      "shuxing_name": "直线·双(拳套)",
       "shuxing_type": "weapon_style_1",
       "explain": "读取weapon_style表1类型的攻击方式",
       "icon": 236,
@@ -2298,7 +2827,7 @@
     {
       "id": 302,
       "attributesort": 4,
-      "shuxing_name": "直线·长",
+      "shuxing_name": "直线·长(刺剑)",
       "shuxing_type": "weapon_style_2",
       "explain": "读取weapon_style表2类型的攻击方式",
       "icon": 237,
@@ -2307,7 +2836,7 @@
     {
       "id": 303,
       "attributesort": 4,
-      "shuxing_name": "半月·三",
+      "shuxing_name": "半月·三(双剑/双斧)",
       "shuxing_type": "weapon_style_3",
       "explain": "读取weapon_style表3类型的攻击方式",
       "icon": 238,
@@ -2316,7 +2845,7 @@
     {
       "id": 304,
       "attributesort": 4,
-      "shuxing_name": "半月",
+      "shuxing_name": "半月(小镰刀)",
       "shuxing_type": "weapon_style_4",
       "explain": "读取weapon_style表4类型的攻击方式",
       "icon": 239,
@@ -2325,7 +2854,7 @@
     {
       "id": 305,
       "attributesort": 4,
-      "shuxing_name": "全圆",
+      "shuxing_name": "全圆(暂无)",
       "shuxing_type": "weapon_style_5",
       "explain": "读取weapon_style表5类型的攻击方式",
       "icon": 240,
@@ -2334,7 +2863,7 @@
     {
       "id": 306,
       "attributesort": 4,
-      "shuxing_name": "光束·近战",
+      "shuxing_name": "光束·近战(魔棒)",
       "shuxing_type": "weapon_style_6",
       "explain": "读取weapon_style表6类型的攻击方式",
       "icon": 241,
@@ -2343,7 +2872,7 @@
     {
       "id": 307,
       "attributesort": 4,
-      "shuxing_name": "光束·贯穿·快",
+      "shuxing_name": "光束·贯穿·快(大法杖)",
       "shuxing_type": "weapon_style_7",
       "explain": "读取weapon_style表7类型的攻击方式",
       "icon": 242,
@@ -2352,7 +2881,7 @@
     {
       "id": 308,
       "attributesort": 4,
-      "shuxing_name": "光束·贯穿·慢",
+      "shuxing_name": "光束·贯穿·慢(暂无)",
       "shuxing_type": "weapon_style_8",
       "explain": "读取weapon_style表8类型的攻击方式",
       "icon": 243,
@@ -2370,7 +2899,7 @@
     {
       "id": 310,
       "attributesort": 4,
-      "shuxing_name": "弹幕·群体",
+      "shuxing_name": "弹幕·群体(大炮)",
       "shuxing_type": "weapon_style_10",
       "explain": "读取weapon_style表10类型的攻击方式",
       "icon": 245,
@@ -2379,7 +2908,7 @@
     {
       "id": 311,
       "attributesort": 4,
-      "shuxing_name": "弹幕·贯穿",
+      "shuxing_name": "弹幕·贯穿(暂无)",
       "shuxing_type": "weapon_style_11",
       "explain": "读取weapon_style表11类型的攻击方式",
       "icon": 246,
@@ -2388,7 +2917,7 @@
     {
       "id": 312,
       "attributesort": 4,
-      "shuxing_name": "瞬发",
+      "shuxing_name": "瞬发(符)",
       "shuxing_type": "weapon_style_12",
       "explain": "读取weapon_style表12类型的攻击方式",
       "icon": 247,
@@ -2397,7 +2926,7 @@
     {
       "id": 313,
       "attributesort": 4,
-      "shuxing_name": "瞬发·群体",
+      "shuxing_name": "瞬发·群体(魔法书)",
       "shuxing_type": "weapon_style_13",
       "explain": "读取weapon_style表13类型的攻击方式",
       "icon": 248,
@@ -2406,7 +2935,7 @@
     {
       "id": 314,
       "attributesort": 4,
-      "shuxing_name": "直线·四",
+      "shuxing_name": "直线·四(长枪)",
       "shuxing_type": "weapon_style_14",
       "explain": "读取weapon_style表14类型的攻击方式",
       "icon": 249,
@@ -2415,7 +2944,7 @@
     {
       "id": 315,
       "attributesort": 4,
-      "shuxing_name": "全圆·三",
+      "shuxing_name": "全圆·三(大剑/大太刀)",
       "shuxing_type": "weapon_style_15",
       "explain": "读取weapon_style表15类型的攻击方式",
       "icon": 250,
@@ -2424,7 +2953,7 @@
     {
       "id": 316,
       "attributesort": 4,
-      "shuxing_name": "半月·四",
+      "shuxing_name": "半月·四(武士刀)",
       "shuxing_type": "weapon_style_16",
       "explain": "读取weapon_style表16类型的攻击方式",
       "icon": 251,
@@ -2437,6 +2966,60 @@
       "shuxing_type": "weapon_style_17",
       "explain": "读取weapon_style表17类型的攻击方式",
       "icon": 252,
+      "txt": "关联weapon_style表的攻击方式，同一时间只会存在一条该属性"
+    },
+    {
+      "id": 318,
+      "attributesort": 4,
+      "shuxing_name": "直线·三(匕首)",
+      "shuxing_type": "weapon_style_18",
+      "explain": "读取weapon_style表18类型的攻击方式",
+      "icon": 253,
+      "txt": "关联weapon_style表的攻击方式，同一时间只会存在一条该属性"
+    },
+    {
+      "id": 319,
+      "attributesort": 4,
+      "shuxing_name": "全圆·二(大斧/巨镰)",
+      "shuxing_type": "weapon_style_19",
+      "explain": "读取weapon_style表19类型的攻击方式",
+      "icon": 254,
+      "txt": "关联weapon_style表的攻击方式，同一时间只会存在一条该属性"
+    },
+    {
+      "id": 320,
+      "attributesort": 4,
+      "shuxing_name": "半月·五(直剑)",
+      "shuxing_type": "weapon_style_20",
+      "explain": "读取weapon_style表20类型的攻击方式",
+      "icon": 255,
+      "txt": "关联weapon_style表的攻击方式，同一时间只会存在一条该属性"
+    },
+    {
+      "id": 321,
+      "attributesort": 4,
+      "shuxing_name": "弹幕·贯穿·四(法杖)",
+      "shuxing_type": "weapon_style_21",
+      "explain": "读取weapon_style表21类型的攻击方式",
+      "icon": 256,
+      "txt": "关联weapon_style表的攻击方式，同一时间只会存在一条该属性"
+    },
+    {
+      "id": 322,
+      "attributesort": 4,
+      "shuxing_name": "弹幕·贯穿·五(弩)",
+      "shuxing_type": "weapon_style_22",
+      "explain": "读取weapon_style表22类型的攻击方式",
+      "icon": 257,
+      "txt": "关联weapon_style表的攻击方式，同一时间只会存在一条该属性"
+    },
+    {
+      "id": 323,
+      "attributesort": 4,
+      "shuxing_name": "弹幕·五连贯穿(手炮)",
+      "shuxing_type": "weapon_style_23",
+      "explain": "读取weapon_style表23类型的攻击方式",
+      "icon": 258,
       "txt": "关联weapon_style表的攻击方式，同一时间只会存在一条该属性"
     },
     {
@@ -2616,28 +3199,6 @@
       "icon": 273
     },
     {
-      "id": 501,
-      "attributesort": 4,
-      "shuxing_name": "神格配置栏位解锁",
-      "shuxing_type": "godfield_add",
-      "explain": "每增加1点，解锁一个神格配置栏位",
-      "icon": 274,
-      "initial": 2,
-      "limit": 6,
-      "txt": "各角色独立计算，默认自带2点，最高为6点"
-    },
-    {
-      "id": 502,
-      "attributesort": 4,
-      "shuxing_name": "神力值数量",
-      "shuxing_type": "divine_power",
-      "explain": "每增加1点，神力值数量+1",
-      "icon": 275,
-      "initial": 5,
-      "limit": 15,
-      "txt": "各角色独立计算，默认为5，最高为15"
-    },
-    {
       "id": 503,
       "attributesort": 4,
       "shuxing_name": "日之印记配置栏位解锁",
@@ -2658,6 +3219,328 @@
       "initial": 1,
       "limit": 5,
       "txt": "默认为2，最高为5"
+    },
+    {
+      "id": 601,
+      "attributesort": 4,
+      "shuxing_name": "匕首的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh1",
+      "explain": "匕首的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 602,
+      "attributesort": 4,
+      "shuxing_name": "拳套的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh2",
+      "explain": "拳套的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 603,
+      "attributesort": 4,
+      "shuxing_name": "长枪的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh3",
+      "explain": "长枪的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 604,
+      "attributesort": 4,
+      "shuxing_name": "刺剑的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh4",
+      "explain": "刺剑的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 605,
+      "attributesort": 4,
+      "shuxing_name": "双剑的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh5",
+      "explain": "双剑的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 606,
+      "attributesort": 4,
+      "shuxing_name": "双斧的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh6",
+      "explain": "双斧的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 607,
+      "attributesort": 4,
+      "shuxing_name": "直剑的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh7",
+      "explain": "直剑的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 608,
+      "attributesort": 4,
+      "shuxing_name": "武士刀的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh8",
+      "explain": "武士刀的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 609,
+      "attributesort": 4,
+      "shuxing_name": "镰刀的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh9",
+      "explain": "镰刀的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 610,
+      "attributesort": 4,
+      "shuxing_name": "巨剑的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh10",
+      "explain": "巨剑的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 611,
+      "attributesort": 4,
+      "shuxing_name": "野太刀的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh11",
+      "explain": "野太刀的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 612,
+      "attributesort": 4,
+      "shuxing_name": "大斧的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh12",
+      "explain": "大斧的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 613,
+      "attributesort": 4,
+      "shuxing_name": "巨镰刀的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh13",
+      "explain": "巨镰刀的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 614,
+      "attributesort": 4,
+      "shuxing_name": "魔棒的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh14",
+      "explain": "魔棒的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 615,
+      "attributesort": 4,
+      "shuxing_name": "大法杖的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh15",
+      "explain": "大法杖的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 616,
+      "attributesort": 4,
+      "shuxing_name": "手炮的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh16",
+      "explain": "手炮的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 617,
+      "attributesort": 4,
+      "shuxing_name": "弩的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh17",
+      "explain": "弩的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 618,
+      "attributesort": 4,
+      "shuxing_name": "弓的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh18",
+      "explain": "弓的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 619,
+      "attributesort": 4,
+      "shuxing_name": "大炮的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh19",
+      "explain": "大炮的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 620,
+      "attributesort": 4,
+      "shuxing_name": "法杖的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh20",
+      "explain": "法杖的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 621,
+      "attributesort": 4,
+      "shuxing_name": "符咒的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh21",
+      "explain": "符咒的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 622,
+      "attributesort": 4,
+      "shuxing_name": "魔法书的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh22",
+      "explain": "魔法书的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 623,
+      "attributesort": 4,
+      "shuxing_name": "头的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh23",
+      "explain": "头的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 624,
+      "attributesort": 4,
+      "shuxing_name": "刀盾的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh24",
+      "explain": "刀盾的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 625,
+      "attributesort": 4,
+      "shuxing_name": "？？？的属性映射攻击提升、面板攻击力提升",
+      "shuxing_type": "wq_qh25",
+      "explain": "？？？的属性映射攻击提升X%、面板攻击力提升X%"
+    },
+    {
+      "id": 701,
+      "attributesort": 3,
+      "shuxing_name": "我妻胧月强化1",
+      "shuxing_type": "role201_1",
+      "explain": "『祸津祭神』状态下，攻击速度提升X%"
+    },
+    {
+      "id": 702,
+      "attributesort": 3,
+      "shuxing_name": "我妻胧月强化2",
+      "shuxing_type": "role201_2",
+      "explain": "祸津式·万鬼斩的伤害提升X%，且定位蓄力期间内免疫一切伤害"
+    },
+    {
+      "id": 703,
+      "attributesort": 3,
+      "shuxing_name": "我妻胧月强化3",
+      "shuxing_type": "role201_3",
+      "explain": "『祸津祭神』状态下，每次普攻会额外造成冲击值为0级、伤害倍率X%的雷属性伤害"
+    },
+    {
+      "id": 704,
+      "attributesort": 3,
+      "shuxing_name": "菲娜强化1",
+      "shuxing_type": "role203_1",
+      "explain": "『圣之灼烧』的伤害提升X%，且『圣之灼烧』造成伤害时恢复出战角色0.1%生命值"
+    },
+    {
+      "id": 705,
+      "attributesort": 3,
+      "shuxing_name": "菲娜强化2",
+      "shuxing_type": "role203_2",
+      "explain": "『纯爱的注视』持续期间内，暴击率与暴击伤害额外提升X%"
+    },
+    {
+      "id": 706,
+      "attributesort": 3,
+      "shuxing_name": "菲娜强化3",
+      "shuxing_type": "role203_3",
+      "explain": "『强烈的憎恨』的伤害提升X%，且冷却时间减少0.5秒"
+    },
+    {
+      "id": 707,
+      "attributesort": 3,
+      "shuxing_name": "赛维娅强化1",
+      "shuxing_type": "role202_1",
+      "explain": "破晓一箭的冷却时间减少X秒"
+    },
+    {
+      "id": 708,
+      "attributesort": 3,
+      "shuxing_name": "赛维娅强化2",
+      "shuxing_type": "role202_2",
+      "explain": "破晓一箭的伤害提升X%，并且必定触发暴击。"
+    },
+    {
+      "id": 709,
+      "attributesort": 3,
+      "shuxing_name": "赛维娅强化3",
+      "shuxing_type": "role202_3",
+      "explain": "『黎明突刺』的伤害提升X%，并且会使敌人陷入毒属性异常状态【剧毒】"
+    },
+    {
+      "id": 710,
+      "attributesort": 3,
+      "shuxing_name": "嫣歌·啜魂强化1",
+      "shuxing_type": "role204_1",
+      "explain": "每点『失语养分』还会提供X%的攻击速度、普攻穿刺"
+    },
+    {
+      "id": 711,
+      "attributesort": 3,
+      "shuxing_name": "嫣歌·啜魂强化2",
+      "shuxing_type": "role204_2",
+      "explain": "花之葬礼伤害提升X%，且每消耗1点失语养分出战角色恢复0.1%生命值"
+    },
+    {
+      "id": 712,
+      "attributesort": 3,
+      "shuxing_name": "嫣歌·啜魂强化3",
+      "shuxing_type": "role204_3",
+      "explain": "『湛蓝绽放』的伤害提升X%，且必定触发暴击"
+    },
+    {
+      "id": 713,
+      "attributesort": 3,
+      "shuxing_name": "芬雷斯特强化1",
+      "shuxing_type": "role205_1",
+      "explain": "『螺旋斩』持续时间延长X秒"
+    },
+    {
+      "id": 714,
+      "attributesort": 3,
+      "shuxing_name": "芬雷斯特强化2",
+      "shuxing_type": "role205_2",
+      "explain": "『螺旋斩』伤害提升X%，且持续期间内减伤率、全属性抗性率提升50%"
+    },
+    {
+      "id": 715,
+      "attributesort": 3,
+      "shuxing_name": "芬雷斯特强化3",
+      "shuxing_type": "role205_3",
+      "explain": "『烈焰斩击』若触发了精准格挡，减少灭龙·螺旋斩的X秒冷却时间。该效果每10秒触发一次"
+    },
+    {
+      "id": 716,
+      "attributesort": 3,
+      "shuxing_name": "阿莉雅强化1",
+      "shuxing_type": "role208_1",
+      "explain": "『悲歌残响』的伤害、生命值恢复量提升X%"
+    },
+    {
+      "id": 717,
+      "attributesort": 3,
+      "shuxing_name": "阿莉雅强化2",
+      "shuxing_type": "role208_2",
+      "explain": "『神殒安魂曲』的伤害、生命值恢复量提升X%"
+    },
+    {
+      "id": 718,
+      "attributesort": 3,
+      "shuxing_name": "阿莉雅强化3",
+      "shuxing_type": "role208_3",
+      "explain": "『圣咏结界』每0.5秒会使范围内的盟友获得『终极增幅』增益状态：法术伤害总加成提升X%，持续1秒（每次重复获得刷新叠加时间）"
+    },
+    {
+      "id": 719,
+      "attributesort": 3,
+      "shuxing_name": "希雅强化1",
+      "shuxing_type": "role206_1",
+      "explain": "每秒获得X点『空想值』，每消耗1点空想值恢复0.1%生命值与专注值"
+    },
+    {
+      "id": 720,
+      "attributesort": 3,
+      "shuxing_name": "希雅强化2",
+      "shuxing_type": "role206_2",
+      "explain": "『空想之触』每造成一次伤害为自己叠加持续10秒的「终极奥慧」可叠加增益状态：法术伤害总加成提升X%，最多叠加20层。（重复叠加时刷新状态持续时间。）"
+    },
+    {
+      "id": 721,
+      "attributesort": 3,
+      "shuxing_name": "希雅强化3",
+      "shuxing_type": "role206_3",
+      "explain": "『空想之触』的伤害提升X%，且必定触发暴击"
     },
     {
       "id": 1001,

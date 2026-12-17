@@ -9,54 +9,80 @@
     "icon1",
     "icon2",
     "enum_name",
-    "prohibit"
+    "prohibit",
+    "phase_rule"
   ],
   "rows": [
     {
       "id": 1,
-      "name1": "谒魂者冲刺",
+      "name1": "开服狂欢冲刺",
       "name2": "冲刺目标",
       "activity_id": 101,
+      "appear": "serverlaunched_time;>=;2|reputationlevel;>=;2|and",
       "bg": "chbg",
       "icon1": "cc",
       "icon2": "ccmb_0;ccmb_1",
-      "enum_name": "sprint_xr_aim"
+      "enum_name": "sprint_xr1_aim"
     },
     {
       "id": 2,
-      "name1": "谒魂者冲刺",
+      "name1": "开服狂欢冲刺",
       "name2": "冲刺礼包",
       "activity_id": 101,
-      "appear": "serverlaunched_time;>=;8",
+      "appear": "reputationlevel;>=;2",
       "bg": "chbg",
       "icon1": "cc",
       "icon2": "cclb_0;cclb_1",
-      "enum_name": "sprint_xr_gift"
+      "enum_name": "sprint_xr1_gift"
     },
     {
       "id": 3,
-      "name1": "谒魂者冲刺",
-      "name2": "冲刺排行",
+      "name1": "开服狂欢冲刺",
+      "name2": "六祗纹进阶排行",
       "activity_id": 101,
-      "appear": "serverlaunched_time;>=;8",
+      "appear": "reputationlevel;>=;2",
       "bg": "chbg",
       "icon1": "cc",
       "icon2": "ccph_0;ccph_1",
-      "enum_name": "sprint_xr_ranking"
+      "enum_name": "sprint_xr1_ranking",
+      "phase_rule": 1
     },
     {
       "id": 4,
-      "name1": "谒魂者冲刺",
-      "name2": "冲刺任务",
-      "activity_id": 101,
-      "appear": "serverlaunched_time;>=;8",
+      "name1": "开服狂欢冲刺",
+      "name2": "冲刺目标",
+      "activity_id": 102,
+      "appear": "serverlaunched_time;>=;4|reputationlevel;>=;2|and",
       "bg": "chbg",
       "icon1": "cc",
-      "icon2": "ccrw_0;ccrw_1",
-      "enum_name": "sprint_xr_task"
+      "icon2": "ccmb_0;ccmb_1",
+      "enum_name": "sprint_xr1_aim"
     },
     {
       "id": 5,
+      "name1": "开服狂欢冲刺",
+      "name2": "冲刺礼包",
+      "activity_id": 102,
+      "appear": "serverlaunched_time;>=;4|reputationlevel;>=;2|and",
+      "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "cclb_0;cclb_1",
+      "enum_name": "sprint_xr2_gift"
+    },
+    {
+      "id": 6,
+      "name1": "开服狂欢冲刺",
+      "name2": "无昼回响排行",
+      "activity_id": 102,
+      "appear": "serverlaunched_time;>=;4|reputationlevel;>=;2|and",
+      "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ccph_0;ccph_1",
+      "enum_name": "sprint_xr2_ranking",
+      "phase_rule": 1
+    },
+    {
+      "id": 7,
       "name1": "神格冲刺",
       "name2": "冲刺目标",
       "activity_id": 201,
@@ -66,7 +92,7 @@
       "enum_name": "sprint_sg_aim"
     },
     {
-      "id": 6,
+      "id": 8,
       "name1": "神格冲刺",
       "name2": "冲刺礼包",
       "activity_id": 201,
@@ -76,17 +102,18 @@
       "enum_name": "sprint_sg_gift"
     },
     {
-      "id": 7,
+      "id": 9,
       "name1": "神格冲刺",
       "name2": "冲刺排行",
       "activity_id": 201,
       "bg": "chbg",
       "icon1": "cc",
       "icon2": "ccph_0;ccph_1",
-      "enum_name": "sprint_sg_ranking"
+      "enum_name": "sprint_sg_ranking",
+      "phase_rule": 1
     },
     {
-      "id": 8,
+      "id": 10,
       "name1": "神格冲刺",
       "name2": "冲刺任务",
       "activity_id": 201,
@@ -96,8 +123,8 @@
       "enum_name": "sprint_sg_task"
     },
     {
-      "id": 9,
-      "name1": "庇佑冲刺",
+      "id": 11,
+      "name1": "神躯冲刺",
       "name2": "冲刺目标",
       "activity_id": 202,
       "bg": "chbg",
@@ -106,8 +133,8 @@
       "enum_name": "sprint_fyzx_aim"
     },
     {
-      "id": 10,
-      "name1": "庇佑冲刺",
+      "id": 12,
+      "name1": "神躯冲刺",
       "name2": "冲刺礼包",
       "activity_id": 202,
       "bg": "chbg",
@@ -116,18 +143,19 @@
       "enum_name": "sprint_fyzx_gift"
     },
     {
-      "id": 11,
-      "name1": "庇佑冲刺",
+      "id": 13,
+      "name1": "神躯冲刺",
       "name2": "冲刺排行",
       "activity_id": 202,
       "bg": "chbg",
       "icon1": "cc",
       "icon2": "ccph_0;ccph_1",
-      "enum_name": "sprint_fyzx_ranking"
+      "enum_name": "sprint_fyzx_ranking",
+      "phase_rule": 1
     },
     {
-      "id": 12,
-      "name1": "庇佑冲刺",
+      "id": 14,
+      "name1": "神躯冲刺",
       "name2": "冲刺任务",
       "activity_id": 202,
       "bg": "chbg",
@@ -136,7 +164,7 @@
       "enum_name": "sprint_fyzx_task"
     },
     {
-      "id": 13,
+      "id": 15,
       "name1": "谒魂者冲刺",
       "name2": "冲刺目标",
       "activity_id": 203,
@@ -146,7 +174,7 @@
       "enum_name": "sprint_role_aim"
     },
     {
-      "id": 14,
+      "id": 16,
       "name1": "谒魂者冲刺",
       "name2": "冲刺礼包",
       "activity_id": 203,
@@ -156,17 +184,18 @@
       "enum_name": "sprint_role_gift"
     },
     {
-      "id": 15,
+      "id": 17,
       "name1": "谒魂者冲刺",
       "name2": "冲刺排行",
       "activity_id": 203,
       "bg": "chbg",
       "icon1": "cc",
       "icon2": "ccph_0;ccph_1",
-      "enum_name": "sprint_role_ranking"
+      "enum_name": "sprint_role_ranking",
+      "phase_rule": 1
     },
     {
-      "id": 16,
+      "id": 18,
       "name1": "谒魂者冲刺",
       "name2": "冲刺任务",
       "activity_id": 203,
@@ -176,124 +205,224 @@
       "enum_name": "sprint_role_task"
     },
     {
-      "id": 101,
+      "id": 19,
       "name1": "特惠",
       "name2": "月卡",
       "activity_id": 301,
+      "appear": "kill_eventtype7;>=;2",
       "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ty_14;ty_14_2",
       "enum_name": "activity_promotion_yueka"
     },
     {
-      "id": 102,
+      "id": 20,
       "name1": "特惠",
       "name2": "周卡",
       "activity_id": 301,
+      "appear": "threecompletion_count;>=;1|activity_promotion_X;1;>=;1|or",
       "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ty_16;ty_16_2",
       "enum_name": "activity_promotion_zhouka"
     },
     {
-      "id": 103,
+      "id": 21,
       "name1": "特惠",
       "name2": "挑战战令",
       "activity_id": 301,
+      "appear": "reputationlevel;>=;3|payid_x;710;>=;1|or",
       "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ty_15;ty_15_2",
       "enum_name": "activity_promotion_tiaozhanzhanling"
     },
     {
-      "id": 104,
+      "id": 22,
       "name1": "特惠",
       "name2": "无昼回响战令",
       "activity_id": 301,
+      "appear": "complete_dmj;>=;1|kill_eventtype7;>=;2|and",
       "bg": "chbg",
-      "enum_name": "activity_promotion_wuzhouhuixiangzhanling"
+      "icon1": "cc",
+      "icon2": "ty_18;ty_18_2",
+      "enum_name": "activity_promotion_wuzhouhuixiangzhanling",
+      "prohibit": 1
     },
     {
-      "id": 105,
+      "id": 23,
       "name1": "特惠",
       "name2": "成长基金",
       "activity_id": 301,
+      "appear": "reputationlevel;>=;3|kill_eventtype7;>=;2|and",
       "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ty_19;ty_19_2",
       "enum_name": "activity_promotion_chengzhangjijin"
     },
     {
-      "id": 201,
+      "id": 24,
       "name1": "礼包",
       "name2": "丰饶礼包",
       "activity_id": 401,
+      "appear": "reputationlevel;>=;2",
       "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ty_13;ty_13_2",
       "enum_name": "activity_giftpack_fengraolibao"
     },
     {
-      "id": 202,
+      "id": 25,
       "name1": "礼包",
       "name2": "每日臻选",
       "activity_id": 401,
+      "appear": "reputationlevel;>=;2",
       "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ty_21;ty_21_2",
       "enum_name": "activity_giftpack_meirizhenxuan"
     },
     {
-      "id": 203,
+      "id": 26,
       "name1": "礼包",
       "name2": "逐日巡礼",
       "activity_id": 401,
+      "appear": "reputationlevel;>=;2",
       "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ty_22;ty_22_2",
       "enum_name": "activity_giftpack_zhurixunli"
     },
     {
-      "id": 204,
+      "id": 27,
       "name1": "礼包",
       "name2": "累充荣典",
       "activity_id": 401,
+      "appear": "reputationlevel;>=;2",
       "bg": "chbg",
+      "icon1": "cc",
+      "icon2": "ty_23;ty_23_2",
       "enum_name": "activity_giftpack_leichongrongdian"
     },
     {
-      "id": 1001,
+      "id": 28,
       "name1": "谒魂者试炼",
       "name2": "谒魂者试炼",
       "activity_id": 1001,
       "bg": "slbg",
-      "enum_name": "trial_orange"
+      "icon1": "cc",
+      "icon2": "yhzsl_0;yhzsl_1",
+      "enum_name": "trial_oppening"
     },
     {
-      "id": 1002,
+      "id": 29,
       "name1": "谒魂者试炼",
       "name2": "谒魂者试炼",
       "activity_id": 1002,
       "bg": "slbg",
-      "enum_name": "trial_red1"
+      "icon1": "cc",
+      "icon2": "yhzsl_0;yhzsl_1",
+      "enum_name": "trial_oppening"
     },
     {
-      "id": 1003,
+      "id": 30,
       "name1": "谒魂者试炼",
       "name2": "谒魂者试炼",
       "activity_id": 1003,
       "bg": "slbg",
-      "enum_name": "trial_red2"
+      "icon1": "cc",
+      "icon2": "yhzsl_0;yhzsl_1",
+      "enum_name": "trial_oppening"
     },
     {
-      "id": 1101,
+      "id": 31,
       "name1": "谒魂者试炼",
       "name2": "谒魂者试炼",
       "activity_id": 1101,
       "bg": "slbg",
+      "icon1": "cc",
+      "icon2": "yhzsl_0;yhzsl_1",
       "enum_name": "trial_xiya_main"
     },
     {
-      "id": 1102,
+      "id": 32,
       "name1": "谒魂者试炼",
       "name2": "神木特训",
       "activity_id": 1101,
       "bg": "slbg",
+      "icon1": "cc",
+      "icon2": "smtx_0;smtx_1",
       "enum_name": "trial_xiya_draw"
     },
     {
-      "id": 1103,
+      "id": 33,
       "name1": "谒魂者试炼",
       "name2": "试炼任务",
       "activity_id": 1101,
       "bg": "slbg",
+      "icon1": "cc",
+      "icon2": "slrw_0;slrw_1",
       "enum_name": "trial_xiya_task"
+    },
+    {
+      "id": 34,
+      "name1": "谒魂者试炼",
+      "name2": "谒魂者试炼",
+      "activity_id": 1102,
+      "bg": "slbg",
+      "icon1": "cc",
+      "icon2": "yhzsl_0;yhzsl_1",
+      "enum_name": "trial_xiya_main"
+    },
+    {
+      "id": 35,
+      "name1": "谒魂者试炼",
+      "name2": "神木特训",
+      "activity_id": 1102,
+      "bg": "slbg",
+      "icon1": "cc",
+      "icon2": "smtx_0;smtx_1",
+      "enum_name": "trial_xiya_draw"
+    },
+    {
+      "id": 36,
+      "name1": "谒魂者试炼",
+      "name2": "试炼任务",
+      "activity_id": 1102,
+      "bg": "slbg",
+      "icon1": "cc",
+      "icon2": "slrw_0;slrw_1",
+      "enum_name": "trial_xiya_task"
+    },
+    {
+      "id": 37,
+      "name1": "逍遥仙人的秘宝",
+      "name2": "秘宝兑换",
+      "activity_id": 2001,
+      "bg": "xyxr_bg",
+      "icon1": "cc",
+      "icon2": "ty_25;ty_25_2",
+      "enum_name": "activity_xyxr_redeem"
+    },
+    {
+      "id": 38,
+      "name1": "逍遥仙人的秘宝",
+      "name2": "冒险任务",
+      "activity_id": 2001,
+      "bg": "xyxr_bg",
+      "icon1": "cc",
+      "icon2": "ty_26;ty_26_2",
+      "enum_name": "activity_xyxr_task"
+    },
+    {
+      "id": 39,
+      "name1": "逍遥仙人的秘宝",
+      "name2": "逍遥礼包",
+      "activity_id": 2001,
+      "bg": "xyxr_bg",
+      "icon1": "cc",
+      "icon2": "ty_27;ty_27_2",
+      "enum_name": "activity_xyxr_gift"
     }
   ]
 }

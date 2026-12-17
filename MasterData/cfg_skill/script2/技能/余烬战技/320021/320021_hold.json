@@ -1,0 +1,72 @@
+{
+  "ifs_or": [],
+  "others_num": 0,
+  "name": "",
+  "ifs": [
+    {
+      "value": "320021_hold",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "index": 0,
+      "target": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "others": [],
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": "0#0;70;0;5;83500_320021_1;0;0;0;;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 1,
+      "target": 1,
+      "index": 0,
+      "type": "场景特效"
+    },
+    {
+      "value": "1#0;100;0;0;83500_320021_2;;;0;;",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 2,
+      "target": 1,
+      "index": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "1#0;0;0;1;83500_320021_2_a;320021_hurt;0;0;;",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 3,
+      "index": 2,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "spell_ad9;0;0;0;0;0;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 4,
+      "index": 3,
+      "target": 1,
+      "type": "动作移动"
+    }
+  ],
+  "others_id": 0
+}

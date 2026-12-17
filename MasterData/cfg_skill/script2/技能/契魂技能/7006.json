@@ -1,0 +1,35 @@
+{
+  "ifs": [
+    {
+      "value": "7006",
+      "t": 1,
+      "index": 0,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "codeType": 1,
+      "target": 1,
+      "ii": 0,
+      "type": "技能ID"
+    }
+  ],
+  "ifs_or": [],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": "agi_add|qihun|0;300;30000;0;;0;0;0;0;0;0",
+      "t": 1,
+      "index": 0,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "target": 1,
+      "ii": 1,
+      "type": "临时属性"
+    }
+  ],
+  "triggerName": "玩家主动技能"
+}

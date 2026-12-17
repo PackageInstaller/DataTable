@@ -1,0 +1,137 @@
+{
+  "others_num": 1,
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "name": "",
+  "actions": [
+    {
+      "value": "spell_2;0;750;3;-60;0;",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    },
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "1",
+      "id": -1,
+      "t": 1,
+      "type": "调试模式",
+      "target": 1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "40102",
+      "id": -1,
+      "t": 1,
+      "type": "怪物bid",
+      "target": 1,
+      "ii": 1,
+      "codeType": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "401021001",
+      "id": -1,
+      "t": 1,
+      "type": "监听消息",
+      "target": 1,
+      "ii": 2,
+      "codeType": 1,
+      "index": 2,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 26,
+  "others_id": 2,
+  "triggerName": "怪物警觉",
+  "others": [
+    {
+      "id": 0,
+      "elses": [],
+      "actions": [],
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
+    },
+    {
+      "id": 1,
+      "elses": [],
+      "actions": [],
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
+    },
+    {
+      "id": 2,
+      "elses": [],
+      "actions": [
+        {
+          "value": "500;401020802;0;0",
+          "target": 1,
+          "t": 3,
+          "id": 2,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "ptype": "是",
+          "type": "发送消息"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "<=;5000",
+          "id": 2,
+          "t": 3,
+          "type": "概率",
+          "target": 1,
+          "ii": 0,
+          "codeType": 1,
+          "index": 0,
+          "ptype": "判断",
+          "term": "and"
+        }
+      ],
+      "ifs_or": []
+    }
+  ]
+}

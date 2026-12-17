@@ -6,7 +6,8 @@
     "type",
     "gift1",
     "gfit2",
-    "guide"
+    "guide",
+    "jcond"
   ],
   "rows": [
     {
@@ -24,26 +25,26 @@
       "task_id": "74|1|0",
       "type": 1,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;记得每天登录哦！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;记得每天登录哦~"
     },
     {
       "id": 10103,
-      "name": "累计击杀首领怪物10个",
-      "task_id": "9|10|0",
+      "name": "累计击杀首领敌人10个",
+      "task_id": "95|10|0",
       "type": 1,
-      "gift1": 503,
-      "gfit2": "1;seven_value;+;10|2;1202;10",
-      "guide": "1;请探索大世界寻找值得挑战的首领怪物吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地的探索中寻找首领敌人吧！"
     },
     {
       "id": 10104,
-      "name": "累计开启宝箱20个",
-      "task_id": "11|20|0",
+      "name": "累计开启宝箱40个",
+      "task_id": "96|40|0",
       "type": 1,
-      "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请探索大世界寻找隐藏的宝箱吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;在终焉地的探索中寻找宝箱吧！"
     },
     {
       "id": 10105,
@@ -51,34 +52,34 @@
       "task_id": "38|5|0",
       "type": 1,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
+      "gfit2": "1;seven_value;+;10|2;1202;2",
       "guide": "1;请前往神像进行烹饪吧！"
     },
     {
       "id": 10106,
-      "name": "累计和4位角色进行过交谈",
-      "task_id": "16|4|0",
+      "name": "累计和5位幸存者进行过交谈",
+      "task_id": "16|5|0",
       "type": 1,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请探索大世界去相遇各地的冒险者吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地中相遇各地的幸存者吧！"
     },
     {
       "id": 10107,
-      "name": "招募10次谒魂者",
-      "task_id": "26|10|0",
+      "name": "进行50次诞生",
+      "task_id": "26|50|0",
       "type": 1,
-      "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往招募界面招募更多谒魂者吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickKachiBtn"
     },
     {
       "id": 10108,
       "name": "任意谒魂者等级提升至5级",
-      "task_id": "3|5|0",
+      "task_id": "3|1|5",
       "type": 1,
-      "gift1": 506,
-      "gfit2": "1;seven_value;+;10|2;1501;2",
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
       "guide": "2;evt_clickAllRoleBtn"
     },
     {
@@ -86,63 +87,64 @@
       "name": "为武器铭刻1次余烬",
       "task_id": "50|1|0",
       "type": 1,
-      "gift1": 506,
-      "gfit2": "1;seven_value;+;10|2;1501;2",
-      "guide": "1;请前往梅尔维娅处为武器进行余烬铭刻"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请前往马洛斯礼拜堂的梅尔维娅处进行余烬铭刻！"
     },
     {
       "id": 10110,
       "name": "穿戴1件精良(蓝色)及以上的武器",
       "task_id": "78|1|0",
       "type": 1,
-      "gift1": 506,
-      "gfit2": "1;seven_value;+;10|2;1501;2",
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
       "guide": "2;evt_clickEquipBtn"
     },
     {
       "id": 10111,
-      "name": "拥有1把5级的武器",
+      "name": "任意武器等级提升至5级",
       "task_id": "36|1|5",
       "type": 1,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往梅尔维娅处进行武器强化"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请前往马洛斯礼拜堂的梅尔维娅处进行武器强化！"
     },
     {
       "id": 10112,
-      "name": "累计激活10个神像",
-      "task_id": "8|10|0",
+      "name": "累计激活20个神像",
+      "task_id": "8|20|0",
       "type": 1,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请探索大世界寻找位于世界各地的神像吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地的探索中寻找神像吧！"
     },
     {
       "id": 10113,
       "name": "神格召唤10次",
       "task_id": "28|10|0",
       "type": 1,
-      "gift1": 506,
-      "gfit2": "1;seven_value;+;10|2;1501;2",
-      "guide": "1;请前往神格召唤界面获取更多神格吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_godhoodKachi2",
+      "jcond": "talkwith_X;10000201;=;1"
     },
     {
       "id": 10114,
-      "name": "累计穿戴2个神格",
-      "task_id": "59|2|0",
+      "name": "寻找叩见之路圣门并抵达避难所",
+      "task_id": "65|1|1",
       "type": 1,
-      "gift1": 504,
-      "gfit2": "1;seven_value;+;10|2;1401;2",
-      "guide": "1;请前往神格界装备神格吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickDituBtn"
     },
     {
       "id": 10115,
-      "name": "累计遣返森灵4个",
-      "task_id": "18|4|0",
+      "name": "累计遣返森灵5个",
+      "task_id": "18|5|0",
       "type": 1,
-      "gift1": 504,
-      "gfit2": "1;seven_value;+;10|2;1401;2",
-      "guide": "1;请前往大地图寻找森灵吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请在终焉的探索中寻找森灵吧！"
     },
     {
       "id": 20101,
@@ -158,126 +160,127 @@
       "name": "第2天登录游戏一次",
       "task_id": "74|2|0",
       "type": 2,
-      "gift1": 503,
-      "gfit2": "1;seven_value;+;10|2;1202;10",
-      "guide": "1;记得每天登录哦！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;记得每天登录哦~"
     },
     {
       "id": 20103,
-      "name": "累计击杀首领怪物20个",
-      "task_id": "9|20|0",
+      "name": "累计击杀首领敌人15个",
+      "task_id": "95|15|0",
       "type": 2,
-      "gift1": 503,
-      "gfit2": "1;seven_value;+;10|2;1202;10",
-      "guide": "1;请探索大世界寻找值得挑战的首领怪物吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地的探索中寻找首领敌人吧！"
     },
     {
       "id": 20104,
-      "name": "累计开启宝箱40个",
-      "task_id": "11|40|0",
+      "name": "累计开启宝箱75个",
+      "task_id": "96|75|0",
       "type": 2,
-      "gift1": 507,
-      "gfit2": "1;seven_value;+;10|2;1801;2",
-      "guide": "1;请探索大世界寻找隐藏的宝箱吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;在终焉地的探索中寻找宝箱吧！"
     },
     {
       "id": 20105,
-      "name": "抵达避难所",
-      "task_id": "65|1|1",
+      "name": "任意谒魂者等级提升至10级",
+      "task_id": "3|1|10",
       "type": 2,
-      "gift1": 503,
-      "gfit2": "1;seven_value;+;10|2;1801;2",
-      "guide": "1;请在大地图内寻找前往悲歌避难所的圣门吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 20106,
-      "name": "累计和8位角色进行过交谈",
-      "task_id": "16|8|0",
+      "name": "累计和20位幸存者进行过交谈",
+      "task_id": "16|20|0",
       "type": 2,
-      "gift1": 507,
-      "gfit2": "1;seven_value;+;10|2;1801;2",
-      "guide": "1;请探索大世界去相遇各地的冒险者吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地中相遇各地的幸存者吧！"
     },
     {
       "id": 20107,
-      "name": "招募20次谒魂者",
-      "task_id": "26|20|0",
+      "name": "进行100次诞生",
+      "task_id": "26|100|0",
       "type": 2,
-      "gift1": 507,
-      "gfit2": "1;seven_value;+;10|2;1801;2",
-      "guide": "1;请前往招募界面招募更多谒魂者吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickKachiBtn"
     },
     {
       "id": 20108,
       "name": "出战3个角色",
       "task_id": "52|3|0",
       "type": 2,
-      "gift1": 504,
-      "gfit2": "1;seven_value;+;10|2;1401;2",
-      "guide": "1;请前往神像进行出战队伍的配置"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请前往神像进行出战队伍的配置！"
     },
     {
       "id": 20109,
       "name": "为武器铭刻3次余烬",
       "task_id": "50|3|0",
       "type": 2,
-      "gift1": 504,
-      "gfit2": "1;seven_value;+;10|2;1401;2",
-      "guide": "1;请前往梅尔维娅处为武器进行余烬铭刻"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请前往避难所的梅尔维娅处进行余烬铭刻！"
     },
     {
       "id": 20110,
-      "name": "穿戴2件史诗(紫色)及以上的武器",
-      "task_id": "79|2|0",
+      "name": "完成编织神的宿命·普通难度",
+      "task_id": "109|1|1",
       "type": 2,
-      "gift1": 504,
-      "gfit2": "1;seven_value;+;10|2;1401;2",
-      "guide": "2;evt_clickEquipBtn"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;冒险等级为3级且死亡后会传送到永夜裂隙，与渊眼女王交谈后开放三魂巡礼玩法。"
     },
     {
       "id": 20111,
       "name": "穿戴了2件及以上日之印",
-      "task_id": "53|2|0",
+      "task_id": "54|2|0",
       "type": 2,
-      "gift1": 504,
-      "gfit2": "1;seven_value;+;10|2;1401;2",
-      "guide": "1;请探索大世界寻找日曜之盘吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请探索终焉地寻找日曜之盘吧！"
     },
     {
       "id": 20112,
       "name": "穿戴了2件及以上月之印",
-      "task_id": "54|2|0",
+      "task_id": "55|2|0",
       "type": 2,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请探索大世界寻找月影之盘吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请探索终焉地寻找月影之盘吧！"
     },
     {
       "id": 20113,
       "name": "神格召唤20次",
       "task_id": "28|20|0",
       "type": 2,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请前往神格召唤界面获取更多神格吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_godhoodKachi2",
+      "jcond": "talkwith_X;10000201;=;1"
     },
     {
       "id": 20114,
-      "name": "累计穿戴4个神格",
-      "task_id": "59|4|0",
+      "name": "累计穿戴3个神格",
+      "task_id": "59|3|0",
       "type": 2,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请前往神格界装备神格吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 20115,
-      "name": "通关无昼回响第2层",
-      "task_id": "47|2|0",
+      "name": "任意1个地区的探索度在60%以上",
+      "task_id": "70|1|6000",
       "type": 2,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请前往无昼回响挑战吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickDituBtn"
     },
     {
       "id": 30101,
@@ -293,117 +296,121 @@
       "name": "第3天登录游戏一次",
       "task_id": "74|3|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;记得每天登录哦！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;记得每天登录哦~"
     },
     {
       "id": 30103,
       "name": "抵达塔克拉·命运回廊",
       "task_id": "65|1|5",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1202;10",
-      "guide": "1;请在前往叩见之路尽头进入命运回廊吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickDituBtn"
     },
     {
       "id": 30104,
-      "name": "累计开启宝箱60个",
-      "task_id": "11|60|0",
+      "name": "累计开启宝箱100个",
+      "task_id": "96|100|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请探索大世界寻找隐藏的宝箱吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;在终焉地的探索中寻找宝箱吧！"
     },
     {
       "id": 30105,
       "name": "累计进行炼金术5次",
       "task_id": "41|5|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
       "guide": "1;请前往神像使用炼金术吧！"
     },
     {
       "id": 30106,
-      "name": "任意谒魂者的爱慕达到3级",
-      "task_id": "6|3|0",
+      "name": "无昼回响层数达到2层",
+      "task_id": "47|2|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请带领谒魂者前往大世界探索增长爱慕吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 30107,
-      "name": "招募30次谒魂者",
-      "task_id": "26|30|0",
+      "name": "进行150次诞生",
+      "task_id": "26|150|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请前往招募界面招募更多谒魂者吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickKachiBtn"
     },
     {
       "id": 30108,
       "name": "任意谒魂者等级提升至15级",
-      "task_id": "3|15|0",
+      "task_id": "3|1|15",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "2;evt_clickEquipBtn"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 30109,
       "name": "为武器铭刻6次余烬",
       "task_id": "50|6|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请前往梅尔维娅处为武器进行余烬铭刻"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请前往避难所的梅尔维娅处进行余烬铭刻！"
     },
     {
       "id": 30110,
-      "name": "拥有1把15级的武器",
-      "task_id": "36|1|15",
+      "name": "任意武器等级提升至10级",
+      "task_id": "36|1|10",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请前往梅尔维娅处进行武器强化"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;请前往避难所的梅尔维娅处进行武器强化！"
     },
     {
       "id": 30111,
-      "name": "累计激活30个神像",
-      "task_id": "8|30|0",
+      "name": "累计激活40个神像",
+      "task_id": "8|40|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请探索大世界寻找位于世界各地的神像吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地的探索中寻找神像吧！"
     },
     {
       "id": 30112,
       "name": "神格召唤30次",
       "task_id": "28|30|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请前往神格召唤界面获取更多神格吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_godhoodKachi2",
+      "jcond": "talkwith_X;10000201;=;1"
     },
     {
       "id": 30113,
-      "name": "洗练神格10次",
-      "task_id": "29|10|0",
+      "name": "累计挑战3次无昼回响",
+      "task_id": "71|3|0",
       "type": 3,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请前往神格界装备神格吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 30114,
-      "name": "芙娅之心达到2级",
-      "task_id": "23|2|0",
+      "name": "完成编织神的宿命·困难难度",
+      "task_id": "109|1|2",
       "type": 3,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往避难所寻找芙娅升级芙娅之心吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;threeplayer_multiplayer‌_list",
+      "jcond": "reputationlevel;>=;3"
     },
     {
       "id": 30115,
@@ -411,8 +418,9 @@
       "task_id": "47|3|0",
       "type": 3,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往无昼回响挑战吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 40101,
@@ -428,126 +436,128 @@
       "name": "第4天登录游戏一次",
       "task_id": "74|4|0",
       "type": 4,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;记得每天登录哦！"
+      "guide": "1;记得每天登录哦~"
     },
     {
       "id": 40103,
       "name": "累计收集神之躯体1个",
       "task_id": "44|1|0",
       "type": 4,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1202;10",
-      "guide": "1;请探索大世界挑战神明吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请探索终焉地挑战神明吧！"
     },
     {
       "id": 40104,
-      "name": "累计开启宝箱80个",
-      "task_id": "11|80|0",
+      "name": "累计开启宝箱125个",
+      "task_id": "96|125|0",
       "type": 4,
-      "gift1": 508,
-      "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;请探索大世界寻找隐藏的宝箱吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;在终焉地的探索中寻找宝箱吧！"
     },
     {
       "id": 40105,
       "name": "累计进行炼金术10次",
       "task_id": "40|10|0",
       "type": 4,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
       "guide": "1;请前往神像使用炼金术吧！"
     },
     {
       "id": 40106,
-      "name": "任意谒魂者的爱慕达到4级",
-      "task_id": "6|4|0",
+      "name": "任意2个地区的探索度在60%以上",
+      "task_id": "70|2|6000",
       "type": 4,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;请带领谒魂者前往大世界探索增长爱慕吧！"
+      "guide": "2;evt_clickDituBtn"
     },
     {
       "id": 40107,
-      "name": "招募40次谒魂者",
-      "task_id": "26|40|0",
+      "name": "进行200次诞生",
+      "task_id": "26|200|0",
       "type": 4,
-      "gift1": 508,
-      "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;请前往招募界面招募更多谒魂者吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickKachiBtn"
     },
     {
       "id": 40108,
       "name": "任意谒魂者等级提升至20级",
-      "task_id": "3|20|0",
+      "task_id": "3|1|20",
       "type": 4,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "2;evt_clickEquipBtn"
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 40109,
       "name": "累计发布谏言10条",
       "task_id": "13|10|0",
       "type": 4,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
       "guide": "1;通过随身包裹使用忆痕翎羽可发布谏言"
     },
     {
       "id": 40110,
-      "name": "拥有2把15级的武器",
-      "task_id": "36|2|15",
+      "name": "任意武器等级提升至15级",
+      "task_id": "36|1|15",
       "type": 4,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请前往梅尔维娅处进行武器强化"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;请前往避难所的梅尔维娅处进行武器强化！"
     },
     {
       "id": 40111,
-      "name": "累计激活40个神像",
-      "task_id": "8|40|0",
+      "name": "累计激活45个神像",
+      "task_id": "8|45|0",
       "type": 4,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请探索大世界寻找位于世界各地的神像吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地的探索中寻找神像吧！"
     },
     {
       "id": 40112,
       "name": "神格召唤40次",
       "task_id": "28|40|0",
       "type": 4,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请前往神格召唤界面获取更多神格吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_godhoodKachi2",
+      "jcond": "talkwith_X;10000201;=;1"
     },
     {
       "id": 40113,
-      "name": "累计习得烹饪方法10个",
-      "task_id": "42|10|0",
+      "name": "累计习得烹饪方法5个",
+      "task_id": "42|5|0",
       "type": 4,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请前往大世界探索食谱吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;请前往终焉地收集更多的食谱吧！"
     },
     {
       "id": 40114,
-      "name": "在大世界激活悲歌结界4座",
+      "name": "激活悲歌结界4座",
       "task_id": "64|4|0",
       "type": 4,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往避难所寻找芙娅升级芙娅之心吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请探索终焉地寻找悲歌结界吧！"
     },
     {
       "id": 40115,
-      "name": "通关无昼回响第4层",
-      "task_id": "47|4|0",
+      "name": "无昼回响层数达3层",
+      "task_id": "47|3|0",
       "type": 4,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请探索大世界寻找悲歌结界吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 50101,
@@ -563,126 +573,129 @@
       "name": "第5天登录游戏一次",
       "task_id": "74|5|0",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;记得每天登录哦！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;记得每天登录哦~"
     },
     {
       "id": 50103,
-      "name": "累计击杀首领怪物50个",
-      "task_id": "9|50|0",
+      "name": "累计击杀首领敌人30个",
+      "task_id": "95|30|0",
       "type": 5,
-      "gift1": 503,
-      "gfit2": "1;seven_value;+;10|2;1202;10",
-      "guide": "1;请探索大世界寻找值得挑战的首领怪物吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地的探索中寻找首领敌人吧！"
     },
     {
       "id": 50104,
       "name": "穿戴了3件及以上日之印",
-      "task_id": "53|3|0",
+      "task_id": "54|3|0",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请探索大世界寻找日曜之盘吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;请探索终焉地寻找日曜之盘吧！"
     },
     {
       "id": 50105,
       "name": "穿戴了3件及以上月之印",
-      "task_id": "54|3|0",
+      "task_id": "55|3|0",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请探索大世界寻找月影之盘吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请探索终焉地寻找月影之盘吧！"
     },
     {
       "id": 50106,
-      "name": "任意谒魂者的爱慕达到6级",
-      "task_id": "6|6|0",
+      "name": "任意3个地区的探索度在60%以上",
+      "task_id": "70|3|6000",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请带领谒魂者前往大世界探索增长爱慕吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickDituBtn"
     },
     {
       "id": 50107,
-      "name": "招募50次谒魂者",
-      "task_id": "26|50|0",
+      "name": "进行250次诞生",
+      "task_id": "26|250|0",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请前往招募界面招募更多谒魂者吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickKachiBtn"
     },
     {
       "id": 50108,
       "name": "任意谒魂者等级提升至25级",
-      "task_id": "3|25|0",
+      "task_id": "3|1|25",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "2;evt_clickEquipBtn"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 50109,
       "name": "累计遣返森灵15个",
       "task_id": "18|15|0",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请前往大地图寻找森灵吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;请在终焉的探索中寻找森灵吧！"
     },
     {
       "id": 50110,
-      "name": "拥有1把25级的武器",
-      "task_id": "36|1|25",
+      "name": "任意武器等级提升至20级",
+      "task_id": "36|1|20",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请前往梅尔维娅处进行武器强化"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;请前往避难所的梅尔维娅处进行武器强化！"
     },
     {
       "id": 50111,
       "name": "累计激活50个神像",
       "task_id": "8|50|0",
       "type": 5,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请探索大世界寻找位于世界各地的神像吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地的探索中寻找神像吧！"
     },
     {
       "id": 50112,
       "name": "神格召唤50次",
       "task_id": "28|50|0",
       "type": 5,
-      "gift1": 507,
-      "gfit2": "1;seven_value;+;10|2;1801;2",
-      "guide": "1;请前往神格召唤界面获取更多神格吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_godhoodKachi2",
+      "jcond": "talkwith_X;10000201;=;1"
     },
     {
       "id": 50113,
-      "name": "累计穿戴6个神格",
-      "task_id": "59|6|0",
+      "name": "单个角色穿戴4个神格",
+      "task_id": "59|4|0",
       "type": 5,
-      "gift1": 507,
-      "gfit2": "1;seven_value;+;10|2;1801;2",
-      "guide": "1;请前往神格界装备神格吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 50114,
-      "name": "累计开启宝箱150个",
-      "task_id": "11|150|0",
+      "name": "完成编织神的宿命·噩梦难度",
+      "task_id": "109|1|3",
       "type": 5,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请探索大世界寻找隐藏的宝箱吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;threeplayer_multiplayer‌_list",
+      "jcond": "reputationlevel;>=;3"
     },
     {
       "id": 50115,
-      "name": "通关无昼回响第5层",
-      "task_id": "47|5|0",
+      "name": "无昼回响层数达到4层",
+      "task_id": "47|4|0",
       "type": 5,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往无昼回响挑战吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 60101,
@@ -698,126 +711,129 @@
       "name": "第6天登录游戏一次",
       "task_id": "74|6|0",
       "type": 6,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;记得每天登录哦！"
+      "guide": "1;记得每天登录哦~"
     },
     {
       "id": 60103,
       "name": "累计遣返森灵20个",
       "task_id": "18|20|0",
       "type": 6,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;请前往大地图寻找森灵吧！"
+      "guide": "1;请在终焉的探索中寻找森灵吧！"
     },
     {
       "id": 60104,
-      "name": "在大世界激活悲歌结界6座",
+      "name": "激活悲歌结界6座",
       "task_id": "64|6|0",
       "type": 6,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请探索大世界寻找悲歌结界吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;请探索终焉地寻找悲歌结界吧！"
     },
     {
       "id": 60105,
       "name": "累计进行炼金术30次",
       "task_id": "41|30|0",
       "type": 6,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
       "guide": "1;请前往神像使用炼金术吧！"
     },
     {
       "id": 60106,
-      "name": "累计穿戴7个神格",
-      "task_id": "59|7|0",
+      "name": "单个角色穿戴6个神格",
+      "task_id": "59|6|0",
       "type": 6,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;请前往神格界装备神格吧！"
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 60107,
-      "name": "招募60次谒魂者",
-      "task_id": "26|60|0",
+      "name": "进行300次诞生",
+      "task_id": "26|300|0",
       "type": 6,
-      "gift1": 508,
-      "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;请前往招募界面招募更多谒魂者吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickKachiBtn"
     },
     {
       "id": 60108,
       "name": "任意谒魂者等级提升至30级",
-      "task_id": "3|30|0",
+      "task_id": "3|1|30",
       "type": 6,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "2;evt_clickEquipBtn"
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 60109,
       "name": "穿戴2件传说(橙色)及以上的武器",
       "task_id": "80|2|0",
       "type": 6,
-      "gift1": 508,
+      "gift1": 502,
       "gfit2": "1;seven_value;+;10|2;1202;2",
       "guide": "2;evt_clickEquipBtn"
     },
     {
       "id": 60110,
-      "name": "拥有1把30级的武器",
-      "task_id": "36|1|30",
+      "name": "任意武器等级提升至25级",
+      "task_id": "36|1|25",
       "type": 6,
-      "gift1": 508,
-      "gfit2": "1;seven_value;+;10|2;1202;2",
-      "guide": "1;请前往梅尔维娅处进行武器强化"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "1;请前往避难所的梅尔维娅处进行武器强化！"
     },
     {
       "id": 60111,
-      "name": "累计开启宝箱200个",
-      "task_id": "11|200|0",
+      "name": "累计开启宝箱175个",
+      "task_id": "11|175|0",
       "type": 6,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请探索大世界寻找隐藏的宝箱吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "1;在终焉地的探索中寻找宝箱吧！"
     },
     {
       "id": 60112,
       "name": "神格召唤60次",
       "task_id": "28|60|0",
       "type": 6,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请前往神格召唤界面获取更多神格吧！"
+      "gift1": 502,
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_godhoodKachi2",
+      "jcond": "talkwith_X;10000201;=;1"
     },
     {
       "id": 60113,
-      "name": "洗练神格30次",
-      "task_id": "29|40|0",
+      "name": "累计挑战6次无昼回响",
+      "task_id": "71|6|0",
       "type": 6,
-      "gift1": 505,
-      "gfit2": "1;seven_value;+;10|2;1402;2",
-      "guide": "1;请前往神格界装备神格吧！"
+      "gift1": 503,
+      "gfit2": "1;seven_value;+;10|2;115;1",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 60114,
-      "name": "累计穿戴8个神格",
+      "name": "单个角色穿戴8个神格",
       "task_id": "59|8|0",
       "type": 6,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往神格界装备神格吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 60115,
-      "name": "通关无昼回响第6层",
-      "task_id": "47|6|0",
+      "name": "无昼回响层数达到5层",
+      "task_id": "47|5|0",
       "type": 6,
       "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往无昼回响挑战吧！"
+      "gfit2": "1;seven_value;+;10|2;1202;2",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 70101,
@@ -833,126 +849,130 @@
       "name": "第7天登录游戏一次",
       "task_id": "74|7|0",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;记得每天登录哦！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "1;记得每天登录哦~"
     },
     {
       "id": 70103,
-      "name": "穿戴1件神话(传说)及以上的武器",
-      "task_id": "81|1|0",
+      "name": "穿戴2件神话(红色)及以上的武器",
+      "task_id": "81|2|0",
       "type": 7,
-      "gift1": 503,
-      "gfit2": "1;seven_value;+;10|2;1502;10",
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
       "guide": "2;evt_clickEquipBtn"
     },
     {
       "id": 70104,
-      "name": "在大世界激活悲歌结界8座",
+      "name": "激活悲歌结界8座",
       "task_id": "64|8|0",
       "type": 7,
-      "gift1": 509,
-      "gfit2": "1;seven_value;+;10|2;1205;1",
-      "guide": "1;请探索大世界寻找悲歌结界吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "1;请探索终焉地寻找悲歌结界吧！"
     },
     {
       "id": 70105,
-      "name": "累计习得炼金术15个",
-      "task_id": "41|15|0",
+      "name": "累计开启宝箱250个",
+      "task_id": "11|250|0",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请前往大世界寻找炼金图纸吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "1;在终焉地的探索中寻找宝箱吧！"
     },
     {
       "id": 70106,
-      "name": "累计击杀首领怪物40个",
-      "task_id": "9|40|0",
+      "name": "累计击杀首领敌人40个",
+      "task_id": "95|40|0",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请探索大世界寻找值得挑战的首领怪物吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "1;在终焉地的探索中寻找首领敌人吧！"
     },
     {
       "id": 70107,
       "name": "抵达病村",
       "task_id": "65|1|9",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请在前往命运回廊尽头进入病村吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "2;evt_clickDituBtn"
     },
     {
       "id": 70108,
       "name": "抵达拉蒂弥亚峡谷",
       "task_id": "65|1|10",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请在前往命运回廊尽头进入拉蒂弥亚峡谷吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "2;evt_clickDituBtn"
     },
     {
       "id": 70109,
       "name": "累计遣返森灵25个",
       "task_id": "18|25|0",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请前往大地图寻找森灵吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "1;请在终焉的探索中寻找森灵吧！"
     },
     {
       "id": 70110,
-      "name": "拥有2把30级的武器",
-      "task_id": "36|2|30",
+      "name": "任意武器等级提升至30级",
+      "task_id": "36|1|30",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请前往梅尔维娅处进行武器强化"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "1;请前往避难所的梅尔维娅处进行武器强化！"
     },
     {
       "id": 70111,
-      "name": "累计穿戴9个神格",
-      "task_id": "59|9|0",
+      "name": "单个角色穿戴8个神格",
+      "task_id": "59|8|0",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请前往神格界装备神格吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "2;evt_clickAllRoleBtn"
     },
     {
       "id": 70112,
       "name": "神格召唤70次",
       "task_id": "28|70|0",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请前往神格召唤界面获取更多神格吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "2;evt_godhoodKachi2",
+      "jcond": "talkwith_X;10000201;=;1"
     },
     {
       "id": 70113,
-      "name": "洗练神格50次",
-      "task_id": "29|50|0",
+      "name": "累计挑战10次无昼回响",
+      "task_id": "71|10|0",
       "type": 7,
-      "gift1": 510,
-      "gfit2": "1;seven_value;+;10|2;1803;5",
-      "guide": "1;请前往神格界装备神格吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 70114,
-      "name": "芙娅之心达到3级",
-      "task_id": "23|3|0",
+      "name": "完成编织神的宿命·炼狱难度",
+      "task_id": "109|1|4",
       "type": 7,
-      "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往避难所寻找芙娅升级芙娅之心吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "2;threeplayer_multiplayer‌_list",
+      "jcond": "reputationlevel;>=;3"
     },
     {
       "id": 70115,
-      "name": "通关无昼回响第7层",
-      "task_id": "47|7|0",
+      "name": "无昼回响层数达到6层",
+      "task_id": "47|6|0",
       "type": 7,
-      "gift1": 502,
-      "gfit2": "1;seven_value;+;10|2;101;500",
-      "guide": "1;请前往无昼回响挑战吧！"
+      "gift1": 504,
+      "gfit2": "1;seven_value;+;10|2;1804;2",
+      "guide": "2;evt_clickNightTowerBtn",
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 80101,
@@ -960,7 +980,7 @@
       "task_id": "75|200|0",
       "type": 8,
       "gift1": 511,
-      "gfit2": "1202;10"
+      "gfit2": "2;1202;10"
     },
     {
       "id": 80102,
@@ -968,7 +988,7 @@
       "task_id": "75|400|0",
       "type": 8,
       "gift1": 512,
-      "gfit2": "1205;5"
+      "gfit2": "2;116;5"
     },
     {
       "id": 80103,
@@ -976,7 +996,7 @@
       "task_id": "75|550|0",
       "type": 8,
       "gift1": 513,
-      "gfit2": "1201;5"
+      "gfit2": "2;1804;6"
     },
     {
       "id": 80104,
@@ -984,7 +1004,7 @@
       "task_id": "75|700|0",
       "type": 8,
       "gift1": 514,
-      "gfit2": "104;800"
+      "gfit2": "2;104;800"
     },
     {
       "id": 80105,
@@ -992,7 +1012,7 @@
       "task_id": "75|850|0",
       "type": 8,
       "gift1": 515,
-      "gfit2": "281101;1"
+      "gfit2": "2;200405;1"
     }
   ]
 }

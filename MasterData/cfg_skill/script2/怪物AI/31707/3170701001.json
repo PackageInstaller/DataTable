@@ -1,0 +1,106 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "3170701001",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "监听消息",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "name": "",
+  "triggerName": "消息事件",
+  "trigger": 32,
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "<=;25",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "type": "玩家距离",
+          "index": 0,
+          "target": 1,
+          "ptype": "判断",
+          "term": "and"
+        }
+      ],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0;;1500;3#0;-10;;;",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "ptype": "是",
+          "type": "动作移动"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "0;;1500;3#0;10;;;",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 3,
+          "index": 0,
+          "target": 1,
+          "ptype": "否",
+          "type": "动作移动"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [],
+      "id": 1,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": 0,
+      "ifs_and": []
+    },
+    {
+      "ifs": [],
+      "id": 2,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": 0,
+      "ifs_and": []
+    }
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "others_id": 2,
+  "elses": [],
+  "ifs_and": [
+    0
+  ]
+}

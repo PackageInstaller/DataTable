@@ -1,0 +1,61 @@
+{
+  "others_num": 0,
+  "ifs_or": [],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "others": [],
+  "actions": [
+    {
+      "value": "spell_ap7;0;0;0;0;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "83500_320001_2_b;0;0;0#0#0;1|2;30000;2;0;0;0;0;400;;0;0;1#500#20;1#500#20#32000101#weapon_skill_damage_320001|skill_damage_320001#1;",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": "0#0;0;0;1;83500_320001_1;0;0;0;;0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "场景特效"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "320001_hold",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "others_id": 0,
+  "trigger": 30,
+  "ifs_and": [
+    0
+  ]
+}

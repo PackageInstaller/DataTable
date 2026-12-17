@@ -1,0 +1,113 @@
+{
+  "others": [
+    null,
+    {
+      "codeType": 0,
+      "parentid": -1,
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "0;3160204;0;",
+          "ptype": "是",
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "type": "发送消息"
+        }
+      ],
+      "id": 1,
+      "elses": [],
+      "ifs": [
+        {
+          "value": "5000",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 0,
+          "codeType": 1,
+          "target": 1,
+          "index": 0,
+          "term": "and",
+          "type": "概率"
+        }
+      ]
+    }
+  ],
+  "name": "3160203_hold",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others_num": 1,
+  "triggerName": "蓄力事件",
+  "others_id": 1,
+  "actions": [
+    {
+      "value": "0#0;0;0;5;82000_3160203_1_a;3160203_hurt;0;0;;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;5;82000_3160203_1_b;3160203_hurt;0;0;;0",
+      "ptype": "是",
+      "t": 1,
+      "index": 2,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": 1,
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ],
+  "trigger": 30,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "31602",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "term": "and",
+      "type": "怪物bid"
+    },
+    {
+      "value": "3160203_hold;1",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "term": "and",
+      "type": "蓄力事件"
+    }
+  ]
+}

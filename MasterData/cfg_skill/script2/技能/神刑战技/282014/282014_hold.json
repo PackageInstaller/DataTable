@@ -1,0 +1,265 @@
+{
+  "triggerName": "消息事件",
+  "ifs_or": [],
+  "name": "",
+  "others_num": 4,
+  "ifs": [],
+  "others_id": 3,
+  "others": [
+    {
+      "parentid": -1,
+      "ifs_or": [],
+      "id": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;4;6;11",
+          "ptype": "判断",
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "type": "角色属性"
+        },
+        {
+          "value": "1000",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 1,
+          "type": "概率"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1",
+          "ptype": "是",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "升级装备品质"
+        },
+        {
+          "value": 3,
+          "codeType": 2,
+          "t": 1,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "elses": []
+    },
+    {
+      "parentid": -1,
+      "ifs_or": [],
+      "id": 1,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;2;6;11",
+          "ptype": "判断",
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "type": "角色属性"
+        },
+        {
+          "value": "role_skill_level;<;4;6;11",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 1,
+          "type": "角色属性"
+        },
+        {
+          "value": "750",
+          "ptype": "判断",
+          "t": 3,
+          "id": 2,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 2,
+          "type": "概率"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1",
+          "ptype": "是",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "升级装备品质"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "elses": []
+    },
+    {
+      "parentid": -1,
+      "ifs_or": [],
+      "id": 2,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;1;6;11",
+          "ptype": "判断",
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "type": "角色属性"
+        },
+        {
+          "value": "role_skill_level;<;2;6;11",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 1,
+          "type": "角色属性"
+        },
+        {
+          "value": "500",
+          "ptype": "判断",
+          "t": 3,
+          "id": 2,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 2,
+          "type": "概率"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1",
+          "ptype": "是",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "升级装备品质"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "elses": []
+    },
+    {
+      "parentid": -1,
+      "ifs_or": [],
+      "id": 3,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;6;6;11",
+          "ptype": "判断",
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "type": "角色属性"
+        },
+        {
+          "value": "1000",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 1,
+          "type": "概率"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1",
+          "ptype": "是",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "升级装备品质"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "elses": []
+    }
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    },
+    {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "trigger": 31,
+  "msgreg": "获得装备"
+}

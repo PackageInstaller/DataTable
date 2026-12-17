@@ -1,0 +1,71 @@
+{
+  "ifs": [
+    {
+      "value": "282009",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "ii": 0,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "282009",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "ii": 1,
+      "term": "and",
+      "index": 1,
+      "target": 1,
+      "codeType": 1,
+      "type": "技能ID"
+    }
+  ],
+  "name": "",
+  "trigger": 25,
+  "triggerName": "玩家主动技能",
+  "actions": [
+    {
+      "value": "282009;24000;;24000|0|3|9|24000|24000|24000|21000|21000|18000",
+      "index": 0,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "0#0;0;0;5;86200_282001_1;0;0;0;;0;0;",
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "1200;0;1;1200|0|3|9|1200|1500|1500|1500|1500|2000",
+      "index": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "type": "恢复专注值"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs_or": []
+}

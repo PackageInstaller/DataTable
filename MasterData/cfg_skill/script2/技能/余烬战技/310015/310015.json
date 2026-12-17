@@ -1,0 +1,62 @@
+{
+  "name": "白塔月辉共鸣_释放",
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "ifs": [
+    {
+      "id": -1,
+      "t": 1,
+      "index": 0,
+      "ii": 0,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "target": 1,
+      "type": "蓄力事件",
+      "value": "310015_release;1"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": [],
+  "elses": [],
+  "actions": [
+    {
+      "id": -1,
+      "t": 1,
+      "index": 0,
+      "ii": 1,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "type": "动作移动",
+      "value": "spell_ap7;0;0;0;0;0;0;0"
+    },
+    {
+      "id": -1,
+      "t": 1,
+      "index": 1,
+      "ii": 2,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "type": "场景特效",
+      "value": "0#0;0;0;1;83500_310015_3_a;;0;0;;0"
+    },
+    {
+      "id": -1,
+      "t": 1,
+      "index": 2,
+      "ii": 3,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "type": "生成标记特效",
+      "value": "83500_310015_2_b;0;0;0;1|2;60000;2;0;0;0;0;0;0;0;0;0;1#500#20#31001501#moon_bless_310015#1;"
+    }
+  ],
+  "others": [],
+  "others_id": 0,
+  "others_num": 0
+}

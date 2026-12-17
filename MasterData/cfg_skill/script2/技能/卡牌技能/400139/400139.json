@@ -1,0 +1,50 @@
+{
+  "trigger": 25,
+  "ifs": [
+    {
+      "value": "400139",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "type": "技能ID",
+      "ii": 0,
+      "target": 1,
+      "index": 0,
+      "term": "and"
+    }
+  ],
+  "others": [],
+  "name": "跟你爆了",
+  "others_id": 0,
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "0#0;0;0;1;83600_139_1_a;400139_hurt;0;0;;0;0;",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 1,
+      "target": 1,
+      "index": 0,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;0;83600_139_1_b;;0;0;;0;0;",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 2,
+      "target": 1,
+      "index": 1,
+      "type": "场景特效"
+    }
+  ],
+  "triggerName": "玩家主动技能",
+  "others_num": 0
+}

@@ -1,7 +1,5 @@
 {
   "others_num": 2,
-  "ifs_or": [],
-  "name": "",
   "ifs_and": [
     0,
     1,
@@ -11,8 +9,7 @@
     5,
     6
   ],
-  "others_id": 2,
-  "trigger": 26,
+  "name": "",
   "actions": [
     {
       "value": "0;0;750;3#0#-70#70;120;0;1500;",
@@ -55,7 +52,7 @@
       "type": "场景特效"
     },
     {
-      "value": "4010208;10000;20000",
+      "value": "4010208;15000;25000",
       "id": -1,
       "t": 1,
       "target": 1,
@@ -84,6 +81,9 @@
       "type": "分支"
     }
   ],
+  "others_id": 2,
+  "ifs_or": [],
+  "trigger": 26,
   "ifs": [
     {
       "value": "1",
@@ -134,7 +134,7 @@
       "type": "调试模式"
     },
     {
-      "value": "空",
+      "value": "3300",
       "id": -1,
       "t": 1,
       "term": "and",
@@ -143,7 +143,7 @@
       "codeType": 1,
       "index": 4,
       "ptype": "判断",
-      "type": "空"
+      "type": "概率"
     },
     {
       "value": "40102",
@@ -174,33 +174,29 @@
   "others": [
     {
       "id": 0,
-      "ifs_or": [],
       "ifs_and": [],
-      "parentid": -1,
+      "actions": [],
+      "ifs_or": [],
       "elses": [],
       "codeType": 0,
-      "actions": [],
-      "ifs": []
+      "ifs": [],
+      "parentid": -1
     },
     {
       "id": 1,
-      "ifs_or": [],
       "ifs_and": [],
-      "parentid": -1,
+      "actions": [],
+      "ifs_or": [],
       "elses": [],
       "codeType": 0,
-      "actions": [],
-      "ifs": []
+      "ifs": [],
+      "parentid": -1
     },
     {
       "id": 2,
-      "ifs_or": [],
       "ifs_and": [
         0
       ],
-      "parentid": -1,
-      "elses": [],
-      "codeType": 0,
       "actions": [
         {
           "value": "2266;4010209;0;0",
@@ -214,6 +210,9 @@
           "type": "发送消息"
         }
       ],
+      "ifs_or": [],
+      "elses": [],
+      "codeType": 0,
       "ifs": [
         {
           "value": "7500",
@@ -227,7 +226,8 @@
           "ptype": "判断",
           "type": "概率"
         }
-      ]
+      ],
+      "parentid": -1
     }
   ]
 }

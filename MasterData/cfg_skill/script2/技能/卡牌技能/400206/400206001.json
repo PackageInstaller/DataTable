@@ -1,0 +1,39 @@
+{
+  "ifs_or": [],
+  "others_id": 0,
+  "triggerName": "战斗胜利",
+  "name": "扶我起来我还能送-治疗光环",
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "400206001",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "type": "监听消息"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "trigger": 31,
+  "others": [],
+  "actions": [
+    {
+      "value": "1;1;5;2000;5;0;0;0;0;1;200;0;0;;;0;0;0",
+      "t": 1,
+      "index": 0,
+      "id": -1,
+      "ptype": "是",
+      "ii": 1,
+      "target": 1,
+      "codeType": 2,
+      "type": "造成伤害"
+    }
+  ]
+}

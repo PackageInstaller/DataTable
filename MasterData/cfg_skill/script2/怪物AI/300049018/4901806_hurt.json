@@ -1,0 +1,51 @@
+{
+  "actions": [
+    {
+      "value": "2500;250;4000;0;2;0;0;0;0;1;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 1,
+      "index": 0,
+      "target": 7,
+      "codeType": 2,
+      "type": "持续伤害"
+    },
+    {
+      "value": "damage_sub|4901806|0;-5000;10000;0;82000_3180100_3_a;0;0;5#0#3;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 2,
+      "index": 1,
+      "target": 7,
+      "codeType": 2,
+      "type": "临时属性"
+    }
+  ],
+  "others_id": 0,
+  "triggerName": "伤害事件",
+  "name": "",
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "4901806_hurt",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "type": "伤害事件",
+      "ii": 0,
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "term": "and"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "trigger": 29,
+  "elses": [],
+  "others": [],
+  "ifs_or": []
+}

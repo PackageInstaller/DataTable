@@ -1,0 +1,188 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "restriction",
+    "time_limited",
+    "refresh",
+    "function_type",
+    "prohibit",
+    "remark"
+  ],
+  "rows": [
+    {
+      "id": 101,
+      "name": "残梦幕间",
+      "restriction": "1;1",
+      "function_type": 1,
+      "remark": "角色对话"
+    },
+    {
+      "id": 102,
+      "name": "织梦者的宝匣",
+      "restriction": "1;3",
+      "time_limited": 3,
+      "function_type": 2,
+      "remark": "礼包"
+    },
+    {
+      "id": 103,
+      "name": "梦痕铭刻",
+      "restriction": "1;1",
+      "function_type": 3,
+      "remark": "签到"
+    },
+    {
+      "id": 104,
+      "name": "免费抽奖",
+      "restriction": "1;1",
+      "function_type": 4,
+      "prohibit": 1,
+      "remark": "免费抽奖"
+    },
+    {
+      "id": 105,
+      "name": "无垢祈愿",
+      "restriction": "1;7",
+      "time_limited": 21,
+      "function_type": 5,
+      "remark": "道具抽奖"
+    },
+    {
+      "id": 106,
+      "name": "噩梦净化",
+      "restriction": "1;1",
+      "function_type": 6,
+      "remark": "全服进度"
+    },
+    {
+      "id": 107,
+      "name": "虚空商人的宝藏",
+      "restriction": "1;1",
+      "function_type": 7,
+      "remark": "道具抽奖2"
+    },
+    {
+      "id": 201,
+      "name": "月背幕间",
+      "restriction": "2;1",
+      "function_type": 1,
+      "remark": "邮件"
+    },
+    {
+      "id": 202,
+      "name": "礼包",
+      "restriction": "2;3",
+      "function_type": 2,
+      "prohibit": 1,
+      "remark": "礼包"
+    },
+    {
+      "id": 203,
+      "name": "星痕铭刻",
+      "restriction": "2;1",
+      "function_type": 3,
+      "remark": "签到"
+    },
+    {
+      "id": 204,
+      "name": "抽奖1",
+      "restriction": "2;1",
+      "function_type": 4,
+      "prohibit": 1,
+      "remark": "抽奖1"
+    },
+    {
+      "id": 205,
+      "name": "空想祈愿",
+      "restriction": "2;7",
+      "time_limited": 21,
+      "refresh": 7,
+      "function_type": 5,
+      "remark": "抽奖2"
+    },
+    {
+      "id": 206,
+      "name": "全服进度",
+      "restriction": "2;1",
+      "function_type": 6,
+      "prohibit": 1,
+      "remark": "全服进度"
+    },
+    {
+      "id": 207,
+      "name": "虚空商人的宝藏",
+      "restriction": "2;1",
+      "function_type": 7,
+      "remark": "道具抽奖2"
+    },
+    {
+      "id": 208,
+      "name": "众星见闻",
+      "restriction": "2;1",
+      "function_type": 8,
+      "remark": "版本战令"
+    },
+    {
+      "id": 301,
+      "name": "祸津幕间",
+      "restriction": "3;1",
+      "function_type": 1,
+      "remark": "邮件"
+    },
+    {
+      "id": 302,
+      "name": "礼包",
+      "restriction": "3;3",
+      "function_type": 2,
+      "prohibit": 1,
+      "remark": "礼包"
+    },
+    {
+      "id": 303,
+      "name": "残樱铭刻",
+      "restriction": "3;1",
+      "function_type": 3,
+      "remark": "签到"
+    },
+    {
+      "id": 304,
+      "name": "抽奖1",
+      "restriction": "3;1",
+      "function_type": 4,
+      "prohibit": 1,
+      "remark": "抽奖1"
+    },
+    {
+      "id": 305,
+      "name": "血樱祈愿",
+      "restriction": "3;7",
+      "time_limited": 21,
+      "refresh": 7,
+      "function_type": 5,
+      "remark": "抽奖2"
+    },
+    {
+      "id": 306,
+      "name": "全服进度",
+      "restriction": "3;1",
+      "function_type": 6,
+      "prohibit": 1,
+      "remark": "全服进度"
+    },
+    {
+      "id": 307,
+      "name": "虚空商人的宝藏",
+      "restriction": "3;1",
+      "function_type": 7,
+      "remark": "道具抽奖2"
+    },
+    {
+      "id": 308,
+      "name": "妖刀狩令",
+      "restriction": "3;1",
+      "function_type": 8,
+      "remark": "版本战令"
+    }
+  ]
+}

@@ -44,7 +44,7 @@
       "type": 4,
       "name": "成长基金",
       "cost": 15000,
-      "limited_time": 255,
+      "limited_time": -1,
       "payid1": 607
     },
     {
@@ -52,8 +52,16 @@
       "type": 4,
       "name": "成长基金2",
       "cost": 15000,
-      "limited_time": 255,
+      "limited_time": -1,
       "payid1": 608
+    },
+    {
+      "id": 6,
+      "type": 4,
+      "name": "成长基金3",
+      "cost": 15000,
+      "limited_time": -1,
+      "payid1": 610
     }
   ]
 }

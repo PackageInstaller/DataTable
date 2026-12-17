@@ -1,0 +1,127 @@
+{
+  "columns": [
+    "id",
+    "type",
+    "name",
+    "number",
+    "cost",
+    "discount‌_txt",
+    "daily_refresh",
+    "payid",
+    "gift"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "type": 1,
+      "name": "免费礼包",
+      "number": 1,
+      "daily_refresh": 1,
+      "gift": 75001
+    },
+    {
+      "id": 2,
+      "type": 1,
+      "name": "许愿礼包1",
+      "number": 5,
+      "cost": "1|104;288",
+      "discount‌_txt": 5000,
+      "gift": 75002
+    },
+    {
+      "id": 3,
+      "type": 1,
+      "name": "许愿礼包2",
+      "number": 5,
+      "cost": "2|6",
+      "discount‌_txt": 9000,
+      "payid": 801,
+      "gift": 75003
+    },
+    {
+      "id": 4,
+      "type": 1,
+      "name": "许愿礼包3",
+      "number": 5,
+      "cost": "1|104;688",
+      "discount‌_txt": 5000,
+      "gift": 75004
+    },
+    {
+      "id": 5,
+      "type": 1,
+      "name": "许愿礼包4",
+      "number": 10,
+      "cost": "2|30",
+      "discount‌_txt": 8000,
+      "payid": 802,
+      "gift": 75005
+    },
+    {
+      "id": 6,
+      "type": 1,
+      "name": "许愿礼包5",
+      "number": 5,
+      "cost": "1|104;1388",
+      "discount‌_txt": 4000,
+      "gift": 75006
+    },
+    {
+      "id": 7,
+      "type": 1,
+      "name": "许愿礼包6",
+      "number": 10,
+      "cost": "2|98",
+      "discount‌_txt": 7000,
+      "payid": 803,
+      "gift": 75007
+    },
+    {
+      "id": 8,
+      "type": 1,
+      "name": "许愿礼包7",
+      "number": 5,
+      "cost": "1|104;2688",
+      "discount‌_txt": 3000,
+      "gift": 75008
+    },
+    {
+      "id": 9,
+      "type": 1,
+      "name": "许愿礼包8",
+      "number": 5,
+      "cost": "1|104;3388",
+      "discount‌_txt": 3000,
+      "gift": 75009
+    },
+    {
+      "id": 10,
+      "type": 1,
+      "name": "许愿礼包9",
+      "number": 5,
+      "cost": "2|198",
+      "discount‌_txt": 7000,
+      "payid": 804,
+      "gift": 75010
+    },
+    {
+      "id": 11,
+      "type": 1,
+      "name": "许愿礼包10",
+      "number": 5,
+      "cost": "2|328",
+      "discount‌_txt": 6000,
+      "payid": 805,
+      "gift": 75011
+    },
+    {
+      "id": 12,
+      "type": 1,
+      "name": "许愿礼包11",
+      "number": 10,
+      "cost": "1|104;5688",
+      "discount‌_txt": 2000,
+      "gift": 75012
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "蓄力事件",
+  "name": "",
+  "others_num": 0,
+  "others_id": 0,
+  "ifs": [
+    {
+      "value": "30505",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "type": "怪物bid"
+    },
+    {
+      "value": "30505a_hold;1",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "term": "and",
+      "index": 1,
+      "target": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_or": [],
+  "others": [],
+  "actions": [
+    {
+      "value": "0;0;200;1;5;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "index": 0,
+      "ptype": "是",
+      "target": 1,
+      "codeType": 2,
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0#9;1#0#-25#25;0;-1;0#0;1;70;10;100;82000_30505_1_atk#82000_30505_2_atk;30505a_hurt;;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "index": 1,
+      "type": "发射特效"
+    }
+  ],
+  "trigger": 30
+}

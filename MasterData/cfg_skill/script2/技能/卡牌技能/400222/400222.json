@@ -1,0 +1,85 @@
+{
+  "others": [],
+  "others_id": 0,
+  "name": "食个焦先",
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "400222;10000;;",
+      "target": 1,
+      "t": 1,
+      "type": "设置CD",
+      "id": -1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "500;0;0;0;0",
+      "target": 1,
+      "t": 1,
+      "type": "恢复血量",
+      "id": -1,
+      "ii": 2,
+      "index": 1,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "500;0#0;1;0",
+      "target": 1,
+      "t": 1,
+      "type": "恢复专注值",
+      "id": -1,
+      "ii": 3,
+      "index": 2,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "0#0;0;0;5#3#0;83600_222_1_a;;0;0;;0;0;",
+      "target": 1,
+      "t": 1,
+      "type": "场景特效",
+      "id": -1,
+      "ii": 4,
+      "index": 3,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "trigger": 25,
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs": [
+    {
+      "value": "400222",
+      "target": 1,
+      "t": 1,
+      "term": "and",
+      "id": -1,
+      "ii": 0,
+      "type": "技能ID",
+      "index": 0,
+      "codeType": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "400222",
+      "target": 1,
+      "t": 1,
+      "term": "and",
+      "id": -1,
+      "ii": 1,
+      "type": "检查CD",
+      "index": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ]
+}

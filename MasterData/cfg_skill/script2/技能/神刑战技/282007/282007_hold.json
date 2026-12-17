@@ -1,0 +1,152 @@
+{
+  "ifs": [
+    {
+      "value": "282007",
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "ii": 0,
+      "type": "技能ID"
+    },
+    {
+      "value": "282007",
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "ii": 1,
+      "type": "检查CD"
+    }
+  ],
+  "ifs_or": [],
+  "name": "",
+  "others_num": 2,
+  "others_id": 0,
+  "ifs_and": [
+    0,
+    1
+  ],
+  "actions": [
+    {
+      "value": "282007;12000;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 1,
+      "index": 0,
+      "target": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "normal_puncture|282007|0;1200;6000;0;;0;0;5;0;0;1200|0|3|6|1200|1500|1500|1800|1800|1800",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 2,
+      "index": 1,
+      "target": 1,
+      "type": "临时属性"
+    },
+    {
+      "value": 0,
+      "t": 1,
+      "index": 2,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": 1,
+      "t": 1,
+      "index": 3,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "triggerName": "玩家主动技能",
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;6;7;11",
+          "t": 3,
+          "id": 0,
+          "term": "and",
+          "ptype": "判断",
+          "codeType": 1,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_or": [],
+      "id": 0,
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1,
+      "actions": [
+        {
+          "value": "magic_puncture|282007|0;2000;6000;0;;0;0;5;0;0;2000|0|3|7|2000|2000|2000|2000|2000|2000",
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "target": 1,
+          "type": "临时属性"
+        }
+      ],
+      "codeType": 0,
+      "elses": []
+    },
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;3;7;11",
+          "t": 3,
+          "id": 1,
+          "term": "and",
+          "ptype": "判断",
+          "codeType": 1,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_or": [],
+      "id": 1,
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1,
+      "actions": [
+        {
+          "value": "roll_cd_add|282007|0;2000;6000;0;;0;0;5;0;0;2000|0|3|7|2000|2000|2000|2000|2000|2000",
+          "t": 3,
+          "id": 1,
+          "codeType": 2,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "target": 1,
+          "type": "临时属性"
+        }
+      ],
+      "codeType": 0,
+      "elses": []
+    }
+  ],
+  "trigger": 25
+}

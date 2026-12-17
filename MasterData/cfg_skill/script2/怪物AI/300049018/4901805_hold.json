@@ -1,0 +1,108 @@
+{
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs": [
+    {
+      "value": "300049018",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "4901805_hold;1",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "ii": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "others": [],
+  "others_id": 0,
+  "elses": [],
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "0#0;0;0;1#0#0;85000_4901805_1_a;4901805_hurt;0;1;;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;0#0#0;85000_4901805_1_b;4901805_hurt;0;1;;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "ii": 2,
+      "type": "场景特效"
+    },
+    {
+      "value": "85000_4901805_2_a;1;0;0#0#0;1|2|3;60000;0;;0;4901805_hurt_loop;;;;0;0;0;",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 2,
+      "ii": 3,
+      "type": "生成标记特效"
+    },
+    {
+      "value": "85000_4901805_2_b;0;0;0#0#0;1|2|3;60000;0;;0;4901805_hurt_loop;;;;0;0;0;",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 3,
+      "ii": 4,
+      "type": "生成标记特效"
+    },
+    {
+      "value": "0;1;0;0#0#0;1;30000;2;0;0;0;0;0;0;0;0;0;1#100#50#4901805001#speed_add_4901805|damage_add_4901805|damage_sub_4901805#1;",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 4,
+      "ii": 5,
+      "type": "生成标记特效"
+    },
+    {
+      "value": "0;1;0;0#0#0;1;30000;2;0;0;0;0;0;0;0;0;0;1#100#50#4901805001#speed_add_4901805|damage_add_4901805|damage_sub_4901805#2;",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 5,
+      "ii": 6,
+      "type": "生成标记特效"
+    }
+  ],
+  "trigger": 30,
+  "triggerName": "蓄力事件"
+}

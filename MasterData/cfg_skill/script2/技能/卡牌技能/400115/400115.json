@@ -1,0 +1,86 @@
+{
+  "trigger": 25,
+  "triggerName": "玩家主动技能",
+  "name": "爷青回！",
+  "ifs": [
+    {
+      "type": "技能ID",
+      "value": "400115",
+      "target": 1,
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "term": "and"
+    },
+    {
+      "type": "检查CD",
+      "value": "400115",
+      "target": 1,
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "index": 1,
+      "term": "and"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "type": "设置CD",
+      "value": "400115;180000;0;;1",
+      "target": 1,
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 2,
+      "index": 0
+    },
+    {
+      "type": "恢复血量",
+      "value": "10000;0;0;0;0",
+      "target": 1,
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 1
+    },
+    {
+      "type": "临时属性",
+      "value": "last_damage_add|400115|0;10000;10000;0;83600_115_1_a;0;0;1;0;0;0",
+      "target": 1,
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 2
+    },
+    {
+      "type": "临时属性",
+      "value": "last_damage_add|400115_b|0;0;10000;0;83600_115_1_b;0;0;0;0;0;0",
+      "target": 1,
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 3
+    }
+  ],
+  "elses": [],
+  "others": [],
+  "others_num": 0,
+  "others_id": -1
+}

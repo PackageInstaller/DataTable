@@ -1,39 +1,94 @@
 {
-  "ifs_or": [],
-  "triggerName": "伤害事件",
-  "name": "",
-  "others_num": 0,
-  "ifs_and": [
-    0
+  "others": [
+    {
+      "codeType": 0,
+      "id": 0,
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "0;201007001;1;",
+          "ptype": "是",
+          "t": 3,
+          "ii": 1,
+          "id": 0,
+          "codeType": 2,
+          "target": 7,
+          "index": 0,
+          "type": "发送消息"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [],
+      "ifs": [
+        {
+          "value": "201007hp;<;25",
+          "ptype": "判断",
+          "t": 3,
+          "ii": 0,
+          "term": "and",
+          "type": "局部变量",
+          "codeType": 1,
+          "index": 0,
+          "target": 1,
+          "id": 0
+        }
+      ]
+    },
+    {
+      "codeType": 0,
+      "id": 1,
+      "parentid": 0,
+      "ifs_and": [],
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs": []
+    }
   ],
+  "name": "",
   "ifs": [
     {
       "value": "201007_hurt",
+      "ptype": "判断",
       "t": 1,
-      "id": -1,
       "ii": 0,
       "term": "and",
       "codeType": 1,
+      "id": -1,
       "index": 0,
       "target": 1,
-      "ptype": "判断",
       "type": "伤害事件"
     }
   ],
-  "others_id": 0,
-  "trigger": 29,
-  "others": [],
+  "triggerName": "伤害事件",
+  "ifs_and": [
+    0
+  ],
   "actions": [
     {
-      "value": "1;6;3;29300;10000;10000;0;0;0;1;1000;0;0;;;0",
-      "t": 1,
-      "id": -1,
-      "ii": 1,
-      "codeType": 2,
-      "index": 0,
-      "target": 1,
+      "value": "1;6;3;29300;10000;10000;0;0;0;1;200;0;0;;;0;0;0",
       "ptype": "是",
+      "t": 1,
+      "ii": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 7,
+      "index": 0,
       "type": "造成伤害"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
     }
-  ]
+  ],
+  "ifs_or": [],
+  "trigger": 29,
+  "others_num": 2,
+  "others_id": 1
 }

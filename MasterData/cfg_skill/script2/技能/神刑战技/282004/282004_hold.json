@@ -1,0 +1,119 @@
+{
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "others_num": 1,
+  "ifs": [
+    {
+      "value": "282004",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "index": 0,
+      "codeType": 1,
+      "target": 1,
+      "term": "and",
+      "type": "检查CD"
+    },
+    {
+      "value": "282004",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "index": 1,
+      "codeType": 1,
+      "target": 1,
+      "term": "and",
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 0,
+  "name": "",
+  "others": [
+    {
+      "parentid": -1,
+      "ifs_or": [],
+      "id": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;6;4;11",
+          "ptype": "判断",
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "target": 1,
+          "codeType": 1,
+          "index": 0,
+          "term": "and",
+          "type": "角色属性"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "all_damage_res|282004|0;1500;12000;0;;0;0;0;0;0;0",
+          "ptype": "是",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "临时属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "elses": []
+    }
+  ],
+  "actions": [
+    {
+      "value": "282004;12000;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "type": "设置CD"
+    },
+    {
+      "value": "600;0;0;0;600|0|3|4|600|900|900|1200|1200|1200",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "type": "恢复血量"
+    },
+    {
+      "value": "damage_sub|282004|0;1200;8000|0|3|4|8000|8000|12000|12000|12000|12000;0;86200_282004_1;0;0;5;0;0;1200|0|3|4|1200|1200|1200|1200|1500|1500",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "type": "临时属性"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "type": "分支"
+    }
+  ],
+  "trigger": 25,
+  "ifs_and": [
+    0,
+    1
+  ]
+}

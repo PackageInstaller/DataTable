@@ -1,0 +1,62 @@
+{
+  "ifs_or": [],
+  "elses": [],
+  "name": "",
+  "trigger": 30,
+  "others": [],
+  "others_id": -1,
+  "ifs_and": [
+    0
+  ],
+  "others_num": 0,
+  "triggerName": "蓄力事件",
+  "ifs": [
+    {
+      "value": "4060307_hold;1",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "判断",
+      "ii": 0,
+      "codeType": 1,
+      "target": 1,
+      "term": "and",
+      "type": "蓄力事件"
+    }
+  ],
+  "actions": [
+    {
+      "value": ";0;700;3#1#-30#30#100;100;0;0;0",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "是",
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;700;0;0;85000_4060307_1_a;4060307_hurt;0;0;;0",
+      "t": 1,
+      "id": -1,
+      "index": 1,
+      "ptype": "是",
+      "ii": 2,
+      "codeType": 2,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;700;0;0;85000_4060307_1_b;4060307_hurt;0;0;;0",
+      "t": 1,
+      "id": -1,
+      "index": 2,
+      "ptype": "是",
+      "ii": 3,
+      "codeType": 2,
+      "target": 1,
+      "type": "场景特效"
+    }
+  ]
+}

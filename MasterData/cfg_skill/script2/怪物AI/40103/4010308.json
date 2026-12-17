@@ -1,14 +1,85 @@
 {
   "others_num": 2,
-  "ifs_or": [],
-  "name": "",
   "ifs_and": [
     0,
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
+  ],
+  "name": "",
+  "actions": [
+    {
+      "value": "0;0;1000;3#0#-70#70;120;0;2000;",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "lunge1_1;0;0;3#0;0.01;0;;",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "type": "分支"
+    },
+    {
+      "value": "0#0;2000;0;3;85000_4010108_1;4010308_hurt;",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 4,
+      "codeType": 2,
+      "index": 3,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "4010308;15000;25000",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 5,
+      "codeType": 2,
+      "index": 4,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": "4010308;0;0;2000;8;4010308_hold_finish;;;",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 6,
+      "codeType": 2,
+      "index": 5,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 6,
+      "type": "分支"
+    }
   ],
   "ifs": [
     {
@@ -82,112 +153,48 @@
       "index": 5,
       "ptype": "判断",
       "type": "AI优先级"
-    }
-  ],
-  "trigger": 26,
-  "actions": [
-    {
-      "value": "0;0;1000;3#0#-70#70;120;0;2000;",
-      "target": 1,
-      "t": 1,
-      "id": -1,
-      "ii": 1,
-      "codeType": 2,
-      "index": 0,
-      "ptype": "是",
-      "type": "动作移动"
     },
     {
-      "value": "lunge1_1;0;0;3#0;0.01;0;;",
-      "id": -1,
-      "t": 1,
       "target": 1,
-      "ii": 2,
-      "codeType": 2,
-      "index": 1,
-      "ptype": "是",
-      "type": "动作移动"
-    },
-    {
-      "value": 2,
-      "codeType": 2,
+      "value": "3300",
       "t": 1,
-      "index": 2,
-      "type": "分支"
-    },
-    {
-      "value": "0#0;2000;0;3;85000_4010108_1;4010308_hurt;",
+      "type": "概率",
       "id": -1,
-      "t": 1,
-      "target": 1,
-      "ii": 4,
-      "codeType": 2,
-      "index": 3,
-      "ptype": "是",
-      "type": "场景特效"
-    },
-    {
-      "value": "4010308;10000;20000",
-      "target": 1,
-      "t": 1,
-      "id": -1,
-      "ii": 5,
-      "codeType": 2,
-      "index": 4,
-      "ptype": "是",
-      "type": "设置CD"
-    },
-    {
-      "value": "4010308;0;0;2000;8;4010308_hold_finish;;;",
-      "id": -1,
-      "t": 1,
-      "target": 1,
       "ii": 6,
-      "codeType": 2,
-      "index": 5,
-      "ptype": "是",
-      "type": "蓄力"
-    },
-    {
-      "value": 16,
-      "codeType": 2,
-      "t": 1,
+      "codeType": 1,
       "index": 6,
-      "type": "分支"
+      "ptype": "判断",
+      "term": "and"
     }
   ],
+  "ifs_or": [],
+  "trigger": 26,
   "others_id": 2,
   "triggerName": "怪物警觉",
   "others": [
     {
       "id": 0,
       "elses": [],
-      "ifs_and": [],
-      "parentid": -1,
-      "ifs_or": [],
-      "codeType": 0,
       "actions": [],
-      "ifs": []
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
     },
     {
       "id": 1,
       "elses": [],
-      "ifs_and": [],
-      "parentid": -1,
-      "ifs_or": [],
-      "codeType": 0,
       "actions": [],
-      "ifs": []
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
     },
     {
       "id": 2,
       "elses": [],
-      "ifs_and": [
-        0
-      ],
-      "parentid": -1,
-      "ifs_or": [],
-      "codeType": 0,
       "actions": [
         {
           "value": "3000;4010309;0;0",
@@ -201,6 +208,11 @@
           "type": "发送消息"
         }
       ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "codeType": 0,
       "ifs": [
         {
           "value": "7500",
@@ -214,7 +226,8 @@
           "ptype": "判断",
           "type": "概率"
         }
-      ]
+      ],
+      "ifs_or": []
     }
   ]
 }

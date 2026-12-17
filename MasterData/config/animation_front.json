@@ -16,8 +16,8 @@
       "name": "a_stand",
       "des": "非战斗站立(只控制身体)",
       "bodyAniName": "stand_rest",
-      "handAniName": 255,
-      "weaponAniName": 255,
+      "handAniName": -1,
+      "weaponAniName": -1,
       "isBody": 1,
       "type": 1
     },
@@ -26,8 +26,8 @@
       "name": "a_move",
       "des": "非战斗移动(只控制身体)",
       "bodyAniName": "move_rest",
-      "handAniName": 255,
-      "weaponAniName": 255,
+      "handAniName": -1,
+      "weaponAniName": -1,
       "isBody": 1,
       "type": 1
     },
@@ -35,15 +35,15 @@
       "id": 3,
       "name": "a_hand",
       "des": "战斗控制手统一指令",
-      "bodyAniName": 255,
-      "weaponAniName": 255,
+      "bodyAniName": -1,
+      "weaponAniName": -1,
       "type": 2
     },
     {
       "id": 4,
       "name": "a_stand_hand",
       "des": "战斗站立(只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "stand_rest",
       "weaponAniName": "idle",
       "type": 1
@@ -52,7 +52,7 @@
       "id": 5,
       "name": "a_move_hand",
       "des": "战斗移动(只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "stand_rest",
       "weaponAniName": "idle",
       "type": 1
@@ -61,7 +61,7 @@
       "id": 6,
       "name": "b_hand",
       "des": "战斗控制手统一指令",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "weaponAniName": "idle",
       "type": 2
     },
@@ -70,8 +70,8 @@
       "name": "b_stand",
       "des": "战斗站立(只控制身体)",
       "bodyAniName": "stand_1",
-      "handAniName": 255,
-      "weaponAniName": 255,
+      "handAniName": -1,
+      "weaponAniName": -1,
       "isBody": 1,
       "type": 1
     },
@@ -80,8 +80,8 @@
       "name": "b_move",
       "des": "战斗移动(只控制身体)",
       "bodyAniName": "move_1",
-      "handAniName": 255,
-      "weaponAniName": 255,
+      "handAniName": -1,
+      "weaponAniName": -1,
       "isBody": 1,
       "type": 1
     },
@@ -89,7 +89,7 @@
       "id": 9,
       "name": "b_stand_hand",
       "des": "战斗站立(只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "stand_x",
       "weaponAniName": "idle",
       "type": 1
@@ -98,7 +98,7 @@
       "id": 10,
       "name": "b_move_hand",
       "des": "战斗移动(只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "move_x",
       "weaponAniName": "idle",
       "type": 1
@@ -107,7 +107,7 @@
       "id": 11,
       "name": "attack1",
       "des": "普通攻击第一击(跟武器种类，只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "attack_1_x",
       "weaponAniName": "attack",
       "type": 1
@@ -116,7 +116,7 @@
       "id": 12,
       "name": "attack2",
       "des": "普通攻击第二击(跟武器种类，只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "attack_2_x",
       "weaponAniName": "attack",
       "type": 1
@@ -125,7 +125,7 @@
       "id": 13,
       "name": "attack3",
       "des": "普通攻击第三击(跟武器种类，只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "attack_3_x",
       "weaponAniName": "attack",
       "type": 1
@@ -135,7 +135,7 @@
       "name": "u_stand",
       "des": "站立使用道具(只控制身体)",
       "bodyAniName": "stand_1",
-      "handAniName": 255,
+      "handAniName": -1,
       "slot": "items",
       "isBody": 1,
       "type": 1
@@ -144,7 +144,7 @@
       "id": 15,
       "name": "u_hand",
       "des": "使用道具控制手统一指令",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "slot": "items",
       "type": 2
     },
@@ -153,7 +153,7 @@
       "name": "u_move",
       "des": "移动使用道具(只控制身体)",
       "bodyAniName": "move_1",
-      "handAniName": 255,
+      "handAniName": -1,
       "slot": "items",
       "isBody": 1,
       "type": 1
@@ -162,7 +162,7 @@
       "id": 17,
       "name": "u_stand_hand",
       "des": "站立使用道具(只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "use",
       "slot": "items",
       "type": 1
@@ -171,7 +171,7 @@
       "id": 18,
       "name": "u_move_hand",
       "des": "移动使用道具(只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "use",
       "slot": "items",
       "type": 1
@@ -180,7 +180,7 @@
       "id": 19,
       "name": "d_hand",
       "des": "喝药控制手统一指令",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "slot": "medicine",
       "type": 2
     },
@@ -189,7 +189,7 @@
       "name": "d_stand",
       "des": "站立喝药(只控制身体)",
       "bodyAniName": "stand_1",
-      "handAniName": 255,
+      "handAniName": -1,
       "slot": "medicine",
       "isBody": 1,
       "type": 1
@@ -199,7 +199,7 @@
       "name": "d_move",
       "des": "移动喝药(只控制身体)",
       "bodyAniName": "move_1",
-      "handAniName": 255,
+      "handAniName": -1,
       "slot": "medicine",
       "isBody": 1,
       "type": 1
@@ -208,7 +208,7 @@
       "id": 22,
       "name": "d_stand_hand",
       "des": "站立喝药(只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "drink",
       "slot": "medicine",
       "type": 1
@@ -217,7 +217,7 @@
       "id": 23,
       "name": "d_move_hand",
       "des": "移动喝药(只控制手)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "drink",
       "slot": "medicine",
       "type": 1
@@ -244,7 +244,7 @@
       "id": 26,
       "name": "yxskill1",
       "des": "技能-移动蓄力(跟武器种类远近)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "yxskill1_x",
       "weaponAniName": "idle",
       "type": 1
@@ -253,7 +253,7 @@
       "id": 27,
       "name": "yxskill2",
       "des": "技能-移动蓄力释放(跟武器种类远近)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "yxskill2_x",
       "weaponAniName": "idle",
       "type": 1
@@ -262,7 +262,7 @@
       "id": 28,
       "name": "dxskill1",
       "des": "技能-定位蓄力(跟武器种类远近)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "dxskill1_x",
       "weaponAniName": "idle",
       "type": 1
@@ -271,7 +271,7 @@
       "id": 29,
       "name": "dxskill2",
       "des": "技能-定位蓄力释放(跟武器种类远近)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "dxskill2_x",
       "weaponAniName": "idle",
       "type": 1
@@ -280,7 +280,7 @@
       "id": 30,
       "name": "dyskill",
       "des": "技能-定位引导(跟武器种类远近)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "dyskill_x",
       "weaponAniName": "idle",
       "type": 1
@@ -289,7 +289,7 @@
       "id": 31,
       "name": "yyskill",
       "des": "技能-移动引导(跟武器种类远近)",
-      "bodyAniName": 255,
+      "bodyAniName": -1,
       "handAniName": "yyskill_x",
       "weaponAniName": "idle",
       "type": 1

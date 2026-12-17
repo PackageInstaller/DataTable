@@ -1,0 +1,47 @@
+{
+  "triggerName": "玩家主动技能",
+  "trigger": 25,
+  "name": "不祥契约",
+  "ifs": [
+    {
+      "value": "400229",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "target": 1,
+      "ptype": "判断",
+      "index": 0,
+      "term": "and",
+      "ii": 0,
+      "type": "技能ID"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "normal_suckhp|400229|0;250;2000000;0;;0;0;5;0;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 0,
+      "target": 1,
+      "ii": 1,
+      "type": "临时属性"
+    },
+    {
+      "value": "skill_hp|400229|0;1000;200000;0;0;0;0;5;0;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 1,
+      "target": 1,
+      "ii": 2,
+      "type": "临时属性"
+    }
+  ]
+}

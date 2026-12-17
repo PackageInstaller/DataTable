@@ -1,0 +1,24 @@
+{
+  "columns": [
+    "id",
+    "interval",
+    "proportion"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "interval": "0;1450",
+      "proportion": 3500
+    },
+    {
+      "id": 2,
+      "interval": "1451;7680",
+      "proportion": 3000
+    },
+    {
+      "id": 3,
+      "interval": "7681;15360",
+      "proportion": 2500
+    }
+  ]
+}

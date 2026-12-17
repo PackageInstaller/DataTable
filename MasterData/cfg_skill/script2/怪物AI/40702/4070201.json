@@ -1,0 +1,98 @@
+{
+  "others_id": 0,
+  "ifs": [
+    {
+      "target": 1,
+      "id": -1,
+      "ii": 0,
+      "t": 1,
+      "ptype": "判断",
+      "value": "4070201",
+      "codeType": 1,
+      "index": 0,
+      "term": "and",
+      "type": "检查CD"
+    },
+    {
+      "target": 1,
+      "value": "5",
+      "ii": 1,
+      "t": 1,
+      "ptype": "判断",
+      "id": -1,
+      "codeType": 1,
+      "index": 1,
+      "term": "and",
+      "type": "AI优先级"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "ii": 2,
+      "t": 1,
+      "ptype": "判断",
+      "value": "40702",
+      "codeType": 1,
+      "index": 2,
+      "term": "and",
+      "type": "怪物bid"
+    }
+  ],
+  "name": "",
+  "others": [],
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "triggerName": "怪物警觉",
+  "trigger": 26,
+  "others_num": 0,
+  "actions": [
+    {
+      "target": 1,
+      "id": -1,
+      "ii": 1,
+      "t": 1,
+      "ptype": "是",
+      "value": "4070201;30000;30000;0",
+      "codeType": 2,
+      "index": 0,
+      "type": "设置CD"
+    },
+    {
+      "target": 1,
+      "value": "spell_1;0;0;3#0;0;0;0;0",
+      "ii": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "codeType": 2,
+      "index": 1,
+      "type": "动作移动"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "ii": 3,
+      "t": 1,
+      "ptype": "是",
+      "value": "0#0;833;0;1#0#22;85000_4070201_1_a;4070201_hurt;0;0;;0",
+      "codeType": 2,
+      "index": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "ii": 4,
+      "t": 1,
+      "ptype": "是",
+      "value": "4070201_hold;0;0;866;10;4070201_hold;;3000;0;0",
+      "codeType": 2,
+      "index": 3,
+      "type": "蓄力"
+    }
+  ],
+  "ifs_or": []
+}

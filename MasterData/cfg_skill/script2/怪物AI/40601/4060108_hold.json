@@ -1,0 +1,51 @@
+{
+  "ifs": [
+    {
+      "value": "4060108_hold;1",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "type": "蓄力事件",
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ],
+  "name": "",
+  "others_num": 0,
+  "ifs_or": [],
+  "others_id": 0,
+  "actions": [
+    {
+      "value": "85000_4060104_1_b;0;1;1#60#4#20;1;2000;0;85000_4060104_1_a;0;;4060108_hurt;0;0;85000_4060111_1_a;500;1;0;",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "生成标记特效",
+      "index": 0,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "4060108busy;2200;2600;0",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "type": "设置CD",
+      "index": 1,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "others": [],
+  "elses": [],
+  "trigger": 30,
+  "triggerName": "蓄力事件"
+}

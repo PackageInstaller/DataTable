@@ -4,10 +4,10 @@
   "name": "",
   "actions": [
     {
-      "value": "defeat_add|90013|0;1000;120000;0;eat_ef1_buff;0;0;5;0",
-      "id": -1,
-      "t": 1,
+      "value": "sneakatk_damage_add|90013|0;1000;120000;0;eat_ef1_buff;0;0;5;0",
       "target": 1,
+      "t": 1,
+      "id": -1,
       "ii": 1,
       "codeType": 2,
       "index": 0,
@@ -16,9 +16,9 @@
     },
     {
       "value": "2000",
-      "id": -1,
-      "t": 1,
       "target": 1,
+      "t": 1,
+      "id": -1,
       "ii": 2,
       "codeType": 2,
       "index": 1,
@@ -26,25 +26,25 @@
       "type": "恢复血量"
     }
   ],
-  "others_id": 0,
-  "ifs_and": [
-    0
-  ],
-  "trigger": 28,
   "ifs": [
     {
       "value": "90013",
-      "id": -1,
-      "t": 1,
-      "term": "and",
       "target": 1,
+      "t": 1,
+      "id": -1,
       "ii": 0,
       "codeType": 1,
+      "term": "and",
       "index": 0,
       "ptype": "判断",
       "type": "使用物品id"
     }
   ],
+  "ifs_and": [
+    0
+  ],
+  "trigger": 28,
+  "others_id": 0,
   "triggerName": "使用道具",
   "others": []
 }

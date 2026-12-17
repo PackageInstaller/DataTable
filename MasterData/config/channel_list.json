@@ -1,0 +1,72 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "type",
+    "restriction",
+    "icon",
+    "sign",
+    "prohibit",
+    "remarks"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "name": "世界",
+      "type": 1,
+      "icon": "tb_1_1",
+      "sign": 1,
+      "remarks": "本服聊天"
+    },
+    {
+      "id": 2,
+      "name": "世界",
+      "type": 1,
+      "restriction": "serverlaunched_time;>=;7",
+      "icon": "tb_1_1",
+      "sign": 2,
+      "remarks": "跨服聊天"
+    },
+    {
+      "id": 3,
+      "name": "招募",
+      "type": 1,
+      "icon": "tb_1_2",
+      "sign": 3,
+      "remarks": "本服招募"
+    },
+    {
+      "id": 4,
+      "name": "招募",
+      "type": 1,
+      "restriction": "serverlaunched_time;>=;7",
+      "icon": "tb_1_2",
+      "sign": 4,
+      "remarks": "跨服招募"
+    },
+    {
+      "id": 5,
+      "name": "列表",
+      "type": 2,
+      "icon": "tb_2_1"
+    },
+    {
+      "id": 6,
+      "name": "私聊",
+      "type": 2,
+      "icon": "tb_2_2"
+    },
+    {
+      "id": 7,
+      "name": "添加",
+      "type": 2,
+      "icon": "tb_2_3"
+    },
+    {
+      "id": 8,
+      "name": "黑名单",
+      "type": 2,
+      "icon": "tb_2_4"
+    }
+  ]
+}

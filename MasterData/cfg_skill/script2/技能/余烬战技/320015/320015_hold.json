@@ -1,0 +1,61 @@
+{
+  "ifs_and": [
+    0
+  ],
+  "others": [],
+  "name": "",
+  "ifs_or": [],
+  "triggerName": "蓄力事件",
+  "ifs": [
+    {
+      "value": "320015_hold",
+      "ptype": "判断",
+      "t": 1,
+      "ii": 0,
+      "target": 1,
+      "codeType": 1,
+      "type": "蓄力事件",
+      "id": -1,
+      "index": 0,
+      "term": "and"
+    }
+  ],
+  "actions": [
+    {
+      "value": "spell_ad2;0;0;0;0;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": "1.125;150;50;400",
+      "ptype": "是",
+      "t": 1,
+      "ii": 2,
+      "target": 1,
+      "codeType": 2,
+      "id": -1,
+      "index": 1,
+      "type": "屏幕抖动"
+    },
+    {
+      "value": "0#0#6;1#0;400;2000;0;1;50;35;35;83500_320015_1#83500_320015_2;320015_hurt;;0;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 3,
+      "index": 2,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "发射特效"
+    }
+  ],
+  "trigger": 30,
+  "others_num": 0,
+  "others_id": 0
+}

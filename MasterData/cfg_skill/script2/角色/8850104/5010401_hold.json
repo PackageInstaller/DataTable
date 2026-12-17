@@ -1,174 +1,174 @@
 {
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "trigger": 25,
+  "others_num": 0,
   "ifs_and": [
     0,
     1
   ],
-  "triggerName": "玩家主动技能",
-  "name": "",
-  "others_num": 0,
   "ifs": [
     {
       "value": "5010401",
+      "ptype": "判断",
       "t": 1,
       "id": -1,
       "ii": 0,
-      "ptype": "判断",
       "codeType": 1,
-      "target": 1,
-      "index": 0,
       "term": "and",
+      "index": 0,
+      "target": 1,
       "type": "检查CD"
     },
     {
       "value": "5010401",
+      "ptype": "判断",
       "t": 1,
       "id": -1,
       "ii": 1,
-      "ptype": "判断",
       "codeType": 1,
-      "target": 1,
-      "index": 1,
       "term": "and",
+      "index": 1,
+      "target": 1,
       "type": "技能ID"
     }
   ],
   "others_id": 0,
-  "trigger": 25,
+  "name": "",
   "others": [
     {
-      "elses": [
-        {
-          "value": "5010401;60000;0;0",
-          "t": 3,
-          "index": 0,
-          "id": 0,
-          "ii": 1,
-          "codeType": 3,
-          "target": 1,
-          "ptype": "否",
-          "type": "设置CD"
-        }
-      ],
       "parentid": -1,
-      "id": 0,
       "ifs_or": [],
+      "id": 0,
       "ifs": [
         {
-          "value": "ming_yun_level;>=;30;104;0",
+          "value": "ming_yun_level;>=;25;104;0",
+          "ptype": "判断",
           "t": 3,
-          "index": 0,
           "id": 0,
-          "term": "and",
           "ii": 0,
           "codeType": 1,
+          "term": "and",
+          "index": 0,
           "target": 1,
-          "ptype": "判断",
           "type": "角色属性"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "5010401;15000;0;0",
+          "ptype": "是",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "type": "设置CD"
         }
       ],
       "ifs_and": [
         0
       ],
-      "codeType": 0,
-      "actions": [
+      "elses": [
         {
-          "value": "5010401;30000;0;0",
+          "value": "5010401;25000;0;0",
+          "ptype": "否",
           "t": 3,
-          "index": 0,
           "id": 0,
           "ii": 1,
-          "codeType": 2,
+          "codeType": 3,
+          "index": 0,
           "target": 1,
-          "ptype": "是",
           "type": "设置CD"
         }
       ]
     },
     {
-      "elses": [],
       "parentid": -1,
+      "ifs_or": [],
       "id": 1,
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;15;104;0",
+          "ptype": "判断",
+          "t": 3,
+          "id": 1,
+          "ii": 0,
+          "codeType": 1,
+          "term": "and",
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "codeType": 0,
       "actions": [
         {
-          "value": "weapon_skill_damage|5010401|0,skill_damage|5010401|0;1800;10000;0;;1|0|3;0;0;0",
+          "value": "weapon_skill_damage|5010401|0,skill_damage|5010401|0;3000;10000;0;;1|0|3;0;0;0;0",
+          "ptype": "是",
           "t": 3,
           "id": 1,
           "ii": 1,
           "codeType": 2,
           "index": 0,
           "target": 1,
-          "ptype": "是",
           "type": "临时属性"
-        }
-      ],
-      "ifs": [
-        {
-          "value": "ming_yun_level;>=;20;104;0",
-          "t": 3,
-          "id": 1,
-          "ii": 0,
-          "ptype": "判断",
-          "codeType": 1,
-          "target": 1,
-          "index": 0,
-          "term": "and",
-          "type": "角色属性"
         }
       ],
       "ifs_and": [
         0
       ],
-      "codeType": 0,
-      "ifs_or": []
+      "elses": []
     }
   ],
-  "ifs_or": [],
   "actions": [
     {
       "value": "hunwen_spell;0;0;0;0;0;0;0",
+      "ptype": "是",
       "t": 1,
       "id": -1,
       "ii": 1,
       "codeType": 2,
       "index": 0,
       "target": 1,
-      "ptype": "是",
       "type": "动作移动"
     },
     {
       "value": "weapon_skill_double|5010401|0,skill_double|5010401|0,weapon_skill_double_hold|5010401|0,skill_double_hold|5010401|0;10000;10000;0;84000_5010401_1_a;1|0|3;0;5;0",
+      "ptype": "是",
       "t": 1,
       "id": -1,
       "ii": 2,
       "codeType": 2,
       "index": 1,
       "target": 1,
-      "ptype": "是",
       "type": "临时属性"
     },
     {
-      "value": "magic_hurt|5010401|0;2000|1|8000|20|104;10000;0;84000_5010401_1_b;1|0|3;0;2;0",
+      "value": "magic_hurt|5010401|0;2000|1|8000|10|104;10000;0;84000_5010401_1_b;1|0|3;0;2;0",
+      "ptype": "是",
       "t": 1,
       "id": -1,
       "ii": 3,
       "codeType": 2,
       "index": 2,
       "target": 1,
-      "ptype": "是",
       "type": "临时属性"
     },
     {
       "value": 1,
+      "codeType": 2,
       "t": 1,
       "index": 3,
-      "codeType": 2,
       "type": "分支"
     },
     {
       "value": 0,
+      "codeType": 2,
       "t": 1,
       "index": 4,
-      "codeType": 2,
       "type": "分支"
     }
   ]

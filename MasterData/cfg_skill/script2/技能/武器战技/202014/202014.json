@@ -1,80 +1,72 @@
 {
-  "triggerName": "玩家主动技能",
-  "name": "",
-  "ifs_or": [],
-  "ifs_and": [
-    0
-  ],
+  "triggerName": "蓄力事件",
+  "trigger": 30,
+  "name": "script2/技能/武器战技/202014/202014",
+  "others_num": 0,
   "ifs": [
     {
-      "value": "202014",
+      "value": "202014_hold_finish;1",
+      "ptype": "判断",
       "t": 1,
       "id": -1,
       "ii": 0,
-      "target": 1,
-      "type": "技能ID",
-      "term": "and",
-      "ptype": "判断",
       "codeType": 1,
-      "index": 0
+      "index": 0,
+      "target": 1,
+      "term": "and",
+      "type": "蓄力事件"
     }
   ],
-  "trigger": 25,
+  "others_id": 0,
+  "ifs_and": [
+    0
+  ],
+  "others": [],
   "actions": [
     {
-      "value": "0;0;0;3;83100_202014_1;202014a",
+      "value": "spell_ap7;0;0;0;0;0;0;0",
+      "ptype": "是",
       "t": 1,
       "id": -1,
       "ii": 1,
-      "target": 1,
-      "type": "场景特效",
-      "ptype": "是",
       "codeType": 2,
-      "index": 0
+      "target": 1,
+      "index": 0,
+      "type": "动作移动"
     },
     {
-      "value": "0;0#2#202014a;0;1;83100_202014_2;202014b",
+      "value": "0#0;0;0;1#0#0;83100_202014_1;;0;0;;0",
+      "ptype": "是",
       "t": 1,
       "id": -1,
       "ii": 2,
-      "target": 1,
-      "type": "场景特效",
-      "ptype": "是",
       "codeType": 2,
-      "index": 1
+      "index": 1,
+      "target": 1,
+      "type": "场景特效"
     },
     {
-      "value": "0;0#2#202014b;6000;1;83100_202014_3;202014c",
+      "value": "83100_202014_3;1;0;0#10#22;1|2;6000;2;0;0;0;0;200;0;0;0;0;2#1500#40#20201401#1#2;",
+      "ptype": "是",
       "t": 1,
       "id": -1,
       "ii": 3,
-      "target": 1,
-      "type": "场景特效",
-      "ptype": "是",
       "codeType": 2,
-      "index": 2
+      "index": 2,
+      "target": 1,
+      "type": "生成标记特效"
     },
     {
-      "value": "1;4#0;0;-1;45;4;40;1;50;83100_202014_4;202014d",
+      "value": "0#0;200;0;1#9#10;83100_202014_1;;0;0;;0",
+      "ptype": "是",
       "t": 1,
       "id": -1,
       "ii": 4,
-      "target": 1,
-      "type": "发射特效",
-      "ptype": "是",
       "codeType": 2,
-      "index": 3
-    },
-    {
-      "value": "1;0#1#202014d;0;3;83100_202014_5;202014e",
-      "t": 1,
-      "id": -1,
-      "ii": 5,
       "target": 1,
-      "type": "场景特效",
-      "ptype": "是",
-      "codeType": 2,
-      "index": 4
+      "index": 3,
+      "type": "场景特效"
     }
-  ]
+  ],
+  "ifs_or": []
 }

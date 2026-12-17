@@ -16,19 +16,19 @@
       "id": 2,
       "groupname": "chouka_0",
       "system": "新手卡池货币",
-      "icon": "1203;0;0|104;1;0|1201;0;0"
+      "icon": "104;3;0|1201;0;0"
     },
     {
       "id": 3,
       "groupname": "chouka_4",
       "system": "限定卡池货币",
-      "icon": "1203;0;0|104;1;0|1201;0;0"
+      "icon": "104;3;0|1201;0;0"
     },
     {
       "id": 4,
       "groupname": "chouka_5",
       "system": "常驻卡池货币",
-      "icon": "1203;0;0|104;1;0|1202;0;0"
+      "icon": "104;3;0|1202;0;0"
     },
     {
       "id": 5,
@@ -39,93 +39,219 @@
       "id": 6,
       "groupname": "shop_mysd",
       "system": "商城兑换",
-      "icon": "108;0;0|1203;0;0|103;3;0"
+      "icon": "108;0;0|1203;0;0|104;3;0|134;0;0"
     },
     {
-      "id": 7
+      "id": 7,
+      "groupname": "evt_godhoodKachi1",
+      "system": "神格初解卡池货币",
+      "icon": "104;3;0|115;0;0"
     },
     {
       "id": 8,
+      "groupname": "evt_godhoodKachi2",
+      "system": "神格焕生卡池货币",
+      "icon": "104;3;0|116;0;0"
+    },
+    {
+      "id": 9
+    },
+    {
+      "id": 10,
       "groupname": "zhuangbei",
       "system": "铁匠铺",
       "icon": "1;X;0|2;X;0|3;X;0"
     },
     {
-      "id": 9,
+      "id": 11,
       "groupname": "chongwuxt2",
       "system": "召唤兽",
       "icon": "1;X;0|2;X;0|3;X;0"
     },
     {
-      "id": 10,
+      "id": 12,
       "groupname": "cangku",
       "system": "仓库",
       "icon": "1;X;0|2;X;0"
     },
     {
-      "id": 11,
+      "id": 13,
       "groupname": "bdjn",
       "system": "研究",
       "icon": "1;X;0|3;X;0"
     },
     {
-      "id": 12,
+      "id": 14,
       "groupname": "chengjiu",
       "system": "纪行",
       "icon": "1;X;0|2;X;0"
     },
     {
-      "id": 13,
+      "id": 15,
       "groupname": "mail",
       "system": "邮件",
       "icon": "1;X;0|2;X;0|3;X;0"
     },
     {
-      "id": 14,
+      "id": 16,
       "groupname": "yuansushilian",
       "system": "元素试炼商店"
     },
     {
-      "id": 15,
+      "id": 17,
       "groupname": "xhmt",
       "system": "猩红冥滩主界面",
       "icon": "11;X;0|12;X;0|13;X;0|3;X;0"
     },
     {
-      "id": 16,
+      "id": 18,
       "groupname": "xhmtShop",
       "system": "猩红冥滩活动商店",
       "icon": "14;X;0|13;X;0"
     },
     {
-      "id": 17,
+      "id": 19,
       "groupname": "dafuwengMain",
       "system": "黄昏与时沙难度入口",
       "icon": "18;X;0|19;X;0|3;X;0"
     },
     {
-      "id": 18,
+      "id": 20,
       "groupname": "dafuweng",
       "system": "黄昏与时沙大富翁地图",
       "icon": "22;X;0|20;X;0|21;X;0|19;X;0"
     },
     {
-      "id": 19,
+      "id": 21,
       "groupname": "dafuwengShop",
       "system": "黄昏与时沙活动商店",
       "icon": "23;X;0|18;X;0"
     },
     {
-      "id": 20,
+      "id": 22,
       "groupname": "yuandanhuodong",
       "system": "大型返场打怪福利界面",
       "icon": "32;X;0|31;X;0|3;X;0"
     },
     {
-      "id": 21,
+      "id": 23,
       "groupname": "yuandanhuodong",
       "system": "大型返场抽奖界面",
       "icon": "15;X;0|33;X;0|2;X;0"
+    },
+    {
+      "id": 24,
+      "groupname": "fengraolibao",
+      "system": "丰饶礼包界面兑换",
+      "icon": "104;3;0"
+    },
+    {
+      "id": 25,
+      "groupname": "maoxianlibao",
+      "system": "冒险礼包界面兑换",
+      "icon": "104;3;0"
+    },
+    {
+      "id": 26,
+      "groupname": "yueka",
+      "system": "特惠界面兑换",
+      "icon": "104;3;0"
+    },
+    {
+      "id": 27,
+      "groupname": "zhanlingdengji",
+      "system": "战令等级界面兑换",
+      "icon": "104;3;0"
+    },
+    {
+      "id": 28,
+      "groupname": "paidactivity_giftpack_1",
+      "system": "版本限时礼包界面兑换",
+      "icon": "104;3;0"
+    },
+    {
+      "id": 29,
+      "groupname": "paidactivity_giftpack_shop_1",
+      "system": "无垢祈愿兑换商店界面",
+      "icon": "310009;0;0"
+    },
+    {
+      "id": 30,
+      "groupname": "activity_mibao_main",
+      "system": "逍遥仙人秘宝界面",
+      "icon": "128;0;0|104;3;0"
+    },
+    {
+      "id": 31,
+      "groupname": "paidactivity_giftpack_draw_1",
+      "system": "无垢祈愿抽奖界面",
+      "icon": "104;3;0|310009;0;0|310008;0;0"
+    },
+    {
+      "id": 32,
+      "groupname": "paidactivity_misttreasure_1",
+      "system": "迷雾宝藏界面",
+      "icon": "310007;0;0"
+    },
+    {
+      "id": 33,
+      "groupname": "kickback",
+      "system": "返利界面货币",
+      "icon": "104;3;0"
+    },
+    {
+      "id": 34,
+      "groupname": "paidactivity_giftpack_2",
+      "system": "第二版本限时礼包界面兑换",
+      "icon": "104;3;0"
+    },
+    {
+      "id": 35,
+      "groupname": "paidactivity_giftpack_shop_2",
+      "system": "第二版本无垢祈愿兑换商店界面",
+      "icon": "310016;0;0"
+    },
+    {
+      "id": 36,
+      "groupname": "paidactivity_giftpack_draw_2",
+      "system": "第二版本道具抽奖界面",
+      "icon": "104;3;0|310016;0;0|310015;0;0"
+    },
+    {
+      "id": 37,
+      "groupname": "paidactivity_misttreasure_2",
+      "system": "第二版本迷雾宝藏界面",
+      "icon": "310018;0;0"
+    },
+    {
+      "id": 38,
+      "groupname": "paidactivity_giftpack_3",
+      "system": "第三版本限时礼包界面兑换",
+      "icon": "104;3;0"
+    },
+    {
+      "id": 39,
+      "groupname": "paidactivity_giftpack_shop_3",
+      "system": "第三版本无垢祈愿兑换商店界面",
+      "icon": "310016;0;0"
+    },
+    {
+      "id": 40,
+      "groupname": "paidactivity_giftpack_draw_3",
+      "system": "第三版本道具抽奖界面",
+      "icon": "104;3;0|310016;0;0|310015;0;0"
+    },
+    {
+      "id": 41,
+      "groupname": "paidactivity_misttreasure_3",
+      "system": "第三版本迷雾宝藏界面",
+      "icon": "310018;0;0"
+    },
+    {
+      "id": 42,
+      "groupname": "chouka_up_eternal",
+      "system": "不朽up池界面",
+      "icon": "104;3;0|1208;0;0"
     }
   ]
 }

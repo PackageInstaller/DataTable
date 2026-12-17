@@ -15,36 +15,47 @@
       "type": "临时属性"
     },
     {
-      "value": "2000",
-      "target": 1,
-      "t": 1,
+      "value": "dmjsouldrop_add|90011|0;1000;600000;0;eat_ef1_buff;0;0;5;0",
       "id": -1,
+      "t": 1,
+      "target": 1,
       "ii": 2,
       "codeType": 2,
       "index": 1,
       "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "2000",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 2,
+      "ptype": "是",
       "type": "恢复血量"
     }
   ],
-  "ifs": [
-    {
-      "value": "90011",
-      "target": 1,
-      "t": 1,
-      "index": 0,
-      "id": -1,
-      "ii": 0,
-      "codeType": 1,
-      "term": "and",
-      "ptype": "判断",
-      "type": "使用物品id"
-    }
-  ],
+  "others_id": 0,
   "ifs_and": [
     0
   ],
   "trigger": 28,
-  "others_id": 0,
+  "ifs": [
+    {
+      "value": "90011",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 0,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "ptype": "判断",
+      "type": "使用物品id"
+    }
+  ],
   "triggerName": "使用道具",
   "others": []
 }

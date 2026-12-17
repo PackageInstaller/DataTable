@@ -1,0 +1,92 @@
+{
+  "ifs": [
+    {
+      "value": "4920105",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "ii": 0,
+      "target": 1,
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 0,
+      "type": "监听消息"
+    },
+    {
+      "value": "49201",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "ii": 1,
+      "target": 1,
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "others_num": 1,
+  "name": "",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "消息事件",
+  "actions": [
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "target": 1,
+      "codeType": 2,
+      "t": 1,
+      "ii": 2,
+      "value": "4920105_hold;0;0;200;5;4920105_hold;;1750;0;0",
+      "ptype": "是",
+      "id": -1,
+      "index": 1,
+      "type": "蓄力"
+    },
+    {
+      "target": 1,
+      "value": "attack_2;0;0;0;0;0;0;0",
+      "t": 1,
+      "ii": 3,
+      "codeType": 2,
+      "ptype": "是",
+      "id": -1,
+      "index": 2,
+      "type": "动作移动"
+    }
+  ],
+  "trigger": 32,
+  "ifs_or": [],
+  "others": [
+    {
+      "id": 0,
+      "ifs": [],
+      "ifs_and": [],
+      "parentid": -1,
+      "codeType": 0,
+      "elses": [],
+      "actions": [],
+      "ifs_or": []
+    },
+    {
+      "id": 1,
+      "ifs": [],
+      "ifs_and": [],
+      "parentid": -1,
+      "codeType": 0,
+      "elses": [],
+      "actions": [],
+      "ifs_or": []
+    },
+    null
+  ],
+  "others_id": 2
+}

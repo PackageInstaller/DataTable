@@ -1,173 +1,170 @@
+from __future__ import annotations
+
 import argparse
-import json
-import os
-import struct
 import sys
-import zlib
+from pathlib import Path
+from typing import List, Optional
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+from rich.table import Table
 
+from FyorasSoulsAssets import (
+    add_assets_arguments,
+    inspect_remote_status,
+    run_assets,
+    run_restore,
+)
+from FyorasSoulsCommon import (
+    ASSETS_DIR,
+    DEFAULT_JOBS,
+    DEFAULT_OS,
+    DEFAULT_PLATFORM,
+    GAME_TITLE,
+    MASTER_DIR,
+    console,
+    fmt_bytes,
+    load_json_safe,
+)
+from FyorasSoulsMasterData import (
+    add_masterdata_arguments,
+    parse_cfg_entries,
+    parse_json_combo,
+    parse_table,
+    raw_inflate,
+    run_masterdata,
+)
 
-def read_u16(buf, off):
-    return struct.unpack_from("<H", buf, off)[0]
-
-
-def read_u32(buf, off):
-    return struct.unpack_from("<I", buf, off)[0]
-
-
-def read_utf(buf, off):
-    n = read_u16(buf, off)
-    return buf[off + 2 : off + 2 + n].decode("utf-8"), off + 2 + n
-
-
-def raw_inflate(data):
-    return zlib.decompress(data, -15)
-
-
-def parse_json_combo(dec):
-    count = read_u32(dec, 0)
-    off = 4
-    out = {}
-    for _ in range(count):
-        name, off = read_utf(dec, off)
-        value, off = read_utf(dec, off)
-        out[name] = value
-    return out
-
-
-def parse_cfg_entries(dec):
-    count = read_u32(dec, 0)
-    off = 4
-    out = []
-    for _ in range(count):
-        name, off = read_utf(dec, off)
-        size = read_u32(dec, off)
-        off += 4
-        out.append((name, dec[off : off + size]))
-        off += size
-    return out
+__all__ = [
+    "raw_inflate",
+    "parse_cfg_entries",
+    "parse_json_combo",
+    "parse_table",
+    "main",
+]
 
 
-def read_num(buf, off, length):
-    v = 0
-    for i in range(length):
-        v |= buf[off + i] << (8 * i)
-    return v, off + length
-
-
-def parse_table(data):
-    pos = 0
-
-    len_type = data[pos]
-    pos += 1
-    col_count, pos = read_num(data, pos, len_type)
-
-    id_len_type = data[pos]
-    pos += 1
-    row_count, pos = read_num(data, pos, id_len_type)
-
-    columns = []
-    for _ in range(col_count):
-        name, pos = read_utf(data, pos)
-        columns.append(name)
-
-    rows = []
-    for _ in range(row_count):
-        row_id, pos = read_num(data, pos, id_len_type)
-        field_count, pos = read_num(data, pos, len_type)
-        row = {}
-        for _ in range(field_count):
-            key, pos = read_num(data, pos, len_type)
-            value_type = data[pos]
-            pos += 1
-            if value_type == 0:
-                value, pos = read_utf(data, pos)
-            elif value_type in (1, 2, 4):
-                value, pos = read_num(data, pos, value_type)
-            else:
-                raise ValueError(f"unknown value type {value_type}")
-            col = columns[key] if key < len(columns) else str(key)
-            row[col] = value
-        rows.append({"id": row_id, **row})
-    return {"columns": columns, "rows": rows}
-
-
-def detect_kind(dec):
-    off = 4
-    _, off = read_utf(dec, off)
-    if off + 2 <= len(dec):
-        n = read_u16(dec, off)
-        if off + 2 + n <= len(dec):
-            try:
-                json.loads(dec[off + 2 : off + 2 + n].decode("utf-8"))
-                return "json"
-            except (ValueError, UnicodeDecodeError):
-                pass
-    return "cfg"
-
-
-def safe_rel_path(name):
-    parts = [p for p in name.replace("\\", "/").split("/") if p not in ("", ".", "..")]
-    return os.path.join(*parts) if parts else "unnamed"
-
-
-def process_one(path, out_root):
-    base = os.path.splitext(os.path.basename(path))[0]
-    dest = os.path.join(out_root, base)
-    os.makedirs(dest, exist_ok=True)
-
-    data = open(path, "rb").read()
-    dec = raw_inflate(data)
-    print(f"{base}: {len(data)} -> {len(dec)} bytes (raw inflate)")
-
-    kind = detect_kind(dec)
-    if kind == "json":
-        entries = parse_json_combo(dec)
-        for name, text in entries.items():
-            rel = safe_rel_path(name)
-            fp = os.path.join(dest, rel + ".json")
-            os.makedirs(os.path.dirname(fp), exist_ok=True)
-            with open(fp, "w", encoding="utf-8") as f:
-                f.write(json.dumps(json.loads(text), ensure_ascii=False, indent=2))
-        print(f"  json entries: {len(entries)}")
-    else:
-        entries = parse_cfg_entries(dec)
-        parsed = 0
-        for name, blob in entries:
-            rel = safe_rel_path(name)
-            try:
-                table = parse_table(blob)
-                fp = os.path.join(dest, rel + ".json")
-                os.makedirs(os.path.dirname(fp), exist_ok=True)
-                with open(
-                    os.path.join(dest, rel + ".json"), "w", encoding="utf-8"
-                ) as f:
-                    json.dump(table, f, ensure_ascii=False, indent=2)
-                parsed += 1
-            except Exception as e:
-                print(f"  [warn] table {name} not json-parseable: {e}")
-        print(f"  cfg tables: {parsed}/{len(entries)}")
-
-
-def main():
-    ap = argparse.ArgumentParser(
-        description="Decrypt & deserialize 芙娅之魂 .bin files from a folder"
+def cmd_status(args: argparse.Namespace) -> int:
+    console.print(f"[bold cyan]=== 《{GAME_TITLE}》热更版本与本地导出状态 ===[/bold cyan]\n")
+    info = inspect_remote_status(
+        os_name=args.os_name,
+        platform=args.platform,
+        include_manifests=not args.quick,
+        include_respack=not args.quick,
     )
-    ap.add_argument("folders", nargs="+", help="folder(s) containing .bin files")
-    args = ap.parse_args()
+    console.print(f"[green]✓ 目标平台:[/green] {info['os']}/{info['platform']}")
+    console.print(f"[green]✓ 入口配置:[/green] {info['config'].get('_config_url')}")
+    console.print(f"[green]✓ 热更地址:[/green] {info['hot_url']}")
+    if info["config"].get("serverList_url"):
+        console.print(f"[green]✓ 区服列表:[/green] {info['config']['serverList_url']}")
 
-    out_root = os.path.join(SCRIPT_DIR, "MasterData")
-    os.makedirs(out_root, exist_ok=True)
+    remote_tbl = Table(title="远端资源清单")
+    remote_tbl.add_column("分组", style="cyan")
+    remote_tbl.add_column("版本 / 指纹", style="green")
+    remote_tbl.add_column("文件数", justify="right", style="magenta")
+    remote_tbl.add_column("大小", justify="right", style="yellow")
 
-    for folder in args.folders:
-        if not os.path.isdir(folder):
-            continue
-        for root, _dirs, files in os.walk(folder):
-            for fname in sorted(files):
-                if fname.lower().endswith(".bin"):
-                    process_one(os.path.join(root, fname), out_root)
+    versions = info.get("versions") or {}
+    projects = info.get("projects") or {}
+    for g in ("build-in", "slm2pixels"):
+        pinfo = projects.get(g)
+        vinfo = versions.get(g) or {}
+        ver = str((pinfo or {}).get("version") or vinfo.get("version") or vinfo.get("error") or "-")
+        fcnt = f"{pinfo['files']:,}" if pinfo and "files" in pinfo else "-"
+        fbytes = fmt_bytes(pinfo["bytes"]) if pinfo and "bytes" in pinfo else "-"
+        remote_tbl.add_row(g, ver, fcnt, fbytes)
+
+    px = versions.get("px-import") or {}
+    remote_tbl.add_row(
+        "px-import.zip",
+        str(px.get("version") or px.get("error") or "-"),
+        "~30,123",
+        fmt_bytes(int(px.get("zip_file_bytes") or 0)) if px.get("zip_file_bytes") else "-",
+    )
+
+    rp = info.get("respack")
+    if isinstance(rp, dict) and "volumes" in rp:
+        remote_tbl.add_row(
+            f"respack ({len(rp['volumes'])} vols)",
+            str(rp.get("generatedAt") or "-"),
+            f"{int(rp.get('totalFiles') or 0):,}",
+            fmt_bytes(int(rp.get("totalBytes") or 0)),
+        )
+    console.print(remote_tbl)
+
+    mani = load_json_safe(ASSETS_DIR / ".manifest.json", {})
+    rp_state = load_json_safe(ASSETS_DIR / ".respack_state.json", {})
+    md_state = load_json_safe(MASTER_DIR / ".masterdata_state.json", {})
+
+    def _count(path: Path, pattern: str) -> int:
+        return sum(1 for p in path.rglob(pattern) if p.is_file() and not p.name.startswith(".")) if path.exists() else 0
+
+    local_tbl = Table(title="本地同步与导出统计")
+    local_tbl.add_column("目录 / 项", style="cyan")
+    local_tbl.add_column("数量 / 状态", justify="right", style="magenta")
+    local_tbl.add_row("Assets/ (全部文件)", f"{_count(ASSETS_DIR, '*'):,}")
+    local_tbl.add_row("Assets/ 清单记录 version", str((mani.get("versions") or {}).get("build-in") or "无"))
+    local_tbl.add_row("Assets/ FullResPack 已完成分卷", str(len((rp_state.get("done") or {}))))
+    local_tbl.add_row("MasterData/config (*.json)", f"{_count(MASTER_DIR / 'config', '*.json'):,}")
+    local_tbl.add_row("MasterData/cfg_skill (*.json)", f"{_count(MASTER_DIR / 'cfg_skill', '*.json'):,}")
+    local_tbl.add_row("MasterData/language (*.json)", f"{_count(MASTER_DIR / 'language', '*.json'):,}")
+    local_tbl.add_row("MasterData/mapJsons (*.json)", f"{_count(MASTER_DIR / 'mapJsons', '*.json'):,}")
+    local_tbl.add_row("MasterData/manifests (*.json)", f"{_count(MASTER_DIR / 'manifests', '*.json'):,}")
+    local_tbl.add_row("MasterData/ 清单版本", str(md_state.get("build_in_version") or "无"))
+    console.print(local_tbl)
+    return 0
+
+
+def cmd_all(args: argparse.Namespace) -> int:
+    rc = run_assets(args)
+    if rc != 0:
+        return rc
+    return run_masterdata(args)
+
+
+def build_parser() -> argparse.ArgumentParser:
+    ap = argparse.ArgumentParser(
+        prog="FyorasSouls.py",
+        description=f"《{GAME_TITLE}》热更资产下载、Cocos 逻辑路径还原与 MasterData 解析工具",
+    )
+    sub = ap.add_subparsers(dest="command", title="子命令")
+
+    p_status = sub.add_parser("status", help="查看远端版本/FullResPack 清单与本地统计")
+    p_status.add_argument("--os", dest="os_name", default=DEFAULT_OS, help=f"平台系统 android/ios (默认 {DEFAULT_OS})")
+    p_status.add_argument("--platform", default=DEFAULT_PLATFORM, help=f"渠道名 (默认 {DEFAULT_PLATFORM})")
+    p_status.add_argument("--quick", action="store_true", help="仅拉取轻量 .version.manifest，跳过大清单统计")
+    p_status.set_defaults(func=cmd_status)
+
+    p_assets = sub.add_parser("assets", help="增量下载热更分组与 FullResPack，并还原逻辑路径到 Assets/")
+    add_assets_arguments(p_assets)
+    p_assets.set_defaults(func=run_assets)
+
+    p_md = sub.add_parser("masterdata", help="拉取并解析配置表、技能脚本、多语言字典与地图 JSON 到 MasterData/")
+    add_masterdata_arguments(p_md)
+    p_md.set_defaults(func=run_masterdata)
+
+    p_rest = sub.add_parser("restore", help="离线还原已解包的本地 Cocos Bundle 目录")
+    p_rest.add_argument("target", help="包含 cc.config.json 的 bundle 目录或其父目录 (如 apk assets/assets)")
+    p_rest.add_argument("-o", "--output", default=None, help="还原输出根目录 (默认 <bundle>_restored)")
+    p_rest.set_defaults(func=run_restore)
+
+    p_all = sub.add_parser("all", help="依次执行 assets 与 masterdata")
+    add_assets_arguments(p_all)
+    p_all.add_argument("--no-maps", action="store_true", help="masterdata 阶段跳过 762 个 mapJsons 拉取")
+    p_all.add_argument("--remote-config", action="store_true", help="masterdata 阶段额外拉取 legacy config.bin")
+    p_all.add_argument("--keep-cleanup-row", action="store_true", help="保留 id == -1 的清理标记行")
+    p_all.add_argument("--local_dirs", default=None, help=argparse.SUPPRESS)
+    p_all.set_defaults(func=cmd_all, no_download=False)
+
+    return ap
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    ap = build_parser()
+    args = ap.parse_args(argv)
+    if not getattr(args, "command", None):
+        ap.print_help()
+        return 0
+    return int(args.func(args))
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

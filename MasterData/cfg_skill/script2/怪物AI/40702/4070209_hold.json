@@ -1,0 +1,87 @@
+{
+  "ifs_and": [
+    0,
+    1
+  ],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "others": [
+    null,
+    {
+      "id": 1,
+      "ifs_and": [
+        0
+      ],
+      "codeType": 0,
+      "parentid": -1,
+      "actions": [
+        {
+          "target": 1,
+          "ii": 1,
+          "t": 3,
+          "ptype": "是",
+          "id": 1,
+          "value": "0;407020601;0;",
+          "index": 0,
+          "codeType": 2,
+          "type": "发送消息"
+        }
+      ],
+      "elses": [],
+      "ifs_or": [],
+      "ifs": [
+        {
+          "target": 1,
+          "ii": 0,
+          "term": "and",
+          "t": 3,
+          "ptype": "判断",
+          "id": 1,
+          "value": "<;35",
+          "index": 0,
+          "codeType": 1,
+          "type": "玩家距离"
+        }
+      ]
+    }
+  ],
+  "others_id": 1,
+  "actions": [
+    {
+      "value": 1,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "trigger": 30,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "target": 1,
+      "ii": 0,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "value": "4070209_hold;1",
+      "id": -1,
+      "index": 0,
+      "codeType": 1,
+      "type": "蓄力事件"
+    },
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "value": "40702",
+      "index": 1,
+      "codeType": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "others_num": 1
+}

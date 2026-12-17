@@ -1,0 +1,93 @@
+{
+  "trigger": 25,
+  "ifs": [
+    {
+      "value": "400136",
+      "term": "and",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "ii": 0,
+      "target": 1,
+      "index": 0,
+      "type": "技能ID"
+    }
+  ],
+  "others": [
+    {
+      "elses": [],
+      "ifs": [
+        {
+          "value": "2000",
+          "term": "and",
+          "codeType": 1,
+          "t": 3,
+          "id": 0,
+          "ptype": "判断",
+          "ii": 0,
+          "index": 0,
+          "target": 1,
+          "type": "概率"
+        }
+      ],
+      "codeType": 0,
+      "id": 0,
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "value": "0#0;0;0;1;83600_136_1_a;400136_hurt;0;0;;0;0;",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ptype": "是",
+          "ii": 1,
+          "target": 1,
+          "index": 0,
+          "type": "场景特效"
+        }
+      ],
+      "parentid": -1
+    },
+    {
+      "elses": [],
+      "ifs": [],
+      "codeType": 0,
+      "id": 1,
+      "ifs_or": [],
+      "ifs_and": [],
+      "actions": [],
+      "parentid": 0
+    },
+    {
+      "elses": [],
+      "ifs": [],
+      "codeType": 0,
+      "id": 2,
+      "ifs_or": [],
+      "ifs_and": [],
+      "actions": [],
+      "parentid": 0
+    }
+  ],
+  "name": "芙娅，蹦！",
+  "others_id": 2,
+  "ifs_or": [],
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    }
+  ],
+  "triggerName": "玩家主动技能",
+  "others_num": 3
+}

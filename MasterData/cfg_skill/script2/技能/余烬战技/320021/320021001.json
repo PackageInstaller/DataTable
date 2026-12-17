@@ -1,0 +1,203 @@
+{
+  "trigger": 32,
+  "others_num": 6,
+  "name": "",
+  "ifs": [
+    {
+      "value": "320021001",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "target": 1,
+      "index": 0,
+      "type": "监听消息"
+    }
+  ],
+  "others": [
+    {
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "500;0;1;0",
+          "t": 3,
+          "id": 0,
+          "codeType": 3,
+          "ptype": "否",
+          "ii": 1,
+          "target": 1,
+          "index": 0,
+          "type": "恢复专注值"
+        },
+        {
+          "value": "320021mp#0;=;320021mp#0;+;5",
+          "t": 3,
+          "id": 0,
+          "codeType": 3,
+          "ptype": "否",
+          "ii": 2,
+          "target": 1,
+          "index": 1,
+          "type": "运算变量"
+        }
+      ],
+      "ifs": [
+        {
+          "value": "monsterType;>=;2",
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "ptype": "判断",
+          "term": "and",
+          "ii": 0,
+          "target": 1,
+          "index": 0,
+          "type": "对象属性"
+        }
+      ],
+      "codeType": 0,
+      "parentid": -1,
+      "id": 0,
+      "actions": [
+        {
+          "value": 3,
+          "t": 3,
+          "index": 0,
+          "codeType": 2,
+          "type": "分支"
+        }
+      ],
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs_or": [],
+      "elses": [],
+      "ifs": [],
+      "codeType": 0,
+      "parentid": 0,
+      "id": 1,
+      "actions": [],
+      "ifs_and": []
+    },
+    {
+      "ifs_or": [],
+      "elses": [],
+      "ifs": [],
+      "codeType": 0,
+      "parentid": -1,
+      "id": 2,
+      "actions": [],
+      "ifs_and": []
+    },
+    {
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "500;0;1;0",
+          "t": 5,
+          "id": 3,
+          "codeType": 3,
+          "ptype": "否",
+          "ii": 1,
+          "index": 0,
+          "target": 1,
+          "type": "恢复专注值"
+        },
+        {
+          "value": "320021mp#0;=;320021mp#0;+;5",
+          "t": 5,
+          "id": 3,
+          "codeType": 3,
+          "ptype": "否",
+          "ii": 2,
+          "index": 1,
+          "target": 1,
+          "type": "运算变量"
+        }
+      ],
+      "ifs": [
+        {
+          "value": "320021mp;<=;40",
+          "t": 5,
+          "id": 3,
+          "codeType": 1,
+          "ptype": "判断",
+          "term": "and",
+          "ii": 0,
+          "target": 1,
+          "index": 0,
+          "type": "局部变量"
+        }
+      ],
+      "codeType": 0,
+      "parentid": 0,
+      "id": 3,
+      "actions": [
+        {
+          "value": "1000;0;1;0",
+          "t": 5,
+          "id": 3,
+          "codeType": 2,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "target": 1,
+          "type": "恢复专注值"
+        },
+        {
+          "value": "320021mp#0;=;320021mp#0;+;10",
+          "t": 5,
+          "id": 3,
+          "codeType": 2,
+          "ptype": "是",
+          "ii": 2,
+          "index": 1,
+          "target": 1,
+          "type": "运算变量"
+        }
+      ],
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs_or": [],
+      "elses": [],
+      "ifs": [],
+      "codeType": 0,
+      "parentid": 3,
+      "id": 4,
+      "actions": [],
+      "ifs_and": []
+    },
+    {
+      "ifs_or": [],
+      "elses": [],
+      "ifs": [],
+      "codeType": 0,
+      "parentid": 3,
+      "id": 5,
+      "actions": [],
+      "ifs_and": []
+    }
+  ],
+  "ifs_or": [],
+  "triggerName": "消息事件",
+  "others_id": 5,
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_and": [
+    0
+  ]
+}

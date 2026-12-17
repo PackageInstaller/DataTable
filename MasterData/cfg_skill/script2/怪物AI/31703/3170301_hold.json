@@ -1,0 +1,111 @@
+{
+  "others_num": 1,
+  "ifs": [
+    {
+      "value": "31703",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "怪物bid",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "3170301_hold;1",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "蓄力事件",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "name": "",
+  "others_id": 1,
+  "elses": [],
+  "others": [
+    null,
+    {
+      "ifs_or": [],
+      "id": 1,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0;0;850;3#0#-30#30;0;0;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "动作移动"
+        }
+      ],
+      "ifs": [
+        {
+          "value": "0#-35#35",
+          "ii": 0,
+          "t": 3,
+          "id": 1,
+          "codeType": 1,
+          "type": "目标方位",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "term": "and"
+        }
+      ],
+      "elses": [
+        {
+          "value": "0;0;850;0;0;0;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 1,
+          "codeType": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "否",
+          "type": "动作移动"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "value": 1,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": "0#0;300;0;1;82000_3060301_1_a;3170301_hurt;0;0;;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "ifs_and": [
+    0,
+    1
+  ]
+}

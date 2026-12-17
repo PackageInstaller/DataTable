@@ -1,0 +1,96 @@
+{
+  "ifs_and": [
+    0,
+    1
+  ],
+  "name": "",
+  "ifs": [
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "ii": 0,
+      "value": "4910108_hold;1",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 0,
+      "type": "蓄力事件"
+    },
+    {
+      "target": 1,
+      "value": "49101",
+      "t": 1,
+      "term": "and",
+      "ii": 1,
+      "id": -1,
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "others_num": 0,
+  "others": [],
+  "others_id": 0,
+  "triggerName": "蓄力事件",
+  "trigger": 30,
+  "ifs_or": [],
+  "actions": [
+    {
+      "target": 1,
+      "value": "4910108;10800000;11000000;0",
+      "t": 1,
+      "ii": 1,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 0,
+      "type": "设置CD"
+    },
+    {
+      "target": 1,
+      "value": "transform|49101|0;1;1000000;0;;0;0;0;0;0",
+      "t": 1,
+      "ii": 2,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 1,
+      "type": "临时属性"
+    },
+    {
+      "target": 1,
+      "value": "damage_add;2000;1000000;0;;0;0;0;0;0",
+      "t": 1,
+      "ii": 3,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 2,
+      "type": "临时属性"
+    },
+    {
+      "target": 1,
+      "value": "damage_sub;-2000;1000000;0;;0;0;0;0;0",
+      "t": 1,
+      "ii": 4,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 3,
+      "type": "临时属性"
+    },
+    {
+      "target": 1,
+      "value": "1500;491010901;0;",
+      "t": 1,
+      "ii": 5,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 4,
+      "type": "发送消息"
+    }
+  ]
+}

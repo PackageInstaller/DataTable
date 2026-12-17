@@ -1,0 +1,1217 @@
+{
+  "columns": [
+    "id",
+    "bossid",
+    "subtitles",
+    "txt",
+    "type",
+    "skillid",
+    "priority",
+    "music",
+    "location",
+    "cd"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "bossid": "49101;10149101;100049101",
+      "subtitles": 1,
+      "txt": "处刑神……你又从深渊爬回来了吗？",
+      "type": 1,
+      "priority": 3,
+      "music": 4910101,
+      "location": "monster"
+    },
+    {
+      "id": 2,
+      "bossid": "49101;10149101;100049101",
+      "subtitles": 1,
+      "txt": "命运没有选择你，处刑神。",
+      "type": 2,
+      "priority": 3,
+      "music": 4910102,
+      "location": "monster"
+    },
+    {
+      "id": 3,
+      "bossid": "49101;10149101;100049101",
+      "subtitles": 1,
+      "txt": "冰……在融化。被冰封的命运，要重新开始流动了，处刑神……",
+      "type": 3,
+      "priority": 3,
+      "music": 4910103,
+      "location": "monster"
+    },
+    {
+      "id": 4,
+      "bossid": "49101;10149101;100049101",
+      "subtitles": 1,
+      "txt": "与预见的命运，丝毫不差。只是……斩断这终末之线的，竟是你。",
+      "type": 3,
+      "priority": 3,
+      "music": 4910104,
+      "location": "monster"
+    },
+    {
+      "id": 5,
+      "bossid": "49101;10149101;100049101",
+      "txt": "嘿",
+      "type": 4,
+      "skillid": "4910101;4910104;4910111",
+      "music": 4910105,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 6,
+      "bossid": "49101;10149101;100049101",
+      "txt": "哈",
+      "type": 4,
+      "skillid": "4910102;4910109;4910112",
+      "music": 4910106,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 7,
+      "bossid": "49101;10149101;100049101",
+      "txt": "哼",
+      "type": 4,
+      "skillid": "4910103;4910110",
+      "music": 4910107,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 8,
+      "bossid": "49101;10149101;100049101",
+      "txt": "嘿啊",
+      "type": 4,
+      "skillid": "4910105;4910113",
+      "music": 4910108,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 9,
+      "bossid": "49101;10149101;100049101",
+      "txt": "哈啊",
+      "type": 4,
+      "skillid": "4910106;4910114",
+      "music": 4910109,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 10,
+      "bossid": "49101;10149101;100049101",
+      "txt": "哼啊",
+      "type": 4,
+      "skillid": "4910107;4910115",
+      "music": 4910110,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 11,
+      "bossid": "49101;10149101;100049101",
+      "txt": "编织。",
+      "type": 4,
+      "skillid": 4910101,
+      "music": 4910111,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 12,
+      "bossid": "49101;10149101;100049101",
+      "txt": "收束",
+      "type": 4,
+      "skillid": 4910102,
+      "music": 4910112,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 13,
+      "bossid": "49101;10149101;100049101",
+      "txt": "放肆！",
+      "type": 4,
+      "skillid": 4910103,
+      "music": 4910113,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 14,
+      "bossid": "49101;10149101;100049101",
+      "txt": "重编",
+      "type": 4,
+      "skillid": 4910104,
+      "music": 4910114,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 15,
+      "bossid": "49101;10149101;100049101",
+      "txt": "冻结命运",
+      "type": 4,
+      "skillid": 4910105,
+      "music": 4910115,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 16,
+      "bossid": "49101;10149101;100049101",
+      "txt": "挣扎，徒增丝线。",
+      "type": 4,
+      "skillid": 4910106,
+      "music": 4910116,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 17,
+      "bossid": "49101;10149101;100049101",
+      "txt": "冰封，编织，命运",
+      "type": 4,
+      "skillid": 4910107,
+      "music": 4910117,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 18,
+      "bossid": "49101;10149101;100049101",
+      "subtitles": 1,
+      "txt": "我将履行编织神的使命——尘世的命运……此刻，尽归永冻。",
+      "type": 4,
+      "skillid": 4910108,
+      "priority": 2,
+      "music": 4910118,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 19,
+      "bossid": "49101;10149101;100049101",
+      "txt": "绞杀。",
+      "type": 4,
+      "skillid": 4910109,
+      "music": 4910119,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 20,
+      "bossid": "49101;10149101;100049101",
+      "txt": "撕碎",
+      "type": 4,
+      "skillid": 4910110,
+      "music": 4910120,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 21,
+      "bossid": "49101;10149101;100049101",
+      "txt": "破裂",
+      "type": 4,
+      "skillid": 4910111,
+      "music": 4910121,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 22,
+      "bossid": "49101;10149101;100049101",
+      "txt": "断绝。",
+      "type": 4,
+      "skillid": 4910112,
+      "music": 4910122,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 23,
+      "bossid": "49101;10149101;100049101",
+      "txt": "粉碎命运",
+      "type": 4,
+      "skillid": 4910113,
+      "music": 4910123,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 24,
+      "bossid": "49101;10149101;100049101",
+      "txt": "你的故事，编织至此。",
+      "type": 4,
+      "skillid": 4910114,
+      "music": 4910124,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 25,
+      "bossid": "49101;10149101;100049101",
+      "txt": "千丝归寂，结局已定。",
+      "type": 4,
+      "skillid": 4910115,
+      "music": 4910125,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 26,
+      "bossid": "49101;10149101;100049101",
+      "subtitles": 1,
+      "txt": "命运由我编织成永恒——轮回，到此为止。",
+      "type": 4,
+      "skillid": 4910116,
+      "priority": 1,
+      "music": 4910126,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 27,
+      "bossid": "49102;10149102;100049102",
+      "subtitles": 1,
+      "txt": "处刑神……你所谓的抗争，不过是律法熄灭前的余晖罢了。\n来，给你复仇的机会。",
+      "type": 1,
+      "priority": 3,
+      "music": 4910201,
+      "location": "monster"
+    },
+    {
+      "id": 28,
+      "bossid": "49102;10149102;100049102",
+      "subtitles": 1,
+      "txt": "又可以品尝到……处刑神的血肉了。",
+      "type": 2,
+      "priority": 3,
+      "music": 4910202,
+      "location": "monster"
+    },
+    {
+      "id": 29,
+      "bossid": "49102;10149102;100049102",
+      "subtitles": 1,
+      "txt": "处刑神……不愧是你，我的挚友。",
+      "type": 3,
+      "priority": 3,
+      "music": 4910203,
+      "location": "monster"
+    },
+    {
+      "id": 30,
+      "bossid": "49102;10149102;100049102",
+      "subtitles": 1,
+      "txt": "控制这副躯壳的「眼」……并没有消亡，它只是沉入了更深的地底。逃吧，在我还能称你为「挚友」的时候……",
+      "type": 3,
+      "priority": 3,
+      "music": 4910204,
+      "location": "monster"
+    },
+    {
+      "id": 31,
+      "bossid": "49102;10149102;100049102",
+      "txt": "嘿",
+      "type": 4,
+      "skillid": "4910201;4910204",
+      "music": 4910205,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 32,
+      "bossid": "49102;10149102;100049102",
+      "txt": "哈",
+      "type": 4,
+      "skillid": "4910202;4910205",
+      "music": 4910206,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 33,
+      "bossid": "49102;10149102;100049102",
+      "txt": "哼",
+      "type": 4,
+      "skillid": "4910203;4910206",
+      "music": 4910207,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 34,
+      "bossid": "49102;10149102;100049102",
+      "txt": "嘿啊",
+      "type": 4,
+      "skillid": "4910207;4910212",
+      "music": 4910208,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 35,
+      "bossid": "49102;10149102;100049102",
+      "txt": "哈啊",
+      "type": 4,
+      "skillid": "4910208;4910213",
+      "music": 4910209,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 36,
+      "bossid": "49102;10149102;100049102",
+      "txt": "哼啊",
+      "type": 4,
+      "skillid": "4910209;4910214",
+      "music": 4910210,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 37,
+      "bossid": "49102;10149102;100049102",
+      "txt": "焚灭一切",
+      "type": 4,
+      "skillid": 4910201,
+      "music": 4910211,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 38,
+      "bossid": "49102;10149102;100049102",
+      "txt": "起来！！",
+      "type": 4,
+      "skillid": 4910202,
+      "music": 4910212,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 39,
+      "bossid": "49102;10149102;100049102",
+      "txt": "燃尽！！",
+      "type": 4,
+      "skillid": 4910203,
+      "music": 4910213,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 40,
+      "bossid": "49102;10149102;100049102",
+      "txt": "死吧",
+      "type": 4,
+      "skillid": 4910204,
+      "music": 4910214,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 41,
+      "bossid": "49102;10149102;100049102",
+      "txt": "跪下。",
+      "type": 4,
+      "skillid": 4910205,
+      "music": 4910215,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 42,
+      "bossid": "49102;10149102;100049102",
+      "txt": "毁灭！！",
+      "type": 4,
+      "skillid": 4910206,
+      "music": 4910216,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 43,
+      "bossid": "49102;10149102;100049102",
+      "txt": "燃烧！！",
+      "type": 4,
+      "skillid": 4910207,
+      "music": 4910217,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 44,
+      "bossid": "49102;10149102;100049102",
+      "txt": "化为灰烬。",
+      "type": 4,
+      "skillid": 4910208,
+      "music": 4910218,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 45,
+      "bossid": "49102;10149102;100049102",
+      "txt": "就这？",
+      "type": 4,
+      "skillid": 4910209,
+      "music": 4910219,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 46,
+      "bossid": "49102;10149102;100049102",
+      "subtitles": 1,
+      "txt": "伊雷狄奉斯……你已经毫无价值了。吾乃「米莱之眼」，汝等旧律的终焉——此刻，世界将在祂的注视下重写。",
+      "type": 4,
+      "skillid": 4910210,
+      "priority": 2,
+      "music": 4910220,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 47,
+      "bossid": "49102;10149102;100049102",
+      "subtitles": 1,
+      "txt": "世界，归零。",
+      "type": 4,
+      "skillid": 4910211,
+      "priority": 1,
+      "music": 4910221,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 48,
+      "bossid": "49102;10149102;100049102",
+      "txt": "肃清。",
+      "type": 4,
+      "skillid": 4910212,
+      "music": 4910222,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 49,
+      "bossid": "49102;10149102;100049102",
+      "txt": "注视。",
+      "type": 4,
+      "skillid": 4910213,
+      "music": 4910223,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 50,
+      "bossid": "49102;10149102;100049102",
+      "txt": "徒劳。",
+      "type": 4,
+      "skillid": 4910214,
+      "music": 4910224,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 51,
+      "bossid": 10140105,
+      "subtitles": 1,
+      "txt": "又一位亵渎这座王城的异乡人吗……",
+      "type": 1,
+      "priority": 3,
+      "music": 4010501,
+      "location": "monster"
+    },
+    {
+      "id": 52,
+      "bossid": 10140105,
+      "subtitles": 1,
+      "txt": "就此长眠吧。",
+      "type": 2,
+      "priority": 3,
+      "music": 4010502,
+      "location": "monster"
+    },
+    {
+      "id": 53,
+      "bossid": 10140105,
+      "subtitles": 1,
+      "txt": "处刑神……您回来了吗？",
+      "type": 3,
+      "priority": 3,
+      "music": 4010503,
+      "location": "monster"
+    },
+    {
+      "id": 54,
+      "bossid": 10140105,
+      "txt": "嘿",
+      "type": 4,
+      "skillid": "4010501;4010504",
+      "music": 4010505,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 55,
+      "bossid": 10140105,
+      "txt": "哈",
+      "type": 4,
+      "skillid": "4010502;4010505",
+      "music": 4010506,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 56,
+      "bossid": 10140105,
+      "txt": "哼",
+      "type": 4,
+      "skillid": "4010503;4010506",
+      "music": 4010507,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 57,
+      "bossid": 10140105,
+      "txt": "嘿啊",
+      "type": 4,
+      "skillid": "4010512;4010507",
+      "music": 4010508,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 58,
+      "bossid": 10140105,
+      "txt": "哈啊",
+      "type": 4,
+      "skillid": "4010513;4010508",
+      "music": 4010509,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 59,
+      "bossid": 10140105,
+      "txt": "哼啊",
+      "type": 4,
+      "skillid": "4010514;4010509",
+      "music": 4010510,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 60,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010501,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 61,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010502,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 62,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010503,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 63,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010504,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 64,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010505,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 65,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010506,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 66,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010507,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 67,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010508,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 68,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010509,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 69,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010510,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 70,
+      "bossid": 10140105,
+      "subtitles": 1,
+      "txt": "我的光明，抵御着黑暗——\n我是处刑神的神祇骑士，绝不会倒下！",
+      "type": 4,
+      "skillid": 4010511,
+      "priority": 2,
+      "music": 4010511,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 71,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010512,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 72,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010513,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 73,
+      "bossid": 10140105,
+      "type": 4,
+      "skillid": 4010514,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 74,
+      "bossid": "40107;10140107;10240107;10340107",
+      "subtitles": 1,
+      "txt": "汝的命运已被编织……放弃挣扎吧。",
+      "type": 1,
+      "priority": 3,
+      "music": 4010701,
+      "location": "monster"
+    },
+    {
+      "id": 75,
+      "bossid": "40107;10140107;10240107;10340107",
+      "subtitles": 1,
+      "txt": "安分地……成为丝线。",
+      "type": 2,
+      "priority": 3,
+      "music": 4010702,
+      "location": "monster"
+    },
+    {
+      "id": 76,
+      "bossid": "40107;10140107;10240107;10340107",
+      "subtitles": 1,
+      "txt": "线断了吗？原来……命运织线之外，是这样安静。",
+      "type": 3,
+      "priority": 3,
+      "music": 4010703,
+      "location": "monster"
+    },
+    {
+      "id": 77,
+      "bossid": "40107;10140107;10240107;10340107",
+      "txt": "嘿",
+      "type": 4,
+      "skillid": "4010701;4010704;4010707",
+      "music": 4010705,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 78,
+      "bossid": "40107;10140107;10240107;10340107",
+      "txt": "哈",
+      "type": 4,
+      "skillid": "4010702;4010704",
+      "music": 4010706,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 79,
+      "bossid": "40107;10140107;10240107;10340107",
+      "txt": "哼",
+      "type": 4,
+      "skillid": "4010703;4010705",
+      "music": 4010707,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 80,
+      "bossid": "40107;10140107;10240107;10340107",
+      "txt": "嘿啊",
+      "type": 4,
+      "skillid": "4010708;40107011",
+      "music": 4010708,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 81,
+      "bossid": "40107;10140107;10240107;10340107",
+      "txt": "哈啊",
+      "type": 4,
+      "skillid": "4010709;40107012",
+      "music": 4010709,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 82,
+      "bossid": "40107;10140107;10240107;10340107",
+      "txt": "哼啊",
+      "type": 4,
+      "skillid": "4010710;40107013",
+      "music": 4010710,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 83,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010701,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 84,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010702,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 85,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010703,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 86,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010704,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 87,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010705,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 88,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010706,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 89,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010707,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 90,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010708,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 91,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010709,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 92,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010710,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 93,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010711,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 94,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010712,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 95,
+      "bossid": "40107;10140107;10240107;10340107",
+      "skillid": 4010713,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 96,
+      "bossid": 10340901,
+      "subtitles": 1,
+      "txt": "呃——！我……替斩龙血姬大人，把挡路的家伙，砸扁！",
+      "type": 1,
+      "priority": 3,
+      "music": 4090101,
+      "location": "monster"
+    },
+    {
+      "id": 97,
+      "bossid": 10340901,
+      "subtitles": 1,
+      "txt": "哈……又一块……砸不烂的好骨头。",
+      "type": 2,
+      "priority": 3,
+      "music": 4090102,
+      "location": "monster"
+    },
+    {
+      "id": 98,
+      "bossid": 10340901,
+      "subtitles": 1,
+      "txt": "斩龙血姬大人……我好像，搞砸了……",
+      "type": 3,
+      "priority": 3,
+      "music": 4090103,
+      "location": "monster"
+    },
+    {
+      "id": 99,
+      "bossid": 10340901,
+      "txt": "嘿",
+      "type": 4,
+      "skillid": "4090101;4090104",
+      "music": 4090105,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 100,
+      "bossid": 10340901,
+      "txt": "哈",
+      "type": 4,
+      "skillid": "4090102;4090105",
+      "music": 4090106,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 101,
+      "bossid": 10340901,
+      "txt": "哼",
+      "type": 4,
+      "skillid": "4090103;4090106",
+      "music": 4090107,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 102,
+      "bossid": 10340901,
+      "txt": "嘿啊",
+      "type": 4,
+      "skillid": 4090107,
+      "music": 4090108,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 103,
+      "bossid": 10340901,
+      "txt": "哈啊",
+      "type": 4,
+      "skillid": 4090108,
+      "music": 4090109,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 104,
+      "bossid": 10340901,
+      "txt": "哼啊",
+      "type": 4,
+      "skillid": 4090109,
+      "music": 4090110,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 105,
+      "bossid": 40901,
+      "skillid": 4090101,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 106,
+      "bossid": 40901,
+      "skillid": 4090102,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 107,
+      "bossid": 40901,
+      "skillid": 4090103,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 108,
+      "bossid": 40901,
+      "skillid": 4090104,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 109,
+      "bossid": 40901,
+      "skillid": 4090105,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 110,
+      "bossid": 40901,
+      "skillid": 4090106,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 111,
+      "bossid": 40901,
+      "skillid": 4090107,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 112,
+      "bossid": 40901,
+      "skillid": 4090108,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 113,
+      "bossid": 40901,
+      "skillid": 4090109,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 114,
+      "bossid": 10340801,
+      "subtitles": 1,
+      "txt": "来吧。我的枪……已许久未曾沾染新的血了。",
+      "type": 1,
+      "priority": 3,
+      "music": 4080101,
+      "location": "monster"
+    },
+    {
+      "id": 115,
+      "bossid": 10340801,
+      "subtitles": 1,
+      "txt": "此锋之下，皆是王土。",
+      "type": 2,
+      "priority": 3,
+      "music": 4080102,
+      "location": "monster"
+    },
+    {
+      "id": 116,
+      "bossid": 10340801,
+      "subtitles": 1,
+      "txt": "无名的骑士……我向你致敬。",
+      "type": 3,
+      "priority": 3,
+      "music": 4080104,
+      "location": "monster"
+    },
+    {
+      "id": 117,
+      "bossid": 10340801,
+      "txt": "嘿",
+      "type": 4,
+      "skillid": "4080101;4080104",
+      "music": 4080105,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 118,
+      "bossid": 10340801,
+      "txt": "哈",
+      "type": 4,
+      "skillid": "4080102;4080105",
+      "music": 4080106,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 119,
+      "bossid": 10340801,
+      "txt": "哼",
+      "type": 4,
+      "skillid": "4080103;4080106",
+      "music": 4080107,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 120,
+      "bossid": 10340801,
+      "txt": "嘿啊",
+      "type": 4,
+      "skillid": 4080107,
+      "music": 4080108,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 121,
+      "bossid": 10340801,
+      "txt": "哈啊",
+      "type": 4,
+      "skillid": 4080108,
+      "music": 4080109,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 122,
+      "bossid": 10340801,
+      "txt": "哼啊",
+      "type": 4,
+      "skillid": 4080109,
+      "music": 4080110,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 123,
+      "bossid": 10340801,
+      "skillid": 4080101,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 124,
+      "bossid": 10340801,
+      "skillid": 4080102,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 125,
+      "bossid": 10340801,
+      "skillid": 4080103,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 126,
+      "bossid": 10340801,
+      "skillid": 4080104,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 127,
+      "bossid": 10340801,
+      "skillid": 4080105,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 128,
+      "bossid": 10340801,
+      "skillid": 4080106,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 129,
+      "bossid": 10340801,
+      "skillid": 4080107,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 130,
+      "bossid": 10340801,
+      "skillid": 4080108,
+      "location": "monster",
+      "cd": 3000
+    },
+    {
+      "id": 131,
+      "bossid": 10340801,
+      "skillid": 4080109,
+      "location": "monster",
+      "cd": 3000
+    }
+  ]
+}

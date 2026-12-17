@@ -13,61 +13,173 @@
   "rows": [
     {
       "id": 1,
-      "name": "神躯1皮肤",
+      "name": "终焉律法之剑",
       "quality": 4,
+      "listicon": "wq_282001",
+      "showicon": 282001,
+      "scope_type": 320,
+      "scope": 10007,
+      "xs": 1
+    },
+    {
+      "id": 2,
+      "name": "祸津神狩太刀-天照",
+      "quality": 4,
+      "listicon": "wq_282002",
+      "showicon": 282002,
       "scope_type": 315,
       "scope": "10010;10011",
       "xs": 1
     },
     {
-      "id": 2,
-      "name": "神躯2皮肤",
+      "id": 3,
+      "name": "悲歌琴弓",
       "quality": 4,
-      "scope_type": 305,
-      "scope": "10012;10013",
+      "listicon": "wq_282003",
+      "showicon": 282003,
+      "scope_type": 309,
+      "scope": 10018,
+      "condition": "serverlaunched_time;>=;2",
       "xs": 1
     },
     {
-      "id": 3,
-      "name": "神躯3皮肤",
+      "id": 4,
+      "name": "炽天守护之翼",
       "quality": 4,
+      "listicon": "wq_282004",
+      "showicon": 282004,
+      "scope_type": "305;319",
+      "scope": "10012;10013",
+      "condition": "serverlaunched_time;>=;35",
+      "xs": 1
+    },
+    {
+      "id": 5,
+      "name": "流光绽放双剑",
+      "quality": 5,
+      "listicon": "wq_282005",
+      "showicon": 282005,
+      "scope_type": 303,
+      "scope": "10005;10006",
+      "condition": "serverlaunched_time;>=;7",
+      "xs": 1
+    },
+    {
+      "id": 6,
+      "name": "永恒挚爱花束",
+      "quality": 5,
+      "listicon": "wq_282006",
+      "showicon": 282006,
       "scope_type": 311,
       "scope": 10020,
       "xs": 1
     },
     {
-      "id": 4,
-      "name": "神躯4皮肤",
-      "quality": 4,
-      "scope_type": 316,
-      "scope": 10008,
-      "condition": "giftpack_monthlygift;>=;2",
+      "id": 7,
+      "name": "黑白双龙拳套",
+      "quality": 5,
+      "listicon": "wq_282007",
+      "showicon": 282007,
+      "scope_type": 301,
+      "scope": 10002,
+      "condition": "serverlaunched_time;>=;35",
       "xs": 1
     },
     {
-      "id": 4,
-      "name": "神躯5皮肤",
+      "id": 8,
+      "name": "三叶音玩偶太刀",
+      "quality": 4,
+      "listicon": "wq_282008",
+      "showicon": 282008,
+      "scope_type": 315,
+      "scope": "10010;10011"
+    },
+    {
+      "id": 9,
+      "name": "空想刺剑",
+      "quality": 4,
+      "listicon": "wq_282009",
+      "showicon": 282009,
+      "scope_type": 302,
+      "scope": 10004
+    },
+    {
+      "id": 10,
+      "name": "蕉蕉匕首",
+      "quality": 4,
+      "listicon": "wq_282010",
+      "showicon": 282010,
+      "scope_type": 318,
+      "scope": 10001
+    },
+    {
+      "id": 11,
+      "name": "编织命定冰刃",
+      "quality": 4,
+      "listicon": "wq_282011",
+      "showicon": 282011,
+      "scope_type": 320,
+      "scope": 10007,
+      "condition": "serverlaunched_time;>=;63",
+      "xs": 1
+    },
+    {
+      "id": 12,
+      "name": "黄金大剑",
       "quality": 5,
+      "listicon": "wq_282012",
+      "showicon": 282012,
       "scope_type": 315,
       "scope": "10010;10011",
+      "condition": "serverlaunched_time;>=;15",
       "xs": 1
     },
     {
-      "id": 5,
-      "name": "神躯6皮肤",
+      "id": 13,
+      "name": "悲歌烛火长枪",
       "quality": 5,
-      "scope_type": 301,
-      "scope": "10001;10002",
-      "condition": "giftpack_monthlygift;>=;4",
+      "listicon": "wq_282013",
+      "showicon": 282013,
+      "scope_type": 314,
+      "scope": 10003
+    },
+    {
+      "id": 14,
+      "name": "绯色太刀-落樱",
+      "quality": 5,
+      "listicon": "wq_282014",
+      "showicon": 282014,
+      "scope_type": 316,
+      "scope": 10008
+    },
+    {
+      "id": 15,
+      "name": "朱雀连弩",
+      "quality": 5,
+      "listicon": "wq_282015",
+      "showicon": 282015,
+      "scope_type": 322,
+      "scope": 10017,
+      "condition": "serverlaunched_time;>=;63",
       "xs": 1
     },
     {
-      "id": 6,
-      "name": "神躯7皮肤",
+      "id": 16,
+      "name": "时之刃-克诺罗斯",
       "quality": 5,
-      "scope_type": 303,
-      "scope": "10005;10006",
-      "condition": "giftpack_monthlygift;>=;6"
+      "listicon": "wq_282016",
+      "showicon": 282016,
+      "scope_type": 320,
+      "scope": 10007
+    },
+    {
+      "id": 17,
+      "name": "外神嗣裔",
+      "quality": 5,
+      "listicon": "wq_282017",
+      "showicon": 282017,
+      "scope_type": 308,
+      "scope": 10016
     }
   ]
 }

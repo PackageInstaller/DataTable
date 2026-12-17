@@ -1,0 +1,86 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "310003",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "310003",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "trigger": 25,
+  "others_id": 0,
+  "ifs_or": [],
+  "elses": [],
+  "others": [],
+  "actions": [
+    {
+      "value": "310003;1000;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": "damage_sub|310003|0;99900;500;0;;0;0;0;0;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "all_damage_res|310003|0;99900;500;0;;0;0;0;0;0;0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "310003;0;0;250;9;310003a;hold_ad5b;400;1|310003b|1;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "ptype": "是",
+      "type": "蓄力"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "name": "",
+  "triggerName": "玩家主动技能"
+}

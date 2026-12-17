@@ -1,0 +1,83 @@
+{
+  "others_num": 0,
+  "name": "",
+  "actions": [
+    {
+      "value": "spell_ap7;0;0;0;0;0;0;0",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;0;0;5;83500_320003_1;0;0;0;;0",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "heal_add|320003|0;-9000;120000;0;83500_320003_2;0;0;5#-2#0;0",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 2,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "normal_speed|320003|0;2000;120000;0;;0;0;5;0",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 2,
+      "index": 3,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "normal_puncture|320003|0;1000;120000;0;;0;0;5;0",
+      "id": -1,
+      "t": 1,
+      "target": 1,
+      "ii": 5,
+      "codeType": 2,
+      "index": 4,
+      "ptype": "是",
+      "type": "临时属性"
+    }
+  ],
+  "others_id": 0,
+  "ifs_or": [],
+  "ifs_and": [
+    0
+  ],
+  "trigger": 30,
+  "ifs": [
+    {
+      "value": "320003_hold",
+      "id": -1,
+      "t": 1,
+      "ptype": "判断",
+      "target": 1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "term": "and",
+      "type": "蓄力事件"
+    }
+  ],
+  "triggerName": "蓄力事件",
+  "others": []
+}

@@ -1,0 +1,85 @@
+{
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [],
+  "name": "script2/技能/余烬战技/320010/320010_hold",
+  "others_num": 0,
+  "triggerName": "玩家主动技能",
+  "others_id": 0,
+  "actions": [
+    {
+      "value": "320010;10;;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "0#0;0;0;1#8#10;83500_320010_3;320010_hurt_1;0;1;;83500_320010_1",
+      "ptype": "是",
+      "t": 1,
+      "ii": 2,
+      "index": 1,
+      "codeType": 2,
+      "id": -1,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;1#5#10;83500_320010_2;0;0;1;;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 3,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "type": "场景特效"
+    },
+    {
+      "value": ";2;0;5000;2;;guide_ap1b;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "ii": 4,
+      "id": -1,
+      "codeType": 2,
+      "index": 3,
+      "target": 1,
+      "type": "蓄力"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 25,
+  "ifs": [
+    {
+      "value": "320010",
+      "ptype": "判断",
+      "t": 1,
+      "ii": 0,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "320010",
+      "ptype": "判断",
+      "t": 1,
+      "ii": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "type": "技能ID"
+    }
+  ]
+}

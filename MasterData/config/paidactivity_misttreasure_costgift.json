@@ -1,0 +1,40 @@
+{
+  "columns": [
+    "id",
+    "function_id",
+    "cost",
+    "gift",
+    "misttreasure_cost",
+    "misttreasure_floor",
+    "misttreasure_taskreload"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "function_id": 107,
+      "cost": "310006;1000",
+      "gift": 3010805,
+      "misttreasure_cost": "310007;1",
+      "misttreasure_floor": 20,
+      "misttreasure_taskreload": 7
+    },
+    {
+      "id": 2,
+      "function_id": 207,
+      "cost": "310017;1000",
+      "gift": 3020805,
+      "misttreasure_cost": "310018;1",
+      "misttreasure_floor": 20,
+      "misttreasure_taskreload": 7
+    },
+    {
+      "id": 3,
+      "function_id": 307,
+      "cost": "310001;1000",
+      "gift": 3030805,
+      "misttreasure_cost": "310002;1",
+      "misttreasure_floor": 20,
+      "misttreasure_taskreload": 7
+    }
+  ]
+}

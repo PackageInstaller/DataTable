@@ -1,0 +1,134 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "2500",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "概率",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "4901905",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "检查CD",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "目标方位",
+      "target": 1,
+      "index": 2,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "49019",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "怪物bid",
+      "target": 1,
+      "index": 3,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "1",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "AI优先级",
+      "target": 1,
+      "index": 4,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "1",
+      "ii": 5,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "调试模式",
+      "target": 1,
+      "index": 5,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "name": "",
+  "triggerName": "怪物警觉",
+  "trigger": 26,
+  "others": [],
+  "actions": [
+    {
+      "value": "4901905;0;0;600;6;4901905_hold;attack_4_1;1500;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": "4901905;5000;10000;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 2,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": ";0;0;3#0#0#0#0;0;0;0;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 3,
+      "target": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    }
+  ],
+  "ifs_or": [],
+  "others_id": 0,
+  "elses": [],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "columns": [
+    "id",
+    "function_id",
+    "name",
+    "cost",
+    "purchase_limit",
+    "discount‌_txt",
+    "gift"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "function_id": 102,
+      "name": "深爱免费礼包",
+      "purchase_limit": 1,
+      "gift": 3010901
+    },
+    {
+      "id": 2,
+      "function_id": 102,
+      "name": "挚爱进阶礼包",
+      "cost": "104;388",
+      "purchase_limit": 3,
+      "discount‌_txt": 8000,
+      "gift": 3010902
+    },
+    {
+      "id": 3,
+      "function_id": 102,
+      "name": "真爱豪华礼包",
+      "cost": "104;1688",
+      "purchase_limit": 5,
+      "discount‌_txt": 7000,
+      "gift": 3010903
+    },
+    {
+      "id": 4,
+      "function_id": 105,
+      "name": "冰蓝玫瑰",
+      "cost": "310009;8",
+      "purchase_limit": 6,
+      "gift": 3011001
+    },
+    {
+      "id": 5,
+      "function_id": 105,
+      "name": "流光绽放双剑",
+      "cost": "310009;4",
+      "purchase_limit": 6,
+      "gift": 3011002
+    },
+    {
+      "id": 6,
+      "function_id": 105,
+      "name": "神扉之钥",
+      "cost": "310009;1",
+      "purchase_limit": 2,
+      "gift": 3011003
+    },
+    {
+      "id": 7,
+      "function_id": 105,
+      "name": "陨神魂晶",
+      "cost": "310009;1",
+      "purchase_limit": 5,
+      "gift": 3011004
+    },
+    {
+      "id": 8,
+      "function_id": 105,
+      "name": "神躯碎片24小时",
+      "cost": "310009;1",
+      "purchase_limit": 5,
+      "gift": 3011005
+    },
+    {
+      "id": 9,
+      "function_id": 105,
+      "name": "无主的噩魂",
+      "cost": "310009;1",
+      "purchase_limit": 5,
+      "gift": 3011008
+    },
+    {
+      "id": 10,
+      "function_id": 105,
+      "name": "神诞魂种",
+      "cost": "310009;1",
+      "purchase_limit": 5,
+      "gift": 3011009
+    },
+    {
+      "id": 11,
+      "function_id": 105,
+      "name": "寄魂之叶",
+      "cost": "310009;1",
+      "purchase_limit": 10,
+      "gift": 3011010
+    },
+    {
+      "id": 12,
+      "function_id": 205,
+      "name": "阿耆尼",
+      "cost": "310016;8",
+      "purchase_limit": 6,
+      "gift": 3021001
+    },
+    {
+      "id": 13,
+      "function_id": 205,
+      "name": "黑白双龙拳套",
+      "cost": "310016;4",
+      "purchase_limit": 6,
+      "gift": 3021002
+    },
+    {
+      "id": 14,
+      "function_id": 205,
+      "name": "炽天守护之翼",
+      "cost": "310016;2",
+      "purchase_limit": 6,
+      "gift": 3021003
+    },
+    {
+      "id": 15,
+      "function_id": 205,
+      "name": "神扉之钥",
+      "cost": "310016;1",
+      "purchase_limit": 2,
+      "gift": 3021004
+    },
+    {
+      "id": 16,
+      "function_id": 205,
+      "name": "陨神魂晶",
+      "cost": "310016;1",
+      "purchase_limit": 5,
+      "gift": 3021005
+    },
+    {
+      "id": 17,
+      "function_id": 205,
+      "name": "神躯碎片24小时",
+      "cost": "310016;1",
+      "purchase_limit": 5,
+      "gift": 3021006
+    },
+    {
+      "id": 18,
+      "function_id": 205,
+      "name": "神诞魂种",
+      "cost": "310016;1",
+      "purchase_limit": 5,
+      "gift": 3021007
+    },
+    {
+      "id": 19,
+      "function_id": 205,
+      "name": "无主的噩魂",
+      "cost": "310016;1",
+      "purchase_limit": 5,
+      "gift": 3021008
+    },
+    {
+      "id": 20,
+      "function_id": 205,
+      "name": "寄魂之叶",
+      "cost": "310016;1",
+      "purchase_limit": 10,
+      "gift": 3021009
+    },
+    {
+      "id": 21,
+      "function_id": 305,
+      "name": "建御雷碎片",
+      "cost": "310016;8",
+      "purchase_limit": 6,
+      "gift": 3031001
+    },
+    {
+      "id": 22,
+      "function_id": 305,
+      "name": "黑白双龙拳套",
+      "cost": "310016;4",
+      "purchase_limit": 6,
+      "gift": 3031002
+    },
+    {
+      "id": 23,
+      "function_id": 305,
+      "name": "编织命定冰刃",
+      "cost": "310016;2",
+      "purchase_limit": 6,
+      "gift": 3031003
+    },
+    {
+      "id": 24,
+      "function_id": 305,
+      "name": "神扉之钥",
+      "cost": "310016;1",
+      "purchase_limit": 2,
+      "gift": 3031004
+    },
+    {
+      "id": 25,
+      "function_id": 305,
+      "name": "陨神魂晶",
+      "cost": "310016;1",
+      "purchase_limit": 5,
+      "gift": 3031005
+    },
+    {
+      "id": 26,
+      "function_id": 305,
+      "name": "神躯碎片24小时",
+      "cost": "310016;1",
+      "purchase_limit": 5,
+      "gift": 3031006
+    },
+    {
+      "id": 27,
+      "function_id": 305,
+      "name": "神诞魂种",
+      "cost": "310016;1",
+      "purchase_limit": 5,
+      "gift": 3031007
+    },
+    {
+      "id": 28,
+      "function_id": 305,
+      "name": "无主的噩魂",
+      "cost": "310016;1",
+      "purchase_limit": 5,
+      "gift": 3031008
+    },
+    {
+      "id": 29,
+      "function_id": 305,
+      "name": "寄魂之叶",
+      "cost": "310016;1",
+      "purchase_limit": 10,
+      "gift": 3031009
+    }
+  ]
+}

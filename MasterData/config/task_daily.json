@@ -6,55 +6,106 @@
     "task_id",
     "guide",
     "gift",
-    "gift2"
+    "gift2",
+    "restriction"
   ],
   "rows": [
     {
       "id": 1,
-      "name": "提升任意谒魂者等级1次",
+      "name": "每日登陆",
       "type": 1,
-      "task_id": "5|1|0",
-      "guide": "2;evt_clickAllRoleBtn",
+      "task_id": "87|1|0",
       "gift": 801,
       "gift2": "2|activity_value;+;10"
     },
     {
       "id": 2,
-      "name": "提升任意武器等级1次",
+      "name": "提升谒魂者六祗纹1次",
       "type": 1,
-      "task_id": "35|1|0",
-      "guide": "1;请前往梅尔维娅处进行武器强化",
+      "task_id": "97|1|0",
+      "guide": "2;evt_clickAllRoleBtn",
       "gift": 801,
-      "gift2": "2|activity_value;+;10"
+      "gift2": "2|activity_value;+;10",
+      "restriction": "reputationlevel;>=;2"
     },
     {
       "id": 3,
-      "name": "提升任意谒魂者技能1次",
+      "name": "神躯挂机奖励领取1次",
       "type": 1,
-      "task_id": "69|1|0",
-      "guide": "2;evt_clickAllRoleBtn",
+      "task_id": "98|1|0",
+      "guide": "1;请前往神像领取神躯挂机奖励",
+      "gift": 801,
+      "gift2": "2|activity_value;+;10",
+      "restriction": "getitem_X;1900;>=;1"
+    },
+    {
+      "id": 4,
+      "name": "谒魂者诞生10次",
+      "type": 1,
+      "task_id": "26|10|0",
+      "guide": "2;evt_clickKachiBtn",
+      "gift": 801,
+      "gift2": "2|activity_value;+;10",
+      "restriction": "reputationlevel;>=;2"
+    },
+    {
+      "id": 5,
+      "name": "神格召唤3次",
+      "type": 1,
+      "task_id": "29|3|0",
+      "guide": "2;eevt_godhoodKachi1",
+      "gift": 801,
+      "gift2": "2|activity_value;+;10",
+      "restriction": "dmj_count;>=;1"
+    },
+    {
+      "id": 6,
+      "name": "神躯淬炼1次",
+      "type": 1,
+      "task_id": "88|1|0",
+      "guide": "1;请前往神像进行神躯淬炼",
+      "gift": 801,
+      "gift2": "2|activity_value;+;10",
+      "restriction": "getitem_X;1900;>=;1"
+    },
+    {
+      "id": 7,
+      "name": "挑战无昼回响1次",
+      "type": 1,
+      "task_id": "90|1|0",
+      "guide": "2;evt_clickNightTowerBtn",
+      "gift": 802,
+      "gift2": "2|activity_value;+;20",
+      "restriction": "reputationlevel;>=;4"
+    },
+    {
+      "id": 8,
+      "name": "提升任意武器等级1次",
+      "type": 1,
+      "task_id": "35|1|0",
+      "guide": "2;wuqiqianghua",
+      "gift": 801,
+      "gift2": "2|activity_value;+;10",
+      "restriction": "talkwith_(X1-X2-X3);20270101;20270104;20270201;20270202;=;1"
+    },
+    {
+      "id": 9,
+      "name": "击杀首领敌人1个",
+      "type": 1,
+      "task_id": "10|1|0",
       "gift": 801,
       "gift2": "2|activity_value;+;10"
     },
     {
-      "id": 4,
-      "name": "击败任意首领级怪物1个",
-      "type": 1,
-      "task_id": "10|1|0",
-      "gift": 802,
-      "gift2": "2|activity_value;+;20"
-    },
-    {
-      "id": 5,
-      "name": "累计开启宝箱5个",
+      "id": 10,
+      "name": "开启宝箱5个",
       "type": 1,
       "task_id": "12|5|0",
-      "guide": "1;请探索大世界寻找隐藏的宝箱吧！",
-      "gift": 802,
-      "gift2": "2|activity_value;+;20"
+      "gift": 801,
+      "gift2": "2|activity_value;+;10"
     },
     {
-      "id": 6,
+      "id": 11,
       "name": "进行1次炼金术",
       "type": 1,
       "task_id": "41|1|0",
@@ -63,7 +114,7 @@
       "gift2": "2|activity_value;+;10"
     },
     {
-      "id": 7,
+      "id": 12,
       "name": "进行1次烹饪",
       "type": 1,
       "task_id": "39|1|0",
@@ -72,13 +123,13 @@
       "gift2": "2|activity_value;+;10"
     },
     {
-      "id": 8,
+      "id": 13,
       "name": "发布1条谏言",
       "type": 1,
       "task_id": "14|1|0",
       "guide": "1;通过随身包裹使用忆痕翎羽可发布留言",
-      "gift": 802,
-      "gift2": "2|activity_value;+;20"
+      "gift": 801,
+      "gift2": "2|activity_value;+;10"
     },
     {
       "id": 101,

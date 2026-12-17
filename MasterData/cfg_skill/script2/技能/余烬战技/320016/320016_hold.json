@@ -1,0 +1,72 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "320016_hold",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "spell_ad9;0;0;0;0;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;5305;0;1;83500_320016_3;320016_hurt;0;0;;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "83500_320016_2;6;0;0#0#0;1|2;5000;2;0;0;0;0;300;0;0;0;0;0;",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": "0#0;50;0;5;83500_320016_1;0;0;0;;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 3,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    }
+  ],
+  "trigger": 30,
+  "others_id": 0,
+  "triggerName": "蓄力事件",
+  "ifs_or": []
+}

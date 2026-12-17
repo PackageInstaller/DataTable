@@ -1,0 +1,242 @@
+{
+  "trigger": 30,
+  "others": [
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "magic_fire_puncture|5020502|0;1;10000;0;;0;0;5;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "ptype": "是",
+          "target": 1,
+          "index": 0,
+          "type": "临时属性"
+        }
+      ],
+      "id": 0,
+      "elses": [],
+      "ifs_or": [],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;1;205;4",
+          "codeType": 1,
+          "term": "and",
+          "t": 3,
+          "id": 0,
+          "index": 0,
+          "ptype": "判断",
+          "ii": 0,
+          "target": 1,
+          "type": "角色属性"
+        },
+        {
+          "value": "weaponType;in;9|10|11|12|13;0;0",
+          "codeType": 1,
+          "term": "and",
+          "t": 3,
+          "id": 0,
+          "index": 1,
+          "ptype": "判断",
+          "ii": 1,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0,
+        1
+      ]
+    },
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1000;0;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 1,
+          "ii": 1,
+          "ptype": "是",
+          "target": 1,
+          "index": 0,
+          "type": "恢复血量"
+        }
+      ],
+      "id": 1,
+      "elses": [],
+      "ifs_or": [],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;15;205;0",
+          "codeType": 1,
+          "term": "and",
+          "t": 3,
+          "id": 1,
+          "target": 1,
+          "ptype": "判断",
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "5020501;3000|time20501|0|1;-1000;0;0;0;4|role205_3|2|3",
+          "codeType": 2,
+          "t": 3,
+          "id": 2,
+          "index": 0,
+          "ptype": "是",
+          "target": 1,
+          "ii": 1,
+          "type": "设置CD"
+        },
+        {
+          "value": "502050202;10000;0;0;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "index": 1,
+          "id": 2,
+          "ptype": "是",
+          "target": 1,
+          "ii": 2,
+          "type": "设置CD"
+        }
+      ],
+      "id": 2,
+      "elses": [],
+      "ifs_and": [
+        0,
+        1
+      ],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "role205_3;>;0",
+          "codeType": 1,
+          "index": 0,
+          "t": 3,
+          "id": 2,
+          "term": "and",
+          "ptype": "判断",
+          "ii": 0,
+          "target": 1,
+          "type": "战斗属性"
+        },
+        {
+          "value": "502050202",
+          "codeType": 1,
+          "t": 3,
+          "target": 1,
+          "id": 2,
+          "ii": 1,
+          "ptype": "判断",
+          "index": 1,
+          "term": "and",
+          "type": "检查CD"
+        }
+      ],
+      "ifs_or": []
+    }
+  ],
+  "actions": [
+    {
+      "value": "0#0;420;0;0;84000_5020502_1_b;0;0;0;;;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "ptype": "是",
+      "target": 1,
+      "index": 0,
+      "type": "场景特效"
+    },
+    {
+      "value": "fire_3|5020502|0;1;10000;0;84000_5020502_4_a;0;0;5;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "ptype": "是",
+      "target": 1,
+      "index": 1,
+      "type": "临时属性"
+    },
+    {
+      "value": "fire_damage_add|5020502|0;3000;10000;0;;0;0;5;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "ptype": "是",
+      "target": 1,
+      "index": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": "0#0;420;0;1;84000_5020502_1_a;role_5020502b_hurt;0;0;;;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "ptype": "是",
+      "target": 1,
+      "index": 3,
+      "type": "场景特效"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 4,
+      "type": "分支"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 5,
+      "type": "分支"
+    },
+    {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 6,
+      "type": "分支"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "蓄力事件",
+  "name": "",
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "5020502b;1",
+      "codeType": 1,
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "判断",
+      "ii": 0,
+      "target": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_or": [],
+  "others_id": 2
+}

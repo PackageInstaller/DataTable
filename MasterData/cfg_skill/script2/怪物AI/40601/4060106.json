@@ -1,0 +1,59 @@
+{
+  "ifs": [
+    {
+      "value": "40601",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "type": "怪物bid",
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "4060106",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "监听消息",
+      "term": "and",
+      "index": 1,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ],
+  "name": "",
+  "triggerName": "怪物警觉",
+  "actions": [
+    {
+      "value": ";0;0;3#0;0;0;",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "动作移动",
+      "target": 1,
+      "index": 0,
+      "codeType": 2,
+      "ptype": "是"
+    },
+    {
+      "value": "4060106_hold;0;5;700;6;4060106_hold;spell_5_special_spell_2;2750;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "type": "蓄力",
+      "target": 1,
+      "index": 1,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs_or": []
+}

@@ -1,0 +1,64 @@
+{
+  "name": "白色污染",
+  "trigger": 25,
+  "triggerName": "玩家主动技能",
+  "ifs": [
+    {
+      "id": -1,
+      "t": 1,
+      "index": 0,
+      "ii": 0,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "target": 1,
+      "type": "检查CD",
+      "value": "310018"
+    },
+    {
+      "id": -1,
+      "t": 1,
+      "index": 1,
+      "ii": 1,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "target": 1,
+      "type": "技能ID",
+      "value": "310018"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs_or": [],
+  "elses": [],
+  "actions": [
+    {
+      "id": -1,
+      "t": 1,
+      "index": 0,
+      "ii": 1,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "type": "设置CD",
+      "value": "310018;30000;30000"
+    },
+    {
+      "id": -1,
+      "t": 1,
+      "index": 1,
+      "ii": 2,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "type": "蓄力",
+      "value": "310018;0;0;600;4;310018_hold_finish;hold_ap1b;500;0;0"
+    }
+  ],
+  "others": [],
+  "others_id": 0,
+  "others_num": 0
+}

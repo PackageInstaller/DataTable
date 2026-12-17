@@ -1,0 +1,103 @@
+{
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "4901806;0;0;1000;9;4901806_hold;spell_2;1000;0;0",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 0,
+      "ii": 1,
+      "type": "蓄力"
+    },
+    {
+      "value": "4901806;20000;30000",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 1,
+      "ii": 2,
+      "type": "设置CD"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "4901806",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 0,
+      "ii": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "300049018",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 1,
+      "ii": 1,
+      "type": "怪物bid"
+    },
+    {
+      "value": "2",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 2,
+      "ii": 2,
+      "type": "AI优先级"
+    },
+    {
+      "value": "3300",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 3,
+      "ii": 3,
+      "type": "概率"
+    },
+    {
+      "value": "1",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 4,
+      "ii": 4,
+      "type": "调试模式"
+    }
+  ],
+  "name": "",
+  "others": [],
+  "others_id": -1,
+  "elses": [],
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trigger": 26,
+  "triggerName": "怪物警觉"
+}

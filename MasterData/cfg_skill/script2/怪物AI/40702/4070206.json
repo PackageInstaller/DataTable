@@ -1,0 +1,78 @@
+{
+  "name": "",
+  "triggerName": "怪物警觉",
+  "others": [],
+  "others_id": 0,
+  "actions": [
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "value": "0;407020601;0;",
+      "index": 0,
+      "codeType": 2,
+      "type": "发送消息"
+    }
+  ],
+  "trigger": 26,
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "others_num": 0,
+  "ifs": [
+    {
+      "target": 1,
+      "ii": 0,
+      "t": 1,
+      "value": "<;30",
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "codeType": 1,
+      "type": "玩家距离"
+    },
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "value": "3",
+      "term": "and",
+      "index": 1,
+      "codeType": 1,
+      "type": "AI优先级"
+    },
+    {
+      "target": 1,
+      "ii": 2,
+      "t": 1,
+      "value": "40702",
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "index": 2,
+      "codeType": 1,
+      "type": "怪物bid"
+    },
+    {
+      "target": 1,
+      "ii": 3,
+      "t": 1,
+      "value": "2500",
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "index": 3,
+      "codeType": 1,
+      "type": "概率"
+    }
+  ],
+  "ifs_or": []
+}

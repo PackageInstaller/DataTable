@@ -1,0 +1,75 @@
+{
+  "others_num": 0,
+  "ifs_or": [],
+  "name": "",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "elses": [],
+  "others": [],
+  "actions": [
+    {
+      "value": "0#0;0;0;0#15#0;82000_3180203_1_b;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;1#15#0;82000_3180203_1_a;3180203_hurt",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "82000_3180203_2_a;1;1;0#0#0;1;1600;0;82000_3180203_2_b;0;0;3180203_fire;0;;;0;1;0;",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "生成标记特效"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "3180203_hold_finish",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    },
+    {
+      "value": "31802",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "怪物bid"
+    }
+  ],
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "others_id": 0
+}

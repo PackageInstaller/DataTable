@@ -1,69 +1,5 @@
 {
-  "ifs_or": [],
-  "name": "",
-  "ifs": [
-    {
-      "value": "1",
-      "term": "and",
-      "t": 1,
-      "ii": 0,
-      "codeType": 1,
-      "target": 1,
-      "ptype": "判断",
-      "id": -1,
-      "index": 0,
-      "type": "调试模式"
-    },
-    {
-      "value": "30904",
-      "term": "and",
-      "t": 1,
-      "ii": 1,
-      "codeType": 1,
-      "target": 1,
-      "ptype": "判断",
-      "id": -1,
-      "index": 1,
-      "type": "怪物bid"
-    },
-    {
-      "value": "3090407",
-      "term": "and",
-      "t": 1,
-      "ii": 2,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 2,
-      "type": "检查CD"
-    },
-    {
-      "value": "2500",
-      "term": "and",
-      "t": 1,
-      "ii": 3,
-      "codeType": 1,
-      "target": 1,
-      "ptype": "判断",
-      "id": -1,
-      "index": 3,
-      "type": "概率"
-    },
-    {
-      "value": "3",
-      "term": "and",
-      "t": 1,
-      "ii": 4,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 4,
-      "type": "AI优先级"
-    }
-  ],
-  "trigger": 26,
+  "triggerName": "怪物警觉",
   "ifs_and": [
     0,
     1,
@@ -71,15 +7,485 @@
     3,
     4
   ],
-  "others_id": 2,
+  "ifs_or": [],
+  "name": "",
+  "others_num": 15,
+  "ifs": [
+    {
+      "value": "1",
+      "id": -1,
+      "t": 1,
+      "ii": 0,
+      "term": "and",
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 0,
+      "type": "调试模式"
+    },
+    {
+      "value": "30904",
+      "id": -1,
+      "t": 1,
+      "ii": 1,
+      "term": "and",
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 1,
+      "type": "怪物bid"
+    },
+    {
+      "value": "3090407",
+      "target": 1,
+      "t": 1,
+      "ii": 2,
+      "term": "and",
+      "id": -1,
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 2,
+      "type": "检查CD"
+    },
+    {
+      "value": "2500",
+      "id": -1,
+      "t": 1,
+      "ii": 3,
+      "term": "and",
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 3,
+      "type": "概率"
+    },
+    {
+      "value": "3",
+      "target": 1,
+      "t": 1,
+      "ii": 4,
+      "term": "and",
+      "id": -1,
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 4,
+      "type": "AI优先级"
+    }
+  ],
+  "trigger": 26,
+  "others_id": 16,
+  "others": [
+    {
+      "id": 0,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": -1,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    {
+      "id": 1,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": -1,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    {
+      "id": 2,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": -1,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "2500",
+          "t": 3,
+          "ii": 0,
+          "term": "and",
+          "id": 2,
+          "codeType": 1,
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "value": 3,
+          "codeType": 3,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "value": "99930904;10000;50;0;1500;0",
+          "t": 3,
+          "ii": 1,
+          "id": 2,
+          "codeType": 2,
+          "ptype": "是",
+          "index": 0,
+          "type": "召唤精灵"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": 2,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "2500",
+          "t": 5,
+          "ii": 0,
+          "term": "and",
+          "id": 3,
+          "codeType": 1,
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "value": 4,
+          "codeType": 3,
+          "t": 5,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "id": 3,
+          "t": 5,
+          "ii": 1,
+          "value": "99930904;10000;-50;0;1500;0",
+          "codeType": 2,
+          "ptype": "是",
+          "index": 0,
+          "type": "召唤精灵"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": 3,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "id": 4,
+          "t": 7,
+          "ii": 0,
+          "term": "and",
+          "value": "2500",
+          "codeType": 1,
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "target": 1,
+          "value": "99930904;10000;0;-50;1500;0",
+          "t": 7,
+          "ii": 1,
+          "id": 4,
+          "codeType": 3,
+          "ptype": "否",
+          "index": 0,
+          "type": "召唤精灵"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "value": "99930904;10000;0;50;1500;0",
+          "t": 7,
+          "ii": 1,
+          "id": 4,
+          "codeType": 2,
+          "ptype": "是",
+          "index": 0,
+          "type": "召唤精灵"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": 3,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    {
+      "id": 6,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": 4,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    {
+      "id": 7,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": 4,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    {
+      "id": 8,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": 4,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    {
+      "id": 9,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": -1,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "8000",
+          "t": 3,
+          "ii": 0,
+          "term": "and",
+          "id": 9,
+          "codeType": 1,
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "value": 10,
+          "codeType": 3,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "actions": []
+    },
+    {
+      "id": 10,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": 9,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "2500",
+          "t": 5,
+          "ii": 0,
+          "term": "and",
+          "id": 10,
+          "codeType": 1,
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "value": 11,
+          "codeType": 3,
+          "t": 5,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "id": 10,
+          "t": 5,
+          "ii": 1,
+          "value": "99930904;10000;50;0;1500;0",
+          "codeType": 2,
+          "ptype": "是",
+          "index": 0,
+          "type": "召唤精灵"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": 10,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "2500",
+          "t": 7,
+          "ii": 0,
+          "term": "and",
+          "id": 11,
+          "codeType": 1,
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "value": 12,
+          "codeType": 3,
+          "t": 7,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "value": "99930904;10000;-50;0;1500;0",
+          "t": 7,
+          "ii": 1,
+          "id": 11,
+          "codeType": 2,
+          "ptype": "是",
+          "index": 0,
+          "type": "召唤精灵"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": 11,
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "2500",
+          "t": 9,
+          "ii": 0,
+          "term": "and",
+          "id": 12,
+          "codeType": 1,
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "target": 1,
+          "id": 12,
+          "t": 9,
+          "ii": 1,
+          "value": "99930904;10000;0;-50;1500;0",
+          "codeType": 3,
+          "ptype": "否",
+          "index": 0,
+          "type": "召唤精灵"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "value": "99930904;10000;0;50;1500;0",
+          "t": 9,
+          "ii": 1,
+          "id": 12,
+          "codeType": 2,
+          "ptype": "是",
+          "index": 0,
+          "type": "召唤精灵"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": 10,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    {
+      "id": 14,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": 11,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    {
+      "id": 15,
+      "ifs_and": [],
+      "ifs_or": [],
+      "parentid": 12,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": []
+    },
+    null
+  ],
   "actions": [
     {
       "value": "spell_7;0;0;0;0;0;0;0",
       "target": 1,
       "t": 1,
       "ii": 1,
-      "codeType": 2,
       "id": -1,
+      "codeType": 2,
       "ptype": "是",
       "index": 0,
       "type": "动作移动"
@@ -89,8 +495,8 @@
       "id": -1,
       "t": 1,
       "ii": 2,
-      "codeType": 2,
       "target": 1,
+      "codeType": 2,
       "ptype": "是",
       "index": 1,
       "type": "动作移动"
@@ -100,8 +506,8 @@
       "id": -1,
       "t": 1,
       "ii": 3,
-      "codeType": 2,
       "target": 1,
+      "codeType": 2,
       "ptype": "是",
       "index": 2,
       "type": "动作移动"
@@ -111,8 +517,8 @@
       "id": -1,
       "t": 1,
       "ii": 4,
-      "codeType": 2,
       "target": 1,
+      "codeType": 2,
       "ptype": "是",
       "index": 3,
       "type": "无敌时刻"
@@ -122,76 +528,65 @@
       "id": -1,
       "t": 1,
       "ii": 5,
-      "codeType": 2,
       "target": 1,
+      "codeType": 2,
       "ptype": "是",
       "index": 4,
       "type": "隐身"
     },
     {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 5,
+      "type": "分支"
+    },
+    {
+      "value": 9,
+      "codeType": 2,
+      "t": 1,
+      "index": 6,
+      "type": "分支"
+    },
+    {
       "value": "1500;3090407001;0;",
       "id": -1,
       "t": 1,
-      "ii": 6,
-      "codeType": 2,
+      "ii": 8,
       "target": 1,
+      "codeType": 2,
       "ptype": "是",
-      "index": 5,
+      "index": 7,
       "type": "发送消息"
     },
     {
       "value": "3090407;0;0;1000;3;3090407_hold_finish;;;;",
       "target": 1,
       "t": 1,
-      "ii": 7,
-      "codeType": 2,
+      "ii": 9,
       "id": -1,
+      "codeType": 2,
       "ptype": "是",
-      "index": 6,
+      "index": 8,
       "type": "蓄力"
     },
     {
       "value": 16,
-      "t": 1,
-      "index": 7,
       "codeType": 2,
+      "t": 1,
+      "index": 9,
       "type": "分支"
     },
     {
-      "value": "3090407;5000;10000;0",
+      "value": "3090407;20000;30000;0",
       "id": -1,
       "t": 1,
-      "ii": 9,
-      "codeType": 2,
+      "ii": 11,
       "target": 1,
+      "codeType": 2,
       "ptype": "是",
-      "index": 8,
+      "index": 10,
       "type": "设置CD"
     }
-  ],
-  "triggerName": "怪物警觉",
-  "others": [
-    {
-      "id": 0,
-      "parentid": -1,
-      "ifs": [],
-      "codeType": 0,
-      "ifs_and": [],
-      "ifs_or": [],
-      "actions": [],
-      "elses": []
-    },
-    {
-      "id": 1,
-      "parentid": -1,
-      "ifs": [],
-      "codeType": 0,
-      "ifs_and": [],
-      "ifs_or": [],
-      "actions": [],
-      "elses": []
-    },
-    null
-  ],
-  "others_num": 2
+  ]
 }

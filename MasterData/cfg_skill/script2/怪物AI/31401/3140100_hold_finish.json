@@ -1,0 +1,66 @@
+{
+  "elses": [],
+  "triggerName": "蓄力事件",
+  "name": "3140100_hold_finish",
+  "others_num": 0,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "3140100_hold_finish",
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "ii": 0,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "t": 1,
+      "type": "蓄力事件"
+    },
+    {
+      "value": "1",
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "ii": 1,
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "t": 1,
+      "type": "调试模式"
+    },
+    {
+      "value": "31401",
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "ii": 2,
+      "codeType": 1,
+      "target": 1,
+      "index": 2,
+      "t": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "others_id": 0,
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "0#15#1;1#0#-30#30;0;-1;0#0;1;60;1;80;82000_3140100_1_a#82000_3140100_2_a;3140100_hurt;",
+      "ptype": "是",
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "t": 1,
+      "type": "发射特效"
+    }
+  ],
+  "trigger": 30
+}

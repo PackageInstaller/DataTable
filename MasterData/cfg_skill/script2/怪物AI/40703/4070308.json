@@ -1,0 +1,135 @@
+{
+  "ifs": [
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "ii": 0,
+      "value": "4070308",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 0,
+      "type": "检查CD"
+    },
+    {
+      "target": 1,
+      "value": "5",
+      "t": 1,
+      "term": "and",
+      "ii": 1,
+      "id": -1,
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 1,
+      "type": "AI优先级"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "ii": 2,
+      "value": "40703",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 2,
+      "type": "怪物bid"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "ii": 3,
+      "value": "<;5000",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 3,
+      "type": "生命比例"
+    },
+    {
+      "target": 1,
+      "value": "1500",
+      "t": 1,
+      "term": "and",
+      "ii": 4,
+      "id": -1,
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 4,
+      "type": "概率"
+    }
+  ],
+  "others_num": 0,
+  "name": "",
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "triggerName": "怪物警觉",
+  "actions": [
+    {
+      "target": 1,
+      "value": "4070308;15000;25000;0",
+      "t": 1,
+      "ii": 1,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 0,
+      "type": "设置CD"
+    },
+    {
+      "target": 1,
+      "value": "special_3;0;0;3#0;0;0;100;0",
+      "t": 1,
+      "ii": 2,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 1,
+      "type": "动作移动"
+    },
+    {
+      "target": 1,
+      "value": "4070308_hold;3;0;6833;9;4070308_hold;;5000;0;0",
+      "t": 1,
+      "ii": 3,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 2,
+      "type": "蓄力"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 4,
+      "value": "speed_add;5000;6833;0;;0;0;0;0;0;0",
+      "ptype": "是",
+      "codeType": 2,
+      "index": 3,
+      "type": "临时属性"
+    },
+    {
+      "target": 1,
+      "value": "0#0;1200;0;2;85000_4070308_1_b;4070308_hurt;0;0;;0",
+      "t": 1,
+      "ii": 5,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 4,
+      "type": "场景特效"
+    }
+  ],
+  "trigger": 26,
+  "ifs_or": [],
+  "others": [],
+  "others_id": 0
+}

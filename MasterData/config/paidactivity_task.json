@@ -1,0 +1,583 @@
+{
+  "columns": [
+    "id",
+    "function_id",
+    "name",
+    "task_id",
+    "guide",
+    "gift",
+    "jcond"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "function_id": 105,
+      "name": "击杀10个首领敌人(含玩法)",
+      "task_id": "9|10|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3010401
+    },
+    {
+      "id": 2,
+      "function_id": 105,
+      "name": "击杀20个首领敌人(含玩法)",
+      "task_id": "9|20|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3010402
+    },
+    {
+      "id": 3,
+      "function_id": 105,
+      "name": "击杀30个首领敌人(含玩法)",
+      "task_id": "9|30|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3010403
+    },
+    {
+      "id": 4,
+      "function_id": 105,
+      "name": "挑战2次无昼回响玩法",
+      "task_id": "71|2|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3010404,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 5,
+      "function_id": 105,
+      "name": "挑战4次无昼回响玩法",
+      "task_id": "71|4|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3010405,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 6,
+      "function_id": 105,
+      "name": "挑战8次无昼回响玩法",
+      "task_id": "71|8|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3010406,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 7,
+      "function_id": 105,
+      "name": "消耗50000个神躯碎片",
+      "task_id": "99|50000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3010407
+    },
+    {
+      "id": 8,
+      "function_id": 105,
+      "name": "消耗100000个神躯碎片",
+      "task_id": "99|100000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3010408
+    },
+    {
+      "id": 9,
+      "function_id": 105,
+      "name": "消耗200000个神躯碎片",
+      "task_id": "99|200000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3010409
+    },
+    {
+      "id": 10,
+      "function_id": 105,
+      "name": "消耗100个神诞魂种",
+      "task_id": "99|100|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3010410
+    },
+    {
+      "id": 11,
+      "function_id": 105,
+      "name": "消耗200个神诞魂种",
+      "task_id": "99|200|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3010411
+    },
+    {
+      "id": 12,
+      "function_id": 105,
+      "name": "消耗300个神诞魂种",
+      "task_id": "99|300|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3010412
+    },
+    {
+      "id": 13,
+      "function_id": 107,
+      "name": "消耗50000个神躯碎片",
+      "task_id": "99|50000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3010501
+    },
+    {
+      "id": 14,
+      "function_id": 107,
+      "name": "消耗100000个神躯碎片",
+      "task_id": "99|100000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3010502
+    },
+    {
+      "id": 15,
+      "function_id": 107,
+      "name": "消耗200000个神躯碎片",
+      "task_id": "99|200000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3010503
+    },
+    {
+      "id": 16,
+      "function_id": 107,
+      "name": "挑战2次无昼回响玩法",
+      "task_id": "71|2|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3010504,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 17,
+      "function_id": 107,
+      "name": "挑战4次无昼回响玩法",
+      "task_id": "71|4|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3010505,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 18,
+      "function_id": 107,
+      "name": "挑战8次无昼回响玩法",
+      "task_id": "71|8|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3010506,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 19,
+      "function_id": 107,
+      "name": "击杀10个首领敌人(含玩法)",
+      "task_id": "9|10|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3010507
+    },
+    {
+      "id": 20,
+      "function_id": 107,
+      "name": "击杀20个首领敌人(含玩法)",
+      "task_id": "9|20|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3010508
+    },
+    {
+      "id": 21,
+      "function_id": 107,
+      "name": "击杀30个首领敌人(含玩法)",
+      "task_id": "9|30|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3010509
+    },
+    {
+      "id": 22,
+      "function_id": 107,
+      "name": "发布谏言1条",
+      "task_id": "14|1|0",
+      "guide": "1;前往;通过随身包裹使用忆痕翎羽可发布留言",
+      "gift": 3010510
+    },
+    {
+      "id": 23,
+      "function_id": 107,
+      "name": "活动期间累计充值100元",
+      "task_id": "103|100|0",
+      "guide": "2;前往;zuanshi",
+      "gift": 3010511
+    },
+    {
+      "id": 24,
+      "function_id": 205,
+      "name": "击杀10个首领敌人(含玩法)",
+      "task_id": "9|10|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3020401
+    },
+    {
+      "id": 25,
+      "function_id": 205,
+      "name": "击杀20个首领敌人(含玩法)",
+      "task_id": "9|20|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3020402
+    },
+    {
+      "id": 26,
+      "function_id": 205,
+      "name": "击杀30个首领敌人(含玩法)",
+      "task_id": "9|30|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3020403
+    },
+    {
+      "id": 27,
+      "function_id": 205,
+      "name": "挑战2次无昼回响玩法",
+      "task_id": "71|2|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3020404,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 28,
+      "function_id": 205,
+      "name": "挑战4次无昼回响玩法",
+      "task_id": "71|4|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3020405,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 29,
+      "function_id": 205,
+      "name": "挑战8次无昼回响玩法",
+      "task_id": "71|8|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3020406,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 30,
+      "function_id": 205,
+      "name": "消耗50000个神躯碎片",
+      "task_id": "99|50000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3020407
+    },
+    {
+      "id": 31,
+      "function_id": 205,
+      "name": "消耗100000个神躯碎片",
+      "task_id": "99|100000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3020408
+    },
+    {
+      "id": 32,
+      "function_id": 205,
+      "name": "消耗200000个神躯碎片",
+      "task_id": "99|200000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3020409
+    },
+    {
+      "id": 33,
+      "function_id": 205,
+      "name": "消耗100个神诞魂种",
+      "task_id": "99|100|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3020410
+    },
+    {
+      "id": 34,
+      "function_id": 205,
+      "name": "消耗200个神诞魂种",
+      "task_id": "99|200|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3020411
+    },
+    {
+      "id": 35,
+      "function_id": 205,
+      "name": "消耗300个神诞魂种",
+      "task_id": "99|300|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3020412
+    },
+    {
+      "id": 36,
+      "function_id": 207,
+      "name": "消耗50000个神躯碎片",
+      "task_id": "99|50000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3020501
+    },
+    {
+      "id": 37,
+      "function_id": 207,
+      "name": "消耗100000个神躯碎片",
+      "task_id": "99|100000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3020502
+    },
+    {
+      "id": 38,
+      "function_id": 207,
+      "name": "消耗200000个神躯碎片",
+      "task_id": "99|200000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3020503
+    },
+    {
+      "id": 39,
+      "function_id": 207,
+      "name": "挑战2次无昼回响玩法",
+      "task_id": "71|2|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3020504,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 40,
+      "function_id": 207,
+      "name": "挑战4次无昼回响玩法",
+      "task_id": "71|4|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3020505,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 41,
+      "function_id": 207,
+      "name": "挑战8次无昼回响玩法",
+      "task_id": "71|8|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3020506,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 42,
+      "function_id": 207,
+      "name": "击杀10个首领敌人(含玩法)",
+      "task_id": "9|10|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3020507
+    },
+    {
+      "id": 43,
+      "function_id": 207,
+      "name": "击杀20个首领敌人(含玩法)",
+      "task_id": "9|20|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3020508
+    },
+    {
+      "id": 44,
+      "function_id": 207,
+      "name": "击杀30个首领敌人(含玩法)",
+      "task_id": "9|30|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3020509
+    },
+    {
+      "id": 45,
+      "function_id": 207,
+      "name": "发布谏言1条",
+      "task_id": "14|1|0",
+      "guide": "1;前往;通过随身包裹使用忆痕翎羽可发布留言",
+      "gift": 3020510
+    },
+    {
+      "id": 46,
+      "function_id": 207,
+      "name": "活动期间累计充值100元",
+      "task_id": "103|100|0",
+      "guide": "2;前往;zuanshi",
+      "gift": 3020511
+    },
+    {
+      "id": 47,
+      "function_id": 305,
+      "name": "击杀10个首领敌人(含玩法)",
+      "task_id": "9|10|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3030401
+    },
+    {
+      "id": 48,
+      "function_id": 305,
+      "name": "击杀20个首领敌人(含玩法)",
+      "task_id": "9|20|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3030402
+    },
+    {
+      "id": 49,
+      "function_id": 305,
+      "name": "击杀30个首领敌人(含玩法)",
+      "task_id": "9|30|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3030403
+    },
+    {
+      "id": 50,
+      "function_id": 305,
+      "name": "挑战2次无昼回响玩法",
+      "task_id": "71|2|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3030404,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 51,
+      "function_id": 305,
+      "name": "挑战4次无昼回响玩法",
+      "task_id": "71|4|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3030405,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 52,
+      "function_id": 305,
+      "name": "挑战8次无昼回响玩法",
+      "task_id": "71|8|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3030406,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 53,
+      "function_id": 305,
+      "name": "消耗50000个神躯碎片",
+      "task_id": "99|50000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3030407
+    },
+    {
+      "id": 54,
+      "function_id": 305,
+      "name": "消耗100000个神躯碎片",
+      "task_id": "99|100000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3030408
+    },
+    {
+      "id": 55,
+      "function_id": 305,
+      "name": "消耗200000个神躯碎片",
+      "task_id": "99|200000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3030409
+    },
+    {
+      "id": 56,
+      "function_id": 305,
+      "name": "消耗100个神诞魂种",
+      "task_id": "99|100|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3030410
+    },
+    {
+      "id": 57,
+      "function_id": 305,
+      "name": "消耗200个神诞魂种",
+      "task_id": "99|200|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3030411
+    },
+    {
+      "id": 58,
+      "function_id": 305,
+      "name": "消耗300个神诞魂种",
+      "task_id": "99|300|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 3030412
+    },
+    {
+      "id": 59,
+      "function_id": 307,
+      "name": "消耗50000个神躯碎片",
+      "task_id": "99|50000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3030501
+    },
+    {
+      "id": 60,
+      "function_id": 307,
+      "name": "消耗100000个神躯碎片",
+      "task_id": "99|100000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3030502
+    },
+    {
+      "id": 61,
+      "function_id": 307,
+      "name": "消耗200000个神躯碎片",
+      "task_id": "99|200000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 3030503
+    },
+    {
+      "id": 62,
+      "function_id": 307,
+      "name": "挑战2次无昼回响玩法",
+      "task_id": "71|2|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3030504,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 63,
+      "function_id": 307,
+      "name": "挑战4次无昼回响玩法",
+      "task_id": "71|4|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3030505,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 64,
+      "function_id": 307,
+      "name": "挑战8次无昼回响玩法",
+      "task_id": "71|8|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 3030506,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 65,
+      "function_id": 307,
+      "name": "击杀10个首领敌人(含玩法)",
+      "task_id": "9|10|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3030507
+    },
+    {
+      "id": 66,
+      "function_id": 307,
+      "name": "击杀20个首领敌人(含玩法)",
+      "task_id": "9|20|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3030508
+    },
+    {
+      "id": 67,
+      "function_id": 307,
+      "name": "击杀30个首领敌人(含玩法)",
+      "task_id": "9|30|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 3030509
+    },
+    {
+      "id": 68,
+      "function_id": 307,
+      "name": "发布谏言1条",
+      "task_id": "14|1|0",
+      "guide": "1;前往;通过随身包裹使用忆痕翎羽可发布留言",
+      "gift": 3030510
+    },
+    {
+      "id": 69,
+      "function_id": 307,
+      "name": "活动期间累计充值100元",
+      "task_id": "103|100|0",
+      "guide": "2;前往;zuanshi",
+      "gift": 3030511
+    }
+  ]
+}

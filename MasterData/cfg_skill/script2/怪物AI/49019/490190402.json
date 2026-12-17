@@ -1,0 +1,116 @@
+{
+  "others_num": 2,
+  "ifs": [
+    {
+      "value": "4901904_hold",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "蓄力事件",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "49019",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "怪物bid",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "trigger": 30,
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "3300",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "type": "概率",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "term": "and"
+        }
+      ],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": ";4901905001;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "发送消息"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": ";4901903001;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "否",
+          "type": "发送消息"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [],
+      "id": 1,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": 0,
+      "ifs_and": []
+    }
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "others_id": 1,
+  "elses": [],
+  "ifs_and": [
+    0,
+    1
+  ]
+}

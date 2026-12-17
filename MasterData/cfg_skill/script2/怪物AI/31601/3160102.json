@@ -1,0 +1,52 @@
+{
+  "trigger": 32,
+  "name": "3160102从地上拔剑",
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "3160102",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "type": "监听消息"
+    },
+    {
+      "value": "31601",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "3160102;0;82000_3160102_1_b;600;7;3160102_hold;spell_2;3200;;",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "target": 1,
+      "type": "蓄力"
+    }
+  ],
+  "triggerName": "消息事件",
+  "ifs_or": [],
+  "others_id": 0
+}

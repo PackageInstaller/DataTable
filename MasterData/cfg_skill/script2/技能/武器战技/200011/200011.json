@@ -1,83 +1,83 @@
 {
-  "triggerName": "蓄力事件",
   "ifs": [
     {
-      "value": "200011;1",
-      "term": "and",
+      "value": "200011_hold_finish;1",
       "t": 1,
       "id": -1,
-      "target": 1,
-      "codeType": 1,
       "ii": 0,
-      "ptype": "判断",
+      "type": "蓄力事件",
+      "term": "and",
+      "target": 1,
       "index": 0,
-      "type": "蓄力事件"
+      "codeType": 1,
+      "ptype": "判断"
     }
   ],
   "name": "",
+  "others_num": 0,
+  "triggerName": "蓄力事件",
+  "ifs_and": [
+    0
+  ],
   "actions": [
     {
       "value": "0.75;150;50;500",
       "t": 1,
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
       "ii": 1,
+      "type": "屏幕抖动",
       "index": 0,
       "target": 1,
-      "type": "屏幕抖动"
+      "codeType": 2,
+      "ptype": "是"
     },
     {
       "value": "0.75;150;50;100",
-      "ii": 2,
       "t": 1,
-      "index": 1,
       "id": -1,
-      "codeType": 2,
-      "ptype": "是",
+      "ii": 2,
+      "type": "屏幕抖动",
+      "index": 1,
       "target": 1,
-      "type": "屏幕抖动"
+      "codeType": 2,
+      "ptype": "是"
     },
     {
       "value": "0#0;0;0;5;83100_200011_1;200011_hurt;0;0;;0",
       "t": 1,
       "id": -1,
-      "target": 1,
-      "codeType": 2,
       "ii": 3,
-      "ptype": "是",
+      "type": "场景特效",
+      "target": 1,
       "index": 2,
-      "type": "场景特效"
+      "codeType": 2,
+      "ptype": "是"
     },
     {
       "value": "spell_ad5;0;500;0;30;0;0;0",
       "t": 1,
       "id": -1,
-      "target": 1,
-      "codeType": 2,
       "ii": 4,
-      "ptype": "是",
+      "type": "动作移动",
+      "target": 1,
       "index": 3,
-      "type": "动作移动"
+      "codeType": 2,
+      "ptype": "是"
     },
     {
       "value": "0;5#0;500;-1;30#0;12;60;9999999;100;83100_200011_3;200011_hurt1;",
       "t": 1,
       "id": -1,
-      "target": 1,
-      "codeType": 2,
       "ii": 5,
-      "ptype": "是",
+      "type": "发射特效",
+      "target": 1,
       "index": 4,
-      "type": "发射特效"
+      "codeType": 2,
+      "ptype": "是"
     }
   ],
-  "others_num": 0,
-  "ifs_and": [
-    0
-  ],
+  "ifs_or": [],
   "others": [],
   "trigger": 30,
-  "others_id": 0,
-  "ifs_or": []
+  "others_id": 0
 }

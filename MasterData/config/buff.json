@@ -6,62 +6,70 @@
     "explain",
     "icon",
     "effect",
-    "anim_loop"
+    "anim_loop",
+    "offset",
+    "dirX"
   ],
   "rows": [
     {
       "id": 1,
       "buff_name": "灼烧",
       "type": 3,
-      "explain": "每秒损失4%生命值，持续10秒\n每次翻滚可以减少3秒持续时间",
+      "explain": "每秒损失4%生命值，持续5秒",
       "icon": "buff_1",
       "effect": "debuff_2",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 2,
       "buff_name": "灼烧(敌人)",
       "type": 3,
-      "explain": "每秒受到伤害者的攻击力*40%的火属性伤害，持续10秒\n每次翻滚可以减少3秒持续时间",
+      "explain": "每秒受到伤害者的攻击力*40%的火属性伤害，持续5秒",
       "icon": "buff_1",
       "effect": "debuff_2",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 3,
       "buff_name": "冻伤",
       "type": 3,
-      "explain": "移动速度降低至当前的70%，翻滚冷却时间增加25%，持续10秒",
+      "explain": "移动速度降低至当前的70%，翻滚冷却时间增加50%，闪避距离缩短50%，持续10秒",
       "icon": "buff_2",
       "effect": "debuff_3",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 4,
       "buff_name": "冻伤(敌人)",
       "type": 3,
-      "explain": "移动速度降低至当前的80%，持续10秒",
+      "explain": "移动速度降低至当前的70%，持续10秒",
       "icon": "buff_2",
       "effect": "debuff_3",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 5,
       "buff_name": "缠雷",
       "type": 3,
-      "explain": "受到的最终伤害增加20%，持续10秒",
+      "explain": "受到的最终伤害增加30%，持续10秒",
       "icon": "buff_3",
       "effect": "debuff_4",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 6,
       "buff_name": "缠雷(敌人)",
       "type": 3,
-      "explain": "受到的最终伤害增加10%，持续10秒",
+      "explain": "受到的最终伤害增加15%，持续10秒",
       "icon": "buff_3",
       "effect": "debuff_4",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 7,
@@ -70,7 +78,8 @@
       "explain": "每秒损失1.5%生命值，持续20秒",
       "icon": "buff_4",
       "effect": "debuff_5",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 8,
@@ -79,7 +88,8 @@
       "explain": "每秒受到伤害者的攻击力*15%的毒属性伤害，持续20秒",
       "icon": "buff_4",
       "effect": "debuff_5",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 9,
@@ -88,16 +98,59 @@
       "explain": "受到的任何治疗效果降低至当前的50%，持续10秒",
       "icon": "buff_5",
       "effect": "debuff_6",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
     },
     {
       "id": 10,
       "buff_name": "惩戒(敌人)",
       "type": 3,
-      "explain": "受到的任何治疗效果降低至当前的75%，持续10秒",
+      "explain": "受到的任何治疗效果降低至当前的50%，持续10秒",
       "icon": "buff_5",
       "effect": "debuff_6",
-      "anim_loop": "b"
+      "anim_loop": "b",
+      "offset": "0|30"
+    },
+    {
+      "id": 11,
+      "buff_name": "月蚀诅咒",
+      "type": 3,
+      "explain": "每秒损失2%生命值且禁止通过契泪圣露瓶以外的方式恢复生命值。（无昼回响）",
+      "icon": "buff_6",
+      "effect": 1031014,
+      "anim_loop": "a",
+      "offset": "0|30"
+    },
+    {
+      "id": 12,
+      "buff_name": "灵魂灼烧",
+      "type": 3,
+      "explain": "被红色火焰灼烧，每秒损失2.5%生命值且禁止通过契泪圣露瓶以外的方式恢复生命值。(三魂巡礼)",
+      "icon": "buff_1",
+      "effect": 1045122,
+      "anim_loop": "a",
+      "offset": "0|30"
+    },
+    {
+      "id": 13,
+      "buff_name": "灵魂灼烧(小)",
+      "type": 3,
+      "explain": "被紫色火焰灼烧，每秒损失0.5%生命值(三魂巡礼)",
+      "icon": "buff_2",
+      "effect": 1045121,
+      "anim_loop": "a",
+      "offset": "0|30"
+    },
+    {
+      "id": 14,
+      "buff_name": "飞升",
+      "type": 1,
+      "explain": "直接进入奔跑状态，且移动速度提升25%(飞升神龛)",
+      "icon": "buff_2",
+      "effect": 1045140,
+      "anim_loop": "a",
+      "offset": "0|-15",
+      "dirX": 1
     }
   ]
 }

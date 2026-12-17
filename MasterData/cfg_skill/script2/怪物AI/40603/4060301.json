@@ -1,0 +1,127 @@
+{
+  "trigger": 26,
+  "triggerName": "怪物警觉",
+  "name": "",
+  "ifs": [
+    {
+      "value": "40603",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "type": "怪物bid",
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "codeType": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "<=;30",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "玩家距离",
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    },
+    {
+      "value": "1",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "type": "AI优先级",
+      "term": "and",
+      "target": 1,
+      "index": 2,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "分支",
+      "index": 0,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "elses": [],
+  "others": [
+    {
+      "parentid": -1,
+      "id": 0,
+      "ifs": [
+        {
+          "value": "4000",
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "type": "概率",
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "codeType": 1,
+          "ptype": "判断"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": ";0;0;3#0;0;0;",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "type": "动作移动",
+          "index": 0,
+          "target": 1,
+          "codeType": 2,
+          "ptype": "是"
+        },
+        {
+          "value": "4060301_hold;0;5;750;7;4060301_hold;attack_1;2000;0;0",
+          "t": 3,
+          "id": 0,
+          "ii": 2,
+          "type": "蓄力",
+          "index": 1,
+          "target": 1,
+          "codeType": 2,
+          "ptype": "是"
+        }
+      ],
+      "elses": [
+        {
+          "value": "0;40603021;0;0",
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "type": "发送消息",
+          "index": 0,
+          "target": 1,
+          "codeType": 3,
+          "ptype": "否"
+        }
+      ],
+      "codeType": 0
+    }
+  ],
+  "others_num": 1,
+  "others_id": 0
+}

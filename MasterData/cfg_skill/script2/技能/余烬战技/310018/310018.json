@@ -1,0 +1,62 @@
+{
+  "trigger": 30,
+  "name": "白色污染_召唤",
+  "triggerName": "蓄力事件",
+  "others": [],
+  "others_id": 0,
+  "others_num": 0,
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "id": -1,
+      "ptype": "是",
+      "t": 1,
+      "ii": 1,
+      "target": 1,
+      "value": "spell_ap1;0;0;0;0;0;0;0",
+      "index": 0,
+      "codeType": 2,
+      "type": "动作移动"
+    },
+    {
+      "id": -1,
+      "ptype": "是",
+      "t": 1,
+      "ii": 2,
+      "target": 1,
+      "value": "30203;30000;5;0;0;all|2000",
+      "index": 1,
+      "codeType": 2,
+      "type": "召唤精灵"
+    },
+    {
+      "id": -1,
+      "ptype": "是",
+      "t": 1,
+      "ii": 3,
+      "target": 1,
+      "value": "0#0;0;0;1#5#0#1;83500_310018_1;;0;0;;0",
+      "index": 2,
+      "codeType": 2,
+      "type": "场景特效"
+    }
+  ],
+  "ifs_or": [],
+  "ifs": [
+    {
+      "id": -1,
+      "ptype": "判断",
+      "t": 1,
+      "ii": 0,
+      "term": "and",
+      "target": 1,
+      "value": "310018_hold_finish;1",
+      "index": 0,
+      "codeType": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "elses": []
+}

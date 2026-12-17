@@ -1,0 +1,141 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "31705",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "3170500_hold;1",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "triggerName": "蓄力事件",
+  "trigger": 30,
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "0",
+          "ii": 0,
+          "t": 3,
+          "index": 0,
+          "id": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "ptype": "判断",
+          "type": "目标方位"
+        }
+      ],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0;0;150;3#0#-30#30#0;20;0;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "动作移动"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "0;;150;0;20;;;",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "否",
+          "type": "动作移动"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [],
+      "id": 1,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": 0,
+      "ifs_and": []
+    },
+    {
+      "ifs": [],
+      "id": 2,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": 0,
+      "ifs_and": []
+    }
+  ],
+  "actions": [
+    {
+      "value": "0;;150;0;5;;;",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;0;0;3;82000_30605_1_atk;3170500_hurt;0;0;;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": 0,
+      "t": 1,
+      "index": 2,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "others_id": 2,
+  "elses": [],
+  "ifs_and": [
+    0,
+    1
+  ]
+}

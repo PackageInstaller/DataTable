@@ -1,68 +1,63 @@
 {
+  "others_num": 0,
   "ifs": [
     {
       "value": "202001",
-      "codeType": 1,
+      "ii": 0,
       "t": 1,
       "id": -1,
       "term": "and",
-      "ptype": "判断",
-      "type": "技能ID",
-      "ii": 0,
+      "codeType": 1,
       "index": 0,
-      "target": 1
+      "target": 1,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "202001",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "index": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "技能ID"
     }
   ],
   "name": "",
+  "others_id": 0,
+  "trigger": 25,
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [],
   "actions": [
     {
-      "value": "0;0;0;3;83100_202001_1;202001a",
-      "codeType": 2,
-      "t": 1,
-      "id": -1,
-      "ptype": "是",
-      "type": "场景特效",
+      "value": "202001;7000;0;0",
       "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
       "index": 0,
-      "target": 1
+      "ptype": "是",
+      "type": "设置CD"
     },
     {
-      "value": "1;5;0;0;0;2;25;2;200;83100_202001_2;202001b",
-      "codeType": 2,
-      "t": 1,
-      "id": -1,
-      "ptype": "是",
-      "type": "发射特效",
+      "value": "202001_hold;1;0;600;5;202001_hold;hold_ad4a;500;0;0",
       "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
       "index": 1,
-      "target": 1
-    },
-    {
-      "value": "3;0#1#202001b;0;3;83100_202001_3;2020001c",
-      "codeType": 2,
-      "t": 1,
-      "id": -1,
       "ptype": "是",
-      "type": "场景特效",
-      "ii": 3,
-      "index": 2,
-      "target": 1
-    },
-    {
-      "value": "空",
-      "codeType": 2,
-      "t": 1,
-      "id": -1,
-      "ptype": "是",
-      "type": "空",
-      "ii": 4,
-      "index": 3,
-      "target": 1
+      "type": "蓄力"
     }
   ],
-  "ifs_and": [
-    0
-  ],
-  "trigger": 25,
-  "ifs_or": []
+  "ifs_or": [],
+  "triggerName": "玩家主动技能"
 }

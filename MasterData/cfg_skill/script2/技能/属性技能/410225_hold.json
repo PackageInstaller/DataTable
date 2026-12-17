@@ -1,0 +1,40 @@
+{
+  "trigger": 25,
+  "others": [],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "elses": [],
+  "triggerName": "玩家主动技能",
+  "actions": [
+    {
+      "value": "damage_add|rollAtkAdd|0;0;10000;0;84000_5020203_1;0;0;5;0;4|roll_atk_add|2|1;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ptype": "是",
+      "ii": 1,
+      "index": 0,
+      "type": "临时属性"
+    }
+  ],
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "410225",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "ptype": "判断",
+      "ii": 0,
+      "target": 1,
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 0,
+  "ifs_or": []
+}

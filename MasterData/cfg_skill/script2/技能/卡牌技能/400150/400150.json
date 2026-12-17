@@ -1,0 +1,39 @@
+{
+  "others": [],
+  "others_id": 0,
+  "name": "憋大招",
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "soul_skill_damage|400150|2|9999|1;250;60000;0;;0;0;5;0;0;0",
+      "id": -1,
+      "t": 1,
+      "type": "临时属性",
+      "target": 1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "trigger": 25,
+  "ifs_and": [
+    0
+  ],
+  "ifs": [
+    {
+      "value": "400150",
+      "target": 1,
+      "t": 1,
+      "term": "and",
+      "id": -1,
+      "ii": 0,
+      "type": "技能ID",
+      "index": 0,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ]
+}

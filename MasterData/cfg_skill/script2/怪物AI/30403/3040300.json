@@ -1,0 +1,124 @@
+{
+  "triggerName": "怪物警觉",
+  "others": [],
+  "name": "",
+  "others_num": 0,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "3040300",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "30403",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "type": "怪物bid"
+    },
+    {
+      "value": "<;20",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 2,
+      "type": "玩家距离"
+    },
+    {
+      "value": "0",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 1,
+      "term": "and",
+      "index": 3,
+      "target": 1,
+      "type": "AI优先级"
+    },
+    {
+      "value": "8000",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 4,
+      "type": "概率"
+    }
+  ],
+  "others_id": -1,
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trigger": 26,
+  "actions": [
+    {
+      "value": "3040300;0;2000;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "type": "设置CD"
+    },
+    {
+      "value": "attack_1;0;0;3#0;0;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;800;;1;82000_3040300_1;3040300_hurt;0;0;;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "3040300_hold;0;5;800;7;3040300_hold;;1400;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "type": "蓄力"
+    }
+  ]
+}

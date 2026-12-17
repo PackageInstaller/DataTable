@@ -1,0 +1,63 @@
+{
+  "others_num": 0,
+  "ifs_or": [],
+  "name": "",
+  "triggerName": "玩家主动技能",
+  "others": [],
+  "actions": [
+    {
+      "value": "320001;10000;;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": "320001;0;0;450;6;320001_hold;hold_ap3b;500;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "蓄力"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "320001",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "320001",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 0,
+  "trigger": 25,
+  "ifs_and": [
+    0,
+    1
+  ]
+}

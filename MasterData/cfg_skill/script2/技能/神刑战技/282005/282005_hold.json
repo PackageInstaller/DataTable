@@ -1,0 +1,118 @@
+{
+  "others_num": 2,
+  "actions": [
+    {
+      "value": "282005;12000;0;0",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "ptype": "是",
+      "id": -1,
+      "index": 0,
+      "ii": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "crit_hurt|282005|0;600;6000|0|3|5|6000|6000|9000|9000|12000|12000;0;86200_282005_1;0;0;5;0;0;2000|0|3|5|2000|2000|2000|3000|3000|4000",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "ptype": "是",
+      "id": -1,
+      "index": 1,
+      "ii": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "282005",
+      "target": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "codeType": 1,
+      "id": -1,
+      "index": 0,
+      "ii": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "282005",
+      "target": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "codeType": 1,
+      "id": -1,
+      "index": 1,
+      "ii": 1,
+      "type": "技能ID"
+    }
+  ],
+  "name": "",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;3;5;11",
+          "id": 0,
+          "t": 3,
+          "term": "and",
+          "ptype": "判断",
+          "codeType": 1,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "crit|282005|0;2000;9000|0|3|5|0|6000|9000|9000|12000|12000;0;;0;0;0;0;0;600|0|3|5|0|600|600|600|600|1000",
+          "codeType": 2,
+          "t": 3,
+          "target": 1,
+          "ptype": "是",
+          "id": 0,
+          "index": 0,
+          "ii": 1,
+          "type": "临时属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "ifs_or": [],
+      "actions": [],
+      "ifs_and": [],
+      "parentid": 1
+    }
+  ],
+  "others_id": 1,
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "trigger": 25
+}

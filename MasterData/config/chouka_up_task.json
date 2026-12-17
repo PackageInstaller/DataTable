@@ -1,0 +1,180 @@
+{
+  "columns": [
+    "id",
+    "type",
+    "name",
+    "task_type",
+    "task_id",
+    "guide",
+    "gift",
+    "jcond"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "type": 1,
+      "name": "消耗50个神诞魂种",
+      "task_type": 1,
+      "task_id": "99|50|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 75101
+    },
+    {
+      "id": 2,
+      "type": 1,
+      "name": "消耗100个神诞魂种",
+      "task_type": 1,
+      "task_id": "99|100|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 75102
+    },
+    {
+      "id": 3,
+      "type": 1,
+      "name": "消耗200个神诞魂种",
+      "task_type": 1,
+      "task_id": "99|200|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 75103
+    },
+    {
+      "id": 4,
+      "type": 1,
+      "name": "消耗300个神诞魂种",
+      "task_type": 1,
+      "task_id": "99|300|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 75104
+    },
+    {
+      "id": 5,
+      "type": 1,
+      "name": "消耗500个神诞魂种",
+      "task_type": 1,
+      "task_id": "99|500|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 75105
+    },
+    {
+      "id": 6,
+      "type": 1,
+      "name": "消耗800个神诞魂种",
+      "task_type": 1,
+      "task_id": "99|800|1202",
+      "guide": "2;前往;evt_clickKachiBtn",
+      "gift": 75106
+    },
+    {
+      "id": 7,
+      "type": 1,
+      "name": "消耗50000个神躯碎片",
+      "task_type": 2,
+      "task_id": "99|50000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 75107
+    },
+    {
+      "id": 8,
+      "type": 1,
+      "name": "消耗100000个神躯碎片",
+      "task_type": 2,
+      "task_id": "99|100000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 75108
+    },
+    {
+      "id": 9,
+      "type": 1,
+      "name": "消耗200000个神躯碎片",
+      "task_type": 2,
+      "task_id": "99|200000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 75109
+    },
+    {
+      "id": 10,
+      "type": 1,
+      "name": "消耗400000个神躯碎片",
+      "task_type": 2,
+      "task_id": "99|400000|109",
+      "guide": "2;前往;AsylumView",
+      "gift": 75110
+    },
+    {
+      "id": 11,
+      "type": 1,
+      "name": "击杀10个首领敌人(含玩法)",
+      "task_type": 3,
+      "task_id": "9|10|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 75111
+    },
+    {
+      "id": 12,
+      "type": 1,
+      "name": "击杀30个首领敌人(含玩法)",
+      "task_type": 3,
+      "task_id": "9|30|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 75112
+    },
+    {
+      "id": 13,
+      "type": 1,
+      "name": "击杀60个首领敌人(含玩法)",
+      "task_type": 3,
+      "task_id": "9|60|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 75113
+    },
+    {
+      "id": 14,
+      "type": 1,
+      "name": "击杀90个首领敌人(含玩法)",
+      "task_type": 3,
+      "task_id": "9|90|0",
+      "guide": "1;前往;请前往终焉地或其他玩法，寻找首领怪物吧！",
+      "gift": 75114
+    },
+    {
+      "id": 15,
+      "type": 1,
+      "name": "挑战4次无昼回响玩法",
+      "task_type": 4,
+      "task_id": "71|4|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 75115,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 16,
+      "type": 1,
+      "name": "挑战8次无昼回响玩法",
+      "task_type": 4,
+      "task_id": "71|8|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 75116,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 17,
+      "type": 1,
+      "name": "挑战12次无昼回响玩法",
+      "task_type": 4,
+      "task_id": "71|12|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 75117,
+      "jcond": "dmj_count;>=;1"
+    },
+    {
+      "id": 18,
+      "type": 1,
+      "name": "挑战16次无昼回响玩法",
+      "task_type": 4,
+      "task_id": "71|16|0",
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 75118,
+      "jcond": "dmj_count;>=;1"
+    }
+  ]
+}

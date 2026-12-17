@@ -401,9 +401,9 @@
     {
       "id": 47,
       "name": "fyzxlevel",
-      "set_type": 2,
-      "function": "判断玩家的芙娅之心等级是否达到指定等级",
-      "change_conditions": "读取玩家在芙娅之心系统中的芙娅之心等级，将其赋值给fyzxlevel变量，进行判断",
+      "set_type": 1,
+      "function": "判断玩家的神躯等级是否达到指定等级",
+      "change_conditions": "读取玩家在神躯系统中的神躯等级，将其赋值给fyzxlevel变量，进行判断",
       "format": "fyzxlevel;逻辑判断符号;比较数值"
     },
     {
@@ -555,8 +555,8 @@
       "id": 66,
       "name": "dmjfloors",
       "set_type": 2,
-      "function": "判断玩家大秘境层数是否达到要求层数",
-      "change_conditions": "需要读取玩家当前的大秘境层数，并赋值给dmjfloors变量，进行判断",
+      "function": "判断玩家无昼回响层数是否达到要求层数",
+      "change_conditions": "需要读取玩家当前的无昼回响层数，并赋值给dmjfloors变量，进行判断",
       "format": "dmjfloors;逻辑判断符号;比较数值"
     },
     {
@@ -642,7 +642,7 @@
     {
       "id": 77,
       "name": "wear_godhood",
-      "set_type": 2,
+      "set_type": 3,
       "function": "判断玩家所持有的全部角色，累计穿戴神格的数量",
       "change_conditions": "需要遍历玩家所持有的全部角色，她们穿戴神格的信息，统计她们一共穿戴的神格数量，将该数值赋值给wear_godhood变量，进行判断",
       "format": "wear_godhood;逻辑判断符号;比较数值"
@@ -810,8 +810,8 @@
       "id": 97,
       "name": "dmj_count",
       "set_type": 4,
-      "function": "统计玩家挑战大秘境玩法的次数，是否已达到指定次数",
-      "change_conditions": "读取玩家在对应任务期间内（任务是永久那时间就是永久，任务是1周那时间就是一周），累计挑战大秘境玩法的次数，将次数赋值给变量进行判断",
+      "function": "统计玩家挑战无昼回响玩法的次数，是否已达到指定次数",
+      "change_conditions": "读取玩家在对应任务期间内（任务是永久那时间就是永久，任务是1周那时间就是一周），累计挑战无昼回响玩法的次数，将次数赋值给变量进行判断",
       "format": "dmj_count;逻辑判断符号;比较数值"
     },
     {
@@ -826,8 +826,8 @@
       "id": 99,
       "name": "fyzx_refining",
       "set_type": 4,
-      "function": "芙娅之心累计洗炼次数，是否达到了指定次数",
-      "change_conditions": "读取玩家在对应任务期间内（任务是永久那时间就是永久，任务是1周那时间就是一周），累计进行芙娅之心洗炼的次数，将次数赋值给变量进行判断",
+      "function": "神躯累计洗炼次数，是否达到了指定次数",
+      "change_conditions": "读取玩家在对应任务期间内（任务是永久那时间就是永久，任务是1周那时间就是一周），累计进行神躯洗炼的次数，将次数赋值给变量进行判断",
       "format": "fyzx_refining;逻辑判断符号;比较数值"
     },
     {
@@ -843,7 +843,7 @@
       "name": "logindays",
       "set_type": 4,
       "function": "判断玩家从正式创号开始，至今一共累计登录了多少天，按天数计算，每个账号独立计算",
-      "change_conditions": "logindays变量初始赋值为0，从账号正式创建开始，每个账号独立计算。\n每当度过24小时，logindays变量值增加1。",
+      "change_conditions": "logindays变量初始赋值为1，从账号正式创建开始，每个账号独立计算。\n每当跨天，logindays变量值增加1。",
       "format": "logindays;逻辑判断符号;比较数值"
     },
     {
@@ -923,7 +923,7 @@
       "id": 111,
       "name": "fyzx_cost",
       "set_type": 4,
-      "function": "判断玩家累计消耗芙娅之心的洗炼材料（goods表id=109)的数量",
+      "function": "判断玩家累计消耗神躯的洗炼材料（goods表id=109)的数量",
       "change_conditions": "初始赋值为0，每当玩家消耗goods表id=109的道具X个后，变量值增加X。\n\n用于排行榜时，活动结束时需要进行清空；\n用于冲刺目标任务时，每轮需要单独统计。",
       "format": "fyzx_cost;逻辑判断符号;比较数值"
     },
@@ -947,7 +947,7 @@
       "id": 114,
       "name": "todayfyzx_refining",
       "set_type": 4,
-      "function": "单日芙娅之心累计洗炼次数，是否达到了指定次数",
+      "function": "单日神躯累计洗炼次数，是否达到了指定次数",
       "change_conditions": "todayfyzx_refining变量初始赋值为0，玩家单日内每在神格召唤的界面进行1次神格召唤，todayfyzx_refining变量值+1。\n服务器跨天后，数据进行重置，重新给todayfyzx_refining变量赋值为0。",
       "format": "todayfyzx_refining;逻辑判断符号;比较数值"
     },
@@ -963,8 +963,8 @@
       "id": 116,
       "name": "todaydmj_count",
       "set_type": 4,
-      "function": "统计玩家单日挑战大秘境玩法的次数，是否已达到指定次数",
-      "change_conditions": "读取玩家在单日内，累计挑战大秘境玩法的次数，将次数赋值给变量进行判断\n该变量每日需要跟随服务器跨天而重置",
+      "function": "统计玩家单日挑战无昼回响玩法的次数，是否已达到指定次数",
+      "change_conditions": "读取玩家在单日内，累计挑战无昼回响玩法的次数，将次数赋值给变量进行判断\n该变量每日需要跟随服务器跨天而重置",
       "format": "todaydmj_count;逻辑判断符号;比较数值"
     },
     {
@@ -993,7 +993,280 @@
       "format": "trial_open;逻辑判断符号;比较数值"
     },
     {
-      "id": 998,
+      "id": 120,
+      "name": "getitem_X",
+      "set_type": 1,
+      "function": "判断玩家是否持有过对应道具",
+      "change_conditions": "初始赋值为0，玩家持有过对应道具后，赋值为1",
+      "flag": 1,
+      "format": "getitem_X;goods表物品id;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 121,
+      "name": "complete_dmj",
+      "set_type": 4,
+      "function": "判断玩家完成无昼回响挑战的次数\n（需要挑战成功才算完成）",
+      "change_conditions": "初始赋值为0，每成功一次该变量值+1",
+      "format": "complete_dmj;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 122,
+      "name": "killdashijie_monster",
+      "set_type": 4,
+      "function": "判断玩家是否累计击杀超过对应数量的任意小怪（对应map_event表type字段=1），但这个只包含大世界的，不包含无昼回响的",
+      "change_conditions": "获取玩家累计在大世界击杀的任意小怪（对应map_event表type字段=1）的总数，并赋值给killdashijie_monster变量，进行判断",
+      "format": "killdashijie_monster;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 123,
+      "name": "killdashijie_boss",
+      "set_type": 4,
+      "function": "判断玩家是否累计击杀超过对应数量的首领怪物（对应map_event表type字段=7），但这个只包含大世界的，不包含无昼回响的",
+      "change_conditions": "获取玩家累计在大世界击杀的首领怪物（对应map_event表type字段=7）的总数，并赋值给killdashijie_boss变量，进行判断",
+      "format": "killdashijie_boss;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 124,
+      "name": "opendashijie_box",
+      "set_type": 4,
+      "function": "判断玩家是否在大世界累计开启了超过对应数量的宝箱（对应map_event表type字段=4），该变量不算入无昼回响的数据",
+      "change_conditions": "获取玩家累计在大世界开启的宝箱（对应map_event表type字段=4）的总数，并赋值给open_box变量，进行判断",
+      "format": "opendashijie_box;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 125,
+      "name": "todaygodhood_recruitment",
+      "set_type": 4,
+      "function": "单日进行神格召唤的X次",
+      "change_conditions": "读取玩家在单日内，累计神格召唤的次数，将次数赋值给变量进行判断\n*两个卡池的都算\n该变量每日需要跟随服务器跨天而重置",
+      "format": "todaygodhood_recruitment;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 126,
+      "name": "todayrole_liuqiwen",
+      "set_type": 4,
+      "function": "单日谒魂者六祗纹提升次数",
+      "change_conditions": "读取玩家在单日内，累计谒魂者六祗纹提升的次数，将次数赋值给变量进行判断\n该变量每日需要跟随服务器跨天而重置",
+      "format": "todayrole_liuqiwen;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 127,
+      "name": "todayfyzx_gift",
+      "set_type": 4,
+      "function": "单日神躯挂机累计领取次数",
+      "change_conditions": "读取玩家在单日内，累计神躯挂机累计领取的次数，将次数赋值给变量进行判断\n该变量每日需要跟随服务器跨天而重置",
+      "format": "todayfyzx_gift;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 128,
+      "name": "costitem_X",
+      "set_type": 4,
+      "function": "判断玩家在指定时间范围内，消耗对应道具是数量是否满足",
+      "change_conditions": "costitem_X初始赋值为0，当玩家消耗指定道具后，为costitem_X的值添加对应消耗的数量。\n\n*该变量在不同活动可能要单独统计",
+      "flag": 1,
+      "format": "costitem_X;goods表物品id;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 129,
+      "name": "talkwithjoss_X",
+      "set_type": 2,
+      "function": "判断玩家是否完成了指定神像上的“与芙娅对话”内容",
+      "change_conditions": "初始为0，当完成了指定神像上的“与芙娅对话”内容后（完整流程，中途意外掉线不算），赋值为1",
+      "flag": 1,
+      "format": "talkwithjoss_X;对应神像的id;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 130,
+      "name": "gainitem_X",
+      "set_type": 4,
+      "function": "判断玩家在指定时间范围内，获得对应道具是数量是否满足",
+      "change_conditions": "gainitem_X初始赋值为0，当玩家获得指定道具后，为gainitem_X的值添加对应消耗的数量。\n\n*该变量在不同活动可能要单独统计",
+      "flag": 1,
+      "format": "gainitem_X;goods表物品id;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 131,
+      "name": "opendashijie_boxordrop",
+      "set_type": 4,
+      "function": "判断玩家是否在大世界累计开启了超过对应数量的宝箱/遗物（对应map_event表type字段=4/6），该变量不算入无昼回响的数据",
+      "change_conditions": "获取玩家累计在大世界开启的宝箱/遗物（对应map_event表type字段=4/6）的总数，并赋值给open_boxordrop变量，进行判断",
+      "format": "opendashijie_boxordrop;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 132,
+      "name": "maxdmj_count",
+      "set_type": 4,
+      "function": "统计玩家累计挑战无昼回响玩法的次数，是否已达到指定次数",
+      "change_conditions": "读取玩家累计挑战无昼回响玩法的次数，将次数赋值给变量进行判断",
+      "format": "maxdmj_count;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 133,
+      "name": "dmj_mission_maxhp",
+      "set_type": 4,
+      "function": "统计玩家挑战无昼回响X层，是否没有死亡并通关过",
+      "change_conditions": "统计玩家挑战无昼回响X层，是否没有死亡并通关过\n第二个任务目标值1就行，第三个填层数",
+      "flag": 1,
+      "format": "dmj_mission_maxhp;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 134,
+      "name": "dmjbox_exp",
+      "set_type": 4,
+      "function": "无昼回响宝箱经验",
+      "change_conditions": "无昼回响宝箱经验",
+      "format": "dmjbox_exp;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 135,
+      "name": "payid_x",
+      "set_type": 1,
+      "function": "判断玩家是否购买了对应payid商品",
+      "change_conditions": "初始为0，玩家购买对应payid商品后变量赋值为1",
+      "format": "payid_x;payid表商品id;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 136,
+      "name": "mibao_open",
+      "set_type": 1,
+      "function": "判断当前账号在当前时间段，是否至少存在1个逍遥仙人的秘宝活动处于开启状态",
+      "change_conditions": "mibao_open初始赋值为0，当存在任意逍遥仙人的秘宝活动开启时（首次开启条件写死的为服务器第15天，每个秘宝活动的活动周期，见activity_mibao表cycle字段，当最大轮次完成后，后续等待表格更新数据，按照表格更新时间开启新轮次），mibao_open临时赋值为1，当无任何试炼活动开启时，mibao_open将再度赋值为0",
+      "format": "mibao_open;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 137,
+      "name": "extalkwith_X",
+      "set_type": 2,
+      "function": "判断玩家是否完成了和对应NPC的对话",
+      "change_conditions": "初始为0，当完成了和对应NPC的完整对话后，赋值为1",
+      "flag": 1,
+      "format": "extalkwith_X;对应npc_extalk表id;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 138,
+      "name": "extalkwith_(X1-X2-X3)",
+      "set_type": 2,
+      "function": "判断玩家是否至少完成了多个指定NPC额外对话中的其中一个的阅读。\n（或逻辑）",
+      "change_conditions": "非赋值变量，而是作为判断条件。\n判断extalkwith_X1、extalkwith_X2、extalkwith_X3......是否至少有1个满足=比较数值。\n若至少有1个满足=比较数值，则条件满足。\n\nextalkwith_X1、extalkwith_X2、extalkwith_X3逻辑和extalkwith_X一致；",
+      "flag": 1,
+      "format": "extalkwith_(X1-X2-X3);对应npc_extalk表id1;对应npc_extalk表id2;......;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 139,
+      "name": "extalkwith_(X1_X2_X3)",
+      "set_type": 2,
+      "function": "判断玩家是否同时完成了多个指定NPC额外对话的阅读。\n（与逻辑）",
+      "change_conditions": "非赋值变量，而是作为判断条件。\n判断extalkwith_X1、extalkwith_X2、extalkwith_X3......是否全都满足=比较数值。\n若全都满足=比较数值，则条件满足。\n\nextalkwith_X1、extalkwith_X2、extalkwith_X3逻辑和extalkwith_X一致；",
+      "flag": 1,
+      "format": "extalkwith_(X1_X2_X3);对应npc_extalk表id1;对应npc_extalk表id2;......;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 140,
+      "name": "rolesixvein_point",
+      "set_type": 4,
+      "function": "判断玩家是否通过升级角色六祗纹获得了对应数量的积分",
+      "change_conditions": "rolesixvein_point变量初始赋值为0，玩家给不同稀有度（role表star字段参数）的角色升级六祗纹，每升1级将获取不同数量的积分\n3星角色：4分\n4星角色：6分\n5星角色：10分\n6星角色：16分\n（数值是暂定的）",
+      "format": "rolesixvein_point;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 141,
+      "name": "threecompletion_X",
+      "set_type": 1,
+      "function": "判断玩家是否通关了three_mission表对应id字段参数的副本",
+      "change_conditions": "初始赋值为0，通关对应副本后，赋值为1",
+      "flag": 1,
+      "format": "threecompletion_X;对应three_mission表id;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 142,
+      "name": "threecompletion_count",
+      "set_type": 4,
+      "function": "判断玩家是否通关了三魂巡礼任意副本指定次数",
+      "change_conditions": "threecompletion_count初始赋值为0，玩家每通关三魂巡礼任意副本1次后（S级评价才算通关），threecompletion_count变量值+1",
+      "format": "threecompletion_count;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 143,
+      "name": "threechallenge_count",
+      "set_type": 4,
+      "function": "判断玩家是否挑战了三魂巡礼任意副本指定次数",
+      "change_conditions": "threechallenge_count初始赋值为0，玩家每挑战三魂巡礼任意副本1次后（任意评级，只要挑战了就算），threechallenge_count变量值+1",
+      "format": "threechallenge_count;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 144,
+      "name": "threebossdefeat_count",
+      "set_type": 4,
+      "function": "判断玩家团队在三魂巡礼玩法中，累计击败魂主数量是否达到指定数量",
+      "change_conditions": "threebossdefeat_count初始赋值为0，玩家在三魂巡礼玩法中，团队（按小队计算，任意成员击杀所有人增加）每击败1名魂主（对应副本在three_mission表boss2和boss3字段对应的怪物），threebossdefeat_count变量值+1",
+      "format": "threebossdefeat_count;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 145,
+      "name": "threecompletion_hardcount",
+      "set_type": 4,
+      "function": "判断玩家是否通关了三魂巡礼任意困难难度的副本指定次数",
+      "change_conditions": "threecompletion_hardcount初始赋值为0，玩家每通关三魂巡礼任意困难难度的副本1次后（S级评价才算通关），threecompletion_hardcount变量值+1\n*困难副本：three_mission表raid_level字段参数=2的副本",
+      "format": "threecompletion_hardcount;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 146,
+      "name": "threecompletion_nightmarecount",
+      "set_type": 4,
+      "function": "判断玩家是否通关了三魂巡礼任意噩梦难度的副本指定次数",
+      "change_conditions": "threecompletion_nightmarecount初始赋值为0，玩家每通关三魂巡礼任意噩梦难度副本1次后（S级评价才算通关），threecompletion_nightmarecount变量值+1\n*噩梦副本：three_mission表raid_level字段参数=3的副本",
+      "format": "threecompletion_nightmarecount;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 147,
+      "name": "virtuecards_use",
+      "set_type": 4,
+      "function": "判断玩家累计开启美德卡牌的次数是否达到指定次数",
+      "change_conditions": "virtuecards_use初始赋值为0，玩家每开启一次美德卡牌三选一（大世界、BOSS掉落、右下角美德积累宝箱都算），virtuecards_use变量值+1",
+      "format": "virtuecards_use;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 148,
+      "name": "virtuebox_get",
+      "set_type": 4,
+      "function": "判断玩家累计通过积攒美德，获取的美德宝箱数量是否达到指定数量",
+      "change_conditions": "virtuebox_get初始赋值为0，玩家每通过积攒右下角美德值，获取到一个新的美德宝箱，virtuebox_get变量值+1",
+      "format": "virtuebox_get;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 149,
+      "name": "threecompletion_nodeadcount",
+      "set_type": 4,
+      "function": "判断玩家是否无成员死亡情况下通关了三魂巡礼任意副本指定次数",
+      "change_conditions": "threecompletion_nodeadcount初始赋值为0，玩家每通关三魂巡礼任意副本1次，且途中无小队成员死亡（S级评价才算通关，区区状态不算死亡），则threecompletion_count变量值+1",
+      "format": "threecompletion_nodeadcount;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 150,
+      "name": "firstrecharge",
+      "set_type": 1,
+      "function": "判断玩家是否已完成首次充值",
+      "change_conditions": "first recharge‌初始赋值为0，玩家完成首次充值付费后，赋值为1",
+      "format": "firstrecharge;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 151,
+      "name": "threechallenge_assist",
+      "set_type": 4,
+      "function": "判断玩家以队员的身份（2P和3P），参与三魂巡礼玩法的次数",
+      "change_conditions": "threechallenge_assist初始赋值为0，玩家每以队员的身份（2P和3P），挑战三魂巡礼任意副本1次后（任意评级，只要挑战了就算），threechallenge_assist变量值+1",
+      "format": "threechallenge_assist;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 152,
+      "name": "talkonce_eventtype3",
+      "set_type": 4,
+      "function": "判断玩家累计与多少个NPC触发过对话\n（只要触发就算，不用完成完整对话）",
+      "change_conditions": "1.talkonce_eventtype3变量初始赋值为0；\n玩家每和一个map_event表type字段=3，且buding字段=0的事件对象（NPC）触发过对话，talkonce_eventtype3变量的值+1。\n（只要触发就算，不用完成完整对话）\n2.每个map_event表type字段=3的事件对象（NPC），只记录1次完成结果，多次记录无效\n3.还需要根据对应的eid字段，定位至npc表，判断npc_type字段。在相同大地图区域(所在mapkey对应map表id字段)，且npc_type字段相同的，合起来仅记录1次。",
+      "format": "talkonce_eventtype3;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 153,
       "name": "attribute_requirements",
       "set_type": 1,
       "function": "判断玩家的X属性是否达到了Y以上",
@@ -1002,13 +1275,70 @@
       "format": "attribute_requirements;对应attribute_id表属性id;逻辑判断符号;比较数值"
     },
     {
-      "id": 999,
+      "id": 154,
       "name": "variable_requirements",
       "set_type": 1,
       "function": "判断X变量是否达到了Y需求",
       "change_conditions": "作为万能钥匙用的",
       "flag": 1,
       "format": "variable_requirements;对应变量的变量id;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 155,
+      "name": "killthree_zhuaya",
+      "set_type": 4,
+      "function": "判断玩家是否累计击杀达到三魂巡礼对应数量的魂主爪牙，未击杀时会一直引导最近的裂缝。",
+      "change_conditions": "获取玩家累计击杀达到三魂巡礼的魂主爪牙的总数，并赋值给killthree_zhuaya变量，进行判断",
+      "format": "killthree_zhuaya;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 156,
+      "name": "killthree_hunzhu",
+      "set_type": 4,
+      "function": "判断玩家是否累计击杀达到三魂巡礼对应数量的魂主",
+      "change_conditions": "获取玩家是否累计击杀达到三魂巡礼的魂主的总数，并赋值给killdashijie_boss变量，进行判断",
+      "format": "killthree_hunzhu;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 157,
+      "name": "killthree_yeyan1",
+      "set_type": 4,
+      "function": "判断玩家是否累计击杀达到无昼回响第一天对应数量的夜魇，未击杀时会一直引导最近的裂缝。",
+      "change_conditions": "获取玩家累计击杀达到无昼回响第一天的夜魇的总数，并赋值给killthree_zhuaya变量，进行判断",
+      "format": "killthree_yeyan1;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 158,
+      "name": "killthree_yeyan2",
+      "set_type": 4,
+      "function": "判断玩家是否累计击杀达到无昼回响第二天对应数量的夜魇，未击杀时会一直引导最近的裂缝。",
+      "change_conditions": "获取玩家累计击杀达到无昼回响第二天的夜魇的总数，并赋值给killdashijie_boss变量，进行判断",
+      "format": "killthree_yeyan2;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 159,
+      "name": "killthree_shizhu",
+      "set_type": 4,
+      "function": "判断玩家是否累计击杀达到无昼回响对应数量的蚀主",
+      "change_conditions": "获取玩家累计击杀达到无昼回响的蚀主的总数，并赋值给killdashijie_boss变量，进行判断",
+      "format": "killthree_shizhu;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 160,
+      "name": "threecompletion_lianyucount",
+      "set_type": 4,
+      "function": "判断玩家是否通关了三魂巡礼任意炼狱难度的副本指定次数",
+      "change_conditions": "threecompletion_lianyucount初始赋值为0，玩家每通关三魂巡礼任意炼狱难度副本1次后（S级评价才算通关），threecompletion_lianyucount变量值+1\n*炼狱副本：three_mission表raid_level字段参数=4的副本",
+      "format": "threecompletion_lianyucount;逻辑判断符号;比较数值"
+    },
+    {
+      "id": 161,
+      "name": "activity_promotion_X",
+      "set_type": 1,
+      "function": "判断玩家是否激活了activity_promotion表对应id的特惠功能",
+      "change_conditions": "初始为0，玩家激活了activity_promotion表对应id的特惠功能后变量赋值为1",
+      "flag": 1,
+      "format": "activity_promotion_X;activity_promotion表功能id;逻辑判断符号;比较数值"
     }
   ]
 }

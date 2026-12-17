@@ -1,0 +1,85 @@
+{
+  "triggerName": "消息事件",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "name": "",
+  "ifs_or": [],
+  "trigger": 32,
+  "others_num": 0,
+  "others_id": 0,
+  "ifs": [
+    {
+      "value": "30401",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "codeType": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "304010101",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 1,
+      "target": 1,
+      "type": "监听消息"
+    }
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "3040101_hold;0;0;1600;8;3040101_hold;;3000;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "codeType": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": "0#0;1600;800;5;82000_3040101_1;3040101_hurt;0;0;;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "index": 1,
+      "codeType": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "spell_1_1;0;0;3#0;0;0;0;0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": ";0;800;3#0#-90#90#100;100;0;1600;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "index": 3,
+      "codeType": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    }
+  ]
+}

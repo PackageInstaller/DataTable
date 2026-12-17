@@ -1,0 +1,85 @@
+{
+  "trigger": 29,
+  "others": [
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "3600|1|14400|10|205;200;5000|role205_1|2|0;7;2;10000;10000;0;0;1;1#role205_2#2#2;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "index": 0,
+          "ptype": "是",
+          "ii": 1,
+          "target": 1,
+          "type": "持续伤害"
+        }
+      ],
+      "id": 0,
+      "elses": [
+        {
+          "value": "2400|1|9600|10|205;200;3000|role205_1|2|0;7;2;10000;10000;0;0;1;1#role205_2#2#2;0",
+          "codeType": 3,
+          "t": 3,
+          "id": 0,
+          "index": 0,
+          "ptype": "否",
+          "ii": 1,
+          "target": 1,
+          "type": "持续伤害"
+        }
+      ],
+      "ifs_or": [],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;25;205;0",
+          "codeType": 1,
+          "index": 0,
+          "t": 3,
+          "id": 0,
+          "term": "and",
+          "ptype": "判断",
+          "target": 1,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ]
+    }
+  ],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "伤害事件",
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    }
+  ],
+  "others_num": 1,
+  "ifs": [
+    {
+      "value": "role_5020501_hurt",
+      "codeType": 1,
+      "index": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 0,
+      "type": "伤害事件"
+    }
+  ],
+  "ifs_or": [],
+  "others_id": 0
+}

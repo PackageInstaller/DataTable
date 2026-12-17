@@ -4,7 +4,6 @@
     "rankinglist_id",
     "name",
     "compete_content",
-    "round",
     "ranking",
     "gift"
   ],
@@ -12,710 +11,482 @@
     {
       "id": 1,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": 1,
-      "gift": 41001
+      "gift": "1;41001|2;41001"
     },
     {
       "id": 2,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": 2,
-      "gift": 41002
+      "gift": "1;41002|2;41002"
     },
     {
       "id": 3,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": 3,
-      "gift": 41003
+      "gift": "1;41003|2;41003"
     },
     {
       "id": 4,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "4;5",
-      "gift": 41004
+      "gift": "1;41004|2;41004"
     },
     {
       "id": 5,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "6;10",
-      "gift": 41005
+      "gift": "1;41005|2;41005"
     },
     {
       "id": 6,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "11;30",
-      "gift": 41006
+      "gift": "1;41006|2;41006"
     },
     {
       "id": 7,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "31;60",
-      "gift": 41007
+      "gift": "1;41007|2;41007"
     },
     {
       "id": 8,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "61;100",
-      "gift": 41008
+      "gift": "1;41008|2;41008"
     },
     {
       "id": 9,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "101;150",
-      "gift": 41009
+      "gift": "1;41009|2;41009"
     },
     {
       "id": 10,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "151;200",
-      "gift": 41010
+      "gift": "1;41010|2;41010"
     },
     {
       "id": 11,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "201;300",
-      "gift": 41011
+      "gift": "1;41011|2;41011"
     },
     {
       "id": 12,
       "rankinglist_id": 101,
-      "name": "谒魂者冲刺排行（新手）",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
+      "name": "谒魂者升阶冲刺排行",
+      "compete_content": "rolesixvein_point;1;分数：",
       "ranking": "301;500",
-      "gift": 41012
+      "gift": "1;41012|2;41012"
     },
     {
       "id": 13,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": 1,
-      "gift": 42001
+      "gift": "1;41101|2;41101"
     },
     {
       "id": 14,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": 2,
-      "gift": 42002
+      "gift": "1;41102|2;41102"
     },
     {
       "id": 15,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": 3,
-      "gift": 42003
+      "gift": "1;41103|2;41103"
     },
     {
       "id": 16,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "4;5",
-      "gift": 42004
+      "gift": "1;41104|2;41104"
     },
     {
       "id": 17,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "6;10",
-      "gift": 42005
+      "gift": "1;41105|2;41105"
     },
     {
       "id": 18,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "11;30",
-      "gift": 42006
+      "gift": "1;41106|2;41106"
     },
     {
       "id": 19,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "31;60",
-      "gift": 42007
+      "gift": "1;41107|2;41107"
     },
     {
       "id": 20,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "61;100",
-      "gift": 42008
+      "gift": "1;41108|2;41108"
     },
     {
       "id": 21,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "101;150",
-      "gift": 42009
+      "gift": "1;41109|2;41109"
     },
     {
       "id": 22,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "151;200",
-      "gift": 42010
+      "gift": "1;41110|2;41110"
     },
     {
       "id": 23,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "201;300",
-      "gift": 42011
+      "gift": "1;41111|2;41111"
     },
     {
       "id": 24,
-      "rankinglist_id": 201,
-      "name": "神格冲刺排行1",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
+      "rankinglist_id": 102,
+      "name": "无昼回响冲刺排行",
+      "compete_content": "dmjfloors;1;回响层数：",
       "ranking": "301;500",
-      "gift": 42012
+      "gift": "1;41112|2;41112"
     },
     {
       "id": 25,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": 1,
-      "gift": 42013
+      "gift": "1;42001|2;42013"
     },
     {
       "id": 26,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": 2,
-      "gift": 42014
+      "gift": "1;42002|2;42014"
     },
     {
       "id": 27,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": 3,
-      "gift": 42015
+      "gift": "1;42003|2;42015"
     },
     {
       "id": 28,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "4;5",
-      "gift": 42016
+      "gift": "1;42004|2;42016"
     },
     {
       "id": 29,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "6;10",
-      "gift": 42017
+      "gift": "1;42005|2;42017"
     },
     {
       "id": 30,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "11;30",
-      "gift": 42018
+      "gift": "1;42006|2;42018"
     },
     {
       "id": 31,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "31;60",
-      "gift": 42019
+      "gift": "1;42007|2;42019"
     },
     {
       "id": 32,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "61;100",
-      "gift": 42020
+      "gift": "1;42008|2;42020"
     },
     {
       "id": 33,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "101;150",
-      "gift": 42021
+      "gift": "1;42009|2;42021"
     },
     {
       "id": 34,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "151;200",
-      "gift": 42022
+      "gift": "1;42010|2;42022"
     },
     {
       "id": 35,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "201;300",
-      "gift": 42023
+      "gift": "1;42011|2;42023"
     },
     {
       "id": 36,
       "rankinglist_id": 201,
-      "name": "神格冲刺排行2",
-      "compete_content": "godhood_recruitment;1;sprintpoint_1",
-      "round": 2,
+      "name": "神格冲刺排行1",
+      "compete_content": "godhood_recruitmentscore;1;分数：",
       "ranking": "301;500",
-      "gift": 42024
+      "gift": "1;42012|2;42024"
     },
     {
       "id": 37,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": 1,
-      "gift": 43001
+      "gift": "1;43001|2;43013"
     },
     {
       "id": 38,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": 2,
-      "gift": 43002
+      "gift": "1;43002|2;43014"
     },
     {
       "id": 39,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": 3,
-      "gift": 43003
+      "gift": "1;43003|2;43015"
     },
     {
       "id": 40,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "4;5",
-      "gift": 43004
+      "gift": "1;43004|2;43016"
     },
     {
       "id": 41,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "6;10",
-      "gift": 43005
+      "gift": "1;43005|2;43017"
     },
     {
       "id": 42,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "11;30",
-      "gift": 43006
+      "gift": "1;43006|2;43018"
     },
     {
       "id": 43,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "31;60",
-      "gift": 43007
+      "gift": "1;43007|2;43019"
     },
     {
       "id": 44,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "61;100",
-      "gift": 43008
+      "gift": "1;43008|2;43020"
     },
     {
       "id": 45,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "101;150",
-      "gift": 43009
+      "gift": "1;43009|2;43021"
     },
     {
       "id": 46,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "151;200",
-      "gift": 43010
+      "gift": "1;43010|2;43022"
     },
     {
       "id": 47,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "201;300",
-      "gift": 43011
+      "gift": "1;43011|2;43023"
     },
     {
       "id": 48,
       "rankinglist_id": 202,
-      "name": "庇佑冲刺排行1",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
+      "name": "神躯冲刺排行1",
+      "compete_content": "fyzx_cost;1;分数：",
       "ranking": "301;500",
-      "gift": 43012
+      "gift": "1;43012|2;43024"
     },
     {
       "id": 49,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": 1,
-      "gift": 43013
+      "gift": "1;44001|2;44013"
     },
     {
       "id": 50,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": 2,
-      "gift": 43014
+      "gift": "1;44002|2;44014"
     },
     {
       "id": 51,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": 3,
-      "gift": 43015
+      "gift": "1;44003|2;44015"
     },
     {
       "id": 52,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "4;5",
-      "gift": 43016
+      "gift": "1;44004|2;44016"
     },
     {
       "id": 53,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "6;10",
-      "gift": 43017
+      "gift": "1;44005|2;44017"
     },
     {
       "id": 54,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "11;30",
-      "gift": 43018
+      "gift": "1;44006|2;44018"
     },
     {
       "id": 55,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "31;60",
-      "gift": 43019
+      "gift": "1;44007|2;44019"
     },
     {
       "id": 56,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "61;100",
-      "gift": 43020
+      "gift": "1;44008|2;44020"
     },
     {
       "id": 57,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "101;150",
-      "gift": 43021
+      "gift": "1;44009|2;44021"
     },
     {
       "id": 58,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "151;200",
-      "gift": 43022
+      "gift": "1;44010|2;44022"
     },
     {
       "id": 59,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "201;300",
-      "gift": 43023
+      "gift": "1;44011|2;44023"
     },
     {
       "id": 60,
-      "rankinglist_id": 202,
-      "name": "庇佑冲刺排行2",
-      "compete_content": "fyzx_refining;1;sprintpoint_1",
-      "round": 2,
+      "rankinglist_id": 203,
+      "name": "谒魂者冲刺排行1",
+      "compete_content": "role_recruitment;1;次数：",
       "ranking": "301;500",
-      "gift": 43024
-    },
-    {
-      "id": 61,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": 1,
-      "gift": 44001
-    },
-    {
-      "id": 62,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": 2,
-      "gift": 44002
-    },
-    {
-      "id": 63,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": 3,
-      "gift": 44003
-    },
-    {
-      "id": 64,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "4;5",
-      "gift": 44004
-    },
-    {
-      "id": 65,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "6;10",
-      "gift": 44005
-    },
-    {
-      "id": 66,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "11;30",
-      "gift": 44006
-    },
-    {
-      "id": 67,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "31;60",
-      "gift": 44007
-    },
-    {
-      "id": 68,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "61;100",
-      "gift": 44008
-    },
-    {
-      "id": 69,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "101;150",
-      "gift": 44009
-    },
-    {
-      "id": 70,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "151;200",
-      "gift": 44010
-    },
-    {
-      "id": 71,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "201;300",
-      "gift": 44011
-    },
-    {
-      "id": 72,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行1",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "ranking": "301;500",
-      "gift": 44012
-    },
-    {
-      "id": 73,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": 1,
-      "gift": 44013
-    },
-    {
-      "id": 74,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": 2,
-      "gift": 44014
-    },
-    {
-      "id": 75,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": 3,
-      "gift": 44015
-    },
-    {
-      "id": 76,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "4;5",
-      "gift": 44016
-    },
-    {
-      "id": 77,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "6;10",
-      "gift": 44017
-    },
-    {
-      "id": 78,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "11;30",
-      "gift": 44018
-    },
-    {
-      "id": 79,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "31;60",
-      "gift": 44019
-    },
-    {
-      "id": 80,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "61;100",
-      "gift": 44020
-    },
-    {
-      "id": 81,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "101;150",
-      "gift": 44021
-    },
-    {
-      "id": 82,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "151;200",
-      "gift": 44022
-    },
-    {
-      "id": 83,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "201;300",
-      "gift": 44023
-    },
-    {
-      "id": 84,
-      "rankinglist_id": 203,
-      "name": "谒魂者冲刺排行2",
-      "compete_content": "role_recruitment;1;sprintpoint_1",
-      "round": 2,
-      "ranking": "301;500",
-      "gift": 44024
+      "gift": "1;44012|2;44024"
     }
   ]
 }

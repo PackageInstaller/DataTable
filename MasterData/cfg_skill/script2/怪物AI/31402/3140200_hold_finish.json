@@ -1,0 +1,84 @@
+{
+  "elses": [],
+  "triggerName": "蓄力事件",
+  "name": "3140200_hold_finish",
+  "others_num": 0,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "1",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "t": 1,
+      "type": "调试模式"
+    },
+    {
+      "value": "31402",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 1,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "t": 1,
+      "type": "怪物bid"
+    },
+    {
+      "value": "3140200_hold_finish;1",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "term": "and",
+      "codeType": 1,
+      "index": 2,
+      "target": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "others_id": 0,
+  "others": [
+    {
+      "elses": [],
+      "parentid": -1,
+      "id": 0,
+      "ifs_or": [],
+      "ifs": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_and": []
+    }
+  ],
+  "actions": [
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": "0#0;0;0;5;82000_3140200_1_a;3140200_hurt|3140200_hurt01|3140200_hurt02|3140200_hurt03|3140200_hurt04;0;1;;0",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "trigger": 30
+}

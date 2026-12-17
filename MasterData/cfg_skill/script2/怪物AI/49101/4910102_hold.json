@@ -1,0 +1,63 @@
+{
+  "triggerName": "蓄力事件",
+  "name": "",
+  "actions": [
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "value": "0#0;0;0;0;85000_4910101_1_b;4910102_hurt1;0;0;;0",
+      "type": "场景特效",
+      "ii": 1,
+      "ptype": "是"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "value": "0#0;0;0;1;85000_4910101_1_a;4910102_hurt1;0;0;;0",
+      "type": "场景特效",
+      "ii": 2,
+      "ptype": "是"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "trigger": 30,
+  "ifs_or": [],
+  "others_id": 0,
+  "ifs": [
+    {
+      "target": 1,
+      "value": "4910102_hold;1",
+      "t": 1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "id": -1,
+      "type": "蓄力事件",
+      "index": 0,
+      "ptype": "判断"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 1,
+      "term": "and",
+      "codeType": 1,
+      "value": "49101",
+      "type": "怪物bid",
+      "index": 1,
+      "ptype": "判断"
+    }
+  ],
+  "others_num": 0,
+  "others": []
+}

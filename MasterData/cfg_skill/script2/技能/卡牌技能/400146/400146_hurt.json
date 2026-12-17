@@ -1,0 +1,39 @@
+{
+  "others": [],
+  "others_id": 0,
+  "name": "灭世巨炮",
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "1;10;6;300000;10000;10000;0;0;0;1;200;0;0;;;0;0;0",
+      "target": 1,
+      "t": 1,
+      "type": "造成伤害",
+      "id": -1,
+      "ii": 1,
+      "index": 0,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "triggerName": "伤害事件",
+  "ifs_or": [],
+  "trigger": 29,
+  "ifs_and": [
+    0
+  ],
+  "ifs": [
+    {
+      "value": "400146_hurt",
+      "target": 1,
+      "t": 1,
+      "term": "and",
+      "id": -1,
+      "ii": 0,
+      "type": "伤害事件",
+      "index": 0,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "columns": [
+    "id",
+    "function_id",
+    "name",
+    "cost",
+    "purchase_limit",
+    "discount‌_txt",
+    "daily_refresh",
+    "gift",
+    "payid"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "function_id": 105,
+      "name": "免费礼包",
+      "purchase_limit": 1,
+      "daily_refresh": 1,
+      "gift": 3010301
+    },
+    {
+      "id": 2,
+      "function_id": 105,
+      "name": "特惠礼包",
+      "cost": "2;6",
+      "purchase_limit": 3,
+      "discount‌_txt": 9000,
+      "gift": 3010302,
+      "payid": 1001
+    },
+    {
+      "id": 3,
+      "function_id": 105,
+      "name": "进阶礼包",
+      "cost": "2;30",
+      "purchase_limit": 5,
+      "discount‌_txt": 8000,
+      "gift": 3010303,
+      "payid": 1002
+    },
+    {
+      "id": 4,
+      "function_id": 105,
+      "name": "豪华礼包",
+      "cost": "2;98",
+      "purchase_limit": 5,
+      "discount‌_txt": 7000,
+      "gift": 3010304,
+      "payid": 1003
+    },
+    {
+      "id": 5,
+      "function_id": 105,
+      "name": "至臻礼包",
+      "cost": "2;648",
+      "purchase_limit": 5,
+      "discount‌_txt": 6000,
+      "gift": 3010305,
+      "payid": 1004
+    },
+    {
+      "id": 6,
+      "function_id": 205,
+      "name": "免费礼包",
+      "purchase_limit": 1,
+      "daily_refresh": 1,
+      "gift": 3020301
+    },
+    {
+      "id": 7,
+      "function_id": 205,
+      "name": "特惠礼包",
+      "cost": "2;6",
+      "purchase_limit": 3,
+      "discount‌_txt": 9000,
+      "gift": 3020302,
+      "payid": 1202
+    },
+    {
+      "id": 8,
+      "function_id": 205,
+      "name": "进阶礼包",
+      "cost": "2;30",
+      "purchase_limit": 5,
+      "discount‌_txt": 8000,
+      "gift": 3020303,
+      "payid": 1203
+    },
+    {
+      "id": 9,
+      "function_id": 205,
+      "name": "豪华礼包",
+      "cost": "2;98",
+      "purchase_limit": 5,
+      "discount‌_txt": 7000,
+      "gift": 3020304,
+      "payid": 1204
+    },
+    {
+      "id": 10,
+      "function_id": 205,
+      "name": "至臻礼包",
+      "cost": "2;648",
+      "purchase_limit": 5,
+      "discount‌_txt": 6000,
+      "gift": 3020305,
+      "payid": 1205
+    },
+    {
+      "id": 11,
+      "function_id": 305,
+      "name": "免费礼包",
+      "purchase_limit": 1,
+      "daily_refresh": 1,
+      "gift": 3030301
+    },
+    {
+      "id": 12,
+      "function_id": 305,
+      "name": "特惠礼包",
+      "cost": "2;6",
+      "purchase_limit": 3,
+      "discount‌_txt": 9000,
+      "gift": 3030302,
+      "payid": 1202
+    },
+    {
+      "id": 13,
+      "function_id": 305,
+      "name": "进阶礼包",
+      "cost": "2;30",
+      "purchase_limit": 5,
+      "discount‌_txt": 8000,
+      "gift": 3030303,
+      "payid": 1203
+    },
+    {
+      "id": 14,
+      "function_id": 305,
+      "name": "豪华礼包",
+      "cost": "2;98",
+      "purchase_limit": 5,
+      "discount‌_txt": 7000,
+      "gift": 3030304,
+      "payid": 1204
+    },
+    {
+      "id": 15,
+      "function_id": 305,
+      "name": "至臻礼包",
+      "cost": "2;648",
+      "purchase_limit": 5,
+      "discount‌_txt": 6000,
+      "gift": 3030305,
+      "payid": 1205
+    }
+  ]
+}

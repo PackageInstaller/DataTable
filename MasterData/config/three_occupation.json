@@ -1,0 +1,32 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "explain",
+    "attribute",
+    "icon"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "name": "守魂者",
+      "explain": "生命值/专注值提升10%，复活队友效率+30%",
+      "attribute": 151,
+      "icon": "zyxz_tb_3"
+    },
+    {
+      "id": 2,
+      "name": "献魂者",
+      "explain": "赋予全队美德获取+10%",
+      "attribute": 152,
+      "icon": "zyxz_tb_1"
+    },
+    {
+      "id": 3,
+      "name": "狩魂者",
+      "explain": "最终增伤率提升10%",
+      "attribute": 153,
+      "icon": "zyxz_tb_2"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "ifs_or": [],
+  "name": "",
+  "others_num": 0,
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "others_id": 0,
+  "trigger": 26,
+  "ifs": [
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 0,
+      "term": "and",
+      "value": "transform_49101;=;1",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 0,
+      "type": "处于状态"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 1,
+      "term": "and",
+      "value": "4910111",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 1,
+      "type": "检查CD"
+    },
+    {
+      "target": 1,
+      "value": "3",
+      "t": 1,
+      "ii": 2,
+      "term": "and",
+      "id": -1,
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 2,
+      "type": "AI优先级"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 3,
+      "term": "and",
+      "value": "<;50",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 3,
+      "type": "玩家距离"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 4,
+      "term": "and",
+      "value": "49101",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 4,
+      "type": "怪物bid"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 5,
+      "term": "and",
+      "value": "7000",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 5,
+      "type": "概率"
+    }
+  ],
+  "triggerName": "怪物警觉",
+  "actions": [
+    {
+      "target": 1,
+      "value": "4910111;0;1000;0",
+      "t": 1,
+      "ii": 1,
+      "id": -1,
+      "ptype": "是",
+      "codeType": 2,
+      "index": 0,
+      "type": "设置CD"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 2,
+      "value": "special_skill_3;0;0;3#0;0;0;0;0",
+      "ptype": "是",
+      "codeType": 2,
+      "index": 1,
+      "type": "动作移动"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 3,
+      "value": "4910111_hold;0;0;966;7;4910111_hold;;2000;0;0",
+      "ptype": "是",
+      "codeType": 2,
+      "index": 2,
+      "type": "蓄力"
+    }
+  ],
+  "others": []
+}

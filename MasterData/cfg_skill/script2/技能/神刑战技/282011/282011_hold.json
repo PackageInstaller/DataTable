@@ -1,0 +1,230 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "282011",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "name": "",
+  "others_id": 2,
+  "ifs_or": [],
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;6;11;11",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": 1,
+          "t": 3,
+          "index": 0,
+          "codeType": 3,
+          "type": "分支"
+        }
+      ],
+      "id": 0,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "2000;0;0;;",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "无敌时刻"
+        },
+        {
+          "value": "0#0;0;2000;5;86200_282011_1;;0;0;;0;0;",
+          "ii": 2,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "magic_hurt|282011|0;2000;2000;0;;0;0;0;0;0;0",
+          "ii": 3,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 2,
+          "ptype": "是",
+          "type": "临时属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;4;11;11",
+          "ii": 0,
+          "t": 5,
+          "id": 1,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": 2,
+          "t": 5,
+          "index": 0,
+          "codeType": 3,
+          "type": "分支"
+        }
+      ],
+      "id": 1,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1600;0;0;;",
+          "ii": 1,
+          "t": 5,
+          "id": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "无敌时刻"
+        },
+        {
+          "value": "0#0;0;1600;5;86200_282011_1;;0;0;;0;0;",
+          "ii": 2,
+          "t": 5,
+          "id": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;2;11;11",
+          "ii": 0,
+          "t": 7,
+          "id": 2,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": "1000;0;0;;",
+          "ii": 1,
+          "t": 7,
+          "id": 2,
+          "codeType": 3,
+          "target": 1,
+          "index": 0,
+          "ptype": "否",
+          "type": "无敌时刻"
+        },
+        {
+          "value": "0#0;0;1000;5;86200_282011_1;;0;0;;0;0;",
+          "ii": 2,
+          "t": 7,
+          "id": 2,
+          "codeType": 3,
+          "target": 1,
+          "index": 1,
+          "ptype": "否",
+          "type": "场景特效"
+        }
+      ],
+      "id": 2,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1300;0;0;;",
+          "ii": 1,
+          "t": 7,
+          "id": 2,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "无敌时刻"
+        },
+        {
+          "value": "0#0;0;1300;5;86200_282011_1;;0;0;;0;0;",
+          "ii": 2,
+          "t": 7,
+          "id": 2,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    }
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "trigger": 25,
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "玩家主动技能"
+}

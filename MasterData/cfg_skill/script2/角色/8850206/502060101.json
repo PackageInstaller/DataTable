@@ -1,0 +1,50 @@
+{
+  "triggerName": "消息事件",
+  "trigger": 32,
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "502060101",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "type": "监听消息"
+    }
+  ],
+  "others_id": -1,
+  "ifs_or": [],
+  "name": "",
+  "others": [],
+  "actions": [
+    {
+      "value": "ability_damage_res|5020601|0;-4000;5000;0;;0;0;0;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "target": 7,
+      "type": "临时属性"
+    },
+    {
+      "value": "damage_sub|5020601|0;-4000;5000;0;84000_5020607_1_b;0;0;0;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "target": 7,
+      "type": "临时属性"
+    }
+  ],
+  "ifs_and": [
+    0
+  ]
+}

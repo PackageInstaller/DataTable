@@ -1,0 +1,200 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "49018",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "4901807_hold;1",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "others_id": 2,
+  "elses": [],
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "5000",
+          "ii": 0,
+          "t": 1,
+          "id": -1,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "概率"
+        }
+      ],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "31801;90000;15;-50;0;0",
+          "ii": 1,
+          "t": 1,
+          "id": -1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "召唤精灵"
+        },
+        {
+          "value": "31801;90000;15;50;0;0",
+          "ii": 2,
+          "t": 1,
+          "id": -1,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "召唤精灵"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "type": "分支",
+          "value": 1
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [
+        {
+          "value": "6000",
+          "ii": 0,
+          "t": 1,
+          "id": -1,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "概率"
+        }
+      ],
+      "id": 1,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "31801;90000;50;15;0;0",
+          "ii": 1,
+          "t": 1,
+          "id": -1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "召唤精灵"
+        },
+        {
+          "value": "31802;90000;-50;15;0;0",
+          "ii": 2,
+          "t": 1,
+          "id": -1,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "召唤精灵"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "type": "分支",
+          "value": 2
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "ifs": [],
+      "id": 2,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "31802;90000;50;-50;0;0",
+          "ii": 1,
+          "t": 1,
+          "id": -1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "召唤精灵"
+        },
+        {
+          "value": "31802;90000;-50;50;0;0",
+          "ii": 2,
+          "t": 1,
+          "id": -1,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "召唤精灵"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1,
+      "ifs_and": []
+    }
+  ],
+  "actions": [
+    {
+      "value": "0#0;0;0;1#0#0;85000_4901807_1_a;;0;1;;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": 0,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "ifs_and": [
+    0,
+    1
+  ]
+}

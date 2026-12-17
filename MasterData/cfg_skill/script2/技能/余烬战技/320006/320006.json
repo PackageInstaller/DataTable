@@ -1,0 +1,62 @@
+{
+  "name": "",
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "ifs": [
+    {
+      "value": "320006_release;1",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "codeType": 1,
+      "ii": 0,
+      "target": 1,
+      "term": "and",
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "spell_ad1;0;0;0;0;0;0;0",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "codeType": 2,
+      "ii": 0,
+      "target": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;0;0;5#0#0#1;83500_320006_2;320006_hurt_slash;0;1;;0",
+      "t": 1,
+      "id": -1,
+      "index": 1,
+      "codeType": 2,
+      "ii": 1,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;400;0;1#0#0#1;83500_320006_3;320006_hurt_thunder;0;1;;0",
+      "t": 1,
+      "id": -1,
+      "index": 2,
+      "codeType": 2,
+      "ii": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    }
+  ],
+  "elses": [],
+  "others": [],
+  "others_num": 0,
+  "others_id": 0
+}

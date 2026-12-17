@@ -17,15 +17,16 @@
       "sort": 1,
       "enum_name": "tehui",
       "icon": "mb_core1",
-      "prohibit": 1
+      "restriction": "kill_eventtype7;>=;2"
     },
     {
       "id": 2,
-      "name": "活动",
+      "name": "礼包",
       "group": 1,
       "sort": 2,
+      "enum_name": "evt_clickHuodongBtn",
       "icon": "mb_core2",
-      "prohibit": 1
+      "restriction": "reputationlevel;>=;2"
     },
     {
       "id": 3,
@@ -34,50 +35,48 @@
       "sort": 3,
       "enum_name": "evt_clickchongciBtn",
       "icon": "mb_core3",
-      "restriction": "serverlaunched_time;>=;5",
-      "prohibit": 1
+      "restriction": "reputationlevel;>=;2"
     },
     {
       "id": 4,
       "name": "试炼",
       "group": 1,
       "sort": 4,
+      "enum_name": "trial_oppening",
       "icon": "mb_core4",
-      "restriction": "trial_open;=;1",
-      "prohibit": 1
+      "restriction": "trial_open;=;1|serverlaunched_time;>=;3|logindays;>=;2|reputationlevel;>=;2|and"
     },
     {
       "id": 5,
       "name": "七日任务",
       "group": 1,
-      "sort": 5,
+      "sort": 8,
       "enum_name": "qirirenwu",
       "icon": "mb_core5",
-      "prohibit": 1
+      "restriction": "reputationlevel;>=;3"
     },
     {
       "id": 6,
       "name": "商城",
       "group": 1,
-      "sort": 6,
+      "sort": 9,
       "enum_name": "shangcheng",
-      "icon": "mb_core6",
-      "prohibit": 1
+      "icon": "mb_core6"
     },
     {
       "id": 7,
       "name": "打赏",
       "group": 1,
-      "sort": 7,
+      "sort": 11,
       "enum_name": "zuanshi",
       "icon": "mb_core7",
-      "prohibit": 1
+      "restriction": "kill_eventtype7;>=;2"
     },
     {
       "id": 8,
       "name": "谏言查看",
       "group": 1,
-      "sort": 8,
+      "sort": 13,
       "enum_name": "message",
       "icon": "mb_core8"
     },
@@ -85,9 +84,10 @@
       "id": 9,
       "name": "签到",
       "group": 1,
-      "sort": 9,
+      "sort": 6,
+      "enum_name": "qiandao",
       "icon": "mb_core9",
-      "prohibit": 1
+      "restriction": "kill_eventtype7;>=;2"
     },
     {
       "id": 10,
@@ -114,18 +114,108 @@
       "id": 13,
       "name": "成就",
       "group": 1,
-      "sort": 10,
+      "sort": 15,
       "icon": "mb_core10",
       "prohibit": 1
     },
     {
       "id": 14,
-      "name": "首充",
+      "name": "防卡死",
       "group": 1,
-      "sort": 11,
-      "enum_name": "shouchong",
-      "icon": "mb_core3",
+      "sort": 14,
+      "enum_name": "recover",
+      "icon": "mb_core11"
+    },
+    {
+      "id": 15,
+      "name": "冒险礼包",
+      "group": 1,
+      "sort": 7,
+      "enum_name": "explore_packages",
+      "icon": "mb_core12",
+      "restriction": "reputationlevel;>=;2"
+    },
+    {
+      "id": 16,
+      "name": "薪火福利",
+      "group": 1,
+      "sort": 10,
+      "enum_name": "paidactivity_checks",
+      "icon": "mb_core16",
+      "restriction": "kill_eventtype7;>=;2",
       "prohibit": 1
+    },
+    {
+      "id": 17,
+      "name": "逍遥秘宝",
+      "group": 1,
+      "sort": 5,
+      "enum_name": "activity_mibao_main",
+      "icon": "mb_core17",
+      "restriction": "mibao_open;=;1|serverlaunched_time;>=;14|logindays;>=;3|reputationlevel;>=;2|and"
+    },
+    {
+      "id": 18,
+      "name": "联系客服",
+      "group": 1,
+      "sort": 16,
+      "enum_name": "kefu_fankui",
+      "icon": "mb_core18",
+      "restriction": "kefu_fankui"
+    },
+    {
+      "id": 19,
+      "name": "挚爱礼包",
+      "group": 1,
+      "sort": 6,
+      "enum_name": "paidactivity_zhizun",
+      "icon": "mb_core19",
+      "restriction": "worldlevel;>=;60|serverlaunched_time;>=;3|logindays;>=;2|serverlaunched_time;<=;5|and",
+      "prohibit": 1
+    },
+    {
+      "id": 20,
+      "name": "版本活动",
+      "group": 1,
+      "sort": 3,
+      "enum_name": "paidactivity_main",
+      "icon": "mb_core20",
+      "prohibit": 1
+    },
+    {
+      "id": 21,
+      "name": "好友",
+      "group": 1,
+      "sort": 6,
+      "enum_name": "channel_chat",
+      "icon": "mb_core21",
+      "restriction": "worldlevel;>=;10"
+    },
+    {
+      "id": 22,
+      "name": "关注我们",
+      "group": 1,
+      "sort": 17,
+      "enum_name": "subscribe",
+      "icon": "mb_core22",
+      "prohibit": 1
+    },
+    {
+      "id": 23,
+      "name": "宝箱怪的回馈",
+      "group": 1,
+      "sort": 12,
+      "enum_name": "kickback",
+      "icon": "mb_core23"
+    },
+    {
+      "id": 24,
+      "name": "小助手",
+      "group": 1,
+      "sort": 18,
+      "enum_name": "helper",
+      "icon": "mb_core24",
+      "restriction": "serverlaunched_time;>=;2|logindays;>=;2"
     }
   ]
 }

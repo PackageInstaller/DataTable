@@ -1,0 +1,164 @@
+{
+  "others_num": 7,
+  "ifs": [
+    {
+      "value": "49102",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "4910211001",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "监听消息"
+    }
+  ],
+  "others_id": 6,
+  "name": "",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [
+    {
+      "ifs": [],
+      "id": 0,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 1,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 2,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 3,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 4,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 5,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 6,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1
+    }
+  ],
+  "actions": [
+    {
+      "value": "85000_4910208_3_a;0;1;0#0#0;1;5000;0;85000_4910211_2_a;1;;;0;;;0;1;0;",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": "85000_4910208_3_a;0;1;0#0#0;1;5000;0;85000_4910211_3_a;1;;4910211_hurt;0;;;0;1;0;",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": "85000_4910208_3_a;0;1;0#0#0;1;5000;0;85000_4910211_3_b;0;;;0;;;0;1;0;",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": "85000_4910208_3_a;0;1;0#0#0;1;5000;0;85000_4910211_1_b;0;;;0;;;0;1;0;",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 4,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "elses": [],
+  "triggerName": "消息事件",
+  "trigger": 32
+}

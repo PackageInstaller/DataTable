@@ -3,135 +3,173 @@
     "id",
     "level",
     "gift1",
+    "txt",
     "soullevel_max",
-    "attack_powerbonus"
+    "attack_powerbonus",
+    "bonus_txt"
   ],
   "rows": [
     {
       "id": 1,
       "level": 1,
       "gift1": 30101,
+      "txt": 1080,
       "soullevel_max": 30,
-      "attack_powerbonus": 1000
+      "attack_powerbonus": 3001,
+      "bonus_txt": 500
     },
     {
       "id": 2,
       "level": 2,
       "gift1": 30102,
+      "txt": 1680,
       "soullevel_max": 40,
-      "attack_powerbonus": 1100
+      "attack_powerbonus": 3002,
+      "bonus_txt": 1000
     },
     {
       "id": 3,
       "level": 3,
       "gift1": 30103,
+      "txt": 2280,
       "soullevel_max": 50,
-      "attack_powerbonus": 1200
+      "attack_powerbonus": 3003,
+      "bonus_txt": 1500
     },
     {
       "id": 4,
       "level": 4,
       "gift1": 30104,
+      "txt": 3000,
       "soullevel_max": 60,
-      "attack_powerbonus": 1300
+      "attack_powerbonus": 3004,
+      "bonus_txt": 2000
     },
     {
       "id": 5,
       "level": 5,
       "gift1": 30105,
+      "txt": 3780,
       "soullevel_max": 70,
-      "attack_powerbonus": 1400
+      "attack_powerbonus": 3005,
+      "bonus_txt": 2500
     },
     {
       "id": 6,
       "level": 6,
       "gift1": 30106,
+      "txt": 4560,
       "soullevel_max": 80,
-      "attack_powerbonus": 1500
+      "attack_powerbonus": 3006,
+      "bonus_txt": 3000
     },
     {
       "id": 7,
       "level": 7,
       "gift1": 30107,
+      "txt": 5400,
       "soullevel_max": 90,
-      "attack_powerbonus": 1600
+      "attack_powerbonus": 3007,
+      "bonus_txt": 3500
     },
     {
       "id": 8,
       "level": 8,
       "gift1": 30108,
+      "txt": 5580,
       "soullevel_max": 100,
-      "attack_powerbonus": 1700
+      "attack_powerbonus": 3008,
+      "bonus_txt": 4000
     },
     {
       "id": 9,
       "level": 9,
       "gift1": 30109,
+      "txt": 5820,
       "soullevel_max": 110,
-      "attack_powerbonus": 1800
+      "attack_powerbonus": 3009,
+      "bonus_txt": 4500
     },
     {
       "id": 10,
       "level": 10,
       "gift1": 30110,
+      "txt": 6000,
       "soullevel_max": 120,
-      "attack_powerbonus": 1900
+      "attack_powerbonus": 3010,
+      "bonus_txt": 5000
     },
     {
       "id": 11,
       "level": 11,
       "gift1": 30111,
+      "txt": 6180,
       "soullevel_max": 130,
-      "attack_powerbonus": 2000
+      "attack_powerbonus": 3011,
+      "bonus_txt": 5500
     },
     {
       "id": 12,
       "level": 12,
       "gift1": 30112,
+      "txt": 6420,
       "soullevel_max": 140,
-      "attack_powerbonus": 2100
+      "attack_powerbonus": 3012,
+      "bonus_txt": 6000
     },
     {
       "id": 13,
       "level": 13,
       "gift1": 30113,
+      "txt": 6600,
       "soullevel_max": 150,
-      "attack_powerbonus": 2200
+      "attack_powerbonus": 3013,
+      "bonus_txt": 6500
     },
     {
       "id": 14,
       "level": 14,
       "gift1": 30114,
+      "txt": 6780,
       "soullevel_max": 160,
-      "attack_powerbonus": 2300
+      "attack_powerbonus": 3014,
+      "bonus_txt": 7000
     },
     {
       "id": 15,
       "level": 15,
       "gift1": 30115,
+      "txt": 7020,
       "soullevel_max": 170,
-      "attack_powerbonus": 2400
+      "attack_powerbonus": 3015,
+      "bonus_txt": 7500
     },
     {
       "id": 16,
       "level": 16,
       "gift1": 30116,
+      "txt": 7200,
       "soullevel_max": 180,
-      "attack_powerbonus": 2500
+      "attack_powerbonus": 3016,
+      "bonus_txt": 8000
     },
     {
       "id": 17,
       "level": 17,
       "gift1": 30117,
+      "txt": 7380,
       "soullevel_max": 190,
-      "attack_powerbonus": 2600
+      "attack_powerbonus": 3017,
+      "bonus_txt": 8500
     },
     {
       "id": 18,
       "level": 18,
       "gift1": 30118,
+      "txt": 7620,
       "soullevel_max": 200,
-      "attack_powerbonus": 2700
+      "attack_powerbonus": 3018,
+      "bonus_txt": 9000
     }
   ]
 }

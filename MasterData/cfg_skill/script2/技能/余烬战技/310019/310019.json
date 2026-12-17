@@ -1,0 +1,64 @@
+{
+  "name": "碎月之舞",
+  "trigger": 25,
+  "triggerName": "玩家主动技能",
+  "ifs": [
+    {
+      "value": "310019",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "ii": 0,
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "310019",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "ii": 1,
+      "index": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "310019;2500;2500;",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ii": 1,
+      "index": 0,
+      "target": 1,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": "310019;2;0;2500;7;310019_hold;guide_ap3b;0;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ii": 2,
+      "index": 1,
+      "target": 1,
+      "ptype": "是",
+      "type": "蓄力"
+    }
+  ],
+  "elses": [],
+  "others": [],
+  "others_num": 0,
+  "others_id": 0
+}

@@ -1,0 +1,146 @@
+{
+  "ifs": [
+    {
+      "value": "40016001",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "玩家主动技能",
+  "actions": [
+    {
+      "value": "400160_excute_times;+;1",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "ptype": "是",
+      "type": "局部变量"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ],
+  "others_num": 5,
+  "ifs_or": [],
+  "others_id": 4,
+  "name": "练习时长两年半",
+  "trigger": 25,
+  "others": [
+    {
+      "parentid": -1,
+      "id": 0,
+      "actions": [
+        {
+          "value": "0#0;0;-1;5;83600_160_1_a;;0;0;;0;0;",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;0;-1;2;83600_160_1_b;;0;0;;0;0;",
+          "ii": 2,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "9301038;1#30",
+          "ii": 3,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "index": 2,
+          "target": 1,
+          "ptype": "是",
+          "type": "播放音效"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "codeType": 0,
+      "elses": [],
+      "ifs": [
+        {
+          "value": "400160_excute_times;<=;1",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "term": "and",
+          "codeType": 1,
+          "index": 0,
+          "target": 1,
+          "ptype": "判断",
+          "type": "局部变量"
+        }
+      ]
+    },
+    {
+      "parentid": 0,
+      "id": 1,
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "elses": [],
+      "ifs": []
+    },
+    {
+      "parentid": 0,
+      "id": 2,
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "elses": [],
+      "ifs": []
+    },
+    {
+      "parentid": -1,
+      "id": 3,
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "elses": [],
+      "ifs": []
+    },
+    {
+      "parentid": 0,
+      "id": 4,
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "elses": [],
+      "ifs": []
+    }
+  ]
+}

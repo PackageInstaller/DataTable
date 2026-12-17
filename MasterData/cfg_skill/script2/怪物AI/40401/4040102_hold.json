@@ -1,0 +1,187 @@
+{
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "elses": [
+        {
+          "target": 1,
+          "codeType": 3,
+          "t": 5,
+          "ii": 1,
+          "value": "85000_4040101_2_a;1;1;0#0#0;0;1800;0;85000_4040101_3_a;1;0;4040102_hurt2;0;0;0;1800;1;",
+          "ptype": "否",
+          "id": 0,
+          "index": 0,
+          "type": "生成标记特效"
+        },
+        {
+          "target": 1,
+          "codeType": 3,
+          "t": 5,
+          "ii": 2,
+          "id": 0,
+          "ptype": "否",
+          "value": "85000_4040101_2_b;0;1;0#0#0;1|2|3;1800;0;;0;0;4040102_hurt2;0;0;0;1800;1;",
+          "index": 1,
+          "type": "生成标记特效"
+        }
+      ],
+      "ifs": [
+        {
+          "target": 1,
+          "codeType": 1,
+          "t": 5,
+          "ii": 0,
+          "value": "5000",
+          "ptype": "判断",
+          "id": 0,
+          "index": 0,
+          "term": "and",
+          "type": "概率"
+        }
+      ],
+      "parentid": 1,
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "codeType": 2,
+          "t": 5,
+          "ii": 1,
+          "value": "85000_4040101_2_a;1;1;0#0#0;0;1400;0;85000_4040101_3_a;1;0;4040102_hurt2;0;0;0;1400;1;",
+          "ptype": "是",
+          "id": 0,
+          "index": 0,
+          "type": "生成标记特效"
+        },
+        {
+          "target": 1,
+          "codeType": 2,
+          "t": 5,
+          "ii": 2,
+          "id": 0,
+          "ptype": "是",
+          "value": "85000_4040101_2_b;0;1;0#0#0;1|2|3;1400;0;;0;0;4040102_hurt2;0;0;0;1400;1;",
+          "index": 1,
+          "type": "生成标记特效"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "elses": [
+        {
+          "value": 0,
+          "codeType": 3,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs": [
+        {
+          "target": 1,
+          "codeType": 1,
+          "t": 3,
+          "ii": 0,
+          "value": "3333",
+          "ptype": "判断",
+          "id": 1,
+          "index": 0,
+          "term": "and",
+          "type": "概率"
+        }
+      ],
+      "parentid": -1,
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "codeType": 2,
+          "t": 3,
+          "ii": 1,
+          "value": "85000_4040101_2_b;0;1;0#0#0;1|2|3;1000;0;;0;0;4040102_hurt2;0;0;0;1000;1;",
+          "ptype": "是",
+          "id": 1,
+          "index": 0,
+          "type": "生成标记特效"
+        },
+        {
+          "target": 1,
+          "codeType": 2,
+          "t": 3,
+          "ii": 2,
+          "id": 1,
+          "ptype": "是",
+          "value": "85000_4040101_2_a;1;1;0#0#0;0;1000;0;85000_4040101_3_a;1;0;4040102_hurt2;0;0;0;1000;1;",
+          "index": 1,
+          "type": "生成标记特效"
+        }
+      ]
+    }
+  ],
+  "others_id": 0,
+  "name": "",
+  "others_num": 1,
+  "ifs": [
+    {
+      "target": 1,
+      "codeType": 1,
+      "t": 1,
+      "ii": 0,
+      "id": -1,
+      "ptype": "判断",
+      "value": "4040102_hold;1",
+      "index": 0,
+      "term": "and",
+      "type": "蓄力事件"
+    },
+    {
+      "target": 1,
+      "codeType": 1,
+      "t": 1,
+      "ii": 1,
+      "value": "40401",
+      "ptype": "判断",
+      "id": -1,
+      "index": 1,
+      "term": "and",
+      "type": "怪物bid"
+    }
+  ],
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "actions": [
+    {
+      "target": 1,
+      "codeType": 2,
+      "t": 1,
+      "ii": 1,
+      "value": "0#0;0;0;1;85000_4040102_1_a;4040102_hurt1#0;0;0;;0",
+      "ptype": "是",
+      "id": -1,
+      "index": 0,
+      "type": "场景特效"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ]
+}

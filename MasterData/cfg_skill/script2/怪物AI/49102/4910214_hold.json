@@ -1,0 +1,135 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "49102",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "4910214_hold",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "others_id": 2,
+  "ifs_or": [],
+  "others": [
+    {
+      "ifs": [],
+      "id": 0,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "ifs_or": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 1,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "ifs_or": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 2,
+      "ifs_and": [],
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "ifs_or": [],
+      "parentid": -1
+    }
+  ],
+  "actions": [
+    {
+      "value": ";0;0;6#0#360#5#5;5;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "spell_4_2;0;0;2;0;0;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;1000;0;1;85000_4910214_1_a;4910214_hurt;0;0;;0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;1000;0;0;85000_4910214_1_b;;0;0;;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "4000;4910214001;0;",
+      "ii": 5,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 4,
+      "ptype": "是",
+      "type": "发送消息"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 5,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "trigger": 30,
+  "elses": [],
+  "triggerName": "蓄力事件",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "name": ""
+}

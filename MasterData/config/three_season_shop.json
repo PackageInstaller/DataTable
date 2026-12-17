@@ -1,0 +1,826 @@
+{
+  "columns": [
+    "id",
+    "name",
+    "item",
+    "gift",
+    "season",
+    "pagination",
+    "restriction",
+    "cost"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "name": "传说织命铠甲宝箱",
+      "item": "200901;1",
+      "gift": 171001,
+      "season": 1,
+      "pagination": "1;传说装备兑换",
+      "cost": "137;160"
+    },
+    {
+      "id": 2,
+      "name": "传说织命头盔宝箱",
+      "item": "200902;1",
+      "gift": 171002,
+      "season": 1,
+      "pagination": "1;传说装备兑换",
+      "cost": "137;80"
+    },
+    {
+      "id": 3,
+      "name": "传说织命戒指宝箱",
+      "item": "200903;1",
+      "gift": 171003,
+      "season": 1,
+      "pagination": "1;传说装备兑换",
+      "cost": "137;80"
+    },
+    {
+      "id": 4,
+      "name": "传说织命项链宝箱",
+      "item": "200904;1",
+      "gift": 171004,
+      "season": 1,
+      "pagination": "1;传说装备兑换",
+      "cost": "137;80"
+    },
+    {
+      "id": 5,
+      "name": "神话织命铠甲宝箱",
+      "item": "200905;1",
+      "gift": 171005,
+      "season": 1,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;3;>=;1",
+      "cost": "138;160"
+    },
+    {
+      "id": 6,
+      "name": "神话织命头盔宝箱",
+      "item": "200906;1",
+      "gift": 171006,
+      "season": 1,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;3;>=;1",
+      "cost": "138;80"
+    },
+    {
+      "id": 7,
+      "name": "神话织命戒指宝箱",
+      "item": "200907;1",
+      "gift": 171007,
+      "season": 1,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;3;>=;1",
+      "cost": "138;80"
+    },
+    {
+      "id": 8,
+      "name": "神话织命项链宝箱",
+      "item": "200908;1",
+      "gift": 171008,
+      "season": 1,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;3;>=;1",
+      "cost": "138;80"
+    },
+    {
+      "id": 9,
+      "name": "不朽织命铠甲宝箱",
+      "item": "200909;1",
+      "gift": 171009,
+      "season": 1,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "139;160"
+    },
+    {
+      "id": 10,
+      "name": "不朽织命头盔宝箱",
+      "item": "200910;1",
+      "gift": 171010,
+      "season": 1,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "139;80"
+    },
+    {
+      "id": 11,
+      "name": "不朽织命戒指宝箱",
+      "item": "200911;1",
+      "gift": 171011,
+      "season": 1,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "139;80"
+    },
+    {
+      "id": 12,
+      "name": "不朽织命项链宝箱",
+      "item": "200912;1",
+      "gift": 171012,
+      "season": 1,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "139;80"
+    },
+    {
+      "id": 13,
+      "name": "传说抹除铠甲宝箱",
+      "item": "200913;1",
+      "gift": 171001,
+      "season": 2,
+      "pagination": "1;传说装备兑换",
+      "cost": "140;160"
+    },
+    {
+      "id": 14,
+      "name": "传说抹除头盔宝箱",
+      "item": "200914;1",
+      "gift": 171002,
+      "season": 2,
+      "pagination": "1;传说装备兑换",
+      "cost": "140;80"
+    },
+    {
+      "id": 15,
+      "name": "传说抹除戒指宝箱",
+      "item": "200915;1",
+      "gift": 171003,
+      "season": 2,
+      "pagination": "1;传说装备兑换",
+      "cost": "140;80"
+    },
+    {
+      "id": 16,
+      "name": "传说抹除项链宝箱",
+      "item": "200916;1",
+      "gift": 171004,
+      "season": 2,
+      "pagination": "1;传说装备兑换",
+      "cost": "140;80"
+    },
+    {
+      "id": 17,
+      "name": "神话抹除铠甲宝箱",
+      "item": "200917;1",
+      "gift": 171013,
+      "season": 2,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;7;>=;1",
+      "cost": "141;160"
+    },
+    {
+      "id": 18,
+      "name": "神话抹除头盔宝箱",
+      "item": "200918;1",
+      "gift": 171014,
+      "season": 2,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;7;>=;1",
+      "cost": "141;80"
+    },
+    {
+      "id": 19,
+      "name": "神话抹除戒指宝箱",
+      "item": "200919;1",
+      "gift": 171015,
+      "season": 2,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;7;>=;1",
+      "cost": "141;80"
+    },
+    {
+      "id": 20,
+      "name": "神话抹除项链宝箱",
+      "item": "200920;1",
+      "gift": 171016,
+      "season": 2,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;7;>=;1",
+      "cost": "141;80"
+    },
+    {
+      "id": 21,
+      "name": "不朽抹除铠甲宝箱",
+      "item": "200921;1",
+      "gift": 171017,
+      "season": 2,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "142;160"
+    },
+    {
+      "id": 22,
+      "name": "不朽抹除头盔宝箱",
+      "item": "200922;1",
+      "gift": 171018,
+      "season": 2,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "142;80"
+    },
+    {
+      "id": 23,
+      "name": "不朽抹除戒指宝箱",
+      "item": "200923;1",
+      "gift": 171019,
+      "season": 2,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "142;80"
+    },
+    {
+      "id": 24,
+      "name": "不朽抹除项链宝箱",
+      "item": "200924;1",
+      "gift": 171020,
+      "season": 2,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "142;80"
+    },
+    {
+      "id": 25,
+      "name": "传说全知铠甲宝箱",
+      "item": "200925;1",
+      "gift": 171001,
+      "season": 3,
+      "pagination": "1;传说装备兑换",
+      "cost": "143;160"
+    },
+    {
+      "id": 26,
+      "name": "传说全知头盔宝箱",
+      "item": "200926;1",
+      "gift": 171002,
+      "season": 3,
+      "pagination": "1;传说装备兑换",
+      "cost": "143;80"
+    },
+    {
+      "id": 27,
+      "name": "传说全知戒指宝箱",
+      "item": "200927;1",
+      "gift": 171003,
+      "season": 3,
+      "pagination": "1;传说装备兑换",
+      "cost": "143;80"
+    },
+    {
+      "id": 28,
+      "name": "传说全知项链宝箱",
+      "item": "200928;1",
+      "gift": 171004,
+      "season": 3,
+      "pagination": "1;传说装备兑换",
+      "cost": "143;80"
+    },
+    {
+      "id": 29,
+      "name": "神话全知铠甲宝箱",
+      "item": "200929;1",
+      "gift": 171021,
+      "season": 3,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;11;>=;1",
+      "cost": "144;160"
+    },
+    {
+      "id": 30,
+      "name": "神话全知头盔宝箱",
+      "item": "200930;1",
+      "gift": 171022,
+      "season": 3,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;11;>=;1",
+      "cost": "144;80"
+    },
+    {
+      "id": 31,
+      "name": "神话全知戒指宝箱",
+      "item": "200931;1",
+      "gift": 171023,
+      "season": 3,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;11;>=;1",
+      "cost": "144;80"
+    },
+    {
+      "id": 32,
+      "name": "神话全知项链宝箱",
+      "item": "200932;1",
+      "gift": 171024,
+      "season": 3,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;11;>=;1",
+      "cost": "144;80"
+    },
+    {
+      "id": 33,
+      "name": "不朽全知铠甲宝箱",
+      "item": "200933;1",
+      "gift": 171025,
+      "season": 3,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "145;160"
+    },
+    {
+      "id": 34,
+      "name": "不朽全知头盔宝箱",
+      "item": "200934;1",
+      "gift": 171026,
+      "season": 3,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "145;80"
+    },
+    {
+      "id": 35,
+      "name": "不朽全知戒指宝箱",
+      "item": "200935;1",
+      "gift": 171027,
+      "season": 3,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "145;80"
+    },
+    {
+      "id": 36,
+      "name": "不朽全知项链宝箱",
+      "item": "200936;1",
+      "gift": 171028,
+      "season": 3,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "145;80"
+    },
+    {
+      "id": 37,
+      "name": "传说虚妄铠甲宝箱",
+      "item": "200937;1",
+      "gift": 171001,
+      "season": 4,
+      "pagination": "1;传说装备兑换",
+      "cost": "146;160"
+    },
+    {
+      "id": 38,
+      "name": "传说虚妄头盔宝箱",
+      "item": "200938;1",
+      "gift": 171002,
+      "season": 4,
+      "pagination": "1;传说装备兑换",
+      "cost": "146;80"
+    },
+    {
+      "id": 39,
+      "name": "传说虚妄戒指宝箱",
+      "item": "200939;1",
+      "gift": 171003,
+      "season": 4,
+      "pagination": "1;传说装备兑换",
+      "cost": "146;80"
+    },
+    {
+      "id": 40,
+      "name": "传说虚妄项链宝箱",
+      "item": "200940;1",
+      "gift": 171004,
+      "season": 4,
+      "pagination": "1;传说装备兑换",
+      "cost": "146;80"
+    },
+    {
+      "id": 41,
+      "name": "神话虚妄铠甲宝箱",
+      "item": "200941;1",
+      "gift": 171029,
+      "season": 4,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;15;>=;1",
+      "cost": "147;160"
+    },
+    {
+      "id": 42,
+      "name": "神话虚妄头盔宝箱",
+      "item": "200942;1",
+      "gift": 171030,
+      "season": 4,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;15;>=;1",
+      "cost": "147;80"
+    },
+    {
+      "id": 43,
+      "name": "神话虚妄戒指宝箱",
+      "item": "200943;1",
+      "gift": 171031,
+      "season": 4,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;15;>=;1",
+      "cost": "147;80"
+    },
+    {
+      "id": 44,
+      "name": "神话虚妄项链宝箱",
+      "item": "200944;1",
+      "gift": 171032,
+      "season": 4,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;15;>=;1",
+      "cost": "147;80"
+    },
+    {
+      "id": 45,
+      "name": "不朽虚妄铠甲宝箱",
+      "item": "200945;1",
+      "gift": 171033,
+      "season": 4,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "148;160"
+    },
+    {
+      "id": 46,
+      "name": "不朽虚妄头盔宝箱",
+      "item": "200946;1",
+      "gift": 171034,
+      "season": 4,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "148;80"
+    },
+    {
+      "id": 47,
+      "name": "不朽虚妄戒指宝箱",
+      "item": "200947;1",
+      "gift": 171035,
+      "season": 4,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "148;80"
+    },
+    {
+      "id": 48,
+      "name": "不朽虚妄项链宝箱",
+      "item": "200948;1",
+      "gift": 171036,
+      "season": 4,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "148;80"
+    },
+    {
+      "id": 49,
+      "name": "传说咏叹铠甲宝箱",
+      "item": "200949;1",
+      "gift": 171001,
+      "season": 5,
+      "pagination": "1;传说装备兑换",
+      "cost": "149;160"
+    },
+    {
+      "id": 50,
+      "name": "传说咏叹头盔宝箱",
+      "item": "200950;1",
+      "gift": 171002,
+      "season": 5,
+      "pagination": "1;传说装备兑换",
+      "cost": "149;80"
+    },
+    {
+      "id": 51,
+      "name": "传说咏叹戒指宝箱",
+      "item": "200951;1",
+      "gift": 171003,
+      "season": 5,
+      "pagination": "1;传说装备兑换",
+      "cost": "149;80"
+    },
+    {
+      "id": 52,
+      "name": "传说咏叹项链宝箱",
+      "item": "200952;1",
+      "gift": 171004,
+      "season": 5,
+      "pagination": "1;传说装备兑换",
+      "cost": "149;80"
+    },
+    {
+      "id": 53,
+      "name": "神话咏叹铠甲宝箱",
+      "item": "200953;1",
+      "gift": 171037,
+      "season": 5,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;19;>=;1",
+      "cost": "150;160"
+    },
+    {
+      "id": 54,
+      "name": "神话咏叹头盔宝箱",
+      "item": "200954;1",
+      "gift": 171038,
+      "season": 5,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;19;>=;1",
+      "cost": "150;80"
+    },
+    {
+      "id": 55,
+      "name": "神话咏叹戒指宝箱",
+      "item": "200955;1",
+      "gift": 171039,
+      "season": 5,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;19;>=;1",
+      "cost": "150;80"
+    },
+    {
+      "id": 56,
+      "name": "神话咏叹项链宝箱",
+      "item": "200956;1",
+      "gift": 171040,
+      "season": 5,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;19;>=;1",
+      "cost": "150;80"
+    },
+    {
+      "id": 57,
+      "name": "不朽咏叹铠甲宝箱",
+      "item": "200957;1",
+      "gift": 171041,
+      "season": 5,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "151;160"
+    },
+    {
+      "id": 58,
+      "name": "不朽咏叹头盔宝箱",
+      "item": "200958;1",
+      "gift": 171042,
+      "season": 5,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "151;80"
+    },
+    {
+      "id": 59,
+      "name": "不朽咏叹戒指宝箱",
+      "item": "200959;1",
+      "gift": 171043,
+      "season": 5,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "151;80"
+    },
+    {
+      "id": 60,
+      "name": "不朽咏叹项链宝箱",
+      "item": "200960;1",
+      "gift": 171044,
+      "season": 5,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "151;80"
+    },
+    {
+      "id": 61,
+      "name": "传说无垢铠甲宝箱",
+      "item": "200961;1",
+      "gift": 171001,
+      "season": 6,
+      "pagination": "1;传说装备兑换",
+      "cost": "152;160"
+    },
+    {
+      "id": 62,
+      "name": "传说无垢头盔宝箱",
+      "item": "200962;1",
+      "gift": 171002,
+      "season": 6,
+      "pagination": "1;传说装备兑换",
+      "cost": "152;80"
+    },
+    {
+      "id": 63,
+      "name": "传说无垢戒指宝箱",
+      "item": "200963;1",
+      "gift": 171003,
+      "season": 6,
+      "pagination": "1;传说装备兑换",
+      "cost": "152;80"
+    },
+    {
+      "id": 64,
+      "name": "传说无垢项链宝箱",
+      "item": "200964;1",
+      "gift": 171004,
+      "season": 6,
+      "pagination": "1;传说装备兑换",
+      "cost": "152;80"
+    },
+    {
+      "id": 65,
+      "name": "神话无垢铠甲宝箱",
+      "item": "200965;1",
+      "gift": 171045,
+      "season": 6,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;23;>=;1",
+      "cost": "153;160"
+    },
+    {
+      "id": 66,
+      "name": "神话无垢头盔宝箱",
+      "item": "200966;1",
+      "gift": 171046,
+      "season": 6,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;23;>=;1",
+      "cost": "153;80"
+    },
+    {
+      "id": 67,
+      "name": "神话无垢戒指宝箱",
+      "item": "200967;1",
+      "gift": 171047,
+      "season": 6,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;23;>=;1",
+      "cost": "153;80"
+    },
+    {
+      "id": 68,
+      "name": "神话无垢项链宝箱",
+      "item": "200968;1",
+      "gift": 171048,
+      "season": 6,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;23;>=;1",
+      "cost": "153;80"
+    },
+    {
+      "id": 69,
+      "name": "不朽无垢铠甲宝箱",
+      "item": "200969;1",
+      "gift": 171049,
+      "season": 6,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "154;160"
+    },
+    {
+      "id": 70,
+      "name": "不朽无垢头盔宝箱",
+      "item": "200970;1",
+      "gift": 171050,
+      "season": 6,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "154;80"
+    },
+    {
+      "id": 71,
+      "name": "不朽无垢戒指宝箱",
+      "item": "200971;1",
+      "gift": 171051,
+      "season": 6,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "154;80"
+    },
+    {
+      "id": 72,
+      "name": "不朽无垢项链宝箱",
+      "item": "200972;1",
+      "gift": 171052,
+      "season": 6,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "154;80"
+    },
+    {
+      "id": 73,
+      "name": "传说断罪铠甲宝箱",
+      "item": "200973;1",
+      "gift": 171001,
+      "season": 7,
+      "pagination": "1;传说装备兑换",
+      "cost": "155;160"
+    },
+    {
+      "id": 74,
+      "name": "传说断罪头盔宝箱",
+      "item": "200974;1",
+      "gift": 171002,
+      "season": 7,
+      "pagination": "1;传说装备兑换",
+      "cost": "155;80"
+    },
+    {
+      "id": 75,
+      "name": "传说断罪戒指宝箱",
+      "item": "200975;1",
+      "gift": 171003,
+      "season": 7,
+      "pagination": "1;传说装备兑换",
+      "cost": "155;80"
+    },
+    {
+      "id": 76,
+      "name": "传说断罪项链宝箱",
+      "item": "200976;1",
+      "gift": 171004,
+      "season": 7,
+      "pagination": "1;传说装备兑换",
+      "cost": "155;80"
+    },
+    {
+      "id": 77,
+      "name": "神话断罪铠甲宝箱",
+      "item": "200977;1",
+      "gift": 171053,
+      "season": 7,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;27;>=;1",
+      "cost": "156;160"
+    },
+    {
+      "id": 78,
+      "name": "神话断罪头盔宝箱",
+      "item": "200978;1",
+      "gift": 171054,
+      "season": 7,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;27;>=;1",
+      "cost": "156;80"
+    },
+    {
+      "id": 79,
+      "name": "神话断罪戒指宝箱",
+      "item": "200979;1",
+      "gift": 171055,
+      "season": 7,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;27;>=;1",
+      "cost": "156;80"
+    },
+    {
+      "id": 80,
+      "name": "神话断罪项链宝箱",
+      "item": "200980;1",
+      "gift": 171056,
+      "season": 7,
+      "pagination": "2;神话装备兑换",
+      "restriction": "threecompletion_X;27;>=;1",
+      "cost": "156;80"
+    },
+    {
+      "id": 81,
+      "name": "不朽断罪铠甲宝箱",
+      "item": "200981;1",
+      "gift": 171057,
+      "season": 7,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "157;160"
+    },
+    {
+      "id": 82,
+      "name": "不朽断罪头盔宝箱",
+      "item": "200982;1",
+      "gift": 171058,
+      "season": 7,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "157;80"
+    },
+    {
+      "id": 83,
+      "name": "不朽断罪戒指宝箱",
+      "item": "200983;1",
+      "gift": 171059,
+      "season": 7,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "157;80"
+    },
+    {
+      "id": 84,
+      "name": "不朽断罪项链宝箱",
+      "item": "200984;1",
+      "gift": 171060,
+      "season": 7,
+      "pagination": "3;不朽装备兑换",
+      "restriction": "serverlaunched_time;>=;9999",
+      "cost": "157;80"
+    }
+  ]
+}

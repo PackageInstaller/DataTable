@@ -1,0 +1,110 @@
+{
+  "ifs": [
+    {
+      "target": 1,
+      "value": "4920105_hold;1",
+      "t": 1,
+      "term": "and",
+      "ii": 0,
+      "id": -1,
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 0,
+      "type": "蓄力事件"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "ii": 1,
+      "value": "49201",
+      "ptype": "判断",
+      "codeType": 1,
+      "index": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "others_num": 1,
+  "name": "",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "蓄力事件",
+  "actions": [
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 1,
+      "value": "0#0;0;0;1;85000_4920105_1_a;4920105_hurt;0;0;;0",
+      "ptype": "是",
+      "codeType": 2,
+      "index": 0,
+      "type": "场景特效"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ],
+  "trigger": 30,
+  "ifs_or": [],
+  "others": [
+    null,
+    {
+      "id": 1,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "7500",
+          "t": 3,
+          "term": "and",
+          "ii": 0,
+          "id": 1,
+          "ptype": "判断",
+          "codeType": 1,
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1,
+      "codeType": 0,
+      "elses": [
+        {
+          "target": 1,
+          "value": "100;492010803;0;",
+          "t": 3,
+          "ii": 1,
+          "codeType": 3,
+          "ptype": "否",
+          "id": 1,
+          "index": 0,
+          "type": "发送消息"
+        }
+      ],
+      "actions": [
+        {
+          "target": 1,
+          "value": "100;4920106;0;",
+          "t": 3,
+          "ii": 1,
+          "id": 1,
+          "ptype": "是",
+          "codeType": 2,
+          "index": 0,
+          "type": "发送消息"
+        }
+      ],
+      "ifs_or": []
+    }
+  ],
+  "others_id": 1
+}

@@ -10,14 +10,87 @@
     4,
     5
   ],
-  "others_id": 2,
+  "ifs": [
+    {
+      "value": "1",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "调试模式"
+    },
+    {
+      "value": "<=;30",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 1,
+      "codeType": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "玩家距离"
+    },
+    {
+      "value": "<=;5000",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 2,
+      "codeType": 1,
+      "index": 2,
+      "ptype": "判断",
+      "type": "生命比例"
+    },
+    {
+      "value": "4010411",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 3,
+      "codeType": 1,
+      "index": 3,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "40104",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 4,
+      "codeType": 1,
+      "index": 4,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "5",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 5,
+      "codeType": 1,
+      "index": 5,
+      "ptype": "判断",
+      "type": "AI优先级"
+    }
+  ],
   "trigger": 26,
   "actions": [
     {
       "value": "spell_3;0;0;0;0;0",
-      "target": 1,
-      "t": 1,
       "id": -1,
+      "t": 1,
+      "target": 1,
       "ii": 1,
       "codeType": 2,
       "index": 0,
@@ -26,9 +99,9 @@
     },
     {
       "value": "0#0;2100;0;1#0#0;85000_4010111_1_a;;;1;;0",
-      "target": 1,
-      "t": 1,
       "id": -1,
+      "t": 1,
+      "target": 1,
       "ii": 2,
       "codeType": 2,
       "index": 1,
@@ -37,9 +110,9 @@
     },
     {
       "value": "0#0;2100;0;0#0#0;85000_4010111_2_b;4010411_hurt|401041102_hurt|401041103_hurt;1;1;;0",
-      "target": 1,
-      "t": 1,
       "id": -1,
+      "t": 1,
+      "target": 1,
       "ii": 3,
       "codeType": 2,
       "index": 2,
@@ -48,9 +121,9 @@
     },
     {
       "value": "4010411;30000;45000",
-      "target": 1,
-      "t": 1,
       "id": -1,
+      "t": 1,
+      "target": 1,
       "ii": 4,
       "codeType": 2,
       "index": 3,
@@ -58,10 +131,10 @@
       "type": "设置CD"
     },
     {
-      "value": "4010411;0;0;2000;10;4010411_hold_finish;;;",
-      "target": 1,
-      "t": 1,
+      "value": "4010411;0;0;4000;10;4010411_hold_finish;;;;0",
       "id": -1,
+      "t": 1,
+      "target": 1,
       "ii": 5,
       "codeType": 2,
       "index": 4,
@@ -76,80 +149,7 @@
       "type": "分支"
     }
   ],
-  "ifs": [
-    {
-      "value": "1",
-      "target": 1,
-      "t": 1,
-      "term": "and",
-      "id": -1,
-      "ii": 0,
-      "codeType": 1,
-      "index": 0,
-      "ptype": "判断",
-      "type": "调试模式"
-    },
-    {
-      "value": "<=;30",
-      "target": 1,
-      "t": 1,
-      "term": "and",
-      "id": -1,
-      "ii": 1,
-      "codeType": 1,
-      "index": 1,
-      "ptype": "判断",
-      "type": "玩家距离"
-    },
-    {
-      "value": "<=;5000",
-      "target": 1,
-      "t": 1,
-      "term": "and",
-      "id": -1,
-      "ii": 2,
-      "codeType": 1,
-      "index": 2,
-      "ptype": "判断",
-      "type": "生命比例"
-    },
-    {
-      "value": "4010411",
-      "target": 1,
-      "t": 1,
-      "term": "and",
-      "id": -1,
-      "ii": 3,
-      "codeType": 1,
-      "index": 3,
-      "ptype": "判断",
-      "type": "检查CD"
-    },
-    {
-      "value": "40104",
-      "target": 1,
-      "t": 1,
-      "term": "and",
-      "id": -1,
-      "ii": 4,
-      "codeType": 1,
-      "index": 4,
-      "ptype": "判断",
-      "type": "怪物bid"
-    },
-    {
-      "value": "5",
-      "target": 1,
-      "t": 1,
-      "term": "and",
-      "id": -1,
-      "ii": 5,
-      "codeType": 1,
-      "index": 5,
-      "ptype": "判断",
-      "type": "AI优先级"
-    }
-  ],
+  "others_id": 2,
   "triggerName": "怪物警觉",
   "others": [
     {

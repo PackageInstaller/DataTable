@@ -1,0 +1,364 @@
+{
+  "others_num": 15,
+  "ifs": [
+    {
+      "value": "3500",
+      "codeType": 1,
+      "t": 1,
+      "index": 0,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "type": "概率"
+    },
+    {
+      "value": "0",
+      "codeType": 1,
+      "t": 1,
+      "index": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 1,
+      "type": "目标方位"
+    },
+    {
+      "value": "49102",
+      "codeType": 1,
+      "t": 1,
+      "index": 2,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 2,
+      "type": "怪物bid"
+    },
+    {
+      "value": "1",
+      "codeType": 1,
+      "t": 1,
+      "index": 3,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 3,
+      "type": "调试模式"
+    },
+    {
+      "value": "2",
+      "codeType": 1,
+      "t": 1,
+      "index": 4,
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 4,
+      "type": "AI优先级"
+    }
+  ],
+  "name": "抬手快速突袭",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "6000",
+          "codeType": 1,
+          "t": 3,
+          "index": 0,
+          "target": 1,
+          "id": 0,
+          "ptype": "判断",
+          "term": "and",
+          "ii": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "value": 10,
+          "codeType": 3,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "actions": [
+        {
+          "value": 3,
+          "codeType": 2,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 0
+    },
+    {
+      "id": 2,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 0
+    },
+    {
+      "id": 3,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "4910204",
+          "codeType": 1,
+          "t": 5,
+          "index": 0,
+          "target": 1,
+          "id": 3,
+          "ptype": "判断",
+          "term": "and",
+          "ii": 0,
+          "type": "检查CD"
+        }
+      ],
+      "elses": [],
+      "actions": [
+        {
+          "value": "4910204;0;0;350;7;4910204_hold;attack_4;2250;0;0",
+          "codeType": 2,
+          "t": 5,
+          "target": 1,
+          "id": 3,
+          "ptype": "是",
+          "index": 0,
+          "ii": 1,
+          "type": "蓄力"
+        },
+        {
+          "value": "4910204;5000;10000;0",
+          "codeType": 2,
+          "t": 5,
+          "target": 1,
+          "id": 3,
+          "ptype": "是",
+          "index": 1,
+          "ii": 2,
+          "type": "设置CD"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": 0
+    },
+    {
+      "id": 4,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 3
+    },
+    {
+      "id": 5,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 3
+    },
+    {
+      "id": 6,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 3
+    },
+    {
+      "id": 7,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 3
+    },
+    {
+      "id": 8,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 3
+    },
+    {
+      "id": 9,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 3
+    },
+    {
+      "id": 10,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "4910206",
+          "codeType": 1,
+          "t": 5,
+          "index": 0,
+          "target": 1,
+          "id": 10,
+          "ptype": "判断",
+          "term": "and",
+          "ii": 0,
+          "type": "检查CD"
+        }
+      ],
+      "elses": [],
+      "actions": [
+        {
+          "value": "4910206;0;0;1100;9;4910206_hold;attack_6_1;3500;0;0",
+          "codeType": 2,
+          "t": 5,
+          "target": 1,
+          "id": 10,
+          "ptype": "是",
+          "index": 0,
+          "ii": 1,
+          "type": "蓄力"
+        },
+        {
+          "value": "4910206;10000;20000;0",
+          "codeType": 2,
+          "t": 5,
+          "target": 1,
+          "id": 10,
+          "ptype": "是",
+          "index": 1,
+          "ii": 2,
+          "type": "设置CD"
+        },
+        {
+          "value": "4910206_extra_times;=;0",
+          "codeType": 2,
+          "t": 5,
+          "target": 1,
+          "id": 10,
+          "ptype": "是",
+          "index": 2,
+          "ii": 3,
+          "type": "局部变量"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": 0
+    },
+    {
+      "id": 11,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 10
+    },
+    {
+      "id": 12,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 10
+    },
+    {
+      "id": 13,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 10
+    },
+    {
+      "id": 14,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 10
+    }
+  ],
+  "others_id": 14,
+  "elses": [],
+  "triggerName": "怪物警觉",
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": "15",
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trigger": 26
+}

@@ -1,0 +1,328 @@
+{
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs": [
+    {
+      "value": "282104",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 0,
+      "type": "检查CD"
+    },
+    {
+      "value": "282104",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "ii": 1,
+      "type": "技能ID"
+    }
+  ],
+  "name": "",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;5;4;12",
+          "codeType": 1,
+          "t": 3,
+          "term": "and",
+          "ptype": "判断",
+          "id": 0,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": 1,
+          "codeType": 3,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "11000;500;10000;0;2;0;0;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "ptype": "是",
+          "id": 0,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "持续伤害"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;4;4;12",
+          "codeType": 1,
+          "t": 5,
+          "term": "and",
+          "ptype": "判断",
+          "id": 1,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": 2,
+          "codeType": 3,
+          "t": 5,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "11000;500;8000;0;2;0;0;0;0;0",
+          "codeType": 2,
+          "t": 5,
+          "ptype": "是",
+          "id": 1,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "持续伤害"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 2,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;3;4;12",
+          "codeType": 1,
+          "t": 7,
+          "term": "and",
+          "ptype": "判断",
+          "id": 2,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": 3,
+          "codeType": 3,
+          "t": 7,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "8000;500;8000;0;2;0;0;0;0;0",
+          "codeType": 2,
+          "t": 7,
+          "ptype": "是",
+          "id": 2,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "持续伤害"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 3,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;1;4;12",
+          "codeType": 1,
+          "t": 9,
+          "term": "and",
+          "ptype": "判断",
+          "id": 3,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "8000;500;6000;0;2;0;0;0;0;0",
+          "codeType": 2,
+          "t": 9,
+          "ptype": "是",
+          "id": 3,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "持续伤害"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 4,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;6;4;12",
+          "codeType": 1,
+          "t": 3,
+          "term": "and",
+          "ptype": "判断",
+          "id": 4,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "all_damage_res|282104|0;-1200;10000;0;;0;0;0;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "ptype": "是",
+          "id": 4,
+          "target": 7,
+          "index": 0,
+          "ii": 1,
+          "type": "临时属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 5,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "ifs_or": [],
+      "actions": [],
+      "ifs_and": [],
+      "parentid": -1
+    },
+    {
+      "id": 6,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "ifs_or": [],
+      "actions": [],
+      "ifs_and": [],
+      "parentid": -1
+    },
+    {
+      "id": 7,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "ifs_or": [],
+      "actions": [],
+      "ifs_and": [],
+      "parentid": -1
+    }
+  ],
+  "others_id": 7,
+  "others_num": 8,
+  "actions": [
+    {
+      "value": "282104;18000;;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "atk_add|282104|0;-900;6000|0|4|4|6000|6000|8000|8000|10000|10000;0;86200_282104_1_a;0;0;5;0;0;-900|0|4|4|-900|-1200|-1200|-1200|-1200|-1200",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 7,
+      "index": 1,
+      "ii": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": "atk_add|282104b|0;0;6000|0|4|4|6000|6000|8000|8000|10000|10000;0;86200_282104_1_b;0;0;2;0;0;",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 7,
+      "index": 2,
+      "ii": 3,
+      "type": "临时属性"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "type": "分支"
+    },
+    {
+      "value": 4,
+      "codeType": 2,
+      "t": 1,
+      "index": 4,
+      "type": "分支"
+    }
+  ],
+  "trigger": 25,
+  "triggerName": "玩家主动技能"
+}

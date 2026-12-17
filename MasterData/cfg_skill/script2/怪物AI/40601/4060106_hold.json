@@ -1,0 +1,38 @@
+{
+  "ifs": [
+    {
+      "value": "4060106_hold;1",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "type": "蓄力事件",
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ],
+  "name": "",
+  "others_num": 0,
+  "triggerName": "伤害事件",
+  "others_id": 0,
+  "actions": [
+    {
+      "value": "0#0;300;0;5;85000_4060102_1_a;4060106_hurt|4060106_hurt|4060106_hurt;0;0;;0",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "场景特效",
+      "index": 0,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "others": [],
+  "ifs_or": []
+}

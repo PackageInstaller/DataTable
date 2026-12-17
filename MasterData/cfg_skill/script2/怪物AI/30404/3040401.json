@@ -1,0 +1,119 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "3040401",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "30404",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "1",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 2,
+      "ptype": "判断",
+      "type": "AI优先级"
+    },
+    {
+      "value": "5000",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 3,
+      "ptype": "判断",
+      "type": "概率"
+    }
+  ],
+  "name": "",
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "ifs_or": [],
+  "others": [],
+  "actions": [
+    {
+      "value": "3040401;3000;6000;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": "spell_1;0;0;3#0;0;0;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#8#8;1#0#-30#30;500;-1;0#0;1;50;99999;150;82000_3040401_1#82000_3040401_2;3040401_hurt;;0;0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "发射特效"
+    },
+    {
+      "value": "3040401_hold;0;5;500;3;3040401_hold;;1000;0;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 4,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "trigger": 26,
+  "elses": [],
+  "triggerName": "怪物警觉",
+  "others_id": -1
+}

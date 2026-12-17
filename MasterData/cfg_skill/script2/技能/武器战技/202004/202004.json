@@ -1,57 +1,61 @@
 {
+  "others_num": 0,
   "ifs": [
     {
       "value": "202004",
-      "type": "技能ID",
+      "ii": 0,
       "t": 1,
-      "index": 0,
       "id": -1,
-      "ptype": "判断",
       "term": "and",
       "codeType": 1,
-      "ii": 0,
-      "target": 1
+      "index": 0,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "202004",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "技能ID"
     }
   ],
-  "ifs_and": [
-    0
-  ],
-  "name": "",
+  "name": "script2/技能/武器战技/202004/202004",
+  "others_id": 0,
+  "trigger": 25,
+  "others": [],
   "actions": [
     {
-      "value": "0;0;0;3;83100_202004_1;202004a",
-      "codeType": 2,
-      "t": 1,
-      "index": 0,
-      "id": -1,
-      "ptype": "是",
-      "type": "场景特效",
+      "value": "202004;5000;0;0",
       "ii": 1,
-      "target": 1
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "ptype": "是",
+      "type": "设置CD"
     },
     {
-      "value": "0;0#2#202004a;0;3;83100_202004_2;202004b",
-      "codeType": 2,
-      "t": 1,
-      "index": 1,
-      "id": -1,
-      "ptype": "是",
-      "type": "场景特效",
+      "value": "202004_hold;2;0;1000;4;202004_hold;guide_ad2b;500;0;0",
       "ii": 2,
-      "target": 1
-    },
-    {
-      "value": "0;0#2#202004b;0;1;83100_202004_3;202004c",
-      "codeType": 2,
       "t": 1,
-      "index": 2,
       "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
       "ptype": "是",
-      "type": "场景特效",
-      "ii": 3,
-      "target": 1
+      "type": "蓄力"
     }
   ],
   "ifs_or": [],
-  "trigger": 25
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "玩家主动技能"
 }

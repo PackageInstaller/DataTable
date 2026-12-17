@@ -1,0 +1,130 @@
+{
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "ifs": [
+    {
+      "value": "300049018",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "4901801001",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "ii": 1,
+      "type": "监听消息"
+    },
+    {
+      "value": "<=;50",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 2,
+      "ii": 2,
+      "type": "玩家距离"
+    }
+  ],
+  "name": "",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "5000",
+          "codeType": 1,
+          "t": 3,
+          "term": "and",
+          "ptype": "判断",
+          "id": 0,
+          "target": 1,
+          "index": 0,
+          "ii": 0,
+          "type": "概率"
+        }
+      ],
+      "elses": [
+        {
+          "value": 1,
+          "codeType": 3,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "4901802;0;0;1200;8;4901802_hold;attack_2_1;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "ptype": "是",
+          "id": 0,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "蓄力"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "ifs_or": [],
+      "actions": [
+        {
+          "value": "4901803;0;0;800;7;4901803_hold;attack_3_1;0;0;0",
+          "codeType": 2,
+          "t": 5,
+          "ptype": "是",
+          "id": 1,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "蓄力"
+        }
+      ],
+      "ifs_and": [],
+      "parentid": -1
+    }
+  ],
+  "others_id": 1,
+  "elses": [],
+  "others_num": 2,
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    }
+  ],
+  "trigger": 32,
+  "triggerName": "消息事件"
+}

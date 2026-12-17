@@ -1,0 +1,66 @@
+{
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "ifs": [
+    {
+      "value": "300049018",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "4901802001",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "ii": 1,
+      "type": "监听消息"
+    },
+    {
+      "value": "5000",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "target": 1,
+      "index": 2,
+      "ii": 2,
+      "type": "概率"
+    }
+  ],
+  "name": "",
+  "others": [],
+  "others_id": 0,
+  "elses": [],
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "4901803;0;0;800;7;4901803_hold;attack_3_1;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 1,
+      "type": "蓄力"
+    }
+  ],
+  "trigger": 32,
+  "triggerName": "消息事件"
+}

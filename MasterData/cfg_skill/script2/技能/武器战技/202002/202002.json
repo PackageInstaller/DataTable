@@ -1,46 +1,63 @@
 {
+  "others_num": 0,
   "ifs": [
     {
       "value": "202002",
-      "codeType": 1,
+      "ii": 0,
       "t": 1,
       "id": -1,
       "term": "and",
-      "ptype": "判断",
-      "type": "技能ID",
-      "ii": 0,
+      "codeType": 1,
       "index": 0,
-      "target": 1
+      "target": 1,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "202002",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "index": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "技能ID"
     }
   ],
   "name": "",
+  "others_id": 0,
+  "trigger": 25,
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [],
   "actions": [
     {
-      "value": "0;0;0;3;83100_202002_1;202002a",
-      "type": "场景特效",
+      "value": "202002;4000;0;0",
+      "ii": 1,
       "t": 1,
       "id": -1,
-      "ptype": "是",
       "codeType": 2,
-      "ii": 1,
+      "target": 1,
       "index": 0,
-      "target": 1
+      "ptype": "是",
+      "type": "设置CD"
     },
     {
-      "value": "500;20;83100_202002_1;202002b",
-      "type": "吸怪物",
+      "value": "202002_hold;0;accumulate_1_0;250;7;202002_hold;hold_ad5b;700;0;0",
+      "ii": 2,
       "t": 1,
       "id": -1,
-      "ptype": "是",
       "codeType": 2,
-      "ii": 2,
+      "target": 1,
       "index": 1,
-      "target": 1
+      "ptype": "是",
+      "type": "蓄力"
     }
   ],
-  "ifs_and": [
-    0
-  ],
-  "trigger": 25,
-  "ifs_or": []
+  "ifs_or": [],
+  "triggerName": "玩家主动技能"
 }

@@ -1,0 +1,97 @@
+{
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "200031801;90000;15;50;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 1,
+      "type": "召唤精灵"
+    },
+    {
+      "value": "200031801;90000;15;-50;0;0",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 1,
+      "ii": 2,
+      "type": "召唤精灵"
+    },
+    {
+      "value": "200031802;90000;50;15;0;0",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 2,
+      "ii": 3,
+      "type": "召唤精灵"
+    },
+    {
+      "value": "200031802;90000;50;-15;0;0",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 3,
+      "ii": 4,
+      "type": "召唤精灵"
+    },
+    {
+      "value": "0#0;0;0;1#0#0;85000_4901807_1_a;;0;1;;0",
+      "codeType": 2,
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 4,
+      "ii": 5,
+      "type": "场景特效"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "300049018",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 0,
+      "ii": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "4901807_hold;1",
+      "codeType": 1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 1,
+      "ii": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "others": [],
+  "others_id": 0,
+  "elses": [],
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "trigger": 30,
+  "triggerName": "蓄力事件"
+}

@@ -1,0 +1,162 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "4901903001",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "监听消息",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "49019",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "怪物bid"
+    }
+  ],
+  "name": "",
+  "others_id": 2,
+  "elses": [],
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": ">;30",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "type": "玩家距离",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "term": "or"
+        },
+        {
+          "value": "5000",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "term": "or",
+          "index": 1,
+          "target": 1,
+          "ptype": "判断",
+          "type": "概率"
+        },
+        {
+          "value": "1",
+          "ii": 2,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "type": "玩家喝药中",
+          "index": 2,
+          "target": 1,
+          "ptype": "判断",
+          "term": "or"
+        }
+      ],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "4901903;0;0;600;5;4901903_hold;spell_1_2;1000;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "ptype": "是",
+          "type": "蓄力"
+        },
+        {
+          "value": "4901903;0;2500;0",
+          "ii": 2,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "index": 1,
+          "target": 1,
+          "ptype": "是",
+          "type": "设置CD"
+        },
+        {
+          "value": ";0;0;3#0#0#0#0;0;0;0;0",
+          "ii": 3,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "index": 2,
+          "target": 1,
+          "ptype": "是",
+          "type": "动作移动"
+        }
+      ],
+      "ifs_or": [
+        0,
+        1,
+        2
+      ],
+      "elses": [],
+      "parentid": -1,
+      "ifs_and": []
+    },
+    {
+      "ifs": [],
+      "id": 1,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": 0,
+      "ifs_and": []
+    },
+    {
+      "ifs": [],
+      "id": 2,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "parentid": -1,
+      "ifs_and": []
+    }
+  ],
+  "actions": [
+    {
+      "value": 16,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": 0,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 32,
+  "triggerName": "消息事件",
+  "ifs_and": [
+    0,
+    1
+  ]
+}

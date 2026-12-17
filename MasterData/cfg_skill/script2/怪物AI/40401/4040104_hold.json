@@ -1,0 +1,240 @@
+{
+  "name": "",
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "trigger": 30,
+  "others_id": 0,
+  "actions": [
+    {
+      "target": 1,
+      "value": "0#0;0;0;1;85000_4040104_1_a;4040104_hurt1;0;0;;0",
+      "t": 1,
+      "ii": 1,
+      "codeType": 2,
+      "id": -1,
+      "ptype": "是",
+      "index": 0,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 2,
+      "codeType": 2,
+      "value": "0#0;0;0;0;85000_4040104_1_b;4040104_hurt1;0;0;;0",
+      "ptype": "是",
+      "index": 1,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 3,
+      "codeType": 2,
+      "value": "0#0;1000;0;1;85000_4040104_2_a;4040104_hurt2;0;0;;0",
+      "ptype": "是",
+      "index": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 4,
+      "codeType": 2,
+      "value": "0#0;1000;0;0;85000_4040104_2_b;4040104_hurt2;0;0;;0",
+      "ptype": "是",
+      "index": 3,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "value": "0#0;1500;0;1;85000_4040104_2_a;4040104_hurt2;0;0;;0",
+      "t": 1,
+      "ii": 5,
+      "codeType": 2,
+      "id": -1,
+      "ptype": "是",
+      "index": 4,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "value": "0#0;1500;0;0;85000_4040104_2_b;4040104_hurt2;0;0;;0",
+      "t": 1,
+      "ii": 6,
+      "codeType": 2,
+      "id": -1,
+      "ptype": "是",
+      "index": 5,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 7,
+      "codeType": 2,
+      "value": "空",
+      "ptype": "是",
+      "index": 6,
+      "type": "空"
+    },
+    {
+      "value": 1,
+      "t": 1,
+      "index": 7,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs": [
+    {
+      "target": 1,
+      "value": "4040104_hold;1",
+      "t": 1,
+      "ii": 0,
+      "codeType": 1,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "index": 0,
+      "type": "蓄力事件"
+    },
+    {
+      "target": 1,
+      "id": -1,
+      "t": 1,
+      "ii": 1,
+      "codeType": 1,
+      "value": "40401",
+      "term": "and",
+      "ptype": "判断",
+      "index": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "triggerName": "蓄力事件",
+  "others": [
+    {
+      "id": 0,
+      "parentid": 1,
+      "ifs": [
+        {
+          "target": 1,
+          "id": 0,
+          "t": 5,
+          "ii": 0,
+          "codeType": 1,
+          "value": "4000",
+          "term": "and",
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "target": 1,
+          "value": "0#0;2500;0;1;85000_4040104_2_a;4040104_hurt2;0;0;;0",
+          "t": 5,
+          "ii": 1,
+          "codeType": 2,
+          "id": 0,
+          "ptype": "是",
+          "index": 0,
+          "type": "场景特效"
+        },
+        {
+          "target": 1,
+          "id": 0,
+          "t": 5,
+          "ii": 2,
+          "codeType": 2,
+          "value": "0#0;2500;0;0;85000_4040104_2_b;4040104_hurt2;0;0;;0",
+          "ptype": "是",
+          "index": 1,
+          "type": "场景特效"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [],
+      "ifs_and": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "parentid": -1,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "5000",
+          "t": 3,
+          "ii": 0,
+          "codeType": 1,
+          "id": 1,
+          "term": "and",
+          "ptype": "判断",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "codeType": 0,
+      "actions": [
+        {
+          "target": 1,
+          "id": 1,
+          "t": 3,
+          "ii": 1,
+          "codeType": 2,
+          "value": "0#0;2000;0;1;85000_4040104_2_a;4040104_hurt2;0;0;;0",
+          "ptype": "是",
+          "index": 0,
+          "type": "场景特效"
+        },
+        {
+          "target": 1,
+          "value": "0#0;2000;0;0;85000_4040104_2_b;4040104_hurt2;0;0;;0",
+          "t": 3,
+          "ii": 2,
+          "codeType": 2,
+          "id": 1,
+          "ptype": "是",
+          "index": 1,
+          "type": "场景特效"
+        },
+        {
+          "target": 1,
+          "value": "空",
+          "t": 3,
+          "ii": 3,
+          "codeType": 2,
+          "id": 1,
+          "ptype": "是",
+          "index": 2,
+          "type": "空"
+        },
+        {
+          "value": 0,
+          "t": 3,
+          "index": 3,
+          "codeType": 2,
+          "type": "分支"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [],
+      "ifs_and": [
+        0
+      ]
+    }
+  ],
+  "others_num": 1
+}

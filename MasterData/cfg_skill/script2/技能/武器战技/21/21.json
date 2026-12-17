@@ -1,83 +1,83 @@
 {
-  "others_id": 0,
+  "ifs_or": [],
+  "triggerName": "蓄力事件",
   "name": "",
-  "ifs": [
-    {
-      "value": "21_hold_finish;1",
-      "term": "and",
-      "t": 1,
-      "ii": 0,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 0,
-      "type": "蓄力事件"
-    }
-  ],
-  "trigger": 30,
+  "others_num": 0,
   "ifs_and": [
     0
   ],
-  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "21_hold_finish;1",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "index": 0,
+      "codeType": 1,
+      "target": 1,
+      "term": "and",
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "others_id": 0,
+  "trigger": 30,
+  "others": [],
   "actions": [
     {
-      "value": "magic_hurt_add|21_hurt|0;1000;30000;0;83500_300021_2_b;0;0;0;0",
-      "target": 1,
+      "value": "magic_hurt|21_hurt|0;3000;30000;0;83500_300021_2_b;0;0;0;0;0",
       "t": 1,
+      "id": -1,
       "ii": 1,
       "codeType": 2,
-      "id": -1,
-      "ptype": "是",
+      "target": 1,
       "index": 0,
+      "ptype": "是",
       "type": "临时属性"
     },
     {
       "value": "ability_3|21_ability|0;1;30000;0;83500_300021_2_a;0;0;5;0",
-      "target": 1,
       "t": 1,
+      "id": -1,
       "ii": 2,
       "codeType": 2,
-      "id": -1,
-      "ptype": "是",
+      "target": 1,
       "index": 1,
+      "ptype": "是",
       "type": "临时属性"
     },
     {
       "value": "0#0;0;0;2;83500_300021_2_b;0#0;0;0;;0",
-      "target": 1,
       "t": 1,
+      "id": -1,
       "ii": 3,
       "codeType": 2,
-      "id": -1,
-      "ptype": "是",
+      "target": 1,
       "index": 2,
+      "ptype": "是",
       "type": "场景特效"
     },
     {
       "value": "0#0;0;0;5;83500_300021_1;0#0;0;0;;0",
-      "target": 1,
       "t": 1,
+      "id": -1,
       "ii": 4,
       "codeType": 2,
-      "id": -1,
-      "ptype": "是",
+      "target": 1,
       "index": 3,
+      "ptype": "是",
       "type": "场景特效"
     },
     {
       "value": "spell_ad9;0;0;0;0;0;0;0",
-      "target": 1,
       "t": 1,
+      "id": -1,
       "ii": 5,
       "codeType": 2,
-      "id": -1,
-      "ptype": "是",
+      "target": 1,
       "index": 4,
+      "ptype": "是",
       "type": "动作移动"
     }
-  ],
-  "triggerName": "蓄力事件",
-  "others": [],
-  "others_num": 0
+  ]
 }

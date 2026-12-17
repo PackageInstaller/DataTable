@@ -1,0 +1,171 @@
+{
+  "triggerName": "怪物警觉",
+  "ifs": [
+    {
+      "value": "transform_49102;=;1",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "ii": 0,
+      "type": "处于状态"
+    },
+    {
+      "value": "4910211",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 1,
+      "ii": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "5000",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 2,
+      "ii": 2,
+      "type": "概率"
+    },
+    {
+      "value": "<;3500",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 3,
+      "ii": 3,
+      "type": "生命比例"
+    },
+    {
+      "value": "0",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 4,
+      "ii": 4,
+      "type": "目标方位"
+    },
+    {
+      "value": "49102",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 5,
+      "ii": 5,
+      "type": "怪物bid"
+    },
+    {
+      "value": "5",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 6,
+      "ii": 6,
+      "type": "AI优先级"
+    },
+    {
+      "value": "1",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 7,
+      "ii": 7,
+      "type": "调试模式"
+    }
+  ],
+  "name": "跟踪圣炎陨石",
+  "others": [],
+  "others_id": 0,
+  "elses": [],
+  "others_num": 0,
+  "actions": [
+    {
+      "value": ";0;0;3#0#0#0#0;0;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": "4910211;0;0;2000;8;4910211_hold;spell_1;1000;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 1,
+      "ii": 2,
+      "type": "蓄力"
+    },
+    {
+      "value": "4910211;45000;60000;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 2,
+      "ii": 3,
+      "type": "设置CD"
+    },
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "type": "分支"
+    },
+    {
+      "value": "5;600;50;400",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 4,
+      "ii": 5,
+      "type": "屏幕抖动"
+    }
+  ],
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "trigger": 26
+}

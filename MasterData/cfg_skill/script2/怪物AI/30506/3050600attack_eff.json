@@ -1,0 +1,99 @@
+{
+  "actions": [
+    {
+      "value": 1,
+      "t": 1,
+      "codeType": 2,
+      "index": 0,
+      "type": "分支"
+    }
+  ],
+  "triggerName": "蓄力事件",
+  "name": "",
+  "others_num": 1,
+  "others_id": 1,
+  "ifs": [
+    {
+      "value": "30506",
+      "index": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "3050600;0",
+      "index": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [
+    null,
+    {
+      "actions": [
+        {
+          "value": "0;0;200;3#0#-60#60#0;20;0;0;0",
+          "index": 0,
+          "t": 3,
+          "id": 1,
+          "codeType": 2,
+          "ptype": "是",
+          "target": 1,
+          "ii": 1,
+          "type": "动作移动"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "id": 1,
+      "elses": [
+        {
+          "value": "0;0;200;0;20;0;0;0",
+          "index": 0,
+          "t": 3,
+          "id": 1,
+          "codeType": 3,
+          "ptype": "否",
+          "target": 1,
+          "ii": 1,
+          "type": "动作移动"
+        }
+      ],
+      "ifs": [
+        {
+          "value": "0",
+          "ptype": "判断",
+          "t": 3,
+          "codeType": 1,
+          "id": 1,
+          "index": 0,
+          "term": "and",
+          "target": 1,
+          "ii": 0,
+          "type": "目标方位"
+        }
+      ],
+      "parentid": -1,
+      "codeType": 0
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 30
+}

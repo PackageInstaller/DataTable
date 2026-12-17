@@ -1,0 +1,47 @@
+{
+  "trigger": 25,
+  "ifs": [
+    {
+      "value": "400220",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "type": "技能ID",
+      "ii": 0,
+      "target": 1,
+      "index": 0,
+      "term": "and"
+    }
+  ],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "0#0;0;0;5;83600_220_1_a;0;0;0;;0;0;",
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "id": -1,
+      "ptype": "是",
+      "ii": 1,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "1000;100;0;0#0;0",
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 2,
+      "target": 1,
+      "type": "恢复血量"
+    }
+  ],
+  "triggerName": "玩家主动技能"
+}

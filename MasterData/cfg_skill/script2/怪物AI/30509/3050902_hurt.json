@@ -1,0 +1,50 @@
+{
+  "triggerName": "伤害事件",
+  "ifs_or": [],
+  "name": "",
+  "others": [],
+  "others_id": 0,
+  "others_num": 0,
+  "actions": [
+    {
+      "value": "1#0;0;0;0#0#0;82000_3050901_1_a;simple;0;0;1,7,4,30000,0,10000;0",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 0,
+      "ii": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "82000_3050901_1_b;0;1;0#0#0;1|2|3;10000;2;0;0;3050901_hurt;0;0;0;0;0;0;0;",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 1,
+      "ii": 2,
+      "type": "生成标记特效"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "3050902_hurt",
+      "ptype": "判断",
+      "t": 1,
+      "term": "and",
+      "id": -1,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "ii": 0,
+      "type": "伤害事件"
+    }
+  ],
+  "trigger": 29,
+  "ifs_and": [
+    0
+  ]
+}

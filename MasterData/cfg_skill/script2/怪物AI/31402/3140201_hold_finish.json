@@ -1,0 +1,66 @@
+{
+  "ifs": [
+    {
+      "value": "3140201_hold_finish",
+      "type": "蓄力事件",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "index": 0,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 0
+    },
+    {
+      "value": "1",
+      "type": "调试模式",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "index": 1,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 1
+    },
+    {
+      "value": "31402",
+      "type": "怪物bid",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "index": 2,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "ii": 2
+    }
+  ],
+  "others_id": 0,
+  "name": "3140201_hold_finish",
+  "others": [],
+  "actions": [
+    {
+      "value": "82000_3140101_1_a;0;0;0#25#0;1|2;15000;2;0;0;3140201_hurt;0;0;0;0;0;0;0;1|3",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "type": "生成标记特效",
+      "index": 0,
+      "target": 1,
+      "ii": 1
+    }
+  ],
+  "trigger": 30,
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "elses": [],
+  "triggerName": "蓄力事件",
+  "ifs_or": [],
+  "others_num": 0
+}

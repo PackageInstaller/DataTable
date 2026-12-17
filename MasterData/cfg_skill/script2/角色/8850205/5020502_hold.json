@@ -1,0 +1,130 @@
+{
+  "trigger": 25,
+  "others": [
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "damage_add|5020502|0;2500;10000;0;84000_5020507_1_a;0;0;5;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "target": 1,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "type": "临时属性"
+        },
+        {
+          "value": "damage_sub|5020502|0;2500;10000;0;;0;0;0;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "target": 1,
+          "ptype": "是",
+          "ii": 2,
+          "index": 1,
+          "type": "临时属性"
+        }
+      ],
+      "id": 0,
+      "elses": [],
+      "ifs_or": [],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;10;205;0",
+          "codeType": 1,
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "index": 0,
+          "ptype": "判断",
+          "term": "and",
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ]
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "triggerName": "玩家主动技能",
+  "actions": [
+    {
+      "value": "1000;0;0;;",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ptype": "是",
+      "ii": 1,
+      "index": 0,
+      "type": "无敌时刻"
+    },
+    {
+      "value": "5020502;0;3;1000;9;5020502a;bt_hold_ad6a;0;1|5020502b|1|84000_5020502_3_a|84000_5020502_3_b;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ptype": "是",
+      "ii": 2,
+      "index": 1,
+      "type": "蓄力"
+    },
+    {
+      "value": "5020502;1000;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 2,
+      "ptype": "是",
+      "ii": 3,
+      "target": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "type": "分支"
+    }
+  ],
+  "others_num": 1,
+  "ifs": [
+    {
+      "value": "5020502",
+      "codeType": 1,
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and",
+      "target": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "5020502",
+      "codeType": 1,
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and",
+      "target": 1,
+      "type": "技能ID"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others_id": 0
+}

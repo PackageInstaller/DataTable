@@ -1,0 +1,39 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "400259",
+      "ii": 0,
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "name": "练习时长两年半",
+  "ifs_and": [
+    0
+  ],
+  "others": [],
+  "actions": [
+    {
+      "value": "hp|400259|0;250;10330;1033;83600_259_1_a;0;0;5;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "临时属性"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 25,
+  "others_id": 0,
+  "triggerName": "玩家主动技能"
+}

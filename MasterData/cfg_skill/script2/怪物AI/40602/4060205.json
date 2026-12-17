@@ -1,0 +1,35 @@
+{
+  "ifs": [
+    {
+      "value": "4060205",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "type": "监听消息",
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断"
+    }
+  ],
+  "name": "",
+  "triggerName": "消息事件",
+  "actions": [
+    {
+      "value": "4060205_hold;0;5;500;5;4060205_hold;special_attack_2;2500;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "type": "蓄力",
+      "target": 1,
+      "index": 0,
+      "codeType": 2,
+      "ptype": "是"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": []
+}

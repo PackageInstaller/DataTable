@@ -1,0 +1,125 @@
+{
+  "columns": [
+    "id",
+    "number",
+    "cost",
+    "txt1",
+    "txt2",
+    "txt3",
+    "limit",
+    "gift",
+    "condition"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "number": 1,
+      "cost": "104;680",
+      "txt1": 400,
+      "txt2": "神诞魂种超值礼包",
+      "txt3": "达到灵魂等级1级时开放购买",
+      "limit": 1,
+      "gift": 72101,
+      "condition": "worldlevel;>=;1"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "cost": "104;980",
+      "txt1": 400,
+      "txt2": "时间加速超值礼包",
+      "txt3": "达到灵魂等级20级时开放购买",
+      "limit": 1,
+      "gift": 72102,
+      "condition": "worldlevel;>=;20"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "cost": "104;980",
+      "txt1": 400,
+      "txt2": "神诞魂种甄选礼包",
+      "txt3": "达到灵魂等级40级时开放购买",
+      "limit": 1,
+      "gift": 72103,
+      "condition": "worldlevel;>=;40"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "cost": "104;1580",
+      "txt1": 600,
+      "txt2": "神诞魂种豪华礼包",
+      "txt3": "达到灵魂等级60级时开放购买",
+      "limit": 1,
+      "gift": 72104,
+      "condition": "worldlevel;>=;60"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "cost": "104;1980",
+      "txt1": 600,
+      "txt2": "神诞魂种至尊礼包",
+      "txt3": "达到灵魂等级80级时开放购买",
+      "limit": 1,
+      "gift": 72105,
+      "condition": "worldlevel;>=;80"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "cost": "104;1980",
+      "txt1": 600,
+      "txt2": "神扉之钥豪华礼包",
+      "txt3": "达到灵魂等级100级时开放购买",
+      "limit": 1,
+      "gift": 72106,
+      "condition": "worldlevel;>=;100"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "cost": "104;2580",
+      "txt1": 800,
+      "txt2": "传说神格豪华礼包",
+      "txt3": "达到灵魂等级125级时开放购买",
+      "limit": 1,
+      "gift": 72107,
+      "condition": "worldlevel;>=;125"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "cost": "104;3980",
+      "txt1": 800,
+      "txt2": "传说神格豪华礼包",
+      "txt3": "达到灵魂等级150级时开放购买",
+      "limit": 1,
+      "gift": 72108,
+      "condition": "worldlevel;>=;150"
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "cost": "104;6480",
+      "txt1": 1200,
+      "txt2": "神话神格豪华礼包",
+      "txt3": "达到灵魂等级200级时开放购买",
+      "limit": 1,
+      "gift": 72109,
+      "condition": "worldlevel;>=;200"
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "cost": "104;12960",
+      "txt1": 1200,
+      "txt2": "不朽神格豪华礼包",
+      "txt3": "达到灵魂等级250级时开放购买",
+      "limit": 1,
+      "gift": 72110,
+      "condition": "worldlevel;>=;250"
+    }
+  ]
+}

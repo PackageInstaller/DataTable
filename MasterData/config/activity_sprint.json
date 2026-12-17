@@ -5,40 +5,58 @@
     "cycle",
     "affiliated_id",
     "guide",
-    "gift_display"
+    "gift_display",
+    "jcond",
+    "text"
   ],
   "rows": [
     {
       "id": 1,
-      "sprint_type": 1,
-      "cycle": 14,
+      "sprint_type": "1|1",
+      "cycle": 3,
       "affiliated_id": 101,
-      "guide": "2;前往诞生;evt_clickKachiBtn",
-      "gift_display": "0;200012;108;1202"
+      "guide": "2;前往英魂降诞;evt_clickKachiBtn",
+      "gift_display": "0;200315;108;1202",
+      "text": "1.活动期间，可通过完成指定目标任务，领取任务奖励。\n2.完成当前轮次的所有任务可获得丰富的轮次奖励。\n3.活动期间，根据谒魂者对持有角色的[color=#14a8df]六祗纹提升等级[/color]进行积分排名。[color=#9589c9]史诗[/color]/[color=#e5a755]传说[/color]/[color=#e35f65]神话[/color]稀有度的谒魂者，每提升1级六祗纹等级，将分别获得[color=#9589c9]4[/color]/[color=#e5a755]6[/color]/[color=#e35f65]10[/color]积分。\n4.排名结算后，根据排名邮件发放对应的排行奖励。\n5.当积分相同时，先上榜的玩家排名靠前。\n6.玩家个人数据实时刷新，排行榜数据每小时刷新1次。"
     },
     {
       "id": 2,
-      "sprint_type": 2,
-      "cycle": 7,
-      "affiliated_id": 201,
-      "guide": "2;前往神格召唤;evt_godhoodKachi",
-      "gift_display": "0;1804;108;116|2;1804;108;116"
+      "sprint_type": "1|2",
+      "cycle": 4,
+      "affiliated_id": 102,
+      "guide": "2;前往无昼回响;evt_clickNightTowerBtn",
+      "gift_display": "0;200317;108;1202",
+      "jcond": "reputationlevel;>=;4",
+      "text": "1.活动期间，可通过完成指定目标任务，领取任务奖励。\n2.完成当前轮次的所有任务可获得丰富的轮次奖励。\n3.活动期间，根据谒魂者[color=#14a8df]通关无昼回响副本的回响层数[/color]排名。排名结算后，根据排名邮件发放对应的排行奖励。\n4.当通关无昼回响副本的回响层数相同时，先上榜的玩家排名靠前。\n5.玩家个人数据实时刷新，排行榜数据每小时刷新1次。"
     },
     {
       "id": 3,
-      "sprint_type": 3,
+      "sprint_type": 2,
       "cycle": 7,
-      "affiliated_id": 202,
-      "guide": "2;查看神躯;evt_openFuyaheart",
-      "gift_display": "0;1202;108;109|2;1202;108;109"
+      "affiliated_id": 203,
+      "guide": "2;前往英魂降诞;evt_clickKachiBtn",
+      "gift_display": "0;5000103;108;1202|1;5000104;108;1202",
+      "text": "1.活动期间，可通过完成指定目标任务，领取任务奖励。\n2.完成当前轮次的所有任务可获得丰富的轮次奖励。\n3.活动期间，根据谒魂者[color=#14a8df]进行谒魂者诞生的次数[/color]进行排名。排名结算后，根据排名邮件发放对应的排行奖励。\n4.当积分相同时，先上榜的玩家排名靠前。\n5.玩家个人数据实时刷新，排行榜数据每小时刷新1次。"
     },
     {
       "id": 4,
+      "sprint_type": 3,
+      "cycle": 7,
+      "affiliated_id": 201,
+      "guide": "2;前往神格召唤;evt_godhoodKachi2",
+      "gift_display": "0;200707;108;116|1;200708;108;116",
+      "jcond": "talkwith_X;10000201;=;1",
+      "text": "1.活动期间，可通过完成指定目标任务，领取任务奖励。\n2.完成当前轮次的所有任务可获得丰富的轮次奖励。\n3.活动期间，根据谒魂者[color=#14a8df]进行神格召唤的情况[/color]进行积分排名。每在[color=#9589c9]神格初解[/color]招募1次神格，获得[color=#9589c9]1[/color]积分；每在[color=#e5a755]神格焕生[/color]招募1次神格，获得[color=#e5a755]5[/color]积分。（每日免费招募计1积分）\n4.排名结算后，根据排名邮件发放对应的排行奖励。\n5.当积分相同时，先上榜的玩家排名靠前。\n6.玩家个人数据实时刷新，排行榜数据每小时刷新1次。"
+    },
+    {
+      "id": 5,
       "sprint_type": 4,
       "cycle": 7,
-      "affiliated_id": 203,
-      "guide": "2;前往诞生;evt_clickKachiBtn",
-      "gift_display": "0;200018;108;1202|2;200019;108;1202"
+      "affiliated_id": 202,
+      "guide": "2;查看神躯;AsylumView",
+      "gift_display": "0;200706;108;109|1;200707;108;109",
+      "jcond": "getitem_X;1900;>=;1",
+      "text": "1.活动期间，可通过完成指定目标任务，领取任务奖励。\n2.完成当前轮次的所有任务可获得丰富的轮次奖励。\n3.活动期间，根据谒魂者进行神躯洗炼[color=#14a8df]消耗的神躯碎片数量[/color]进行积分排名。每消耗1个神躯碎片，计1积分。\n4.排名结算后，根据排名邮件发放对应的排行奖励。\n5.当积分相同时，先上榜的玩家排名靠前。\n6.玩家个人数据实时刷新，排行榜数据每小时刷新1次。"
     }
   ]
 }

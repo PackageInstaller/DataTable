@@ -6,7 +6,7 @@
     "day",
     "day_buy_gift",
     "buy_gift",
-    "moon_gift",
+    "day_gift",
     "payid"
   ],
   "rows": [
@@ -17,14 +17,14 @@
       "day": 30,
       "day_buy_gift": 50001,
       "buy_gift": 50002,
-      "moon_gift": 50005,
+      "day_gift": 50005,
       "payid": 601
     },
     {
       "id": 2,
       "type": 2,
       "name": "终身卡",
-      "day": 255,
+      "day": -1,
       "day_buy_gift": 50003,
       "buy_gift": 50004,
       "payid": 602

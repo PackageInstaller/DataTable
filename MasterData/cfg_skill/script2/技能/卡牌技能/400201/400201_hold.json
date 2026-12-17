@@ -1,0 +1,49 @@
+{
+  "trigger": 25,
+  "name": "",
+  "actions": [
+    {
+      "value": "400201;180000;180000;0;1;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "index": 0,
+      "ii": 1,
+      "target": 1,
+      "codeType": 2,
+      "type": "设置CD"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "400201",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 0,
+      "ii": 0,
+      "type": "检查CD",
+      "target": 1,
+      "codeType": 1,
+      "term": "and"
+    },
+    {
+      "value": "400201",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "index": 1,
+      "ii": 1,
+      "type": "技能ID",
+      "target": 1,
+      "codeType": 1,
+      "term": "and"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "玩家主动技能",
+  "ifs_or": []
+}

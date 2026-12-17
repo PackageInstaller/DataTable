@@ -1,0 +1,293 @@
+{
+  "ifs_or": [],
+  "others_id": 6,
+  "triggerName": "怪物警觉",
+  "trigger": 26,
+  "others_num": 7,
+  "ifs": [
+    {
+      "value": "4910210",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "index": 0,
+      "target": 1,
+      "codeType": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "49102",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 1,
+      "index": 1,
+      "target": 1,
+      "codeType": 1,
+      "type": "怪物bid"
+    },
+    {
+      "value": "5",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 2,
+      "index": 2,
+      "target": 1,
+      "codeType": 1,
+      "type": "AI优先级"
+    },
+    {
+      "value": "<=;6500",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 3,
+      "index": 3,
+      "target": 1,
+      "codeType": 1,
+      "type": "生命比例"
+    },
+    {
+      "value": "1",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 4,
+      "index": 4,
+      "target": 1,
+      "codeType": 1,
+      "type": "调试模式"
+    },
+    {
+      "value": "transform_49102;<=;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 5,
+      "target": 1,
+      "index": 5,
+      "codeType": 1,
+      "type": "处于状态"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "name": "灰烬之王",
+  "elses": [],
+  "others": [
+    {
+      "elses": [],
+      "id": 0,
+      "ifs_or": [],
+      "ifs": [],
+      "ifs_and": [],
+      "parentid": -1,
+      "codeType": 0,
+      "actions": []
+    },
+    {
+      "elses": [],
+      "id": 1,
+      "ifs_or": [],
+      "ifs": [],
+      "ifs_and": [],
+      "parentid": -1,
+      "codeType": 0,
+      "actions": []
+    },
+    {
+      "elses": [],
+      "id": 2,
+      "ifs_or": [],
+      "ifs": [],
+      "ifs_and": [],
+      "parentid": -1,
+      "codeType": 0,
+      "actions": []
+    },
+    {
+      "elses": [],
+      "id": 3,
+      "ifs_or": [],
+      "ifs": [],
+      "ifs_and": [],
+      "parentid": -1,
+      "codeType": 0,
+      "actions": []
+    },
+    {
+      "elses": [],
+      "parentid": -1,
+      "actions": [],
+      "ifs": [],
+      "ifs_and": [],
+      "id": 4,
+      "codeType": 0,
+      "ifs_or": []
+    },
+    {
+      "elses": [],
+      "parentid": -1,
+      "actions": [],
+      "ifs": [],
+      "ifs_and": [],
+      "id": 5,
+      "codeType": 0,
+      "ifs_or": []
+    },
+    {
+      "elses": [],
+      "parentid": -1,
+      "actions": [],
+      "ifs": [],
+      "ifs_and": [],
+      "id": 6,
+      "codeType": 0,
+      "ifs_or": []
+    }
+  ],
+  "actions": [
+    {
+      "value": "4910210;0;0;7500;10;4910210_hold;special;2500;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 1,
+      "index": 0,
+      "target": 1,
+      "codeType": 2,
+      "type": "蓄力"
+    },
+    {
+      "value": "4910210;999000;1000000;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 2,
+      "index": 1,
+      "target": 1,
+      "codeType": 2,
+      "type": "设置CD"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 2,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": "0#0;5100;0;1;85000_4910210_1_a;4910210_hurt;0;0;;0;0;",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 4,
+      "target": 1,
+      "index": 3,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;5100;0;0;85000_4910210_1_b;;0;0;;0;0;",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 5,
+      "target": 1,
+      "index": 4,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "value": ";49102_1;7500",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 6,
+      "target": 1,
+      "index": 5,
+      "codeType": 2,
+      "type": "变身"
+    },
+    {
+      "value": "damage_sub|49102|0;999900;7500;0;;0;0;5;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 7,
+      "target": 1,
+      "index": 6,
+      "codeType": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": "speed_add|4910210|0;3000;10000000;0;;0;0;5;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 8,
+      "target": 1,
+      "index": 7,
+      "codeType": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": "damage_add|4910210|0;1500;10000000;0;;0;0;5;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 9,
+      "target": 1,
+      "index": 8,
+      "codeType": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": "10000;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 10,
+      "target": 1,
+      "index": 9,
+      "codeType": 2,
+      "type": "恢复眩晕值"
+    },
+    {
+      "value": "transform|49102|0;1;10000000;0;;0;0;5;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 11,
+      "target": 1,
+      "index": 10,
+      "codeType": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": "4910206_extra_times;=;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 12,
+      "target": 1,
+      "index": 11,
+      "codeType": 2,
+      "type": "局部变量"
+    }
+  ]
+}

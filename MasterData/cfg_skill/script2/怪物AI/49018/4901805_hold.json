@@ -1,0 +1,108 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "49018",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "4901805_hold;1",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "others_id": 0,
+  "elses": [],
+  "others": [],
+  "actions": [
+    {
+      "value": "0#0;0;0;1#0#0;85000_4901805_1_a;4901805_hurt;0;1;;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;0#0#0;85000_4901805_1_b;4901805_hurt;0;1;;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "85000_4901805_2_a;1;0;0#0#0;1|2|3;60000;0;;0;4901805_hurt_loop;;;;0;0;0;",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": "85000_4901805_2_b;0;0;0#0#0;1|2|3;60000;0;;0;4901805_hurt_loop;;;;0;0;0;",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": "0;1;0;0#0#0;1;30000;2;0;0;0;0;0;0;0;0;0;1#100#50#4901805001#speed_add_4901805|damage_add_4901805|damage_sub_4901805#1;",
+      "ii": 5,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 4,
+      "ptype": "是",
+      "type": "生成标记特效"
+    },
+    {
+      "value": "0;1;0;0#0#0;1;30000;2;0;0;0;0;0;0;0;0;0;1#100#50#4901805001#speed_add_4901805|damage_add_4901805|damage_sub_4901805#2;",
+      "ii": 6,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 5,
+      "ptype": "是",
+      "type": "生成标记特效"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 30,
+  "triggerName": "蓄力事件",
+  "ifs_and": [
+    0,
+    1
+  ]
+}

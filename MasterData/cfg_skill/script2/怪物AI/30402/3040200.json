@@ -1,0 +1,124 @@
+{
+  "others": [],
+  "triggerName": "怪物警觉",
+  "others_id": -1,
+  "name": "",
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "3040200",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "ii": 0,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "term": "and",
+      "type": "检查CD"
+    },
+    {
+      "value": "30402",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 1,
+      "term": "and",
+      "type": "怪物bid"
+    },
+    {
+      "value": "<;25",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "ii": 2,
+      "codeType": 1,
+      "target": 1,
+      "index": 2,
+      "term": "and",
+      "type": "玩家距离"
+    },
+    {
+      "value": "0",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "ii": 3,
+      "codeType": 1,
+      "index": 3,
+      "target": 1,
+      "term": "and",
+      "type": "AI优先级"
+    },
+    {
+      "value": "8000",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "ii": 4,
+      "codeType": 1,
+      "target": 1,
+      "index": 4,
+      "term": "and",
+      "type": "概率"
+    }
+  ],
+  "actions": [
+    {
+      "value": "3040200;0;2000;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "type": "设置CD"
+    },
+    {
+      "value": "attack_1;0;0;3#0;0;0;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 2,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;1400;160;0;82000_3040200_1;3040200_hurt;0;0;;0",
+      "index": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "3040200_hold;0;5;1400;8;3040200_hold;;2250;0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 4,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "type": "蓄力"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trigger": 26,
+  "others_num": 0
+}

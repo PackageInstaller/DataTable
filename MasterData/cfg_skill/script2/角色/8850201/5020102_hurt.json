@@ -1,0 +1,242 @@
+{
+  "ifs_or": [],
+  "trigger": 29,
+  "others": [
+    {
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "damage_sub|5020102|0;-2000;25000;0;84000_5020102_3_b;0;0;2;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "ptype": "是",
+          "index": 0,
+          "target": 7,
+          "type": "临时属性"
+        },
+        {
+          "value": 1,
+          "codeType": 2,
+          "t": 3,
+          "index": 1,
+          "type": "分支"
+        }
+      ],
+      "id": 0,
+      "elses": [
+        {
+          "value": "damage_sub|5020102|0;-2000;15000;0;84000_5020102_3_b;0;0;2;0;0",
+          "codeType": 3,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "ptype": "否",
+          "index": 0,
+          "target": 7,
+          "type": "临时属性"
+        },
+        {
+          "value": 2,
+          "codeType": 3,
+          "t": 3,
+          "index": 1,
+          "type": "分支"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0,
+        1
+      ],
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;1;202;4",
+          "codeType": 1,
+          "t": 3,
+          "id": 0,
+          "ii": 0,
+          "term": "and",
+          "ptype": "判断",
+          "target": 1,
+          "index": 0,
+          "type": "角色属性"
+        },
+        {
+          "value": "weaponType;in;15|17|18|19|20;0;0",
+          "codeType": 1,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "term": "and",
+          "ptype": "判断",
+          "target": 1,
+          "index": 1,
+          "type": "角色属性"
+        }
+      ]
+    },
+    {
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "ability_damage_res|5020102|0,poison_damage_res|5020102|0;-2000;25000;0;;0;0;0;0;0",
+          "codeType": 2,
+          "t": 5,
+          "id": 1,
+          "ii": 1,
+          "ptype": "是",
+          "index": 0,
+          "target": 7,
+          "type": "临时属性"
+        }
+      ],
+      "id": 1,
+      "elses": [],
+      "parentid": 0,
+      "ifs_and": [
+        0
+      ],
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;10;202;0",
+          "codeType": 1,
+          "t": 5,
+          "id": 1,
+          "ii": 0,
+          "term": "and",
+          "ptype": "判断",
+          "target": 1,
+          "index": 0,
+          "type": "角色属性"
+        }
+      ]
+    },
+    {
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "ability_damage_res|5020102|0,poison_damage_res|5020102|0;-2000;15000;0;;0;0;0;0;0",
+          "codeType": 2,
+          "t": 5,
+          "id": 2,
+          "ii": 1,
+          "ptype": "是",
+          "index": 0,
+          "target": 7,
+          "type": "临时属性"
+        }
+      ],
+      "id": 2,
+      "elses": [],
+      "parentid": 0,
+      "ifs_and": [
+        0
+      ],
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;10;202;0",
+          "codeType": 1,
+          "t": 5,
+          "id": 2,
+          "ii": 0,
+          "term": "and",
+          "ptype": "判断",
+          "target": 1,
+          "index": 0,
+          "type": "角色属性"
+        }
+      ]
+    },
+    {
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1;4;5;2000;0;10000;0;10000;0;1;200;202;2|8000|10;;;0;4|role202_3|2|2;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 3,
+          "ii": 1,
+          "ptype": "是",
+          "index": 0,
+          "target": 1,
+          "type": "造成伤害"
+        }
+      ],
+      "id": 3,
+      "elses": [
+        {
+          "value": "1;4;5;2000;0;10000;0;0;0;1;200;202;2|8000|10;;;0;0;0",
+          "codeType": 3,
+          "t": 3,
+          "id": 3,
+          "ii": 1,
+          "ptype": "否",
+          "index": 0,
+          "target": 1,
+          "type": "造成伤害"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "ifs": [
+        {
+          "value": "role202_3;>;0",
+          "codeType": 1,
+          "t": 3,
+          "id": 3,
+          "ii": 0,
+          "term": "and",
+          "ptype": "判断",
+          "index": 0,
+          "target": 1,
+          "type": "战斗属性"
+        }
+      ]
+    }
+  ],
+  "name": "",
+  "triggerName": "伤害事件",
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": 3,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ],
+  "others_num": 4,
+  "ifs": [
+    {
+      "value": "role_5020102_hurt",
+      "codeType": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "ptype": "判断",
+      "index": 0,
+      "target": 1,
+      "type": "伤害事件"
+    }
+  ],
+  "others_id": 3
+}

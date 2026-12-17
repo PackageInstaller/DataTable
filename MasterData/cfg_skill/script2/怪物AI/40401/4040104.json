@@ -1,0 +1,102 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "4040104",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "<;50",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "玩家距离"
+    },
+    {
+      "value": "3",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 2,
+      "ptype": "判断",
+      "type": "AI优先级"
+    },
+    {
+      "value": "40401",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 3,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "3300",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 4,
+      "ptype": "判断",
+      "type": "概率"
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "others": [],
+  "actions": [
+    {
+      "value": "4040104_hold;0;0;1750;8;4040104_hold;attack_4;5000;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": "4040104;10000;20000;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "设置CD"
+    }
+  ],
+  "trigger": 26,
+  "others_id": 0,
+  "triggerName": "怪物警觉",
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

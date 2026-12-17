@@ -1,0 +1,64 @@
+{
+  "trigger": 32,
+  "triggerName": "消息事件",
+  "name": "",
+  "ifs": [
+    {
+      "value": "40011201",
+      "type": "监听消息",
+      "target": 1,
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "term": "and"
+    },
+    {
+      "value": "40011201",
+      "type": "检查CD",
+      "target": 1,
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "index": 1,
+      "term": "and"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "40011201;1500;0",
+      "type": "设置CD",
+      "target": 7,
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0
+    },
+    {
+      "value": "hp|hp_card112_once|0;1000;1000;0;84000_5010102_1;0;0;5;0;0;0",
+      "type": "临时属性",
+      "target": 7,
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1
+    }
+  ],
+  "elses": [],
+  "others": [],
+  "others_num": 0,
+  "others_id": 0
+}

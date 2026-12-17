@@ -1,0 +1,201 @@
+{
+  "others_num": 5,
+  "ifs": [
+    {
+      "value": "49102",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "4910206_hold_01;1",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "others_id": 4,
+  "name": "",
+  "others": [
+    {
+      "ifs": [],
+      "id": 0,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs_and": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [
+        {
+          "value": "transform_49102;=;1",
+          "ii": 0,
+          "term": "and",
+          "id": 1,
+          "codeType": 1,
+          "t": 3,
+          "index": 0,
+          "target": 1,
+          "ptype": "判断",
+          "type": "处于状态"
+        }
+      ],
+      "id": 1,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0;600;0;1#0#0;85000_4910206_2_a;4910206_hurt;0;1;;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;600;0;0;85000_4910206_2_b;;0;1;;0;0",
+          "ii": 2,
+          "t": 3,
+          "id": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        }
+      ],
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": "0#0;600;0;1#0#0;85000_4910206_1_a;4910206_hurt;0;1;;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 1,
+          "codeType": 3,
+          "index": 0,
+          "target": 1,
+          "ptype": "否",
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;600;0;0;85000_4910206_1_b;;0;1;;0;0",
+          "ii": 2,
+          "t": 3,
+          "id": 1,
+          "codeType": 3,
+          "index": 1,
+          "target": 1,
+          "ptype": "否",
+          "type": "场景特效"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "id": 2,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs_and": [],
+      "parentid": 1
+    },
+    {
+      "ifs": [],
+      "id": 3,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs_and": [],
+      "parentid": 1
+    },
+    {
+      "ifs": [],
+      "id": 4,
+      "codeType": 0,
+      "actions": [],
+      "ifs_or": [],
+      "elses": [],
+      "ifs_and": [],
+      "parentid": 1
+    }
+  ],
+  "actions": [
+    {
+      "value": ";0;600;3#1#-180#180#90;90;0;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": 16,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": "4910206_extra_times;+;1",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "局部变量"
+    },
+    {
+      "value": "600;4910206001;0;",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 3,
+      "target": 1,
+      "ptype": "是",
+      "type": "发送消息"
+    },
+    {
+      "value": 1,
+      "t": 1,
+      "index": 4,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 30,
+  "elses": [],
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "蓄力事件"
+}

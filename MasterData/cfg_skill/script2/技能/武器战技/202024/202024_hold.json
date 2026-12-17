@@ -1,71 +1,72 @@
 {
+  "others_num": 0,
   "ifs": [
     {
-      "value": "202024",
-      "ptype": "判断",
-      "t": 1,
-      "codeType": 1,
-      "target": 1,
-      "term": "and",
-      "id": -1,
-      "index": 0,
+      "value": "202024_hold",
       "ii": 0,
-      "type": "检查CD"
-    },
-    {
-      "value": "202024",
-      "ptype": "判断",
       "t": 1,
-      "codeType": 1,
-      "target": 1,
-      "term": "and",
       "id": -1,
-      "index": 1,
-      "ii": 1,
-      "type": "技能ID"
+      "term": "and",
+      "codeType": 1,
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "蓄力事件"
     }
   ],
-  "ifs_or": [],
   "name": "",
-  "trigger": 25,
-  "triggerName": "玩家主动技能",
+  "others_id": 0,
+  "trigger": 30,
+  "ifs_and": [
+    0
+  ],
+  "others": [],
   "actions": [
     {
-      "value": "202024;0;0;900;6;202024a;hold_ap1b;0;0;0",
-      "ptype": "是",
-      "t": 1,
-      "codeType": 2,
-      "target": 1,
-      "id": -1,
-      "index": 0,
+      "value": "1.5;150;50;150",
       "ii": 1,
-      "type": "蓄力"
-    },
-    {
-      "value": "0.75;150;50;0",
-      "ptype": "是",
       "t": 1,
+      "id": -1,
       "codeType": 2,
       "target": 1,
-      "id": -1,
-      "index": 1,
-      "ii": 2,
+      "index": 0,
+      "ptype": "是",
       "type": "屏幕抖动"
     },
     {
-      "value": "202024;3000;3000;0",
-      "ptype": "是",
+      "value": "spell_ap1;0;0;0;0;0;0;0",
+      "ii": 2,
       "t": 1,
+      "id": -1,
       "codeType": 2,
       "target": 1,
-      "id": -1,
-      "index": 2,
+      "index": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;130;0;5#5;83100_202024_1;0;0;0;;0",
       "ii": 3,
-      "type": "设置CD"
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;180;0;0;83100_202024_2;202024_hurt_1;0;0;;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 3,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
     }
   ],
-  "ifs_and": [
-    0,
-    1
-  ]
+  "ifs_or": [],
+  "triggerName": "蓄力事件"
 }

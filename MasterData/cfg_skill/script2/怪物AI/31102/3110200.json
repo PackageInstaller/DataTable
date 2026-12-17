@@ -1,94 +1,105 @@
 {
-  "others_id": 2,
-  "name": "",
-  "ifs": [
+  "others": [
     {
-      "value": "1",
-      "term": "and",
-      "t": 1,
-      "ii": 0,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 0,
-      "type": "调试模式"
+      "codeType": 0,
+      "parentid": -1,
+      "elses": [],
+      "id": 0,
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "ifs": []
     },
     {
-      "value": "7500",
-      "term": "and",
-      "t": 1,
-      "ii": 1,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 1,
-      "type": "概率"
+      "codeType": 0,
+      "parentid": -1,
+      "elses": [],
+      "id": 1,
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "ifs": []
     },
     {
-      "value": "3110200",
-      "term": "and",
-      "t": 1,
-      "ii": 2,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 2,
-      "type": "检查CD"
+      "codeType": 0,
+      "parentid": -1,
+      "elses": [],
+      "id": 2,
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "ifs": []
     },
     {
-      "value": "<=;25",
-      "term": "and",
-      "t": 1,
-      "ii": 3,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 3,
-      "type": "玩家距离"
-    },
-    {
-      "value": "0",
-      "term": "and",
-      "t": 1,
-      "ii": 4,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 4,
-      "type": "目标方位"
-    },
-    {
-      "value": "31102",
-      "term": "and",
-      "t": 1,
-      "ii": 5,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 5,
-      "type": "怪物bid"
-    },
-    {
-      "value": "0",
-      "term": "and",
-      "t": 1,
-      "ii": 6,
-      "codeType": 1,
-      "id": -1,
-      "ptype": "判断",
-      "target": 1,
-      "index": 6,
-      "type": "AI优先级"
+      "codeType": 0,
+      "parentid": 2,
+      "elses": [],
+      "id": 3,
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "ifs": []
     }
   ],
-  "triggerName": "怪物警觉",
+  "name": "",
   "trigger": 26,
+  "others_num": 1,
+  "triggerName": "怪物警觉",
+  "others_id": 2,
+  "actions": [
+    {
+      "value": "attack_1;0;0;3#0;0;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;900;0;0;82000_3110200_1_b;3110200_hurt;0;0;;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "3130200;1000;2000",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "type": "设置CD"
+    },
+    {
+      "value": "3130200;0;0;900;3;3110200_hold_finish;;;;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "type": "蓄力"
+    },
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 4,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
   "ifs_and": [
     0,
     1,
@@ -98,113 +109,91 @@
     5,
     6
   ],
-  "ifs_or": [],
-  "actions": [
-    {
-      "value": "attack_1;0;0;3#0;0;0;0;0",
-      "target": 1,
-      "t": 1,
-      "ii": 1,
-      "codeType": 2,
-      "id": -1,
-      "ptype": "是",
-      "index": 0,
-      "type": "动作移动"
-    },
-    {
-      "value": "0#0;900;0;0;82000_3110200_1_b;3110200_hurt;0;0;;0",
-      "id": -1,
-      "t": 1,
-      "ii": 2,
-      "codeType": 2,
-      "target": 1,
-      "ptype": "是",
-      "index": 1,
-      "type": "场景特效"
-    },
-    {
-      "value": "0#0;900;0;0;82000_3110200_1_a;;0;0;;0",
-      "target": 1,
-      "t": 1,
-      "ii": 3,
-      "codeType": 2,
-      "id": -1,
-      "ptype": "是",
-      "index": 2,
-      "type": "场景特效"
-    },
-    {
-      "value": "3130200;1000;2000",
-      "target": 1,
-      "t": 1,
-      "ii": 4,
-      "codeType": 2,
-      "id": -1,
-      "ptype": "是",
-      "index": 3,
-      "type": "设置CD"
-    },
-    {
-      "value": "3130200;0;0;900;3;3110200_hold_finish;;;;0",
-      "target": 1,
-      "t": 1,
-      "ii": 5,
-      "codeType": 2,
-      "id": -1,
-      "ptype": "是",
-      "index": 4,
-      "type": "蓄力"
-    },
-    {
-      "value": 16,
-      "t": 1,
-      "index": 5,
-      "codeType": 2,
-      "type": "分支"
-    }
-  ],
   "elses": [],
-  "others": [
+  "ifs": [
     {
-      "id": 0,
-      "parentid": -1,
-      "ifs": [],
-      "codeType": 0,
-      "ifs_and": [],
-      "ifs_or": [],
-      "actions": [],
-      "elses": []
+      "value": "1",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "type": "调试模式"
     },
     {
-      "id": 1,
-      "parentid": -1,
-      "ifs": [],
-      "codeType": 0,
-      "ifs_and": [],
-      "ifs_or": [],
-      "actions": [],
-      "elses": []
+      "value": "7500",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "type": "概率"
     },
     {
-      "id": 2,
-      "parentid": -1,
-      "ifs": [],
-      "codeType": 0,
-      "ifs_and": [],
-      "ifs_or": [],
-      "actions": [],
-      "elses": []
+      "value": "3110200",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 2,
+      "type": "检查CD"
     },
     {
-      "id": 3,
-      "parentid": 2,
-      "ifs": [],
-      "codeType": 0,
-      "ifs_and": [],
-      "ifs_or": [],
-      "actions": [],
-      "elses": []
+      "value": "<=;25",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 3,
+      "type": "玩家距离"
+    },
+    {
+      "value": "0",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 4,
+      "type": "目标方位"
+    },
+    {
+      "value": "31102",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 5,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 5,
+      "type": "怪物bid"
+    },
+    {
+      "value": "0",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 6,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 6,
+      "type": "AI优先级"
     }
-  ],
-  "others_num": 1
+  ]
 }

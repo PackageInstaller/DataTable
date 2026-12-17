@@ -1,17 +1,15 @@
 {
   "others_num": 2,
-  "ifs_or": [],
-  "name": "",
   "ifs_and": [
     0,
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
-  "others_id": 2,
-  "trigger": 26,
+  "name": "",
   "actions": [
     {
       "value": "0;0;1000;3#0#-70#70;120;0;2000;",
@@ -54,7 +52,7 @@
       "type": "场景特效"
     },
     {
-      "value": "4010508;10000;20000",
+      "value": "4010508;15000;25000",
       "id": -1,
       "t": 1,
       "target": 1,
@@ -83,6 +81,9 @@
       "type": "分支"
     }
   ],
+  "others_id": 2,
+  "ifs_or": [],
+  "trigger": 26,
   "ifs": [
     {
       "value": "1",
@@ -155,6 +156,18 @@
       "index": 5,
       "ptype": "判断",
       "type": "AI优先级"
+    },
+    {
+      "target": 1,
+      "value": "3300",
+      "t": 1,
+      "type": "概率",
+      "id": -1,
+      "ii": 6,
+      "codeType": 1,
+      "index": 6,
+      "ptype": "判断",
+      "term": "and"
     }
   ],
   "triggerName": "怪物警觉",
@@ -162,32 +175,26 @@
     {
       "id": 0,
       "elses": [],
-      "ifs_and": [],
-      "parentid": -1,
-      "ifs_or": [],
-      "codeType": 0,
       "actions": [],
-      "ifs": []
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
     },
     {
       "id": 1,
       "elses": [],
-      "ifs_and": [],
-      "parentid": -1,
-      "ifs_or": [],
-      "codeType": 0,
       "actions": [],
-      "ifs": []
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
     },
     {
       "id": 2,
       "elses": [],
-      "ifs_and": [
-        0
-      ],
-      "parentid": -1,
-      "ifs_or": [],
-      "codeType": 0,
       "actions": [
         {
           "value": "3000;4010509;0;0",
@@ -201,6 +208,11 @@
           "type": "发送消息"
         }
       ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "codeType": 0,
       "ifs": [
         {
           "value": "7500",
@@ -214,7 +226,8 @@
           "ptype": "判断",
           "type": "概率"
         }
-      ]
+      ],
+      "ifs_or": []
     }
   ]
 }

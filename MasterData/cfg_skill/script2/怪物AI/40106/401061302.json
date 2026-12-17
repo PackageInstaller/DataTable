@@ -1,136 +1,12 @@
 {
-  "ifs_or": [],
-  "ifs": [
-    {
-      "value": "1",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "term": "and",
-      "ii": 0,
-      "index": 0,
-      "target": 1,
-      "type": "调试模式"
-    },
-    {
-      "value": "",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "term": "and",
-      "ii": 1,
-      "index": 1,
-      "target": 1,
-      "type": "玩家喝药中"
-    },
-    {
-      "value": "40106",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "term": "and",
-      "ii": 2,
-      "index": 2,
-      "target": 1,
-      "type": "怪物bid"
-    },
-    {
-      "value": "2",
-      "t": 1,
-      "id": -1,
-      "ptype": "判断",
-      "codeType": 1,
-      "term": "and",
-      "ii": 3,
-      "index": 3,
-      "target": 1,
-      "type": "AI优先级"
-    }
-  ],
-  "name": "",
+  "others_num": 3,
   "ifs_and": [
     0,
     1,
     2,
     3
   ],
-  "others_num": 2,
-  "triggerName": "怪物警觉",
-  "others": [
-    {
-      "codeType": 0,
-      "elses": [],
-      "ifs": [],
-      "id": 0,
-      "ifs_and": [],
-      "ifs_or": [],
-      "parentid": -1,
-      "actions": []
-    },
-    {
-      "codeType": 0,
-      "elses": [],
-      "ifs": [],
-      "id": 1,
-      "ifs_and": [],
-      "ifs_or": [],
-      "parentid": -1,
-      "actions": []
-    },
-    {
-      "codeType": 0,
-      "elses": [],
-      "ifs": [],
-      "id": 2,
-      "ifs_and": [],
-      "ifs_or": [],
-      "parentid": -1,
-      "actions": [
-        {
-          "value": 3,
-          "codeType": 2,
-          "t": 3,
-          "index": 0,
-          "type": "分支"
-        }
-      ]
-    },
-    {
-      "codeType": 0,
-      "elses": [],
-      "ifs": [],
-      "id": 3,
-      "ifs_and": [],
-      "ifs_or": [],
-      "parentid": -1,
-      "actions": []
-    },
-    {
-      "codeType": 0,
-      "elses": [],
-      "ifs": [],
-      "id": 4,
-      "ifs_and": [],
-      "ifs_or": [],
-      "parentid": -1,
-      "actions": []
-    },
-    {
-      "codeType": 0,
-      "elses": [],
-      "ifs": [],
-      "id": 5,
-      "ifs_and": [],
-      "ifs_or": [],
-      "parentid": -1,
-      "actions": []
-    }
-  ],
-  "trigger": 26,
-  "others_id": 5,
+  "name": "",
   "actions": [
     {
       "value": 16,
@@ -141,58 +17,226 @@
     },
     {
       "value": "spell_5_2;0;0;4;0;0;1466",
-      "t": 1,
       "id": -1,
+      "t": 1,
       "target": 1,
-      "codeType": 2,
       "ii": 2,
-      "ptype": "是",
+      "codeType": 2,
       "index": 1,
+      "ptype": "是",
       "type": "动作移动"
     },
     {
       "value": "spell_5_1;0;0;0;0;0;0",
-      "t": 1,
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
-      "ii": 3,
-      "index": 2,
+      "t": 1,
       "target": 1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 2,
+      "ptype": "是",
       "type": "动作移动"
     },
     {
       "value": "0#0;2166;0;1;85000_4010613_1_a;4010613_hurt",
-      "t": 1,
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
-      "ii": 4,
-      "index": 3,
+      "t": 1,
       "target": 1,
+      "ii": 4,
+      "codeType": 2,
+      "index": 3,
+      "ptype": "是",
       "type": "场景特效"
     },
     {
       "value": "4010613;0;0;1000;6;4010613_hold_finish;;;",
-      "t": 1,
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
-      "ii": 5,
-      "index": 4,
+      "t": 1,
       "target": 1,
+      "ii": 5,
+      "codeType": 2,
+      "index": 4,
+      "ptype": "是",
       "type": "蓄力"
     },
     {
-      "value": "4010613;2000;10000;0",
-      "t": 1,
+      "value": "4010613;10000;20000;0",
       "id": -1,
-      "ptype": "是",
-      "codeType": 2,
-      "ii": 6,
-      "index": 5,
+      "t": 1,
       "target": 1,
+      "ii": 6,
+      "codeType": 2,
+      "index": 5,
+      "ptype": "是",
       "type": "设置CD"
+    },
+    {
+      "value": 6,
+      "codeType": 2,
+      "t": 1,
+      "index": 6,
+      "type": "分支"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "1",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "调试模式"
+    },
+    {
+      "value": "",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 1,
+      "codeType": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "玩家喝药中"
+    },
+    {
+      "value": "40106",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 2,
+      "codeType": 1,
+      "index": 2,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "2",
+      "id": -1,
+      "t": 1,
+      "term": "and",
+      "target": 1,
+      "ii": 3,
+      "codeType": 1,
+      "index": 3,
+      "ptype": "判断",
+      "type": "AI优先级"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 26,
+  "others_id": 6,
+  "triggerName": "怪物警觉",
+  "others": [
+    {
+      "id": 0,
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "parentid": -1
+    },
+    {
+      "id": 2,
+      "elses": [],
+      "actions": [
+        {
+          "value": 3,
+          "codeType": 2,
+          "t": 3,
+          "index": 0,
+          "type": "分支"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "parentid": -1
+    },
+    {
+      "id": 3,
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "parentid": -1
+    },
+    {
+      "id": 4,
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "parentid": -1
+    },
+    {
+      "id": 5,
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "parentid": -1
+    },
+    {
+      "id": 6,
+      "elses": [],
+      "actions": [
+        {
+          "target": 1,
+          "id": 6,
+          "t": 3,
+          "value": "3000;4010614;0;",
+          "ii": 1,
+          "codeType": 2,
+          "index": 0,
+          "ptype": "是",
+          "type": "发送消息"
+        }
+      ],
+      "parentid": -1,
+      "ifs_and": [
+        0
+      ],
+      "codeType": 0,
+      "ifs": [
+        {
+          "target": 1,
+          "value": "7500",
+          "t": 3,
+          "type": "概率",
+          "id": 6,
+          "ii": 0,
+          "codeType": 1,
+          "index": 0,
+          "ptype": "判断",
+          "term": "and"
+        }
+      ],
+      "ifs_or": []
     }
   ]
 }

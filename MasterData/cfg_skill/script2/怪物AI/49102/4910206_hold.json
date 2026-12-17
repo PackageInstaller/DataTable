@@ -1,0 +1,190 @@
+{
+  "triggerName": "蓄力事件",
+  "ifs": [
+    {
+      "value": "49102",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "ii": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "4910206_hold;1",
+      "codeType": 1,
+      "ptype": "判断",
+      "t": 1,
+      "target": 1,
+      "id": -1,
+      "term": "and",
+      "index": 1,
+      "ii": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "others": [
+    {
+      "id": 0,
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "transform_49102;=;1",
+          "codeType": 1,
+          "ptype": "判断",
+          "t": 3,
+          "target": 1,
+          "id": 0,
+          "term": "and",
+          "index": 0,
+          "ii": 0,
+          "type": "处于状态"
+        }
+      ],
+      "elses": [
+        {
+          "value": "0#0;600;0;1#0#0;85000_4910206_1_a;4910206_hurt;0;1;;0;0",
+          "codeType": 3,
+          "t": 3,
+          "ptype": "否",
+          "id": 0,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;600;0;0;85000_4910206_1_b;;0;1;;0;0",
+          "codeType": 3,
+          "t": 3,
+          "ptype": "否",
+          "id": 0,
+          "target": 1,
+          "index": 1,
+          "ii": 2,
+          "type": "场景特效"
+        }
+      ],
+      "actions": [
+        {
+          "value": "0#0;600;0;1#0#0;85000_4910206_2_a;4910206_hurt;0;1;;0;0",
+          "codeType": 2,
+          "t": 3,
+          "ptype": "是",
+          "id": 0,
+          "target": 1,
+          "index": 0,
+          "ii": 1,
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;600;0;0;85000_4910206_2_b;;0;1;;0;0",
+          "codeType": 2,
+          "t": 3,
+          "ptype": "是",
+          "id": 0,
+          "target": 1,
+          "index": 1,
+          "ii": 2,
+          "type": "场景特效"
+        }
+      ],
+      "ifs_or": [],
+      "ifs_and": [
+        0
+      ],
+      "parentid": -1
+    },
+    {
+      "id": 1,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 0
+    },
+    {
+      "id": 2,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 0
+    },
+    {
+      "id": 3,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 0
+    },
+    {
+      "id": 4,
+      "codeType": 0,
+      "ifs": [],
+      "elses": [],
+      "actions": [],
+      "ifs_or": [],
+      "ifs_and": [],
+      "parentid": 0
+    }
+  ],
+  "others_id": 4,
+  "elses": [],
+  "others_num": 5,
+  "actions": [
+    {
+      "value": ";0;600;3#1#-180#180#120;120;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 0,
+      "ii": 1,
+      "type": "动作移动"
+    },
+    {
+      "value": "15",
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    },
+    {
+      "value": "700;4910206001;0;",
+      "codeType": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "target": 1,
+      "index": 2,
+      "ii": 3,
+      "type": "发送消息"
+    },
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 3,
+      "type": "分支"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 30,
+  "ifs_and": [
+    0,
+    1
+  ]
+}

@@ -1,52 +1,52 @@
 {
-  "ifs_and": [
-    0,
-    1
-  ],
-  "ifs_or": [],
+  "trigger": 30,
   "name": "",
   "others_num": 0,
+  "actions": [
+    {
+      "value": "0#0#20;1#0#-30#30;0;0;0#0;1;120;1;150;82000_3050302_1#82000_3050302_1_a;3050302_hurt;;0;0",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "ptype": "是",
+      "target": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "发射特效"
+    }
+  ],
+  "others_id": 0,
+  "ifs_or": [],
   "ifs": [
     {
       "value": "30503",
-      "term": "and",
       "t": 1,
       "id": -1,
       "ii": 0,
       "codeType": 1,
-      "index": 0,
+      "term": "and",
       "target": 1,
+      "index": 0,
       "ptype": "判断",
       "type": "怪物bid"
     },
     {
       "value": "3050302_hold;1",
-      "term": "and",
       "t": 1,
       "id": -1,
       "ii": 1,
       "codeType": 1,
-      "index": 1,
+      "term": "and",
       "target": 1,
+      "index": 1,
       "ptype": "判断",
       "type": "蓄力事件"
     }
   ],
-  "others_id": 0,
   "triggerName": "蓄力事件",
-  "others": [],
-  "trigger": 30,
-  "actions": [
-    {
-      "value": "0#0#20;1#0#-30#30;0;-1;0#0;1;120;10;150;82000_3050302_1#0;3050302_hurt;",
-      "t": 1,
-      "id": -1,
-      "ii": 1,
-      "index": 0,
-      "ptype": "是",
-      "codeType": 2,
-      "target": 1,
-      "type": "发射特效"
-    }
-  ]
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": []
 }

@@ -1,0 +1,50 @@
+{
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": "-100;0;0;0;0",
+      "t": 1,
+      "index": 0,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "target": 1,
+      "ii": 1,
+      "type": "恢复血量"
+    },
+    {
+      "value": "83600_116_1_a;5;0;0;1|2;1000;0;0;0;400116_hurt;0;0;0;0;0;0;0;",
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 1,
+      "ii": 2,
+      "type": "生成标记特效"
+    }
+  ],
+  "name": "生命熔炉",
+  "trigger": 25,
+  "others_num": 0,
+  "others_id": 0,
+  "ifs": [
+    {
+      "value": "400116",
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "term": "and",
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 0,
+      "ii": 0,
+      "type": "技能ID"
+    }
+  ],
+  "others": [],
+  "ifs_or": [],
+  "triggerName": "玩家主动技能"
+}

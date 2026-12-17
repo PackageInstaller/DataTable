@@ -1,0 +1,103 @@
+{
+  "elses": [],
+  "triggerName": "怪物警觉",
+  "name": "3140301寒冰新星",
+  "others_num": 0,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "1",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "index": 0,
+      "target": 1,
+      "t": 1,
+      "type": "调试模式"
+    },
+    {
+      "value": "31403",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 1,
+      "term": "and",
+      "codeType": 1,
+      "index": 1,
+      "target": 1,
+      "t": 1,
+      "type": "怪物bid"
+    },
+    {
+      "value": "2500",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 2,
+      "term": "and",
+      "codeType": 1,
+      "index": 2,
+      "target": 1,
+      "t": 1,
+      "type": "概率"
+    },
+    {
+      "value": "3140301",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 3,
+      "term": "and",
+      "codeType": 1,
+      "index": 3,
+      "target": 1,
+      "t": 1,
+      "type": "检查CD"
+    },
+    {
+      "value": "1",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 4,
+      "term": "and",
+      "codeType": 1,
+      "index": 4,
+      "target": 1,
+      "t": 1,
+      "type": "AI优先级"
+    }
+  ],
+  "others_id": 0,
+  "others": [],
+  "actions": [
+    {
+      "value": "3140301;0;4;1400;10;3140301_hold_finish;spell_1;2250;0;0",
+      "ptype": "是",
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "t": 1,
+      "type": "蓄力"
+    },
+    {
+      "value": "3140301;7500;10000;0",
+      "ptype": "是",
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "t": 1,
+      "type": "设置CD"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "trigger": 26
+}

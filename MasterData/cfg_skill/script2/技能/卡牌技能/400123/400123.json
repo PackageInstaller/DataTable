@@ -1,0 +1,85 @@
+{
+  "ifs": [
+    {
+      "value": "400123",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 0,
+      "target": 1,
+      "type": "技能ID"
+    },
+    {
+      "value": "400123",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "term": "and",
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 1,
+      "target": 1,
+      "type": "检查CD"
+    }
+  ],
+  "actions": [
+    {
+      "value": "400123;60000;60000;;1",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 0,
+      "target": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "49201;30000;5;0;0;all|10000",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 1,
+      "target": 1,
+      "type": "召唤精灵"
+    },
+    {
+      "value": "0#0;0;0;1#5#0;83600_123_1_a;;0;0;;0;0;",
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 2,
+      "ii": 3,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;0#5#0;83600_123_1_b;;0;0;;0;0;",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 3,
+      "target": 1,
+      "type": "场景特效"
+    }
+  ],
+  "name": "斩龙血姬参战！",
+  "trigger": 25,
+  "others_num": 0,
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": [],
+  "ifs_or": [],
+  "others_id": 0,
+  "triggerName": "玩家主动技能"
+}

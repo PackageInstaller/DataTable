@@ -1,0 +1,149 @@
+{
+  "others_num": 0,
+  "elses": [],
+  "name": "",
+  "actions": [
+    {
+      "value": "attack_5;0;0;3#0;0;0;0;0",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0;0;500;3#1#0#0#100;0;0;1000;0",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;1500;0;1;85000_4030105_1_a;0;0;0;;0",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 2,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;1500;0;0;85000_4030105_1_b;4030105_hurt;0;0;;0",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 2,
+      "index": 3,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "4030105;0;0;1000;8;4030105_hold_finish;;;;0",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 5,
+      "codeType": 2,
+      "index": 4,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 5,
+      "type": "分支"
+    }
+  ],
+  "others_id": 3,
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "trigger": 26,
+  "ifs": [
+    {
+      "value": "1",
+      "target": 1,
+      "t": 1,
+      "type": "调试模式",
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "40301",
+      "target": 1,
+      "t": 1,
+      "type": "怪物bid",
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "403010502",
+      "target": 1,
+      "t": 1,
+      "type": "监听消息",
+      "id": -1,
+      "ii": 2,
+      "codeType": 1,
+      "index": 2,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "triggerName": "怪物警觉",
+  "others": [
+    {
+      "id": 0,
+      "elses": [],
+      "actions": [],
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
+    },
+    {
+      "id": 1,
+      "elses": [],
+      "actions": [],
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
+    },
+    {
+      "id": 2,
+      "elses": [],
+      "actions": [],
+      "parentid": -1,
+      "ifs_and": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
+    },
+    null
+  ]
+}

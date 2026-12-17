@@ -1,0 +1,107 @@
+{
+  "trigger": 29,
+  "others": [
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "1;1;6;1875;0;0;0;0;0;1;200;208;1|7500|10;;;0;4|role208_2|2|2;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "ptype": "是",
+          "target": 1,
+          "index": 0,
+          "type": "造成伤害"
+        }
+      ],
+      "id": 0,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;5;208;0",
+          "codeType": 1,
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "index": 0,
+          "ptype": "判断",
+          "term": "and",
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": "1;0;6;1500;0;0;0;0;0;1;200;208;1|6000|10;;;0;4|role208_2|2|2;0",
+          "codeType": 3,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "ptype": "否",
+          "target": 1,
+          "index": 0,
+          "type": "造成伤害"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": "damage_sub|5020801|0;0|1|-1500|10|208;1000;0;;0;0;0;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "ptype": "是",
+      "target": 7,
+      "index": 1,
+      "type": "临时属性"
+    },
+    {
+      "value": "all_damage_res|5020801|0;0|1|-1500|10|208;1000;0;;0;0;0;0;0;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "ptype": "是",
+      "target": 7,
+      "index": 2,
+      "type": "临时属性"
+    }
+  ],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "伤害事件",
+  "others_num": 1,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "role_5020801_hurt",
+      "codeType": 1,
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and",
+      "target": 1,
+      "type": "伤害事件"
+    }
+  ],
+  "others_id": 0
+}

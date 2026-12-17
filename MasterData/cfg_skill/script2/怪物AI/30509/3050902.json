@@ -1,0 +1,126 @@
+{
+  "trigger": 26,
+  "name": "怪物警觉",
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "ifs_or": [],
+  "triggerName": "怪物警觉",
+  "others_id": 0,
+  "actions": [
+    {
+      "value": "speed_add;-5000;2000;0;;0;0;0;0",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "type": "临时属性"
+    },
+    {
+      "value": "3050902_hold;1;6;2000;7;3050902_hold;spell_2;2000;;",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "type": "蓄力"
+    },
+    {
+      "value": "3050902;5000;7500",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "type": "设置CD"
+    }
+  ],
+  "others": [],
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "3050902",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "term": "and",
+      "type": "检查CD"
+    },
+    {
+      "value": "0#-30#30",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "term": "and",
+      "type": "目标方位"
+    },
+    {
+      "value": "30509",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 1,
+      "target": 1,
+      "index": 2,
+      "term": "and",
+      "type": "怪物bid"
+    },
+    {
+      "value": "<=;120",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 1,
+      "target": 1,
+      "index": 3,
+      "term": "and",
+      "type": "玩家距离"
+    },
+    {
+      "value": "2",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 1,
+      "target": 1,
+      "index": 4,
+      "term": "and",
+      "type": "AI优先级"
+    },
+    {
+      "value": "2500",
+      "ptype": "判断",
+      "t": 1,
+      "index": 5,
+      "id": -1,
+      "ii": 5,
+      "codeType": 1,
+      "target": 1,
+      "term": "and",
+      "type": "概率"
+    }
+  ]
+}

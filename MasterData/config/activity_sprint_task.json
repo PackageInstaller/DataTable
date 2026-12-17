@@ -5,188 +5,213 @@
     "task_id",
     "sprint_type",
     "guide",
-    "gift"
+    "gift",
+    "jcond"
   ],
   "rows": [
     {
       "id": 10101,
-      "name": "累计击杀首领怪物5个",
+      "name": "累计击杀首领敌人5个",
       "task_id": "9|5|0",
       "sprint_type": 1,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 131001
     },
     {
       "id": 10102,
-      "name": "累计击杀首领怪物10个",
+      "name": "累计击杀首领敌人10个",
       "task_id": "9|10|0",
       "sprint_type": 1,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 131002
     },
     {
       "id": 10103,
-      "name": "累计击杀首领怪物20个",
+      "name": "累计击杀首领敌人20个",
       "task_id": "9|20|0",
       "sprint_type": 1,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 131003
     },
     {
       "id": 10104,
-      "name": "挑战大秘境5次",
-      "task_id": "71|5|0",
+      "name": "挑战无昼回响2次",
+      "task_id": "71|2|0",
       "sprint_type": 1,
-      "gift": 131004
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 131004,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10105,
-      "name": "挑战大秘境10次",
-      "task_id": "71|10|0",
+      "name": "挑战无昼回响4次",
+      "task_id": "71|4|0",
       "sprint_type": 1,
-      "gift": 131005
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 131005,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10106,
-      "name": "挑战大秘境20次",
-      "task_id": "71|20|0",
+      "name": "挑战无昼回响8次",
+      "task_id": "71|8|0",
       "sprint_type": 1,
-      "gift": 131006
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 131006,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10201,
-      "name": "累计击杀首领怪物5个",
+      "name": "累计击杀首领敌人5个",
       "task_id": "9|5|0",
-      "sprint_type": 2,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 3,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 132001
     },
     {
       "id": 10202,
-      "name": "累计击杀首领怪物10个",
+      "name": "累计击杀首领敌人10个",
       "task_id": "9|10|0",
-      "sprint_type": 2,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 3,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 132002
     },
     {
       "id": 10203,
-      "name": "累计击杀首领怪物20个",
+      "name": "累计击杀首领敌人20个",
       "task_id": "9|20|0",
-      "sprint_type": 2,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 3,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 132003
     },
     {
       "id": 10204,
-      "name": "挑战大秘境5次",
-      "task_id": "71|5|0",
-      "sprint_type": 2,
-      "gift": 132004
+      "name": "挑战无昼回响2次",
+      "task_id": "71|2|0",
+      "sprint_type": 3,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 132004,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10205,
-      "name": "挑战大秘境10次",
-      "task_id": "71|10|0",
-      "sprint_type": 2,
-      "gift": 132005
+      "name": "挑战无昼回响4次",
+      "task_id": "71|4|0",
+      "sprint_type": 3,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 132005,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10206,
-      "name": "挑战大秘境20次",
-      "task_id": "71|20|0",
-      "sprint_type": 2,
-      "gift": 132006
+      "name": "挑战无昼回响8次",
+      "task_id": "71|8|0",
+      "sprint_type": 3,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 132006,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10301,
-      "name": "累计击杀首领怪物5个",
+      "name": "累计击杀首领敌人5个",
       "task_id": "9|5|0",
-      "sprint_type": 3,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 4,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 133001
     },
     {
       "id": 10302,
-      "name": "累计击杀首领怪物10个",
+      "name": "累计击杀首领敌人10个",
       "task_id": "9|10|0",
-      "sprint_type": 3,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 4,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 133002
     },
     {
       "id": 10303,
-      "name": "累计击杀首领怪物20个",
+      "name": "累计击杀首领敌人20个",
       "task_id": "9|20|0",
-      "sprint_type": 3,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 4,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 133003
     },
     {
       "id": 10304,
-      "name": "挑战大秘境5次",
-      "task_id": "71|5|0",
-      "sprint_type": 3,
-      "gift": 133004
+      "name": "挑战无昼回响2次",
+      "task_id": "71|2|0",
+      "sprint_type": 4,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 133004,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10305,
-      "name": "挑战大秘境10次",
-      "task_id": "71|10|0",
-      "sprint_type": 3,
-      "gift": 133005
+      "name": "挑战无昼回响4次",
+      "task_id": "71|4|0",
+      "sprint_type": 4,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 133005,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10306,
-      "name": "挑战大秘境20次",
-      "task_id": "71|20|0",
-      "sprint_type": 3,
-      "gift": 133006
+      "name": "挑战无昼回响8次",
+      "task_id": "71|8|0",
+      "sprint_type": 4,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 133006,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10401,
-      "name": "累计击杀首领怪物5个",
+      "name": "累计击杀首领敌人5个",
       "task_id": "9|5|0",
-      "sprint_type": 4,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 2,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 134001
     },
     {
       "id": 10402,
-      "name": "累计击杀首领怪物10个",
+      "name": "累计击杀首领敌人10个",
       "task_id": "9|10|0",
-      "sprint_type": 4,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 2,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 134002
     },
     {
       "id": 10403,
-      "name": "累计击杀首领怪物20个",
+      "name": "累计击杀首领敌人20个",
       "task_id": "9|20|0",
-      "sprint_type": 4,
-      "guide": "1;前往;请前往大世界冒险，寻找首领怪物吧！",
+      "sprint_type": 2,
+      "guide": "1;前往;请击败终焉地或者无昼回响的首领敌人",
       "gift": 134003
     },
     {
       "id": 10404,
-      "name": "挑战大秘境5次",
-      "task_id": "71|5|0",
-      "sprint_type": 4,
-      "gift": 134004
+      "name": "挑战无昼回响2次",
+      "task_id": "71|2|0",
+      "sprint_type": 2,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 134004,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10405,
-      "name": "挑战大秘境10次",
-      "task_id": "71|10|0",
-      "sprint_type": 4,
-      "gift": 134005
+      "name": "挑战无昼回响4次",
+      "task_id": "71|4|0",
+      "sprint_type": 2,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 134005,
+      "jcond": "reputationlevel;>=;4"
     },
     {
       "id": 10406,
-      "name": "挑战大秘境20次",
-      "task_id": "71|20|0",
-      "sprint_type": 4,
-      "gift": 134006
+      "name": "挑战无昼回响8次",
+      "task_id": "71|8|0",
+      "sprint_type": 2,
+      "guide": "2;前往;evt_clickNightTowerBtn",
+      "gift": 134006,
+      "jcond": "reputationlevel;>=;4"
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "others_num": 0,
+  "trigger": 25,
+  "ifs": [
+    {
+      "value": "310024",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "310024",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "index": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "name": "古龙雷枪",
+  "others_id": 0,
+  "others": [],
+  "actions": [
+    {
+      "value": "310024;2000;2000",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": "310024;0;-1;600;4;310024_release;hold_ad6a;800;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "ptype": "是",
+      "type": "蓄力"
+    }
+  ],
+  "elses": [],
+  "triggerName": "玩家主动技能",
+  "ifs_or": [],
+  "ifs_and": [
+    0,
+    1
+  ]
+}

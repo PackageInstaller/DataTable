@@ -1,0 +1,155 @@
+{
+  "name": "",
+  "triggerName": "怪物警觉",
+  "others": [],
+  "others_id": 0,
+  "actions": [
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "value": "special;0;0;3#0;0;0;0;0",
+      "index": 0,
+      "codeType": 2,
+      "type": "动作移动"
+    },
+    {
+      "target": 1,
+      "ii": 2,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "value": "4910108_hold;0;0;6900;10;4910108_hold;;2000;0;0",
+      "index": 1,
+      "codeType": 2,
+      "type": "蓄力"
+    },
+    {
+      "target": 1,
+      "ii": 3,
+      "t": 1,
+      "ptype": "是",
+      "value": "0#0;0;0;0;85000_4910108_1_b;4910108_hurt;0;0;;0",
+      "id": -1,
+      "index": 2,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "ii": 4,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "value": "0#0;0;0;1;85000_4910108_1_a;4910108_hurt;0;0;;0",
+      "index": 3,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "ii": 5,
+      "t": 1,
+      "ptype": "是",
+      "value": "damage_sub;999900;7000;0;;0;0;0;0;0",
+      "id": -1,
+      "index": 4,
+      "codeType": 2,
+      "type": "临时属性"
+    },
+    {
+      "target": 1,
+      "ii": 6,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "value": "10000;0",
+      "index": 5,
+      "codeType": 2,
+      "type": "恢复眩晕值"
+    },
+    {
+      "target": 1,
+      "ii": 7,
+      "t": 1,
+      "ptype": "是",
+      "value": "10000;5400;0",
+      "id": -1,
+      "index": 6,
+      "codeType": 2,
+      "type": "恢复血量"
+    },
+    {
+      "target": 1,
+      "ii": 8,
+      "t": 1,
+      "ptype": "是",
+      "value": ";49101_1;6900",
+      "id": -1,
+      "index": 7,
+      "codeType": 2,
+      "type": "变身"
+    }
+  ],
+  "trigger": 26,
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "ifs_or": [],
+  "others_num": 0,
+  "ifs": [
+    {
+      "target": 1,
+      "ii": 0,
+      "t": 1,
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "value": "4910108",
+      "index": 0,
+      "codeType": 1,
+      "type": "检查CD"
+    },
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "ptype": "判断",
+      "value": "5",
+      "term": "and",
+      "id": -1,
+      "index": 1,
+      "codeType": 1,
+      "type": "AI优先级"
+    },
+    {
+      "target": 1,
+      "ii": 2,
+      "t": 1,
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "value": "49101",
+      "index": 2,
+      "codeType": 1,
+      "type": "怪物bid"
+    },
+    {
+      "target": 1,
+      "ii": 3,
+      "t": 1,
+      "ptype": "判断",
+      "id": -1,
+      "term": "and",
+      "value": "<;5000",
+      "index": 3,
+      "codeType": 1,
+      "type": "生命比例"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "others_num": 3,
+  "ifs": [
+    {
+      "value": "202009_hurt_1",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "index": 0,
+      "target": 1,
+      "ptype": "判断",
+      "type": "伤害事件"
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "trigger": 29,
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "202009_hurtcd_1",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "term": "and",
+          "codeType": 1,
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "检查CD"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "id": 0,
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "202009_hurtcd_1;200;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "index": 0,
+          "target": 1,
+          "ptype": "是",
+          "type": "设置CD"
+        },
+        {
+          "value": "5;1;1;",
+          "ii": 2,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "恢复专注值"
+        }
+      ],
+      "elses": [],
+      "parentid": -1,
+      "ifs_or": []
+    },
+    {
+      "ifs": [],
+      "ifs_and": [],
+      "id": 1,
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "parentid": 0,
+      "ifs_or": []
+    },
+    {
+      "ifs": [],
+      "ifs_and": [],
+      "id": 2,
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "parentid": 0,
+      "ifs_or": []
+    }
+  ],
+  "actions": [
+    {
+      "value": "1;4;6;8800;20000;10000;0;0;0;1;200;0;0;;;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "造成伤害"
+    },
+    {
+      "value": 0,
+      "t": 1,
+      "index": 1,
+      "codeType": 2,
+      "type": "分支"
+    }
+  ],
+  "others_id": 2,
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "伤害事件"
+}

@@ -1,0 +1,99 @@
+{
+  "elses": [],
+  "triggerName": "消息事件",
+  "name": "3140301_hold_finish",
+  "others_num": 0,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "value": "3140301_hold_finish;1",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 0,
+      "term": "and",
+      "codeType": 1,
+      "index": 0,
+      "target": 1,
+      "t": 1,
+      "type": "蓄力事件"
+    },
+    {
+      "value": "1",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 1,
+      "term": "and",
+      "codeType": 1,
+      "index": 1,
+      "target": 1,
+      "t": 1,
+      "type": "调试模式"
+    },
+    {
+      "value": "31403",
+      "ptype": "判断",
+      "id": -1,
+      "ii": 2,
+      "term": "and",
+      "codeType": 1,
+      "index": 2,
+      "target": 1,
+      "t": 1,
+      "type": "怪物bid"
+    }
+  ],
+  "others_id": 0,
+  "others": [],
+  "actions": [
+    {
+      "value": "0#0;0;0;0;82000_3140301_1_b;;0;0;;0",
+      "ptype": "是",
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "target": 1,
+      "t": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;1;82000_3140301_1_a;3140301_hurt_01;0;1;;0",
+      "ptype": "是",
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "t": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "85000_4010712_2_b;0;1;1#60#10#10;0;0;0;85000_4010712_2_a;1;0;3140301_hurt_02;1000;0;0;0;0",
+      "ptype": "是",
+      "id": -1,
+      "ii": 3,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "t": 1,
+      "type": "生成标记特效"
+    },
+    {
+      "value": "85000_4010712_2_b;0;1;0;0;0;0;85000_4010712_2_a;1;0;3140301_hurt_02;1000;0;0;0;0",
+      "ptype": "是",
+      "id": -1,
+      "ii": 4,
+      "codeType": 2,
+      "index": 3,
+      "target": 1,
+      "t": 1,
+      "type": "生成标记特效"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2
+  ],
+  "trigger": 32
+}

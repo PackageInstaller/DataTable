@@ -1,0 +1,109 @@
+{
+  "columns": [
+    "id",
+    "function_id",
+    "title",
+    "name",
+    "text",
+    "gift",
+    "restriction"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "function_id": 101,
+      "title": "开服奖励",
+      "name": "npc1",
+      "text": "text1",
+      "gift": 310501
+    },
+    {
+      "id": 2,
+      "function_id": 101,
+      "title": "10w预约奖励",
+      "name": "npc2",
+      "text": "text2",
+      "gift": 310502
+    },
+    {
+      "id": 3,
+      "function_id": 101,
+      "title": "30w预约奖励",
+      "name": "npc3",
+      "text": "text3",
+      "gift": 310503
+    },
+    {
+      "id": 4,
+      "function_id": 101,
+      "title": "50w预约奖励",
+      "name": "npc4",
+      "text": "text4",
+      "gift": 310504
+    },
+    {
+      "id": 5,
+      "function_id": 101,
+      "title": "80w预约奖励",
+      "name": "npc5",
+      "text": "text5",
+      "gift": 310505
+    },
+    {
+      "id": 6,
+      "function_id": 101,
+      "title": "100w预约奖励",
+      "name": "npc6",
+      "text": "text6",
+      "gift": 310506
+    },
+    {
+      "id": 7,
+      "function_id": 101,
+      "title": "第15日登录奖励",
+      "name": "npc7",
+      "text": "text7",
+      "gift": 310507
+    },
+    {
+      "id": 8,
+      "function_id": 101,
+      "title": "累计角色抽卡",
+      "name": "npc8",
+      "text": "text8",
+      "gift": 310508
+    },
+    {
+      "id": 9,
+      "function_id": 101,
+      "title": "累计神躯碎片获取",
+      "name": "npc9",
+      "text": "text9",
+      "gift": 310509
+    },
+    {
+      "id": 10,
+      "function_id": 101,
+      "title": "道具抽奖解锁时奖励",
+      "name": "npc10",
+      "text": "text10",
+      "gift": 310510
+    },
+    {
+      "id": 11,
+      "function_id": 101,
+      "title": "第十七日登录奖励",
+      "name": "npc11",
+      "text": "text11",
+      "gift": 310511
+    },
+    {
+      "id": 12,
+      "function_id": 101,
+      "title": "累计击杀boss奖励",
+      "name": "npc12",
+      "text": "text12",
+      "gift": 310512
+    }
+  ]
+}

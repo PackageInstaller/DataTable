@@ -1,0 +1,403 @@
+{
+  "others_num": 11,
+  "ifs": [
+    {
+      "value": "282106001",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "监听消息"
+    },
+    {
+      "value": "revive_count;<;3;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "type": "角色属性"
+    }
+  ],
+  "name": "",
+  "others_id": 10,
+  "ifs_or": [],
+  "others": [
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;6;6;12",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "id": 0,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0;0;5000;5;86200_282106_1_a;;0;0;;0",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;0;5000;2;86200_282106_2_b;;0;0;;0;0;",
+          "ii": 2,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        }
+      ],
+      "elses": [
+        {
+          "value": 1,
+          "t": 3,
+          "index": 0,
+          "codeType": 3,
+          "type": "分支"
+        }
+      ],
+      "parentid": -1
+    },
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;5;6;12",
+          "ii": 0,
+          "t": 5,
+          "id": 1,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "id": 1,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0;0;5000;5;86200_282106_2_a;;0;0;;0;0;",
+          "ii": 1,
+          "t": 5,
+          "id": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;0;5000;2;86200_282106_2_b;;0;0;;0;0;",
+          "ii": 2,
+          "t": 5,
+          "id": 1,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        }
+      ],
+      "elses": [
+        {
+          "value": 2,
+          "t": 5,
+          "index": 0,
+          "codeType": 3,
+          "type": "分支"
+        }
+      ],
+      "parentid": -1
+    },
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;4;6;12",
+          "ii": 0,
+          "t": 7,
+          "id": 2,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "id": 2,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0;0;3000;5;86200_282106_2_a;;0;0;;0;0;",
+          "ii": 1,
+          "t": 7,
+          "id": 2,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;0;3000;2;86200_282106_2_b;;0;0;;0;0;",
+          "ii": 2,
+          "t": 7,
+          "id": 2,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        }
+      ],
+      "elses": [
+        {
+          "value": 3,
+          "t": 7,
+          "index": 0,
+          "codeType": 3,
+          "type": "分支"
+        }
+      ],
+      "parentid": -1
+    },
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;3;6;12",
+          "ii": 0,
+          "t": 9,
+          "id": 3,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "id": 3,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0;0;3000;5;86200_282106_2_a;;0;0;;0;0;",
+          "ii": 1,
+          "t": 9,
+          "id": 3,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;0;3000;2;86200_282106_2_b;;0;0;;0;0;",
+          "ii": 2,
+          "t": 9,
+          "id": 3,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        }
+      ],
+      "elses": [
+        {
+          "value": 4,
+          "t": 9,
+          "index": 0,
+          "codeType": 3,
+          "type": "分支"
+        }
+      ],
+      "parentid": -1
+    },
+    {
+      "ifs": [
+        {
+          "value": "role_skill_level;>=;1;6;12",
+          "ii": 0,
+          "t": 11,
+          "id": 4,
+          "codeType": 1,
+          "term": "and",
+          "target": 1,
+          "index": 0,
+          "ptype": "判断",
+          "type": "角色属性"
+        }
+      ],
+      "ifs_and": [
+        0
+      ],
+      "id": 4,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0;0;2000;5;86200_282106_2_a;;0;0;;0;0;",
+          "ii": 1,
+          "t": 11,
+          "id": 4,
+          "codeType": 2,
+          "target": 1,
+          "index": 0,
+          "ptype": "是",
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;0;2000;2;86200_282106_2_b;;0;0;;0;0;",
+          "ii": 2,
+          "t": 11,
+          "id": 4,
+          "codeType": 2,
+          "target": 1,
+          "index": 1,
+          "ptype": "是",
+          "type": "场景特效"
+        }
+      ],
+      "elses": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "ifs_and": [],
+      "id": 5,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "parentid": -1
+    },
+    {
+      "ifs": [],
+      "elses": [],
+      "id": 6,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [],
+      "ifs_and": [],
+      "parentid": 0
+    },
+    {
+      "ifs": [],
+      "ifs_and": [],
+      "id": 7,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "parentid": 1
+    },
+    {
+      "ifs": [],
+      "ifs_and": [],
+      "id": 8,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "parentid": 2
+    },
+    {
+      "ifs": [],
+      "ifs_and": [],
+      "id": 9,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "parentid": 3
+    },
+    {
+      "ifs": [],
+      "ifs_and": [],
+      "id": 10,
+      "ifs_or": [],
+      "codeType": 0,
+      "actions": [],
+      "elses": [],
+      "parentid": 4
+    }
+  ],
+  "actions": [
+    {
+      "value": 0,
+      "t": 1,
+      "index": 0,
+      "codeType": 2,
+      "type": "分支"
+    },
+    {
+      "value": "0#0;0;0;5;86200_282106_1_a;;0;0;;0;0;",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 1,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "0#0;0;0;5;86200_282106_1_b;;0;0;;0;0;",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "index": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    }
+  ],
+  "trigger": 32,
+  "ifs_and": [
+    0,
+    1
+  ],
+  "triggerName": "消息事件"
+}

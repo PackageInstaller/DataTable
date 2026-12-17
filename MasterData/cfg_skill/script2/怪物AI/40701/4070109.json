@@ -1,0 +1,144 @@
+{
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "name": "",
+  "triggerName": "怪物警觉",
+  "others": [],
+  "others_id": 0,
+  "actions": [
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "ptype": "是",
+      "value": "4070109;7500;15000;0",
+      "id": -1,
+      "index": 0,
+      "codeType": 2,
+      "type": "设置CD"
+    },
+    {
+      "target": 1,
+      "ii": 2,
+      "t": 1,
+      "ptype": "是",
+      "value": "0#0;0;0;1#0#15;85000_4070109_1_a;0;0;0;;0",
+      "id": -1,
+      "index": 1,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "ii": 3,
+      "t": 1,
+      "ptype": "是",
+      "value": "0#0;200;0;1#0#15;85000_4070109_1_a;0;0;0;;0",
+      "id": -1,
+      "index": 2,
+      "codeType": 2,
+      "type": "场景特效"
+    },
+    {
+      "target": 1,
+      "ii": 4,
+      "t": 1,
+      "ptype": "是",
+      "value": "1500;0;100;;",
+      "id": -1,
+      "index": 3,
+      "codeType": 2,
+      "type": "无敌时刻"
+    },
+    {
+      "target": 1,
+      "ii": 5,
+      "t": 1,
+      "ptype": "是",
+      "value": "0;0;2000;2000;100",
+      "id": -1,
+      "index": 4,
+      "codeType": 2,
+      "type": "隐身"
+    },
+    {
+      "target": 1,
+      "ii": 6,
+      "t": 1,
+      "ptype": "是",
+      "value": ";0;0;6#-180#180#10#70;70;0;133;0",
+      "id": -1,
+      "index": 5,
+      "codeType": 2,
+      "type": "动作移动"
+    },
+    {
+      "target": 1,
+      "ii": 7,
+      "t": 1,
+      "ptype": "是",
+      "id": -1,
+      "value": "4070109_hold;0;0;500;0;4070109_hold;;2000;0;0",
+      "index": 6,
+      "codeType": 2,
+      "type": "蓄力"
+    }
+  ],
+  "trigger": 26,
+  "ifs_or": [],
+  "ifs": [
+    {
+      "target": 1,
+      "ii": 0,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "value": "4070109",
+      "id": -1,
+      "index": 0,
+      "codeType": 1,
+      "type": "检查CD"
+    },
+    {
+      "target": 1,
+      "ii": 1,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "value": "4",
+      "index": 1,
+      "codeType": 1,
+      "type": "AI优先级"
+    },
+    {
+      "target": 1,
+      "ii": 2,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "value": "40701",
+      "id": -1,
+      "index": 2,
+      "codeType": 1,
+      "type": "怪物bid"
+    },
+    {
+      "target": 1,
+      "ii": 3,
+      "t": 1,
+      "term": "and",
+      "ptype": "判断",
+      "id": -1,
+      "value": "1000",
+      "index": 3,
+      "codeType": 1,
+      "type": "概率"
+    }
+  ],
+  "others_num": 0
+}

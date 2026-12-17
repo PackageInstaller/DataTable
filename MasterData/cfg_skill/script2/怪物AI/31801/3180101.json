@@ -1,0 +1,116 @@
+{
+  "triggerName": "怪物警觉",
+  "trigger": 26,
+  "name": "",
+  "ifs": [
+    {
+      "value": "3300",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 0,
+      "codeType": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "概率"
+    },
+    {
+      "value": "3180101",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 1,
+      "codeType": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "31801",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 2,
+      "codeType": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "怪物bid"
+    },
+    {
+      "value": "0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "term": "and",
+      "target": 1,
+      "ptype": "判断",
+      "type": "目标方位",
+      "index": 3
+    },
+    {
+      "value": "2",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 4,
+      "codeType": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "AI优先级"
+    },
+    {
+      "value": "1",
+      "ii": 5,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "index": 5,
+      "codeType": 1,
+      "target": 1,
+      "ptype": "判断",
+      "type": "调试模式"
+    }
+  ],
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "3180101;0;0;1500;4;3180101_hold_finish;spell_1;2500;;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "codeType": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": "3180101;10000;20000",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "index": 1,
+      "codeType": 2,
+      "target": 1,
+      "ptype": "是",
+      "type": "设置CD"
+    }
+  ],
+  "elses": [],
+  "others": [],
+  "others_num": 0,
+  "others_id": 0
+}

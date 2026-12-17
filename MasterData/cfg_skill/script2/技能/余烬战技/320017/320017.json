@@ -1,0 +1,85 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "320017",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "index": 0,
+      "target": 1,
+      "term": "and",
+      "ptype": "判断",
+      "type": "检查CD"
+    },
+    {
+      "value": "320017",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "index": 1,
+      "target": 1,
+      "term": "and",
+      "ptype": "判断",
+      "type": "技能ID"
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "320017;800;800",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "设置CD"
+    },
+    {
+      "value": "roll;0;250;0;50;0;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "400;0;0;|320017001;",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "无敌时刻"
+    },
+    {
+      "value": "0#0;0;0;5;83500_320017_1;0;0;1;;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "ptype": "是",
+      "type": "场景特效"
+    }
+  ],
+  "trigger": 25,
+  "others_id": 0,
+  "triggerName": "玩家主动技能",
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others": []
+}

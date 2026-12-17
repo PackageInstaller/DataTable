@@ -1,0 +1,40 @@
+{
+  "trigger": 32,
+  "triggerName": "消息事件",
+  "name": "",
+  "ifs": [
+    {
+      "value": "40020702",
+      "type": "监听消息",
+      "target": 1,
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "term": "and"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": "|trio_golden_pair_str_add|0,|trio_golden_pair_agi_add|0;0;-1;0;;0;0;0;0;0;0",
+      "type": "临时属性",
+      "target": 1,
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0
+    }
+  ],
+  "elses": [],
+  "others": [],
+  "others_num": 0,
+  "others_id": 0
+}

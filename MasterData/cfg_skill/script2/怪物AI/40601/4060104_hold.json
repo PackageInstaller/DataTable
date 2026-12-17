@@ -1,0 +1,40 @@
+{
+  "actions": [
+    {
+      "value": "85000_4060104_1_b;0;1;1#60#4#20;1;2000;0;85000_4060104_1_a;0;;4060104_hurt;0;0;85000_4060111_1_a;500;1;0;",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 0,
+      "target": 1,
+      "type": "生成标记特效"
+    }
+  ],
+  "triggerName": "蓄力事件",
+  "others_num": 0,
+  "ifs_and": [
+    0
+  ],
+  "others_id": 0,
+  "elses": [],
+  "trigger": 30,
+  "others": [],
+  "ifs": [
+    {
+      "value": "4060104_hold;1",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "ptype": "判断",
+      "index": 0,
+      "target": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_or": [],
+  "name": ""
+}

@@ -1,149 +1,85 @@
 {
-  "ifs_and": [
-    0
-  ],
-  "others": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    {
-      "ifs_and": [],
-      "elses": [],
-      "parentid": -1,
-      "id": 8,
-      "actions": [],
-      "ifs": [],
-      "codeType": 0,
-      "ifs_or": []
-    },
-    {
-      "ifs_and": [],
-      "elses": [],
-      "parentid": -1,
-      "id": 9,
-      "actions": [],
-      "ifs": [],
-      "codeType": 0,
-      "ifs_or": []
-    },
-    {
-      "ifs_and": [],
-      "elses": [],
-      "parentid": -1,
-      "id": 10,
-      "actions": [],
-      "ifs": [],
-      "codeType": 0,
-      "ifs_or": []
-    },
-    {
-      "ifs_and": [],
-      "elses": [],
-      "parentid": -1,
-      "id": 11,
-      "actions": [],
-      "ifs": [],
-      "codeType": 0,
-      "ifs_or": []
-    },
-    {
-      "ifs_and": [],
-      "elses": [],
-      "parentid": -1,
-      "id": 12,
-      "actions": [],
-      "ifs": [],
-      "codeType": 0,
-      "ifs_or": []
-    },
-    {
-      "ifs_and": [],
-      "elses": [],
-      "parentid": -1,
-      "id": 13,
-      "actions": [],
-      "ifs": [],
-      "codeType": 0,
-      "ifs_or": []
-    },
-    {
-      "ifs_and": [],
-      "elses": [],
-      "parentid": -1,
-      "id": 14,
-      "actions": [],
-      "ifs": [],
-      "codeType": 0,
-      "ifs_or": []
-    },
-    {
-      "ifs_and": [],
-      "elses": [],
-      "parentid": -1,
-      "id": 15,
-      "actions": [],
-      "ifs": [],
-      "codeType": 0,
-      "ifs_or": []
-    }
-  ],
-  "name": "",
+  "ifs_or": [],
   "actions": [
     {
-      "value": "0;0;10000;3;83100_200021_1;200021a",
-      "codeType": 2,
+      "value": "0#0#5;0;4;20000;10|6;130;83100_200021_3#83100_200021_2;200021_hurt_1;2;1;0",
       "t": 1,
-      "index": 0,
       "id": -1,
+      "codeType": 2,
       "ptype": "是",
-      "type": "场景特效",
       "ii": 1,
-      "target": 1
-    },
-    {
-      "value": "0;0;4;15000;7;100;83100_200021_3;200021b",
-      "codeType": 2,
-      "t": 1,
-      "index": 1,
-      "id": -1,
-      "ptype": "是",
-      "type": "旋转特效",
-      "ii": 2,
-      "target": 1
-    },
-    {
-      "value": "1;0#1#200021b;0;3;83100_200021_2;200021c",
-      "codeType": 2,
-      "t": 1,
-      "id": -1,
-      "ptype": "是",
-      "type": "场景特效",
-      "ii": 3,
       "target": 1,
-      "index": 2
+      "index": 0,
+      "type": "旋转特效"
+    },
+    {
+      "value": "200021;20000;20000;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 2,
+      "index": 1,
+      "target": 1,
+      "type": "设置CD"
+    },
+    {
+      "value": "0#0;0;20000;5#0#6;83100_200021_1;0;0;0;;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 3,
+      "index": 2,
+      "target": 1,
+      "type": "场景特效"
+    },
+    {
+      "value": "200021_hold_1;1;0;1000;5;200021_hold_1;spell_ap6;500;0;0",
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "ii": 4,
+      "index": 3,
+      "target": 1,
+      "type": "蓄力"
     }
   ],
+  "name": "script2/技能/武器战技/200021/200021",
   "ifs": [
     {
       "value": "200021",
-      "codeType": 1,
       "t": 1,
       "id": -1,
       "term": "and",
+      "codeType": 1,
       "ptype": "判断",
-      "type": "技能ID",
       "ii": 0,
+      "index": 0,
       "target": 1,
-      "index": 0
+      "type": "检查CD"
+    },
+    {
+      "value": "200021",
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "codeType": 1,
+      "ptype": "判断",
+      "ii": 1,
+      "index": 1,
+      "target": 1,
+      "type": "技能ID"
     }
   ],
-  "others_num": 9,
+  "triggerName": "玩家主动技能",
+  "others": [],
+  "others_num": 0,
   "trigger": 25,
-  "others_id": 15,
-  "ifs_or": []
+  "ifs_and": [
+    0,
+    1
+  ],
+  "others_id": 0
 }

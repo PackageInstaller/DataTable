@@ -1,0 +1,117 @@
+{
+  "trigger": 32,
+  "others": [
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "magic_hurt|5020602|2|20;250;10000;0;84000_5020609_1_a;0;0;5;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "ptype": "是",
+          "index": 0,
+          "target": 1,
+          "type": "临时属性"
+        }
+      ],
+      "id": 0,
+      "ifs_and": [
+        0
+      ],
+      "elses": [],
+      "parentid": -1,
+      "ifs_or": [],
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;15;206;0",
+          "codeType": 1,
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "term": "and",
+          "ptype": "判断",
+          "index": 0,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ]
+    },
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "magic_hurt_add|5020602|2|20;0;10000;0;;0;0;5;0;4|role206_2|2|0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 1,
+          "target": 1,
+          "ptype": "是",
+          "ii": 1,
+          "index": 0,
+          "type": "临时属性"
+        }
+      ],
+      "id": 1,
+      "ifs_and": [
+        0
+      ],
+      "elses": [],
+      "parentid": -1,
+      "ifs_or": [],
+      "ifs": [
+        {
+          "value": "role206_2;>;0",
+          "codeType": 1,
+          "target": 1,
+          "t": 3,
+          "id": 1,
+          "term": "and",
+          "ptype": "判断",
+          "ii": 0,
+          "index": 0,
+          "type": "战斗属性"
+        }
+      ]
+    }
+  ],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "消息事件",
+  "ifs_or": [],
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    },
+    {
+      "value": 1,
+      "codeType": 2,
+      "t": 1,
+      "index": 1,
+      "type": "分支"
+    }
+  ],
+  "others_num": 2,
+  "ifs": [
+    {
+      "value": "502060201",
+      "codeType": 1,
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "term": "and",
+      "ptype": "判断",
+      "target": 1,
+      "index": 0,
+      "type": "监听消息"
+    }
+  ],
+  "others_id": 1
+}

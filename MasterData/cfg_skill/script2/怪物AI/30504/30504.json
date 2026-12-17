@@ -1,0 +1,86 @@
+{
+  "actions": [
+    {
+      "value": "4000;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "是",
+      "target": 1,
+      "ii": 1,
+      "type": "怪物死亡"
+    },
+    {
+      "value": "3050401;10000;10000;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 1,
+      "ptype": "是",
+      "target": 1,
+      "ii": 2,
+      "type": "设置CD"
+    },
+    {
+      "value": ";;4500;0;1;;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 2,
+      "ptype": "是",
+      "target": 1,
+      "ii": 3,
+      "type": "动作移动"
+    },
+    {
+      "value": "0;0;4500;4500;0",
+      "codeType": 2,
+      "t": 1,
+      "id": -1,
+      "index": 3,
+      "ptype": "是",
+      "target": 1,
+      "ii": 4,
+      "type": "隐身"
+    }
+  ],
+  "triggerName": "消息事件",
+  "name": "",
+  "others_num": 0,
+  "others_id": 0,
+  "ifs": [
+    {
+      "value": "30504",
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ptype": "判断",
+      "codeType": 1,
+      "ii": 0,
+      "index": 0,
+      "type": "怪物bid"
+    },
+    {
+      "value": "3050403",
+      "term": "or",
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "ptype": "判断",
+      "codeType": 1,
+      "ii": 1,
+      "index": 1,
+      "type": "监听消息"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "others": [],
+  "ifs_or": [
+    1
+  ],
+  "trigger": 32
+}

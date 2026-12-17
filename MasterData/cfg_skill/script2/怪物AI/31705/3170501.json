@@ -1,0 +1,129 @@
+{
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "3170501",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "检查CD",
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "31705",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "怪物bid",
+      "target": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": ">=;30",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "玩家距离",
+      "target": 1,
+      "index": 2,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "0#-30#30",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "目标方位",
+      "target": 1,
+      "index": 3,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "5000",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "概率",
+      "target": 1,
+      "index": 4,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "2",
+      "ii": 5,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "AI优先级",
+      "target": 1,
+      "index": 5,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "1",
+      "ii": 6,
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "type": "调试模式",
+      "target": 1,
+      "index": 6,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "name": "",
+  "others_id": 0,
+  "elses": [],
+  "others": [],
+  "actions": [
+    {
+      "value": "3170501_hold;0;0;1100;6;3170501_hold;spell_2;3000;0;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": "3170501;7500;12500;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "设置CD"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 26,
+  "triggerName": "怪物警觉",
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

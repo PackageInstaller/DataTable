@@ -11,41 +11,55 @@
   "rows": [
     {
       "id": 1,
-      "name": "漂浮的武士刀？（我妻胧月专武）",
-      "quality": 4,
+      "name": "建御雷碎片",
+      "quality": 5,
+      "listicon": "sl_1",
+      "showicon": 282101,
+      "condition": "serverlaunched_time;>=;63",
       "xs": 1
     },
     {
       "id": 2,
-      "name": "菲娜玩偶？\n（菲娜专武）",
-      "quality": 4,
+      "name": "菲娜玩偶",
+      "quality": 5,
+      "listicon": "sl_2",
+      "showicon": 282102,
       "xs": 1
     },
     {
       "id": 3,
-      "name": "一本书怪？\n（赛维娅专武）",
+      "name": "烬灭魔典",
       "quality": 4,
-      "condition": "giftpack_monthlygift;>=;2",
+      "listicon": "sl_3",
+      "showicon": 282103,
+      "condition": "serverlaunched_time;>=;2",
       "xs": 1
     },
     {
       "id": 4,
-      "name": "可爱小火龙？\n（芬雷斯特专武）",
-      "quality": 5,
+      "name": "阿耆尼",
+      "quality": 6,
+      "listicon": "sl_4",
+      "showicon": 282104,
+      "condition": "serverlaunched_time;>=;35",
       "xs": 1
     },
     {
       "id": 5,
-      "name": "唯美蓝玫瑰？\n（嫣歌·啜魂专武）",
-      "quality": 5,
-      "condition": "giftpack_monthlygift;>=;4",
+      "name": "冰蓝玫瑰",
+      "quality": 6,
+      "listicon": "sl_5",
+      "showicon": 282105,
+      "condition": "serverlaunched_time;>=;7",
       "xs": 1
     },
     {
       "id": 6,
-      "name": "娇小芙娅？\n（阿莉雅专武）",
-      "quality": 5,
-      "condition": "giftpack_monthlygift;>=;6"
+      "name": "娇小芙娅",
+      "quality": 6,
+      "listicon": "sl_6",
+      "showicon": 282106,
+      "xs": 1
     }
   ]
 }

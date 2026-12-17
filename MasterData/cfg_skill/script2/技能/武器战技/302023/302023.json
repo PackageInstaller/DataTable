@@ -1,0 +1,80 @@
+{
+  "ifs": [
+    {
+      "value": "302023_hold_finish;1",
+      "ii": 0,
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "ptype": "判断",
+      "type": "蓄力事件"
+    }
+  ],
+  "name": "",
+  "ifs_and": [
+    0
+  ],
+  "actions": [
+    {
+      "value": "0#0;0;0;5;83100_302023_1;0;0;0;;0",
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": "spell_ad9;0;0;0;0;0;0;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "ability_3|302023_ability|0;1;60000;0;83100_302023_4_a;0;0;5;1#3020230001#3000;0;0",
+      "ii": 3,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 2,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "ice_damage_add|302023_i_damage|0;3000;60000;0;;0;0;0;0",
+      "ii": 4,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 3,
+      "ptype": "是",
+      "type": "临时属性"
+    },
+    {
+      "value": "ability_damage_add|302023_a_damage|0;4500;60000;0;;0;0;0;0",
+      "ii": 5,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "target": 1,
+      "index": 4,
+      "ptype": "是",
+      "type": "临时属性"
+    }
+  ],
+  "ifs_or": [],
+  "trigger": 30,
+  "triggerName": "蓄力事件"
+}

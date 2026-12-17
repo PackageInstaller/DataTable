@@ -1,0 +1,48 @@
+{
+  "columns": [
+    "id",
+    "range",
+    "x",
+    "y",
+    "mapkey",
+    "gailv",
+    "incline",
+    "spineFlipX"
+  ],
+  "rows": [
+    {
+      "id": 4000001,
+      "range": 1,
+      "x": 583,
+      "y": -1139,
+      "mapkey": "9993_9979",
+      "incline": 1
+    },
+    {
+      "id": 4000002,
+      "range": 1,
+      "x": 1294,
+      "y": 820,
+      "mapkey": "9990_9979",
+      "incline": 1
+    },
+    {
+      "id": 4000003,
+      "range": 1,
+      "x": 1867,
+      "y": -1503,
+      "mapkey": "9991_9982",
+      "incline": 1,
+      "spineFlipX": -1
+    },
+    {
+      "id": 4000004,
+      "range": 1,
+      "x": -1279,
+      "y": -32,
+      "mapkey": "9992_9982",
+      "incline": 1,
+      "spineFlipX": -1
+    }
+  ]
+}

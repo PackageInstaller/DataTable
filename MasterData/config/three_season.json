@@ -1,0 +1,103 @@
+{
+  "columns": [
+    "id",
+    "season",
+    "prefix_name",
+    "bonus_level",
+    "atk",
+    "border_stroke",
+    "border_effects",
+    "icon",
+    "start_date",
+    "settlement_date",
+    "points_conversion1",
+    "points_conversion2",
+    "cut_ratio"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "season": 1,
+      "prefix_name": "织命",
+      "bonus_level": 30,
+      "atk": 5,
+      "border_stroke": "bk_season1",
+      "border_effects": 1050,
+      "icon": "jb_season1;zt_season1",
+      "start_date": "1|1",
+      "settlement_date": "1|15"
+    },
+    {
+      "id": 2,
+      "season": 2,
+      "prefix_name": "抹除",
+      "bonus_level": 60,
+      "atk": 5,
+      "border_stroke": "bk_season2",
+      "border_effects": 2100,
+      "icon": "jb_season2;zt_season2",
+      "start_date": "1|15",
+      "settlement_date": "1|29"
+    },
+    {
+      "id": 3,
+      "season": 3,
+      "prefix_name": "全知",
+      "bonus_level": 90,
+      "atk": 5,
+      "border_stroke": "bk_season3",
+      "border_effects": 3150,
+      "icon": "jb_season3;zt_season3",
+      "start_date": "1|29",
+      "settlement_date": "1|43"
+    },
+    {
+      "id": 4,
+      "season": 4,
+      "prefix_name": "虚妄",
+      "bonus_level": 120,
+      "atk": 5,
+      "border_stroke": "bk_season4",
+      "border_effects": 4200,
+      "icon": "jb_season4;zt_season4",
+      "start_date": "1|43",
+      "settlement_date": "1|57"
+    },
+    {
+      "id": 5,
+      "season": 5,
+      "prefix_name": "咏叹",
+      "bonus_level": 150,
+      "atk": 5,
+      "border_stroke": "bk_season5",
+      "border_effects": 5250,
+      "icon": "jb_season5;zt_season5",
+      "start_date": "1|57",
+      "settlement_date": "1|71"
+    },
+    {
+      "id": 6,
+      "season": 6,
+      "prefix_name": "无垢",
+      "bonus_level": 180,
+      "atk": 5,
+      "border_stroke": "bk_season6",
+      "border_effects": 6300,
+      "icon": "jb_season6;zt_season6",
+      "start_date": "1|71",
+      "settlement_date": "1|85"
+    },
+    {
+      "id": 7,
+      "season": 7,
+      "prefix_name": "断罪",
+      "bonus_level": 210,
+      "atk": 5,
+      "border_stroke": "bk_season7",
+      "border_effects": 7350,
+      "icon": "jb_season7;zt_season7",
+      "start_date": "1|85",
+      "settlement_date": "1|99"
+    }
+  ]
+}

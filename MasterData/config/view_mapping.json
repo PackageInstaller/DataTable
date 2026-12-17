@@ -44,7 +44,8 @@
     {
       "id": 7,
       "view_name": "citiaoxilian",
-      "chinese": "词条洗炼界面（武器词条和祝福词条）"
+      "chinese": "词条洗炼界面（武器词条和祝福词条）",
+      "enum_name": "citiaoxilian"
     },
     {
       "id": 8,
@@ -176,7 +177,9 @@
     },
     {
       "id": 31,
-      "chinese": "打开签到界面"
+      "view_name": "qiandao",
+      "chinese": "打开签到界面",
+      "enum_name": "qiandao"
     },
     {
       "id": 32,
@@ -202,273 +205,467 @@
     },
     {
       "id": 36,
-      "view_name": "evt_openFuyaheart",
-      "chinese": "打开庇佑界面"
+      "view_name": "AsylumView",
+      "chinese": "打开神躯界面",
+      "enum_name": "AsylumView"
     },
     {
       "id": 37,
-      "view_name": "evt_godhoodKachi",
-      "chinese": "打开神格抽取界面"
+      "view_name": "evt_godhoodKachi1",
+      "chinese": "打开神格抽取界面-神格初解",
+      "enum_name": "evt_godhoodKachi1"
     },
     {
       "id": 38,
+      "view_name": "evt_godhoodKachi2",
+      "chinese": "打开神格抽取界面-神格焕生",
+      "enum_name": "evt_godhoodKachi2"
+    },
+    {
+      "id": 39,
       "view_name": "bag_useitem",
       "chinese": "打开仓库，并跳转至【道具/可使用道具】分页页签处",
       "enum_name": "openBag_useitem"
     },
     {
-      "id": 39,
+      "id": 40,
       "view_name": "sum_mrak",
       "chinese": "打开场上角色对应的装备穿戴界面，并切换到日之印记页签",
       "enum_name": "openEquip_summrak"
     },
     {
-      "id": 40,
+      "id": 41,
       "view_name": "moon_mrak",
       "chinese": "打开场上角色对应的装备穿戴界面，并切换到月之印记页签",
       "enum_name": "openEquip_moonmrak"
     },
     {
-      "id": 41,
+      "id": 42,
       "view_name": "joss_1001002",
       "chinese": "打开地图，并定位至王座之间神像（神像id:1001002）",
       "enum_name": "openDitu_joss_1001002"
     },
     {
-      "id": 42,
+      "id": 43,
       "view_name": "decomposing",
       "chinese": "打开分解界面",
       "enum_name": "openDecomposing"
     },
     {
-      "id": 43,
+      "id": 44,
       "view_name": "contract",
       "chinese": "打开场上角色对应的穿戴界面，并切换到契约页卡",
       "enum_name": "openEquip_contract"
     },
     {
-      "id": 44,
+      "id": 45,
       "view_name": "bloodvial",
       "chinese": "打开契泪圣露瓶界面",
       "enum_name": "openBloodVial"
     },
     {
-      "id": 45,
+      "id": 46,
       "view_name": "nearbyjoss",
       "chinese": "打开地图，定位至最近的已解锁神像",
       "enum_name": "openDitu_nearbyjoss"
     },
     {
-      "id": 46,
+      "id": 47,
       "view_name": "monster_coordinates",
       "chinese": "打开地图，定位至任意首领怪物坐标\n（map_event表type字段=7的怪物对应的坐标，随机抽取一个进行定位）",
       "enum_name": "openDitu_monster"
     },
     {
-      "id": 47,
+      "id": 48,
       "view_name": "qirirenwu",
       "chinese": "打开七日任务界面",
       "enum_name": "QiRiRenWuView"
     },
     {
-      "id": 48,
+      "id": 49,
       "view_name": "evt_clickchongciBtn",
       "chinese": "跳转至冲刺活动选择页面",
       "enum_name": "evt_clickchongciBtn"
     },
     {
-      "id": 49,
+      "id": 50,
       "view_name": "sprint_xr_aim",
       "chinese": "跳转至新手谒魂者冲刺的冲刺目标页面",
       "enum_name": "sprint_xr_aim"
     },
     {
-      "id": 50,
+      "id": 51,
       "view_name": "sprint_xr_gift",
       "chinese": "跳转至新手谒魂者冲刺的冲刺礼包页面",
       "enum_name": "sprint_xr_gift"
     },
     {
-      "id": 51,
+      "id": 52,
       "view_name": "sprint_xr_ranking",
       "chinese": "跳转至新手谒魂者冲刺的冲刺排行页面",
       "enum_name": "sprint_xr_ranking"
     },
     {
-      "id": 52,
+      "id": 53,
       "view_name": "sprint_xr_task",
       "chinese": "跳转至新手谒魂者冲刺的冲刺任务页面",
       "enum_name": "sprint_xr_task"
     },
     {
-      "id": 53,
+      "id": 54,
       "view_name": "sprint_sg_aim",
       "chinese": "跳转至神格冲刺的冲刺目标页面",
       "enum_name": "sprint_sg_aim"
     },
     {
-      "id": 54,
+      "id": 55,
       "view_name": "sprint_sg_gift",
       "chinese": "跳转至神格冲刺的冲刺礼包页面",
       "enum_name": "sprint_sg_gift"
     },
     {
-      "id": 55,
+      "id": 56,
       "view_name": "sprint_sg_ranking",
       "chinese": "跳转至神格冲刺的冲刺排行页面",
       "enum_name": "sprint_sg_ranking"
     },
     {
-      "id": 56,
+      "id": 57,
       "view_name": "sprint_sg_task",
       "chinese": "跳转至神格冲刺的冲刺任务页面",
       "enum_name": "sprint_sg_task"
     },
     {
-      "id": 57,
+      "id": 58,
       "view_name": "sprint_fyzx_aim",
       "chinese": "跳转至庇佑冲刺的冲刺目标页面",
       "enum_name": "sprint_fyzx_aim"
     },
     {
-      "id": 58,
+      "id": 59,
       "view_name": "sprint_fyzx_gift",
       "chinese": "跳转至庇佑冲刺的冲刺礼包页面",
       "enum_name": "sprint_fyzx_gift"
     },
     {
-      "id": 59,
+      "id": 60,
       "view_name": "sprint_fyzx_ranking",
       "chinese": "跳转至庇佑冲刺的冲刺排行页面",
       "enum_name": "sprint_fyzx_ranking"
     },
     {
-      "id": 60,
+      "id": 61,
       "view_name": "sprint_fyzx_task",
       "chinese": "跳转至庇佑冲刺的冲刺任务页面",
       "enum_name": "sprint_fyzx_task"
     },
     {
-      "id": 61,
+      "id": 62,
       "view_name": "sprint_role_aim",
       "chinese": "跳转至谒魂者冲刺的冲刺目标页面",
       "enum_name": "sprint_role_aim"
     },
     {
-      "id": 62,
+      "id": 63,
       "view_name": "sprint_role_gift",
       "chinese": "跳转至谒魂者冲刺的冲刺礼包页面",
       "enum_name": "sprint_role_gift"
     },
     {
-      "id": 63,
+      "id": 64,
       "view_name": "sprint_role_ranking",
       "chinese": "跳转至谒魂者冲刺的冲刺排行页面",
       "enum_name": "sprint_role_ranking"
     },
     {
-      "id": 64,
+      "id": 65,
       "view_name": "sprint_role_task",
       "chinese": "跳转至谒魂者冲刺的冲刺任务页面",
       "enum_name": "sprint_role_task"
     },
     {
-      "id": 65,
+      "id": 66,
       "view_name": "portable_backpack",
       "chinese": "打开随身包裹界面"
     },
     {
-      "id": 66,
+      "id": 67,
       "view_name": "zuanshi",
       "chinese": "打开钻石充值界面",
       "enum_name": "zuanshi"
     },
     {
-      "id": 67,
-      "view_name": "trial_orange",
-      "chinese": "跳转至橙色谒魂者试炼界面"
-    },
-    {
       "id": 68,
-      "view_name": "trial_red1",
-      "chinese": "跳转至红色谒魂者试炼1期界面"
+      "view_name": "trial_oppening",
+      "chinese": "打开试炼界面\n（具体现在哪个试炼是开放的，就打开哪个）",
+      "enum_name": "trial_oppening"
     },
     {
       "id": 69,
-      "view_name": "trial_red2",
-      "chinese": "跳转至橙色谒魂者试炼2期界面"
+      "view_name": "trial_xiya_main",
+      "chinese": "跳转至希雅试炼-谒魂者试炼页签",
+      "enum_name": "trial_xiya_main"
     },
     {
       "id": 70,
-      "view_name": "trial_xiya_main",
-      "chinese": "跳转至希雅试炼-谒魂者试炼页签"
+      "view_name": "trial_xiya_draw",
+      "chinese": "跳转至希雅试炼-神木特训页签",
+      "enum_name": "trial_xiya_draw"
     },
     {
       "id": 71,
-      "view_name": "trial_xiya_draw",
-      "chinese": "跳转至希雅试炼-神木特训页签"
+      "view_name": "trial_xiya_task",
+      "chinese": "跳转至希雅试炼-试炼任务页签",
+      "enum_name": "trial_xiya_task"
     },
     {
       "id": 72,
-      "view_name": "trial_xiya_task",
-      "chinese": "跳转至希雅试炼-试炼任务页签"
-    },
-    {
-      "id": 73,
       "view_name": "activity_promotion_yueka",
       "chinese": "跳转至月卡页签"
     },
     {
-      "id": 74,
+      "id": 73,
       "view_name": "activity_promotion_zhouka",
       "chinese": "跳转至周卡页签"
     },
     {
-      "id": 75,
+      "id": 74,
       "view_name": "activity_promotion_tiaozhanzhanling",
       "chinese": "跳转至挑战战令页签"
     },
     {
-      "id": 76,
+      "id": 75,
       "view_name": "activity_promotion_wuzhouhuixiangzhanling",
       "chinese": "跳转至无昼回响战令页签"
     },
     {
-      "id": 77,
+      "id": 76,
       "view_name": "activity_promotion_chengzhangjijin",
-      "chinese": "跳转至成长基金页签"
+      "chinese": "跳转至成长基金页签",
+      "enum_name": "activity_promotion_chengzhangjijin"
+    },
+    {
+      "id": 77,
+      "view_name": "activity_giftpack_fengraolibao",
+      "chinese": "跳转至丰饶礼包页签",
+      "enum_name": "activity_giftpack_fengraolibao"
     },
     {
       "id": 78,
-      "view_name": "activity_giftpack_fengraolibao",
-      "chinese": "跳转至丰饶礼包页签"
+      "view_name": "activity_giftpack_meirizhenxuan",
+      "chinese": "跳转至每日臻选页签",
+      "enum_name": "activity_giftpack_meirizhenxuan"
     },
     {
       "id": 79,
-      "view_name": "activity_giftpack_meirizhenxuan",
-      "chinese": "跳转至每日臻选页签"
+      "view_name": "activity_giftpack_zhurixunli",
+      "chinese": "跳转至逐日巡礼页签",
+      "enum_name": "activity_giftpack_zhurixunli"
     },
     {
       "id": 80,
-      "view_name": "activity_giftpack_zhurixunli",
-      "chinese": "跳转至逐日巡礼页签"
+      "view_name": "activity_giftpack_leichongrongdian",
+      "chinese": "跳转至累充荣典页签",
+      "enum_name": "activity_giftpack_leichongrongdian"
     },
     {
       "id": 81,
-      "view_name": "activity_giftpack_leichongrongdian",
-      "chinese": "跳转至累充荣典页签"
-    },
-    {
-      "id": 82,
       "view_name": "shouchong",
       "chinese": "打首充界面",
       "enum_name": "shouchong"
     },
     {
-      "id": 83,
+      "id": 82,
       "view_name": "evt_clickNightTowerBtn",
       "chinese": "打开无昼回响界面",
       "enum_name": "evt_clickNightTowerBtn"
+    },
+    {
+      "id": 83,
+      "view_name": "evt_clickNightTowerMiniBagBtn",
+      "chinese": "打开无昼回响随身包裹界面",
+      "enum_name": "evt_clickNightTowerMiniBagBtn"
+    },
+    {
+      "id": 84,
+      "view_name": "explore_packages",
+      "chinese": "打开冒险礼包界面",
+      "enum_name": "explore_packages"
+    },
+    {
+      "id": 85,
+      "view_name": "paidactivity_checks",
+      "chinese": "打开版本签到界面",
+      "enum_name": "paidactivity_checks"
+    },
+    {
+      "id": 86,
+      "view_name": "recover",
+      "chinese": "防卡死"
+    },
+    {
+      "id": 87,
+      "view_name": "activity_mibao_main",
+      "chinese": "逍遥仙人的秘宝-秘宝兑换页签"
+    },
+    {
+      "id": 88,
+      "view_name": "kefu_fankui",
+      "chinese": "打开联系客服界面",
+      "enum_name": "kefu_fankui"
+    },
+    {
+      "id": 89,
+      "view_name": "activity_xslb",
+      "chinese": "打开限时礼包界面",
+      "enum_name": "activity_xslb"
+    },
+    {
+      "id": 90,
+      "view_name": "paidactivity_zhizun",
+      "chinese": "打开至尊礼包界面",
+      "enum_name": "paidactivity_zhizun"
+    },
+    {
+      "id": 91,
+      "view_name": "paidactivity_main",
+      "chinese": "打开版本活动主界面",
+      "enum_name": "paidactivity_main"
+    },
+    {
+      "id": 92,
+      "view_name": "activity_xyxr_redeem",
+      "chinese": "打开逍遥仙人秘宝-秘宝兑换页签"
+    },
+    {
+      "id": 93,
+      "view_name": "activity_xyxr_task",
+      "chinese": "打开逍遥仙人秘宝-冒险任务页签"
+    },
+    {
+      "id": 94,
+      "view_name": "activity_xyxr_gift",
+      "chinese": "打开逍遥仙人秘宝-逍遥礼包页签"
+    },
+    {
+      "id": 95,
+      "view_name": "paidactivity_progress",
+      "chinese": "打开版本活动全服进度界面",
+      "enum_name": "paidactivity_progress"
+    },
+    {
+      "id": 96,
+      "view_name": "paidactivity_goodsdraw",
+      "chinese": "打开版本活动道具抽奖界面",
+      "enum_name": "paidactivity_goodsdraw"
+    },
+    {
+      "id": 97,
+      "view_name": "paidactivity_misttreasure",
+      "chinese": "打开版本活动迷雾宝藏界面",
+      "enum_name": "paidactivity_misttreasure"
+    },
+    {
+      "id": 98,
+      "view_name": "gameplay_list",
+      "chinese": "打开玩法汇总列表",
+      "enum_name": "gameplay_list"
+    },
+    {
+      "id": 99,
+      "view_name": "threeplayer_multiplayer‌_list",
+      "chinese": "打开三魂巡礼玩法的副本列表清单",
+      "enum_name": "threeplayer_multiplayer‌_list"
+    },
+    {
+      "id": 100,
+      "view_name": "channel_chat",
+      "chinese": "打开频道界面",
+      "enum_name": "channel_chat"
+    },
+    {
+      "id": 101,
+      "view_name": "channel_chat_list",
+      "chinese": "打开列表界面",
+      "enum_name": "channel_chat_list"
+    },
+    {
+      "id": 102,
+      "view_name": "channel_add_list",
+      "chinese": "打开添加好友界面",
+      "enum_name": "channel_add_list"
+    },
+    {
+      "id": 103,
+      "view_name": "user_information_panel",
+      "chinese": "打开玩家信息面板弹窗",
+      "enum_name": "user_information_panel"
+    },
+    {
+      "id": 104,
+      "view_name": "subscribe",
+      "chinese": "打开关注我们弹窗",
+      "enum_name": "subscribe"
+    },
+    {
+      "id": 105,
+      "view_name": "resource_download",
+      "chinese": "打开资源预下载界面",
+      "enum_name": "resource_download"
+    },
+    {
+      "id": 106,
+      "view_name": "paidactivity_npctalk",
+      "chinese": "打开版本活动角色对话界面",
+      "enum_name": "paidactivity_npctalk"
+    },
+    {
+      "id": 107,
+      "view_name": "total_recharge",
+      "chinese": "打开累充界面",
+      "enum_name": "total_recharge"
+    },
+    {
+      "id": 108,
+      "view_name": "kickback",
+      "chinese": "打开返利界面",
+      "enum_name": "kickback"
+    },
+    {
+      "id": 109,
+      "view_name": "helper",
+      "chinese": "打开终焉地小助手弹窗",
+      "enum_name": "helper"
+    },
+    {
+      "id": 110,
+      "view_name": "sprint_xr1_aim",
+      "chinese": "打卡开服冲刺狂欢-冲刺目标界面",
+      "enum_name": "sprint_xr1_aim"
+    },
+    {
+      "id": 111,
+      "view_name": "sprint_xr1_gift",
+      "chinese": "打开开服冲刺-冲刺礼包1界面",
+      "enum_name": "sprint_xr1_gift"
+    },
+    {
+      "id": 112,
+      "view_name": "sprint_xr2_gift",
+      "chinese": "打开开服冲刺-冲刺礼包2界面",
+      "enum_name": "sprint_xr2_gift"
+    },
+    {
+      "id": 113,
+      "view_name": "sprint_xr1_ranking",
+      "chinese": "打开开服冲刺-六祗纹进阶排行榜",
+      "enum_name": "sprint_xr1_ranking"
+    },
+    {
+      "id": 114,
+      "view_name": "sprint_xr2_ranking",
+      "chinese": "打开开服冲刺-无昼回想排行榜",
+      "enum_name": "sprint_xr2_ranking"
     }
   ]
 }

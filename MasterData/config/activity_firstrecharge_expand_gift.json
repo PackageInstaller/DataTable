@@ -1,0 +1,46 @@
+{
+  "columns": [
+    "id",
+    "giftpackage_id",
+    "number",
+    "gift"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "giftpackage_id": 2,
+      "number": 1,
+      "gift": 72004
+    },
+    {
+      "id": 2,
+      "giftpackage_id": 2,
+      "number": 2,
+      "gift": 72005
+    },
+    {
+      "id": 3,
+      "giftpackage_id": 2,
+      "number": 3,
+      "gift": 72006
+    },
+    {
+      "id": 4,
+      "giftpackage_id": 3,
+      "number": 1,
+      "gift": 72007
+    },
+    {
+      "id": 5,
+      "giftpackage_id": 3,
+      "number": 2,
+      "gift": 72008
+    },
+    {
+      "id": 6,
+      "giftpackage_id": 3,
+      "number": 3,
+      "gift": 72009
+    }
+  ]
+}

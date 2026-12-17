@@ -1,0 +1,71 @@
+{
+  "columns": [
+    "id",
+    "function_id",
+    "type",
+    "probability",
+    "grid",
+    "icon",
+    "gift",
+    "remarks"
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "function_id": 107,
+      "type": 1,
+      "probability": 4000,
+      "grid": 1,
+      "icon": "zd_miwu_1",
+      "remarks": "十字炸弹"
+    },
+    {
+      "id": 2,
+      "function_id": 107,
+      "type": 2,
+      "probability": 10000,
+      "grid": 1,
+      "icon": "bx_miwu_4",
+      "gift": 3010699,
+      "remarks": "1格随机奖励"
+    },
+    {
+      "id": 3,
+      "function_id": 207,
+      "type": 1,
+      "probability": 4000,
+      "grid": 1,
+      "icon": "zd_miwu_1",
+      "remarks": "十字炸弹"
+    },
+    {
+      "id": 4,
+      "function_id": 207,
+      "type": 2,
+      "probability": 10000,
+      "grid": 1,
+      "icon": "bx_miwu_4",
+      "gift": 3020699,
+      "remarks": "1格随机奖励"
+    },
+    {
+      "id": 5,
+      "function_id": 307,
+      "type": 1,
+      "probability": 4000,
+      "grid": 1,
+      "icon": "zd_miwu_1",
+      "remarks": "十字炸弹"
+    },
+    {
+      "id": 6,
+      "function_id": 307,
+      "type": 2,
+      "probability": 10000,
+      "grid": 1,
+      "icon": "bx_miwu_4",
+      "gift": 3030699,
+      "remarks": "1格随机奖励"
+    }
+  ]
+}

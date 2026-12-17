@@ -109,209 +109,339 @@
     {
       "id": 13,
       "shop_type": 2,
-      "item": 281105,
-      "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;105;>=;1",
-      "zhekou": 5000
+      "item": "1604;10",
+      "gold_type": "1203;600"
     },
     {
       "id": 14,
       "shop_type": 2,
-      "item": 281106,
+      "item": "281105;1",
       "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;106;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;105;>=;1",
       "zhekou": 5000
     },
     {
       "id": 15,
       "shop_type": 2,
-      "item": 281102,
+      "item": "281106;1",
       "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;102;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;106;>=;1",
       "zhekou": 5000
     },
     {
       "id": 16,
       "shop_type": 2,
-      "item": 281103,
+      "item": "281102;1",
       "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;103;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;102;>=;1",
       "zhekou": 5000
     },
     {
       "id": 17,
       "shop_type": 2,
-      "item": 281207,
+      "item": "281103;1",
       "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;107;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;103;>=;1",
       "zhekou": 5000
     },
     {
       "id": 18,
       "shop_type": 2,
-      "item": 281209,
+      "item": "281207;1",
       "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;109;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;207;>=;1",
       "zhekou": 5000
     },
     {
       "id": 19,
       "shop_type": 2,
-      "item": 281210,
+      "item": "281209;1",
       "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;110;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;209;>=;1",
       "zhekou": 5000
     },
     {
       "id": 20,
       "shop_type": 2,
-      "item": 281211,
+      "item": "281210;1",
       "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;111;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;210;>=;1",
       "zhekou": 5000
     },
     {
       "id": 21,
       "shop_type": 2,
-      "item": 281206,
+      "item": "281211;1",
       "gold_type": "1203;4800",
-      "cishu": "6|1",
-      "need_bl": "hero;106;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;211;>=;1",
       "zhekou": 5000
     },
     {
       "id": 22,
       "shop_type": 2,
-      "item": 281208,
-      "gold_type": "1203;2400",
-      "cishu": "6|1",
-      "need_bl": "hero;108;>=;1",
+      "item": "281206;1",
+      "gold_type": "1203;4800",
+      "cishu": "6|30",
+      "need_bl": "hero;206;>=;1",
       "zhekou": 5000
     },
     {
       "id": 23,
       "shop_type": 2,
-      "item": 281204,
+      "item": "281208;1",
       "gold_type": "1203;2400",
-      "cishu": "6|1",
-      "need_bl": "hero;104;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;208;>=;1",
       "zhekou": 5000
     },
     {
       "id": 24,
       "shop_type": 2,
-      "item": 281205,
+      "item": "281204;1",
       "gold_type": "1203;2400",
-      "cishu": "6|1",
-      "need_bl": "hero;105;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;204;>=;1",
       "zhekou": 5000
     },
     {
       "id": 25,
       "shop_type": 2,
-      "item": 281201,
-      "gold_type": "1203;1200",
-      "cishu": "6|1",
-      "need_bl": "hero;101;>=;1",
+      "item": "281205;1",
+      "gold_type": "1203;2400",
+      "cishu": "6|30",
+      "need_bl": "hero;205;>=;1",
       "zhekou": 5000
     },
     {
       "id": 26,
       "shop_type": 2,
-      "item": 281202,
+      "item": "281201;1",
       "gold_type": "1203;1200",
-      "cishu": "6|1",
-      "need_bl": "hero;102;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;201;>=;1",
       "zhekou": 5000
     },
     {
       "id": 27,
       "shop_type": 2,
-      "item": 281203,
+      "item": "281202;1",
       "gold_type": "1203;1200",
-      "cishu": "6|1",
-      "need_bl": "hero;103;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;202;>=;1",
       "zhekou": 5000
     },
     {
       "id": 28,
       "shop_type": 2,
-      "item": 281101,
-      "gold_type": "1203;600",
-      "cishu": "6|1",
-      "need_bl": "hero;101;>=;1",
+      "item": "281203;1",
+      "gold_type": "1203;1200",
+      "cishu": "6|30",
+      "need_bl": "hero;203;>=;1",
       "zhekou": 5000
     },
     {
       "id": 29,
       "shop_type": 2,
-      "item": 281104,
+      "item": "281101;1",
       "gold_type": "1203;600",
-      "cishu": "6|1",
-      "need_bl": "hero;104;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;101;>=;1",
       "zhekou": 5000
     },
     {
       "id": 30,
       "shop_type": 2,
-      "item": 281107,
+      "item": "281104;1",
       "gold_type": "1203;600",
-      "cishu": "6|1",
-      "need_bl": "hero;107;>=;1",
+      "cishu": "6|30",
+      "need_bl": "hero;104;>=;1",
       "zhekou": 5000
     },
     {
       "id": 31,
       "shop_type": 2,
-      "item": "102;1000",
-      "gold_type": "1203;10"
+      "item": "281107;1",
+      "gold_type": "1203;600",
+      "cishu": "6|30",
+      "need_bl": "hero;107;>=;1",
+      "zhekou": 5000
     },
     {
       "id": 32,
       "shop_type": 3,
-      "item": "104;5000",
-      "gold_type": "108;50"
+      "item": "282106;1",
+      "gold_type": "108;1500",
+      "cishu": "2|6"
     },
     {
       "id": 33,
       "shop_type": 3,
-      "item": "200013;1",
-      "gold_type": "108;80",
-      "cishu": "4|3"
+      "item": "282006;1",
+      "gold_type": "108;750",
+      "cishu": "2|6"
     },
     {
       "id": 34,
       "shop_type": 3,
-      "item": "5000005;1",
-      "gold_type": "108;80",
-      "cishu": "4|3"
+      "item": "282002;1",
+      "gold_type": "108;750",
+      "cishu": "2|5"
     },
     {
       "id": 35,
       "shop_type": 3,
-      "item": "5000006;1",
-      "gold_type": "108;200",
-      "cishu": "4|1"
+      "item": "282001;1",
+      "gold_type": "108;300",
+      "cishu": "2|5"
     },
     {
       "id": 36,
-      "shop_type": 4,
-      "item": "1201;1",
-      "gold_type": "104;150"
+      "shop_type": 3,
+      "item": "200406;1",
+      "gold_type": "108;480",
+      "cishu": "3|1"
     },
     {
       "id": 37,
+      "shop_type": 3,
+      "item": "104;1688",
+      "gold_type": "108;120",
+      "cishu": "3|1"
+    },
+    {
+      "id": 38,
+      "shop_type": 3,
+      "item": "104;888",
+      "gold_type": "108;60",
+      "cishu": "3|2"
+    },
+    {
+      "id": 39,
+      "shop_type": 3,
+      "item": "1804;50",
+      "gold_type": "108;188",
+      "cishu": "3|2"
+    },
+    {
+      "id": 40,
+      "shop_type": 3,
+      "item": "116;20",
+      "gold_type": "108;150",
+      "cishu": "3|1"
+    },
+    {
+      "id": 41,
+      "shop_type": 3,
+      "item": "1202;50",
+      "gold_type": "108;60",
+      "cishu": "3|1"
+    },
+    {
+      "id": 42,
       "shop_type": 4,
       "item": "1202;1",
-      "gold_type": "104;150"
+      "gold_type": "104;30"
+    },
+    {
+      "id": 43,
+      "shop_type": 4,
+      "item": "115;1",
+      "gold_type": "104;50"
+    },
+    {
+      "id": 44,
+      "shop_type": 4,
+      "item": "116;1",
+      "gold_type": "104;280"
+    },
+    {
+      "id": 45,
+      "shop_type": 5,
+      "item": "200803;1",
+      "gold_type": "134;5000",
+      "cishu": "3|1"
+    },
+    {
+      "id": 46,
+      "shop_type": 5,
+      "item": "200801;1",
+      "gold_type": "134;500",
+      "cishu": "3|10"
+    },
+    {
+      "id": 47,
+      "shop_type": 5,
+      "item": "200802;1",
+      "gold_type": "134;500",
+      "cishu": "3|10"
+    },
+    {
+      "id": 48,
+      "shop_type": 5,
+      "item": "1601;1",
+      "gold_type": "134;2000",
+      "cishu": "3|1"
+    },
+    {
+      "id": 49,
+      "shop_type": 5,
+      "item": "1602;1",
+      "gold_type": "134;2000",
+      "cishu": "3|1"
+    },
+    {
+      "id": 50,
+      "shop_type": 5,
+      "item": "104;100",
+      "gold_type": "134;250",
+      "cishu": "3|3"
+    },
+    {
+      "id": 51,
+      "shop_type": 5,
+      "item": "1603;1",
+      "gold_type": "134;300",
+      "cishu": "1|1"
+    },
+    {
+      "id": 52,
+      "shop_type": 5,
+      "item": "1804;1",
+      "gold_type": "134;200",
+      "cishu": "1|1"
+    },
+    {
+      "id": 53,
+      "shop_type": 5,
+      "item": "1202;1",
+      "gold_type": "134;150",
+      "cishu": "1|10"
+    },
+    {
+      "id": 54,
+      "shop_type": 5,
+      "item": "1802;1",
+      "gold_type": "134;100"
+    },
+    {
+      "id": 55,
+      "shop_type": 5,
+      "item": "1604;10",
+      "gold_type": "134;50"
+    },
+    {
+      "id": 56,
+      "shop_type": 5,
+      "item": "1801;10",
+      "gold_type": "134;10"
     }
   ]
 }

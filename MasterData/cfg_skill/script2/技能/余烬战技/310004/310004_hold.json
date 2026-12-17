@@ -26,6 +26,7 @@
     }
   ],
   "ifs_or": [],
+  "elses": [],
   "name": "",
   "trigger": 25,
   "triggerName": "玩家主动技能",
@@ -35,7 +36,7 @@
   ],
   "actions": [
     {
-      "value": "310004;12000;12000",
+      "value": "310004;12000;12000;",
       "target": 1,
       "t": 1,
       "index": 0,
@@ -46,7 +47,7 @@
       "type": "设置CD"
     },
     {
-      "value": "310004;1;0;1200;4;310004_hold_finish;hold_ad7a;0;0;0",
+      "value": "310004;1;0;1200;4;310004_hold_finish;hold_ad7a;1000;0;0",
       "target": 1,
       "t": 1,
       "index": 1,

@@ -1,0 +1,50 @@
+{
+  "actions": [
+    {
+      "value": "tempA|400206|0;0;1800000;1000;83600_206_1_a;0;0;5;5#500#25#400206001#tempA_400206#2;3|0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 1,
+      "index": 0,
+      "target": 1,
+      "codeType": 2,
+      "type": "临时属性"
+    },
+    {
+      "value": "tempB|400206|0;0;1800000;1000;83600_206_1_b;0;0;5;0;3|0;0",
+      "t": 1,
+      "id": -1,
+      "ptype": "是",
+      "ii": 2,
+      "index": 1,
+      "target": 1,
+      "codeType": 2,
+      "type": "临时属性"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "triggerName": "血量触发",
+  "name": "",
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "400206",
+      "t": 1,
+      "id": -1,
+      "ptype": "判断",
+      "term": "and",
+      "ii": 0,
+      "target": 1,
+      "index": 0,
+      "codeType": 1,
+      "type": "技能ID"
+    }
+  ],
+  "others_id": 0,
+  "trigger": 34,
+  "others": [],
+  "ifs_or": []
+}

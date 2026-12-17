@@ -1,0 +1,101 @@
+{
+  "actions": [
+    {
+      "value": 0,
+      "ii": 1,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 0,
+      "target": 1,
+      "type": "分支"
+    },
+    {
+      "value": "0#1;0;0;5;85000_4060110_1_a;0;0;0;;0",
+      "ii": 2,
+      "t": 1,
+      "id": -1,
+      "codeType": 2,
+      "ptype": "是",
+      "index": 1,
+      "target": 1,
+      "type": "场景特效"
+    }
+  ],
+  "name": "",
+  "others_num": 1,
+  "ifs_and": [
+    0
+  ],
+  "others_id": 0,
+  "elses": [],
+  "trigger": 30,
+  "others": [
+    {
+      "parentid": -1,
+      "actions": [
+        {
+          "value": ";0;0;6#0#0#5#50;0;0;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 2,
+          "ptype": "是",
+          "index": 0,
+          "target": 1,
+          "type": "动作移动"
+        }
+      ],
+      "id": 0,
+      "ifs_or": [],
+      "elses": [
+        {
+          "value": ";0;0;6#180#180#5#50;0;0;0;0",
+          "ii": 1,
+          "t": 3,
+          "id": 0,
+          "codeType": 3,
+          "ptype": "否",
+          "index": 0,
+          "target": 1,
+          "type": "动作移动"
+        }
+      ],
+      "codeType": 0,
+      "ifs": [
+        {
+          "value": "5000",
+          "ii": 0,
+          "t": 3,
+          "id": 0,
+          "target": 1,
+          "codeType": 1,
+          "ptype": "判断",
+          "term": "and",
+          "index": 0,
+          "type": "概率"
+        }
+      ],
+      "ifs_and": [
+        0
+      ]
+    }
+  ],
+  "ifs": [
+    {
+      "value": "4060308_hold;1",
+      "ii": 0,
+      "t": 1,
+      "id": -1,
+      "target": 1,
+      "codeType": 1,
+      "ptype": "判断",
+      "term": "and",
+      "index": 0,
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_or": [],
+  "triggerName": "蓄力事件"
+}

@@ -1,0 +1,129 @@
+{
+  "trigger": 30,
+  "others": [
+    {
+      "codeType": 0,
+      "actions": [
+        {
+          "value": "0#0;0;5000|role205_1|2|0;5;84000_5020501_1_a;role_5020501_hurt;0;1;;;0;",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "ptype": "是",
+          "index": 0,
+          "target": 1,
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;0;5000|role205_1|2|0;2;84000_5020501_1_b;0;0;1;;0;0;",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "ii": 2,
+          "ptype": "是",
+          "index": 1,
+          "target": 1,
+          "type": "场景特效"
+        },
+        {
+          "value": "speed_add|speed_add|0;5000;5000|role205_1|2|0;0;;0;0;0;0;0;0",
+          "codeType": 2,
+          "t": 3,
+          "id": 0,
+          "index": 2,
+          "ptype": "是",
+          "target": 1,
+          "ii": 3,
+          "type": "临时属性"
+        }
+      ],
+      "id": 0,
+      "ifs_and": [
+        0
+      ],
+      "ifs_or": [],
+      "parentid": -1,
+      "ifs": [
+        {
+          "value": "ming_yun_level;>=;25;205;0",
+          "codeType": 1,
+          "term": "and",
+          "t": 3,
+          "id": 0,
+          "index": 0,
+          "ptype": "判断",
+          "ii": 0,
+          "target": 1,
+          "type": "角色属性"
+        }
+      ],
+      "elses": [
+        {
+          "value": "0#0;0;3000|role205_1|2|0;5;84000_5020501_1_a;role_5020501_hurt;0;1;;;0;",
+          "codeType": 3,
+          "t": 3,
+          "id": 0,
+          "ii": 1,
+          "ptype": "否",
+          "index": 0,
+          "target": 1,
+          "type": "场景特效"
+        },
+        {
+          "value": "0#0;0;3000|role205_1|2|0;2;84000_5020501_1_b;0;0;1;;0;0;",
+          "codeType": 3,
+          "t": 3,
+          "id": 0,
+          "ii": 2,
+          "ptype": "否",
+          "index": 1,
+          "target": 1,
+          "type": "场景特效"
+        },
+        {
+          "value": "speed_add|speed_add|0;5000;3000|role205_1|2|0;0;;0;0;0;0;0;0",
+          "codeType": 3,
+          "t": 3,
+          "id": 0,
+          "index": 2,
+          "ptype": "否",
+          "target": 1,
+          "ii": 3,
+          "type": "临时属性"
+        }
+      ]
+    }
+  ],
+  "name": "",
+  "ifs_or": [],
+  "triggerName": "蓄力事件",
+  "actions": [
+    {
+      "value": 0,
+      "codeType": 2,
+      "t": 1,
+      "index": 0,
+      "type": "分支"
+    }
+  ],
+  "others_num": 1,
+  "ifs": [
+    {
+      "value": "5020501a;1",
+      "codeType": 1,
+      "term": "and",
+      "t": 1,
+      "id": -1,
+      "index": 0,
+      "ptype": "判断",
+      "ii": 0,
+      "target": 1,
+      "type": "蓄力事件"
+    }
+  ],
+  "ifs_and": [
+    0
+  ],
+  "others_id": 0
+}

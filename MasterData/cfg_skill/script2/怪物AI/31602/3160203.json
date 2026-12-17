@@ -1,0 +1,128 @@
+{
+  "trigger": 26,
+  "name": "3160203",
+  "ifs_and": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "ifs_or": [],
+  "triggerName": "怪物警觉",
+  "others_id": 0,
+  "actions": [
+    {
+      "value": "3160203;0;6;800;7;3160203_hold;spell_3;1600;;",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "target": 1,
+      "index": 0,
+      "type": "蓄力"
+    },
+    {
+      "value": "3160203;4000;8000",
+      "ptype": "是",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "target": 1,
+      "index": 1,
+      "type": "设置CD"
+    }
+  ],
+  "others": [],
+  "others_num": 0,
+  "ifs": [
+    {
+      "value": "3160203",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "target": 1,
+      "index": 0,
+      "term": "and",
+      "type": "检查CD"
+    },
+    {
+      "value": "31602",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "target": 1,
+      "index": 1,
+      "term": "and",
+      "type": "怪物bid"
+    },
+    {
+      "value": "<=;60",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 1,
+      "target": 1,
+      "index": 2,
+      "term": "and",
+      "type": "玩家距离"
+    },
+    {
+      "value": "3",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 3,
+      "codeType": 1,
+      "target": 1,
+      "index": 3,
+      "term": "and",
+      "type": "AI优先级"
+    },
+    {
+      "value": "4000",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 1,
+      "target": 1,
+      "index": 4,
+      "term": "and",
+      "type": "概率"
+    },
+    {
+      "value": "1",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 5,
+      "codeType": 1,
+      "target": 1,
+      "index": 5,
+      "term": "and",
+      "type": "调试模式"
+    },
+    {
+      "value": "0#-30#30",
+      "ptype": "判断",
+      "t": 1,
+      "id": -1,
+      "ii": 6,
+      "codeType": 1,
+      "target": 1,
+      "index": 6,
+      "term": "and",
+      "type": "目标方位"
+    }
+  ]
+}

@@ -1,146 +1,163 @@
 {
-  "actions": [
-    {
-      "value": "attack_2;0;0;0;0;0",
-      "t": 1,
-      "id": -1,
-      "ii": 1,
-      "codeType": 2,
-      "target": 1,
-      "index": 0,
-      "ptype": "是",
-      "type": "动作移动"
-    },
-    {
-      "value": "0#0;600;0;1;85000_4010102_1_a;4010102_hurt",
-      "t": 1,
-      "id": -1,
-      "ii": 2,
-      "codeType": 2,
-      "target": 1,
-      "index": 1,
-      "ptype": "是",
-      "type": "场景特效"
-    },
-    {
-      "value": 2,
-      "t": 1,
-      "codeType": 2,
-      "index": 2,
-      "type": "分支"
-    },
-    {
-      "value": "4010102;0;0;600;7;4010102_hold_finish;;",
-      "t": 1,
-      "id": -1,
-      "ii": 4,
-      "codeType": 2,
-      "target": 1,
-      "index": 3,
-      "ptype": "是",
-      "type": "蓄力"
-    },
-    {
-      "value": 16,
-      "t": 1,
-      "codeType": 2,
-      "index": 4,
-      "type": "分支"
-    }
-  ],
-  "name": "",
-  "ifs": [
-    {
-      "value": "1",
-      "term": "and",
-      "id": -1,
-      "ii": 0,
-      "t": 1,
-      "codeType": 1,
-      "target": 1,
-      "index": 0,
-      "ptype": "判断",
-      "type": "调试模式"
-    },
-    {
-      "value": "<=;20",
-      "t": 1,
-      "id": -1,
-      "ii": 1,
-      "term": "and",
-      "codeType": 1,
-      "target": 1,
-      "index": 1,
-      "ptype": "判断",
-      "type": "玩家距离"
-    },
-    {
-      "value": "4010102",
-      "t": 1,
-      "id": -1,
-      "ii": 2,
-      "term": "and",
-      "codeType": 1,
-      "index": 2,
-      "target": 1,
-      "ptype": "判断",
-      "type": "监听消息"
-    },
-    {
-      "value": "40101",
-      "term": "and",
-      "id": -1,
-      "ii": 3,
-      "t": 1,
-      "codeType": 1,
-      "target": 1,
-      "index": 3,
-      "ptype": "判断",
-      "type": "怪物bid"
-    }
-  ],
+  "others_num": 3,
   "ifs_and": [
     0,
     1,
     2,
     3
   ],
+  "name": "",
+  "actions": [
+    {
+      "value": "attack_2;0;0;0;0;0",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 1,
+      "codeType": 2,
+      "index": 0,
+      "ptype": "是",
+      "type": "动作移动"
+    },
+    {
+      "value": "0#0;600;0;1;85000_4010102_1_a;4010102_hurt",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 2,
+      "codeType": 2,
+      "index": 1,
+      "ptype": "是",
+      "type": "场景特效"
+    },
+    {
+      "value": 2,
+      "codeType": 2,
+      "t": 1,
+      "index": 2,
+      "type": "分支"
+    },
+    {
+      "value": "4010102;0;0;600;7;4010102_hold_finish;;",
+      "target": 1,
+      "t": 1,
+      "id": -1,
+      "ii": 4,
+      "codeType": 2,
+      "index": 3,
+      "ptype": "是",
+      "type": "蓄力"
+    },
+    {
+      "value": 16,
+      "codeType": 2,
+      "t": 1,
+      "index": 4,
+      "type": "分支"
+    }
+  ],
+  "ifs": [
+    {
+      "value": "1",
+      "target": 1,
+      "t": 1,
+      "type": "调试模式",
+      "id": -1,
+      "ii": 0,
+      "codeType": 1,
+      "index": 0,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "<=;50",
+      "target": 1,
+      "t": 1,
+      "type": "玩家距离",
+      "id": -1,
+      "ii": 1,
+      "codeType": 1,
+      "index": 1,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "4010102",
+      "target": 1,
+      "t": 1,
+      "type": "监听消息",
+      "id": -1,
+      "ii": 2,
+      "codeType": 1,
+      "index": 2,
+      "ptype": "判断",
+      "term": "and"
+    },
+    {
+      "value": "40101",
+      "target": 1,
+      "t": 1,
+      "type": "怪物bid",
+      "id": -1,
+      "ii": 3,
+      "codeType": 1,
+      "index": 3,
+      "ptype": "判断",
+      "term": "and"
+    }
+  ],
+  "ifs_or": [],
   "trigger": 32,
   "others_id": 2,
   "triggerName": "消息事件",
-  "ifs_or": [],
   "others": [
     {
-      "actions": [],
-      "codeType": 0,
-      "ifs": [],
-      "parentid": -1,
-      "ifs_and": [],
       "id": 0,
-      "ifs_or": [],
-      "elses": []
-    },
-    {
+      "ifs_and": [],
       "actions": [],
+      "parentid": -1,
+      "elses": [],
       "codeType": 0,
       "ifs": [],
-      "parentid": -1,
-      "ifs_and": [],
-      "id": 1,
-      "ifs_or": [],
-      "elses": []
+      "ifs_or": []
     },
     {
+      "id": 1,
+      "ifs_and": [],
+      "actions": [],
+      "parentid": -1,
+      "elses": [],
+      "codeType": 0,
+      "ifs": [],
+      "ifs_or": []
+    },
+    {
+      "id": 2,
+      "ifs_and": [],
       "actions": [
         {
           "value": "600;4010103;0;0",
+          "target": 1,
           "t": 3,
           "id": 2,
           "ii": 1,
           "codeType": 2,
-          "target": 1,
           "index": 0,
           "ptype": "是",
+          "type": "发送消息"
+        }
+      ],
+      "parentid": -1,
+      "elses": [
+        {
+          "value": "600;401010402;0;0",
+          "target": 1,
+          "t": 3,
+          "id": 2,
+          "ii": 1,
+          "codeType": 3,
+          "index": 0,
+          "ptype": "否",
           "type": "发送消息"
         }
       ],
@@ -148,37 +165,20 @@
       "ifs": [
         {
           "value": "5000",
+          "target": 1,
           "t": 3,
+          "type": "概率",
           "id": 2,
           "ii": 0,
-          "term": "or",
           "codeType": 1,
           "index": 0,
-          "target": 1,
           "ptype": "判断",
-          "type": "概率"
+          "term": "or"
         }
       ],
-      "parentid": -1,
-      "ifs_and": [],
-      "id": 2,
       "ifs_or": [
         0
-      ],
-      "elses": [
-        {
-          "value": "600;401010402;0;0",
-          "t": 3,
-          "id": 2,
-          "ii": 1,
-          "codeType": 3,
-          "target": 1,
-          "index": 0,
-          "ptype": "否",
-          "type": "发送消息"
-        }
       ]
     }
-  ],
-  "others_num": 3
+  ]
 }
