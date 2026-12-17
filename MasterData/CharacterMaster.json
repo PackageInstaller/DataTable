@@ -39,7 +39,8 @@
     "PositionType": 50191,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 100301,
@@ -81,7 +82,8 @@
     "PositionType": 89718,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 100302,
@@ -123,7 +125,51 @@
     "PositionType": 95042,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "30150"
+    "IsReleased": "30150",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 100303,
+    "CharacterBaseMasterId": 100,
+    "IsDefaultCharacter": false,
+    "Name": "隣歩む想い",
+    "Order": 4,
+    "DefaultRarity": "Ssr",
+    "Type": "Energy",
+    "Attribute": "Shy",
+    "AssetId": "100303",
+    "CustomStandAssetId": "100303s",
+    "OpetatingSystemMasterId": 100303,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "B",
+    "AttackGrade": "A",
+    "DefenseGrade": "B",
+    "SpeedGrade": "C",
+    "CriticalRateGrade": "B",
+    "MinHp": 1059,
+    "MaxHp": 21194,
+    "MinAttack": 819,
+    "MaxAttack": 16399,
+    "MinDefense": 440,
+    "MaxDefense": 8806,
+    "MinSpeed": 356,
+    "MaxSpeed": 648,
+    "MinCriticalRate": 0.15000000596046448,
+    "MaxCriticalRate": 0.15000000596046448,
+    "BonusHpPerLevel": 265,
+    "BonusAttackPerLevel": 206,
+    "BonusDefensePerLevel": 106,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "100303",
+    "MinCombatPower": null,
+    "MaxCombatPower": 4844,
+    "PositionType": 93972,
+    "RoleType": "Tank",
+    "GachaBackgroundAssetId": 4,
+    "IsReleased": "80333",
+    "SecondaryAttribute": true
   },
   {
     "Id": 101201,
@@ -165,7 +211,8 @@
     "PositionType": 51625,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 101301,
@@ -207,7 +254,8 @@
     "PositionType": 97870,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 101302,
@@ -249,7 +297,8 @@
     "PositionType": 98113,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "30150"
+    "IsReleased": "30150",
+    "SecondaryAttribute": true
   },
   {
     "Id": 102201,
@@ -291,7 +340,8 @@
     "PositionType": 53164,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 102301,
@@ -333,7 +383,8 @@
     "PositionType": 89582,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 102302,
@@ -375,7 +426,8 @@
     "PositionType": 95971,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "80062"
+    "IsReleased": "80062",
+    "SecondaryAttribute": true
   },
   {
     "Id": 102303,
@@ -417,7 +469,8 @@
     "PositionType": 76939,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "30150"
+    "IsReleased": "30150",
+    "SecondaryAttribute": true
   },
   {
     "Id": 103201,
@@ -459,7 +512,8 @@
     "PositionType": 53442,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 103301,
@@ -501,7 +555,8 @@
     "PositionType": 89110,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 103302,
@@ -543,7 +598,8 @@
     "PositionType": 95932,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "80062"
+    "IsReleased": "80062",
+    "SecondaryAttribute": true
   },
   {
     "Id": 103303,
@@ -585,7 +641,8 @@
     "PositionType": 92685,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "30150"
+    "IsReleased": "30150",
+    "SecondaryAttribute": true
   },
   {
     "Id": 104201,
@@ -627,7 +684,8 @@
     "PositionType": 52480,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 104301,
@@ -669,7 +727,8 @@
     "PositionType": 98432,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 104302,
@@ -711,7 +770,8 @@
     "PositionType": 94299,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "30150"
+    "IsReleased": "30150",
+    "SecondaryAttribute": true
   },
   {
     "Id": 105301,
@@ -753,7 +813,8 @@
     "PositionType": 92682,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 105302,
@@ -795,7 +856,8 @@
     "PositionType": 94449,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "80182"
+    "IsReleased": "80182",
+    "SecondaryAttribute": true
   },
   {
     "Id": 106301,
@@ -837,7 +899,8 @@
     "PositionType": 90267,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 106302,
@@ -879,7 +942,8 @@
     "PositionType": 94705,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "80212"
+    "IsReleased": "80212",
+    "SecondaryAttribute": true
   },
   {
     "Id": 107301,
@@ -921,7 +985,8 @@
     "PositionType": 92009,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 107302,
@@ -963,7 +1028,8 @@
     "PositionType": 97366,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "40054"
+    "IsReleased": "40054",
+    "SecondaryAttribute": true
   },
   {
     "Id": 108301,
@@ -1005,7 +1071,8 @@
     "PositionType": 89937,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 108302,
@@ -1047,7 +1114,8 @@
     "PositionType": 90231,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "40054"
+    "IsReleased": "40054",
+    "SecondaryAttribute": true
   },
   {
     "Id": 109301,
@@ -1089,7 +1157,8 @@
     "PositionType": 94846,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 109302,
@@ -1131,7 +1200,8 @@
     "PositionType": 103264,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "80182"
+    "IsReleased": "80182",
+    "SecondaryAttribute": true
   },
   {
     "Id": 110301,
@@ -1173,7 +1243,8 @@
     "PositionType": 94277,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 110302,
@@ -1215,7 +1286,8 @@
     "PositionType": 93037,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "70022"
+    "IsReleased": "70022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 110303,
@@ -1257,7 +1329,8 @@
     "PositionType": 95211,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "30150"
+    "IsReleased": "30150",
+    "SecondaryAttribute": true
   },
   {
     "Id": 111301,
@@ -1299,7 +1372,8 @@
     "PositionType": 102656,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 111302,
@@ -1341,7 +1415,8 @@
     "PositionType": 99457,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "60090"
+    "IsReleased": "60090",
+    "SecondaryAttribute": true
   },
   {
     "Id": 112301,
@@ -1383,7 +1458,8 @@
     "PositionType": 94320,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 112302,
@@ -1425,7 +1501,8 @@
     "PositionType": 102677,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "30300"
+    "IsReleased": "30300",
+    "SecondaryAttribute": true
   },
   {
     "Id": 113301,
@@ -1467,7 +1544,8 @@
     "PositionType": 92990,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 113302,
@@ -1509,7 +1587,51 @@
     "PositionType": 91821,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "70022"
+    "IsReleased": "70022",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 113303,
+    "CharacterBaseMasterId": 113,
+    "IsDefaultCharacter": false,
+    "Name": "心弾む運営委員",
+    "Order": 3,
+    "DefaultRarity": "Ssr",
+    "Type": "Agility",
+    "Attribute": "Smart",
+    "AssetId": "113303",
+    "CustomStandAssetId": "113303s",
+    "OpetatingSystemMasterId": 113303,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "B",
+    "AttackGrade": "B",
+    "DefenseGrade": "B",
+    "SpeedGrade": "A",
+    "CriticalRateGrade": "B",
+    "MinHp": 1059,
+    "MaxHp": 21194,
+    "MinAttack": 749,
+    "MaxAttack": 14989,
+    "MinDefense": 413,
+    "MaxDefense": 8262,
+    "MinSpeed": 412,
+    "MaxSpeed": 750,
+    "MinCriticalRate": 0.15000000596046448,
+    "MaxCriticalRate": 0.15000000596046448,
+    "BonusHpPerLevel": 265,
+    "BonusAttackPerLevel": 182,
+    "BonusDefensePerLevel": 100,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "113303",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5139,
+    "PositionType": 91254,
+    "RoleType": "Tank",
+    "GachaBackgroundAssetId": 1,
+    "IsReleased": "30365",
+    "SecondaryAttribute": true
   },
   {
     "Id": 114301,
@@ -1551,7 +1673,8 @@
     "PositionType": 89266,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20052"
+    "IsReleased": "20052",
+    "SecondaryAttribute": true
   },
   {
     "Id": 114302,
@@ -1593,7 +1716,8 @@
     "PositionType": 98760,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "80212"
+    "IsReleased": "80212",
+    "SecondaryAttribute": true
   },
   {
     "Id": 115301,
@@ -1635,7 +1759,8 @@
     "PositionType": 94173,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "30062"
+    "IsReleased": "30062",
+    "SecondaryAttribute": true
   },
   {
     "Id": 115302,
@@ -1677,7 +1802,8 @@
     "PositionType": 101569,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "30150"
+    "IsReleased": "30150",
+    "SecondaryAttribute": true
   },
   {
     "Id": 116301,
@@ -1719,7 +1845,8 @@
     "PositionType": 92284,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20052"
+    "IsReleased": "20052",
+    "SecondaryAttribute": true
   },
   {
     "Id": 116302,
@@ -1761,7 +1888,8 @@
     "PositionType": 92841,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "30202"
+    "IsReleased": "30202",
+    "SecondaryAttribute": true
   },
   {
     "Id": 117301,
@@ -1803,7 +1931,8 @@
     "PositionType": 101747,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 117302,
@@ -1845,7 +1974,51 @@
     "PositionType": 93822,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "30202"
+    "IsReleased": "30202",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 117303,
+    "CharacterBaseMasterId": 117,
+    "IsDefaultCharacter": false,
+    "Name": "理想求める運営委員",
+    "Order": 3,
+    "DefaultRarity": "Ssr",
+    "Type": "Agility",
+    "Attribute": "Cute",
+    "AssetId": "117303",
+    "CustomStandAssetId": "117303s",
+    "OpetatingSystemMasterId": 117303,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "A",
+    "AttackGrade": "B",
+    "DefenseGrade": "A",
+    "SpeedGrade": "C",
+    "CriticalRateGrade": "C",
+    "MinHp": 1205,
+    "MaxHp": 24116,
+    "MinAttack": 661,
+    "MaxAttack": 13232,
+    "MinDefense": 537,
+    "MaxDefense": 10740,
+    "MinSpeed": 354,
+    "MaxSpeed": 645,
+    "MinCriticalRate": 0.10000000149011612,
+    "MaxCriticalRate": 0.10000000149011612,
+    "BonusHpPerLevel": 300,
+    "BonusAttackPerLevel": 165,
+    "BonusDefensePerLevel": 129,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "117303",
+    "MinCombatPower": null,
+    "MaxCombatPower": 4889,
+    "PositionType": 95929,
+    "RoleType": "Tank",
+    "GachaBackgroundAssetId": 5,
+    "IsReleased": "30365",
+    "SecondaryAttribute": true
   },
   {
     "Id": 118301,
@@ -1887,7 +2060,8 @@
     "PositionType": 91801,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 118302,
@@ -1929,7 +2103,8 @@
     "PositionType": 95805,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 119301,
@@ -1971,7 +2146,8 @@
     "PositionType": 90486,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 119302,
@@ -2013,7 +2189,8 @@
     "PositionType": 95219,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "30272"
+    "IsReleased": "30272",
+    "SecondaryAttribute": true
   },
   {
     "Id": 120301,
@@ -2055,7 +2232,8 @@
     "PositionType": 89872,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 120302,
@@ -2097,7 +2275,8 @@
     "PositionType": 95235,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "30332"
+    "IsReleased": "30332",
+    "SecondaryAttribute": true
   },
   {
     "Id": 121301,
@@ -2139,7 +2318,8 @@
     "PositionType": 96880,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "30092"
+    "IsReleased": "30092",
+    "SecondaryAttribute": true
   },
   {
     "Id": 121302,
@@ -2181,7 +2361,8 @@
     "PositionType": 93590,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "30242"
+    "IsReleased": "30242",
+    "SecondaryAttribute": true
   },
   {
     "Id": 122201,
@@ -2223,7 +2404,8 @@
     "PositionType": 51115,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 122301,
@@ -2265,7 +2447,8 @@
     "PositionType": 93114,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "40062"
+    "IsReleased": "40062",
+    "SecondaryAttribute": true
   },
   {
     "Id": 123201,
@@ -2307,7 +2490,8 @@
     "PositionType": 52480,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 123301,
@@ -2349,7 +2533,8 @@
     "PositionType": 92238,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "40062"
+    "IsReleased": "40062",
+    "SecondaryAttribute": true
   },
   {
     "Id": 124201,
@@ -2391,7 +2576,8 @@
     "PositionType": 51235,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20052"
+    "IsReleased": "20052",
+    "SecondaryAttribute": true
   },
   {
     "Id": 124301,
@@ -2433,7 +2619,8 @@
     "PositionType": 94804,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "40062"
+    "IsReleased": "40062",
+    "SecondaryAttribute": true
   },
   {
     "Id": 125101,
@@ -2475,7 +2662,8 @@
     "PositionType": 36095,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 125301,
@@ -2517,7 +2705,8 @@
     "PositionType": 89840,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "80072"
+    "IsReleased": "80072",
+    "SecondaryAttribute": true
   },
   {
     "Id": 126101,
@@ -2559,7 +2748,8 @@
     "PositionType": 36107,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 126301,
@@ -2601,7 +2791,8 @@
     "PositionType": 89254,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "80072"
+    "IsReleased": "80072",
+    "SecondaryAttribute": true
   },
   {
     "Id": 127101,
@@ -2643,7 +2834,8 @@
     "PositionType": 35678,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 127301,
@@ -2685,7 +2877,8 @@
     "PositionType": 92001,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 128101,
@@ -2727,7 +2920,8 @@
     "PositionType": 36140,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 128301,
@@ -2769,7 +2963,8 @@
     "PositionType": 100660,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 129301,
@@ -2811,7 +3006,8 @@
     "PositionType": 93522,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 129302,
@@ -2853,7 +3049,8 @@
     "PositionType": 91149,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "30242"
+    "IsReleased": "30242",
+    "SecondaryAttribute": true
   },
   {
     "Id": 130301,
@@ -2895,7 +3092,8 @@
     "PositionType": 90928,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 130302,
@@ -2937,7 +3135,8 @@
     "PositionType": 97243,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20032"
+    "IsReleased": "20032",
+    "SecondaryAttribute": true
   },
   {
     "Id": 131301,
@@ -2979,7 +3178,8 @@
     "PositionType": 86879,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 131302,
@@ -3021,7 +3221,8 @@
     "PositionType": 102103,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "80212"
+    "IsReleased": "80212",
+    "SecondaryAttribute": true
   },
   {
     "Id": 132301,
@@ -3063,7 +3264,8 @@
     "PositionType": 95918,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20012"
+    "IsReleased": "20012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 133301,
@@ -3105,7 +3307,8 @@
     "PositionType": 88470,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20012"
+    "IsReleased": "20012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 134301,
@@ -3147,7 +3350,8 @@
     "PositionType": 94959,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20012"
+    "IsReleased": "20012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 135301,
@@ -3189,7 +3393,8 @@
     "PositionType": 99689,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20012"
+    "IsReleased": "20012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 136301,
@@ -3231,7 +3436,8 @@
     "PositionType": 91325,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20012"
+    "IsReleased": "20012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 137301,
@@ -3273,7 +3479,8 @@
     "PositionType": 95219,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "20012"
+    "IsReleased": "20012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 138301,
@@ -3315,7 +3522,8 @@
     "PositionType": 92165,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 139301,
@@ -3357,7 +3565,8 @@
     "PositionType": 94218,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 3,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 140301,
@@ -3399,7 +3608,8 @@
     "PositionType": 96846,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "20052"
+    "IsReleased": "20052",
+    "SecondaryAttribute": true
   },
   {
     "Id": 140302,
@@ -3441,7 +3651,8 @@
     "PositionType": 94251,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "80212"
+    "IsReleased": "80212",
+    "SecondaryAttribute": true
   },
   {
     "Id": 141301,
@@ -3483,7 +3694,8 @@
     "PositionType": 96984,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "20042"
+    "IsReleased": "20042",
+    "SecondaryAttribute": true
   },
   {
     "Id": 142301,
@@ -3525,7 +3737,8 @@
     "PositionType": 97890,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "20022"
+    "IsReleased": "20022",
+    "SecondaryAttribute": true
   },
   {
     "Id": 142302,
@@ -3567,7 +3780,8 @@
     "PositionType": 92349,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "80212"
+    "IsReleased": "80212",
+    "SecondaryAttribute": true
   },
   {
     "Id": 143301,
@@ -3609,7 +3823,51 @@
     "PositionType": 96872,
     "RoleType": "Tank",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "30322"
+    "IsReleased": "30322",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 143302,
+    "CharacterBaseMasterId": 143,
+    "IsDefaultCharacter": false,
+    "Name": "湯けむりの慈母",
+    "Order": 2,
+    "DefaultRarity": "Ssr",
+    "Type": "Physical",
+    "Attribute": "Shy",
+    "AssetId": "143302",
+    "CustomStandAssetId": "143302s",
+    "OpetatingSystemMasterId": 143302,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "B",
+    "AttackGrade": "B",
+    "DefenseGrade": "B",
+    "SpeedGrade": "A",
+    "CriticalRateGrade": "B",
+    "MinHp": 1070,
+    "MaxHp": 21406,
+    "MinAttack": 751,
+    "MaxAttack": 15025,
+    "MinDefense": 408,
+    "MaxDefense": 8162,
+    "MinSpeed": 440,
+    "MaxSpeed": 800,
+    "MinCriticalRate": 0.15000000596046448,
+    "MaxCriticalRate": 0.15000000596046448,
+    "BonusHpPerLevel": 265,
+    "BonusAttackPerLevel": 188,
+    "BonusDefensePerLevel": 100,
+    "BonusSpeedPerLevel": 3,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "143302",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5346,
+    "PositionType": 91907,
+    "RoleType": "PhysicalAttacker",
+    "GachaBackgroundAssetId": 1,
+    "IsReleased": "70040",
+    "SecondaryAttribute": true
   },
   {
     "Id": 144301,
@@ -3651,7 +3909,8 @@
     "PositionType": 91061,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "60100"
+    "IsReleased": "60100",
+    "SecondaryAttribute": true
   },
   {
     "Id": 145301,
@@ -3693,7 +3952,51 @@
     "PositionType": 96864,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 4,
-    "IsReleased": "30322"
+    "IsReleased": "30322",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 145302,
+    "CharacterBaseMasterId": 145,
+    "IsDefaultCharacter": false,
+    "Name": "ととのう頑張り屋",
+    "Order": 2,
+    "DefaultRarity": "Ssr",
+    "Type": "Energy",
+    "Attribute": "Aggressive",
+    "AssetId": "145302",
+    "CustomStandAssetId": "145302s",
+    "OpetatingSystemMasterId": 145302,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "S",
+    "AttackGrade": "C",
+    "DefenseGrade": "B",
+    "SpeedGrade": "C",
+    "CriticalRateGrade": "B",
+    "MinHp": 1517,
+    "MaxHp": 30358,
+    "MinAttack": 574,
+    "MaxAttack": 11482,
+    "MinDefense": 457,
+    "MaxDefense": 9154,
+    "MinSpeed": 346,
+    "MaxSpeed": 630,
+    "MinCriticalRate": 0.15000000596046448,
+    "MaxCriticalRate": 0.15000000596046448,
+    "BonusHpPerLevel": 377,
+    "BonusAttackPerLevel": 141,
+    "BonusDefensePerLevel": 112,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "145302",
+    "MinCombatPower": null,
+    "MaxCombatPower": 4886,
+    "PositionType": 97670,
+    "RoleType": "PhysicalAttacker",
+    "GachaBackgroundAssetId": 3,
+    "IsReleased": "70040",
+    "SecondaryAttribute": true
   },
   {
     "Id": 146301,
@@ -3735,7 +4038,51 @@
     "PositionType": 96629,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 2,
-    "IsReleased": "30322"
+    "IsReleased": "30322",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 147301,
+    "CharacterBaseMasterId": 147,
+    "IsDefaultCharacter": true,
+    "Name": "双翼のフロントランナー",
+    "Order": 1,
+    "DefaultRarity": "Ssr",
+    "Type": "Physical",
+    "Attribute": "Smart",
+    "AssetId": "147301",
+    "CustomStandAssetId": "147301s",
+    "OpetatingSystemMasterId": 147301,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "S",
+    "AttackGrade": "B",
+    "DefenseGrade": "B",
+    "SpeedGrade": "A",
+    "CriticalRateGrade": "B",
+    "MinHp": 1259,
+    "MaxHp": 25186,
+    "MinAttack": 702,
+    "MaxAttack": 14057,
+    "MinDefense": 426,
+    "MaxDefense": 8524,
+    "MinSpeed": 426,
+    "MaxSpeed": 775,
+    "MinCriticalRate": 0.15000000596046448,
+    "MaxCriticalRate": 0.15000000596046448,
+    "BonusHpPerLevel": 312,
+    "BonusAttackPerLevel": 177,
+    "BonusDefensePerLevel": 106,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "147301",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5362,
+    "PositionType": 95692,
+    "RoleType": "PhysicalAttacker",
+    "GachaBackgroundAssetId": 1,
+    "IsReleased": "30322",
+    "SecondaryAttribute": true
   },
   {
     "Id": 148301,
@@ -3777,7 +4124,8 @@
     "PositionType": 95445,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "50012"
+    "IsReleased": "50012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 149301,
@@ -3819,7 +4167,8 @@
     "PositionType": 93037,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "50012"
+    "IsReleased": "50012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 150301,
@@ -3861,7 +4210,94 @@
     "PositionType": 90325,
     "RoleType": "IntelligenceAttacker",
     "GachaBackgroundAssetId": 5,
-    "IsReleased": "50012"
+    "IsReleased": "50012",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 152301,
+    "CharacterBaseMasterId": 152,
+    "IsDefaultCharacter": true,
+    "Name": "暴風小隊長",
+    "Order": 1,
+    "DefaultRarity": "Ssr",
+    "Type": "Physical",
+    "Attribute": "Cute",
+    "AssetId": "152301",
+    "CustomStandAssetId": "152301s",
+    "OpetatingSystemMasterId": 152301,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "A",
+    "AttackGrade": "B",
+    "DefenseGrade": "B",
+    "SpeedGrade": "A",
+    "CriticalRateGrade": "A",
+    "MinHp": 1209,
+    "MaxHp": 24192,
+    "MinAttack": 772,
+    "MaxAttack": 15453,
+    "MinDefense": 424,
+    "MaxDefense": 8480,
+    "MinSpeed": 430,
+    "MaxSpeed": 783,
+    "MinCriticalRate": 0.20000000298023224,
+    "MaxCriticalRate": 0.20000000298023224,
+    "BonusHpPerLevel": 300,
+    "BonusAttackPerLevel": 188,
+    "BonusDefensePerLevel": 106,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "152301",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5427,
+    "PositionType": 96975,
+    "RoleType": "PhysicalAttacker",
+    "GachaBackgroundAssetId": 1,
+    "IsReleased": "50012",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 153301,
+    "CharacterBaseMasterId": 153,
+    "IsDefaultCharacter": true,
+    "Name": "氷の魔女",
+    "Order": 1,
+    "DefaultRarity": "Ssr",
+    "Type": "Physical",
+    "Attribute": "Shy",
+    "AssetId": "153301",
+    "CustomStandAssetId": "153301s",
+    "OpetatingSystemMasterId": 153301,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "S",
+    "AttackGrade": "B",
+    "DefenseGrade": "S",
+    "SpeedGrade": "A",
+    "CriticalRateGrade": "C",
+    "MinHp": 1320,
+    "MaxHp": 26416,
+    "MinAttack": 735,
+    "MaxAttack": 14702,
+    "MinDefense": 610,
+    "MaxDefense": 12204,
+    "MinSpeed": 413,
+    "MaxSpeed": 752,
+    "MinCriticalRate": 0.10000000149011612,
+    "MaxCriticalRate": 0.10000000149011612,
+    "BonusHpPerLevel": 330,
+    "BonusAttackPerLevel": 182,
+    "BonusDefensePerLevel": 153,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "153301",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5575,
+    "PositionType": 105933,
+    "RoleType": "Tank",
+    "GachaBackgroundAssetId": 4,
+    "IsReleased": "50012",
+    "SecondaryAttribute": true
   },
   {
     "Id": 154301,
@@ -3903,6 +4339,222 @@
     "PositionType": 94000,
     "RoleType": "PhysicalAttacker",
     "GachaBackgroundAssetId": 1,
-    "IsReleased": "60070"
+    "IsReleased": "60070",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 154302,
+    "CharacterBaseMasterId": 154,
+    "IsDefaultCharacter": false,
+    "Name": "歩む先に新たな日常を",
+    "Order": 2,
+    "DefaultRarity": "Ssr",
+    "Type": "Energy",
+    "Attribute": "Aggressive",
+    "AssetId": "154302",
+    "CustomStandAssetId": "154302s",
+    "OpetatingSystemMasterId": 154302,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "A",
+    "AttackGrade": "B",
+    "DefenseGrade": "B",
+    "SpeedGrade": "B",
+    "CriticalRateGrade": "B",
+    "MinHp": 1084,
+    "MaxHp": 21696,
+    "MinAttack": 784,
+    "MaxAttack": 15697,
+    "MinDefense": 432,
+    "MaxDefense": 8654,
+    "MinSpeed": 401,
+    "MaxSpeed": 730,
+    "MinCriticalRate": 0.15000000596046448,
+    "MaxCriticalRate": 0.15000000596046448,
+    "BonusHpPerLevel": 271,
+    "BonusAttackPerLevel": 194,
+    "BonusDefensePerLevel": 106,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "154302",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5141,
+    "PositionType": 93853,
+    "RoleType": "Tank",
+    "GachaBackgroundAssetId": 5,
+    "IsReleased": "30122",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 162301,
+    "CharacterBaseMasterId": 162,
+    "IsDefaultCharacter": true,
+    "Name": "聖導神国の聖女",
+    "Order": 1,
+    "DefaultRarity": "Ssr",
+    "Type": "Energy",
+    "Attribute": "Comical",
+    "AssetId": "162301",
+    "CustomStandAssetId": "162301s",
+    "OpetatingSystemMasterId": 162301,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "A",
+    "AttackGrade": "B",
+    "DefenseGrade": "S",
+    "SpeedGrade": "C",
+    "CriticalRateGrade": "C",
+    "MinHp": 1139,
+    "MaxHp": 22796,
+    "MinAttack": 793,
+    "MaxAttack": 15878,
+    "MinDefense": 573,
+    "MaxDefense": 11466,
+    "MinSpeed": 352,
+    "MaxSpeed": 641,
+    "MinCriticalRate": 0.10000000149011612,
+    "MaxCriticalRate": 0.10000000149011612,
+    "BonusHpPerLevel": 283,
+    "BonusAttackPerLevel": 194,
+    "BonusDefensePerLevel": 141,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "162301",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5010,
+    "PositionType": 100590,
+    "RoleType": "IntelligenceAttacker",
+    "GachaBackgroundAssetId": 4,
+    "IsReleased": "20112",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 163301,
+    "CharacterBaseMasterId": 163,
+    "IsDefaultCharacter": true,
+    "Name": "辺境軍国の武人",
+    "Order": 1,
+    "DefaultRarity": "Ssr",
+    "Type": "Energy",
+    "Attribute": "Shy",
+    "AssetId": "163301",
+    "CustomStandAssetId": "163301s",
+    "OpetatingSystemMasterId": 163301,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "B",
+    "AttackGrade": "A",
+    "DefenseGrade": "B",
+    "SpeedGrade": "A",
+    "CriticalRateGrade": "B",
+    "MinHp": 1003,
+    "MaxHp": 20073,
+    "MinAttack": 834,
+    "MaxAttack": 16696,
+    "MinDefense": 416,
+    "MaxDefense": 8328,
+    "MinSpeed": 426,
+    "MaxSpeed": 776,
+    "MinCriticalRate": 0.15000000596046448,
+    "MaxCriticalRate": 0.15000000596046448,
+    "BonusHpPerLevel": 247,
+    "BonusAttackPerLevel": 206,
+    "BonusDefensePerLevel": 100,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "163301",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5293,
+    "PositionType": 93337,
+    "RoleType": "Tank",
+    "GachaBackgroundAssetId": 2,
+    "IsReleased": "20112",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 500301,
+    "CharacterBaseMasterId": 500,
+    "IsDefaultCharacter": false,
+    "Name": "繋がり合う母娘の絆",
+    "Order": 1,
+    "DefaultRarity": "Ssr",
+    "Type": "Energy",
+    "Attribute": "Cute",
+    "AssetId": "500301",
+    "CustomStandAssetId": "500301s",
+    "OpetatingSystemMasterId": 500301,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "S",
+    "AttackGrade": "C",
+    "DefenseGrade": "B",
+    "SpeedGrade": "A",
+    "CriticalRateGrade": "A",
+    "MinHp": 1481,
+    "MaxHp": 29634,
+    "MinAttack": 584,
+    "MaxAttack": 11690,
+    "MinDefense": 457,
+    "MaxDefense": 9141,
+    "MinSpeed": 419,
+    "MaxSpeed": 763,
+    "MinCriticalRate": 0.20000000298023224,
+    "MaxCriticalRate": 0.20000000298023224,
+    "BonusHpPerLevel": 371,
+    "BonusAttackPerLevel": 141,
+    "BonusDefensePerLevel": 112,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "500301",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5395,
+    "PositionType": 98426,
+    "RoleType": "Tank",
+    "GachaBackgroundAssetId": 5,
+    "IsReleased": "30150",
+    "SecondaryAttribute": true
+  },
+  {
+    "Id": 501301,
+    "CharacterBaseMasterId": 501,
+    "IsDefaultCharacter": false,
+    "Name": "スカーレット・ツイン",
+    "Order": 1,
+    "DefaultRarity": "Ssr",
+    "Type": "Agility",
+    "Attribute": "Smart",
+    "AssetId": "501301",
+    "CustomStandAssetId": "501301s",
+    "OpetatingSystemMasterId": 501301,
+    "ActionPoint": 2,
+    "PassivePoint": 2,
+    "HpGrade": "B",
+    "AttackGrade": "S",
+    "DefenseGrade": "B",
+    "SpeedGrade": "A",
+    "CriticalRateGrade": "B",
+    "MinHp": 1013,
+    "MaxHp": 20271,
+    "MinAttack": 921,
+    "MaxAttack": 18431,
+    "MinDefense": 380,
+    "MaxDefense": 7611,
+    "MinSpeed": 416,
+    "MaxSpeed": 757,
+    "MinCriticalRate": 0.15000000596046448,
+    "MaxCriticalRate": 0.15000000596046448,
+    "BonusHpPerLevel": 253,
+    "BonusAttackPerLevel": 230,
+    "BonusDefensePerLevel": 94,
+    "BonusSpeedPerLevel": 2,
+    "BonusCriticalRatePerLevel": 0.0,
+    "ModelAssetId": "501301",
+    "MinCombatPower": null,
+    "MaxCombatPower": 5282,
+    "PositionType": 95213,
+    "RoleType": "Tank",
+    "GachaBackgroundAssetId": 5,
+    "IsReleased": "50012",
+    "SecondaryAttribute": true
   }
 ]

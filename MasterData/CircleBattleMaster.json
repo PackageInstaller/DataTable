@@ -2,31 +2,65 @@
   {
     "Id": 1,
     "EventMasterId": 5000,
-    "IntroductionEpisodeMasterId": 300401
+    "IntroductionEpisodeMasterId": 300401,
+    "DailyHostLimit": null,
+    "DailyJoinLimit": null,
+    "CircleBattleContributionMultiplierMasterId": null
   },
   {
     "Id": 2,
     "EventMasterId": 5001,
-    "IntroductionEpisodeMasterId": 300401
+    "IntroductionEpisodeMasterId": 300401,
+    "DailyHostLimit": null,
+    "DailyJoinLimit": null,
+    "CircleBattleContributionMultiplierMasterId": null
   },
   {
     "Id": 3,
     "EventMasterId": 5002,
-    "IntroductionEpisodeMasterId": 300401
+    "IntroductionEpisodeMasterId": 300401,
+    "DailyHostLimit": null,
+    "DailyJoinLimit": null,
+    "CircleBattleContributionMultiplierMasterId": null
   },
   {
     "Id": 4,
     "EventMasterId": 5003,
-    "IntroductionEpisodeMasterId": 300401
+    "IntroductionEpisodeMasterId": 300401,
+    "DailyHostLimit": null,
+    "DailyJoinLimit": null,
+    "CircleBattleContributionMultiplierMasterId": null
   },
   {
     "Id": 5,
     "EventMasterId": 5004,
-    "IntroductionEpisodeMasterId": 300401
+    "IntroductionEpisodeMasterId": 300401,
+    "DailyHostLimit": null,
+    "DailyJoinLimit": null,
+    "CircleBattleContributionMultiplierMasterId": null
   },
   {
     "Id": 6,
     "EventMasterId": 5005,
-    "IntroductionEpisodeMasterId": 300402
+    "IntroductionEpisodeMasterId": 300402,
+    "DailyHostLimit": null,
+    "DailyJoinLimit": null,
+    "CircleBattleContributionMultiplierMasterId": null
+  },
+  {
+    "Id": 7,
+    "EventMasterId": 5006,
+    "IntroductionEpisodeMasterId": 300401,
+    "DailyHostLimit": null,
+    "DailyJoinLimit": null,
+    "CircleBattleContributionMultiplierMasterId": null
+  },
+  {
+    "Id": 8,
+    "EventMasterId": 5007,
+    "IntroductionEpisodeMasterId": 300401,
+    "DailyHostLimit": 1,
+    "DailyJoinLimit": 3,
+    "CircleBattleContributionMultiplierMasterId": 1
   }
 ]

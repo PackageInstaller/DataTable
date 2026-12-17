@@ -7,8 +7,10 @@ import json
 import os
 import re
 import threading
+import uuid
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Iterable, Optional
 from urllib.parse import urljoin
@@ -25,6 +27,7 @@ from rich.progress import (
     TextColumn,
     TimeRemainingColumn,
 )
+from rich.table import Table
 
 from MasterMap import ENUM_MAPPINGS, FIELD_TYPE_MAP, MASTER_SCHEMA_BY_ID, MASTER_SCHEMA_BY_NAME
 from UnityCatalogReader import UnityCatalogReader
@@ -38,21 +41,21 @@ CATALOG_DIR = ASSETS_DIR / "Catalogs"
 BUNDLE_DIR = ASSETS_DIR / "BundleAssets"
 DIRECT_DIR = ASSETS_DIR / "DirectAssets"
 LOGICAL_MAP_PATH = ASSETS_DIR / "logical_map.json"
+GUEST_TOKEN_PATH = ASSETS_DIR / ".guest_token.json"
+DEFAULT_MASTER_BIN_PATH = ASSETS_DIR / "masterdata.bin"
 
-API_BASE = "https://api-game.muvluv-girls-garden.com"
+# 来自 1.0.77 ApplicationConfiguration
+CLIENT_VERSION = "91"
+CLIENT_KEY = "ODUzfhA/RX/9Kg4LpcbP/Q=="
+USER_AGENT = "com.Tivadar.Best.HTTP v3.1.0.0/Unity 6000.0.59f2"
+
 ENV_PATH = "/api/Environment/EnvConfiguration"
 MASTER_API_PATH = "/api/data/master"
-
-DEFAULT_HEADERS = {
-    "User-Agent": "com.Tivadar.Best.HTTP v3.0.17.0/Unity 6000.0.59f2",
-    "X-Platform": "dmm",
-    "X-Device": "sp",
-    "X-Rating": "adult",
-    "X-Client-Version": "69",
-}
+HELLO_TOKEN_PATH = "/api/Account/getHelloToken"
+REGISTER_GUEST_PATH = "/api/Account/registerGuestAccount"
+ACCESS_TOKEN_PATH = "/api/Account/getAccessToken"
 
 CATALOGS = ("catalog", "ui_catalog", "spine_catalog", "vfx_catalog", "sound_catalog")
-RUNTIME_PATH_MARK = "{UnityEngine.AddressableAssets.Addressables.RuntimePath}"
 RLP_MARK = "rlp"
 
 DIRECT_BANNER_PREFIX = {
@@ -67,14 +70,187 @@ DIRECT_BANNER_PREFIX = {
 DIRECT_FIXED = (
     "GZ/dmm_products.json",
     "GZ/TextFiles/Policies/UserAgreements.json",
+    "GZ/TextFiles/Licenses/License.txt",
+    "GZ/TextFiles/GameSettings/GameParameters.json",
+    "GZ/TextFiles/GameSettings/Stamp.json",
+    "GZ/TextFiles/LocalizeStrings/ja.json",
+    "GZ/TextFiles/LocalizeStrings/en.json",
+    "GZ/TextFiles/LocalizeStrings/tc.json",
+    "GZ/TextFiles/LocalizeStrings/sc.json",
     "Origin/VideoFiles/Title/title_movie.mp4",
 )
 
-MAX_WORKERS = 12
+MAX_WORKERS = 128
 RETRIES = 4
-SESSION = requests.Session()
-SESSION.headers.update(DEFAULT_HEADERS)
 
+
+@dataclass(frozen=True)
+class ChannelPreset:
+    name: str
+    env_base: str
+    x_platform: str
+    x_device: str
+    x_rating: str
+    x_language: str
+    bundle_variant: str
+    direct_rating: str
+    runtime_platform: str
+    supports_guest_auth: bool
+    note: str = ""
+
+
+CHANNELS: dict[str, ChannelPreset] = {
+    "dmm": ChannelPreset(
+        name="dmm",
+        env_base="https://api-game.muvluv-girls-garden.com",
+        x_platform="dmm",
+        x_device="android",
+        x_rating="adult",
+        x_language="ja",
+        bundle_variant="Default",
+        direct_rating="X",
+        runtime_platform="Android",
+        supports_guest_auth=True,
+        note="日服 DMM R18 (Android)",
+    ),
+    "dmm-normal": ChannelPreset(
+        name="dmm-normal",
+        env_base="https://api-game.muvluv-girls-garden.com",
+        x_platform="dmm",
+        x_device="android",
+        x_rating="normal",
+        x_language="ja",
+        bundle_variant="Default",
+        direct_rating="N",
+        runtime_platform="Android",
+        supports_guest_auth=True,
+        note="日服 DMM 全年龄 (Android)",
+    ),
+    "googleplay": ChannelPreset(
+        name="googleplay",
+        env_base="https://api-game.muvluv-girls-garden.com",
+        x_platform="google-play",
+        x_device="android",
+        x_rating="normal",
+        x_language="ja",
+        bundle_variant="Light",
+        direct_rating="S",
+        runtime_platform="Android",
+        supports_guest_auth=True,
+        note="日服 Google Play",
+    ),
+    "appstore": ChannelPreset(
+        name="appstore",
+        env_base="https://api-game.muvluv-girls-garden.com",
+        x_platform="app-store",
+        x_device="ios",
+        x_rating="normal",
+        x_language="ja",
+        bundle_variant="Light",
+        direct_rating="S",
+        runtime_platform="iOS",
+        supports_guest_auth=True,
+        note="日服 App Store",
+    ),
+    "erolabs-asia": ChannelPreset(
+        name="erolabs-asia",
+        env_base="https://www.liminalprotocol.com",
+        x_platform="erolabs",
+        x_device="android",
+        x_rating="adult",
+        x_language="en",
+        bundle_variant="Default",
+        direct_rating="X",
+        runtime_platform="Android",
+        supports_guest_auth=False,
+        note="Erolabs 亚服 (R18)",
+    ),
+    "erolabs-us": ChannelPreset(
+        name="erolabs-us",
+        env_base="https://api-game-eastus2.muvluv-girls-garden.com",
+        x_platform="erolabs",
+        x_device="android",
+        x_rating="adult",
+        x_language="en",
+        bundle_variant="Default",
+        direct_rating="X",
+        runtime_platform="Android",
+        supports_guest_auth=False,
+        note="Erolabs 美服 (R18)",
+    ),
+    "steam-asia": ChannelPreset(
+        name="steam-asia",
+        env_base="https://api-game-eastasia.muvluv-girls-garden.com",
+        x_platform="steamworks",
+        x_device="client",
+        x_rating="normal",
+        x_language="en",
+        bundle_variant="Light",
+        direct_rating="S",
+        runtime_platform="StandaloneWindows64",
+        supports_guest_auth=False,
+        note="Steam 亚服 (加补丁可用 --rating X --variant Default)",
+    ),
+    "johren-asia": ChannelPreset(
+        name="johren-asia",
+        env_base="https://api-game-eastasia.muvluv-girls-garden.com",
+        x_platform="johren",
+        x_device="web",
+        x_rating="adult",
+        x_language="en",
+        bundle_variant="Default",
+        direct_rating="X",
+        runtime_platform="WebGL",
+        supports_guest_auth=False,
+        note="Johren 亚服 (R18 WebGL)",
+    ),
+    "nutaku-us": ChannelPreset(
+        name="nutaku-us",
+        env_base="https://api-game-eastus2.muvluv-girls-garden.com",
+        x_platform="nutaku",
+        x_device="web",
+        x_rating="adult",
+        x_language="en",
+        bundle_variant="Guard",
+        direct_rating="XG",
+        runtime_platform="WebGL",
+        supports_guest_auth=False,
+        note="Nutaku 美服 (R18 WebGL)",
+    ),
+}
+
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": USER_AGENT})
+
+
+def normalize_url(url: str) -> str:
+    return re.sub(r"(?<!:)//+", "/", url)
+
+
+def make_api_headers(
+    channel: ChannelPreset,
+    *,
+    language: Optional[str] = None,
+    accept: str = "application/vnd.msgpack",
+    token: str = "",
+    content_type: Optional[str] = None,
+) -> dict[str, str]:
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": accept,
+        "X-Platform": channel.x_platform,
+        "X-Device": channel.x_device,
+        "X-Rating": channel.x_rating,
+        "X-Client-Version": CLIENT_VERSION,
+        "X-Client-Key": CLIENT_KEY,
+        "X-Language": language or channel.x_language,
+        "X-Request-Id": str(uuid.uuid4()),
+    }
+    if content_type:
+        headers["Content-Type"] = content_type
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    return headers
 
 
 def conv(obj: Any) -> Any:
@@ -152,23 +328,45 @@ def unpack_msgpack_root(data: bytes) -> Any:
     return [one(o) for o in objs]
 
 
+def extract_api_result(data: bytes) -> Any:
+    objs = unpack_msgpack_root(data)
+    if isinstance(objs, list) and len(objs) >= 2:
+        errors = objs[0]
+        if errors:
+            raise RuntimeError(f"API errors: {errors!r}")
+        return objs[1]
+    return objs
+
+
 def dump_json(path: Path, obj: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def http_get(url: str, *, headers: Optional[dict] = None, stream: bool = False, timeout: int = 60) -> requests.Response:
+def http_request(
+    method: str,
+    url: str,
+    *,
+    headers: Optional[dict] = None,
+    data: Optional[bytes] = None,
+    stream: bool = False,
+    timeout: int = 60,
+) -> requests.Response:
     last: Optional[Exception] = None
     for attempt in range(RETRIES):
         try:
-            r = SESSION.get(url, headers=headers, stream=stream, timeout=timeout)
+            r = SESSION.request(method, url, headers=headers, data=data, stream=stream, timeout=timeout)
             r.raise_for_status()
             return r
         except Exception as e:
             last = e
             if attempt + 1 == RETRIES:
                 break
-    raise RuntimeError(f"GET failed {url}: {last}")
+    raise RuntimeError(f"{method} failed {url}: {last}")
+
+
+def http_get(url: str, *, headers: Optional[dict] = None, stream: bool = False, timeout: int = 60) -> requests.Response:
+    return http_request("GET", url, headers=headers, stream=stream, timeout=timeout)
 
 
 def download_file(url: str, dest: Path, expected_size: int = 0) -> bool:
@@ -217,32 +415,168 @@ def download_file(url: str, dest: Path, expected_size: int = 0) -> bool:
     return False
 
 
-def fetch_env() -> dict[str, Any]:
-    r = http_get(urljoin(API_BASE, ENV_PATH), headers={"Accept": "application/json"})
+def fetch_env(
+    channel: ChannelPreset,
+    *,
+    language: Optional[str] = None,
+    save: bool = True,
+) -> dict[str, Any]:
+    headers = make_api_headers(channel, language=language, accept="application/json")
+    r = http_get(urljoin(channel.env_base, ENV_PATH), headers=headers)
     body = r.json()
     if body.get("errors"):
         raise RuntimeError(f"EnvConfiguration errors: {body['errors']}")
     env = body["result"]
-    dump_json(MASTER_DIR / "EnvConfiguration.json", env)
-    console.print(f"[green]Env[/] assets={env.get('assetsUrl')} adult={env.get('isAdult')}")
+    if not env or not env.get("assetsUrl"):
+        raise RuntimeError(f"渠道 {channel.name} 返回了空的 EnvConfiguration: {env!r}")
+    if save:
+        dump_json(MASTER_DIR / "EnvConfiguration.json", env)
     return env
 
 
 def rating_folder(env: dict[str, Any], override: Optional[str] = None) -> str:
     if override:
         return override
-    # EntryProcess / AddressablesKeyProvider：成人档用 X，普通用 N
     return "X" if env.get("isAdult") else "N"
 
 
-def bundle_base(env: dict[str, Any], rating: str, platform: str) -> str:
-    base = env["assetsUrl"].rstrip("/") + "/"
-    return f"{base}{rating}/{platform}/"
+def bundle_base(
+    env: dict[str, Any],
+    channel: ChannelPreset,
+    *,
+    rating: Optional[str] = None,
+    variant: Optional[str] = None,
+    platform: Optional[str] = None,
+) -> str:
+    base = normalize_url(env["assetsUrl"].rstrip("/") + "/")
+    r = rating_folder(env, rating)
+    v = variant or channel.bundle_variant
+    p = platform or channel.runtime_platform
+    return f"{base}{r}/{v}/{p}/"
 
 
-def direct_base(env: dict[str, Any], rating: str) -> str:
-    base = env["staticContentUrl"].rstrip("/") + "/"
-    return f"{base}{rating}/"
+def direct_base(
+    env: dict[str, Any],
+    channel: ChannelPreset,
+    *,
+    rating: Optional[str] = None,
+) -> str:
+    base = normalize_url(env["staticContentUrl"].rstrip("/") + "/")
+    r = rating or channel.direct_rating
+    return f"{base}{r}/"
+
+
+def _load_guest_cache() -> dict[str, Any]:
+    if not GUEST_TOKEN_PATH.exists():
+        return {}
+    try:
+        return json.loads(GUEST_TOKEN_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def _save_guest_cache(cache: dict[str, Any]) -> None:
+    dump_json(GUEST_TOKEN_PATH, cache)
+
+
+def _exchange_guest_access_token(
+    api_base: str,
+    channel: ChannelPreset,
+    refresh_token: str,
+    *,
+    language: Optional[str] = None,
+) -> str:
+    headers = make_api_headers(
+        channel,
+        language=language,
+        accept="application/vnd.msgpack",
+        content_type="application/vnd.msgpack",
+    )
+    r = http_request(
+        "POST",
+        urljoin(api_base, ACCESS_TOKEN_PATH),
+        headers=headers,
+        data=msgpack.packb([refresh_token]),
+        timeout=30,
+    )
+    res = extract_api_result(r.content)
+    if not (isinstance(res, list) and res and isinstance(res[0], list) and len(res[0]) >= 2 and res[0][1]):
+        raise RuntimeError(f"getAccessToken 返回异常: {res!r}")
+    return str(res[0][1])
+
+
+def obtain_guest_access_token(
+    env: dict[str, Any],
+    channel: ChannelPreset,
+    *,
+    language: Optional[str] = None,
+    reset_guest: bool = False,
+) -> str:
+    """使用官方 Guest 三步认证链路（getHelloToken -> registerGuestAccount -> getAccessToken）获取 Bearer JWT。"""
+    if not channel.supports_guest_auth:
+        raise RuntimeError(
+            f"渠道 {channel.name} ({channel.x_platform}) 未开放匿名 Guest 登录，请通过 --token 或环境变量 MLGGX_TOKEN 提供 JWT"
+        )
+
+    api_base = (env.get("backendUrl") or channel.env_base).rstrip("/")
+    cache_key = f"{channel.name}|{api_base}"
+    cache = _load_guest_cache()
+
+    if not reset_guest and cache_key in cache and cache[cache_key].get("refresh_token"):
+        try:
+            token = _exchange_guest_access_token(
+                api_base, channel, cache[cache_key]["refresh_token"], language=language
+            )
+            console.print(f"[green]Guest[/] 已使用缓存 RefreshToken 换取 AccessToken ({channel.name})")
+            return token
+        except Exception as e:
+            console.print(f"[yellow]缓存的 Guest RefreshToken 失效，重新注册[/]: {e}")
+
+    headers = make_api_headers(
+        channel,
+        language=language,
+        accept="application/vnd.msgpack",
+        content_type="application/vnd.msgpack",
+    )
+    r1 = http_request("POST", urljoin(api_base, HELLO_TOKEN_PATH), headers=headers, data=b"", timeout=30)
+    res1 = extract_api_result(r1.content)
+    if not (isinstance(res1, list) and res1 and isinstance(res1[0], list) and len(res1[0]) >= 2 and res1[0][1]):
+        raise RuntimeError(f"getHelloToken 返回异常: {res1!r}")
+    hello_token = str(res1[0][1])
+
+    headers2 = make_api_headers(
+        channel,
+        language=language,
+        accept="application/vnd.msgpack",
+        content_type="application/vnd.msgpack",
+    )
+    r2 = http_request(
+        "POST",
+        urljoin(api_base, REGISTER_GUEST_PATH),
+        headers=headers2,
+        data=msgpack.packb([hello_token]),
+        timeout=30,
+    )
+    res2 = extract_api_result(r2.content)
+    outcome = res2[1] if isinstance(res2, list) and len(res2) >= 2 else None
+    if not (isinstance(res2, list) and res2 and isinstance(res2[0], list) and len(res2[0]) >= 2 and res2[0][1]):
+        outcome_map = {1: "Success", 2: "InvalidToken", 3: "ExpiredToken", 4: "InvalidIpAddress", 5: "Restricted"}
+        outcome_name = outcome_map.get(outcome, str(outcome))
+        raise RuntimeError(
+            f"registerGuestAccount 失败 (Outcome={outcome_name})；若触发同 IP 频控(Restricted)，请稍后再试或使用 --token"
+        )
+
+    refresh_token = str(res2[0][1])
+    cache[cache_key] = {"refresh_token": refresh_token}
+    _save_guest_cache(cache)
+
+    access_token = _exchange_guest_access_token(api_base, channel, refresh_token, language=language)
+    try:
+        cache_disp = str(GUEST_TOKEN_PATH.relative_to(ROOT))
+    except ValueError:
+        cache_disp = str(GUEST_TOKEN_PATH)
+    console.print(f"[green]Guest[/] 已注册游客并换取 AccessToken（RefreshToken 已缓存至 {cache_disp}）")
+    return access_token
 
 
 def sync_catalogs(cdn_base: str, names: Iterable[str] = CATALOGS) -> dict[str, Path]:
@@ -256,7 +590,7 @@ def sync_catalogs(cdn_base: str, names: Iterable[str] = CATALOGS) -> dict[str, P
         json_path = CATALOG_DIR / f"{name}.json"
 
         remote_hash = http_get(hash_url).text.strip()
-        local_hash = hash_path.read_text().strip() if hash_path.exists() else ""
+        local_hash = hash_path.read_text(encoding="utf-8").strip() if hash_path.exists() else ""
         need = remote_hash != local_hash or not bin_path.exists()
         if need:
             console.print(f"[cyan]catalog[/] {name} {remote_hash}")
@@ -264,7 +598,7 @@ def sync_catalogs(cdn_base: str, names: Iterable[str] = CATALOGS) -> dict[str, P
                 raise RuntimeError(f"catalog bin failed: {name}")
             hash_path.write_text(remote_hash + "\n", encoding="utf-8")
         else:
-            console.print(f"[dim]catalog skip[/] {name}")
+            console.print(f"[dim]catalog skip[/] {name} ({remote_hash})")
 
         reader = UnityCatalogReader(str(bin_path))
         reader.export_to_json(str(json_path), flat_structure=True)
@@ -311,7 +645,7 @@ def collect_remote_bundles(catalog_paths: dict[str, Path]) -> tuple[dict[str, in
     return bundles, logical
 
 
-def sync_bundles(cdn_base: str, bundles: dict[str, int], workers: int = MAX_WORKERS) -> None:
+def sync_bundles(cdn_base: str, bundles: dict[str, int]) -> None:
     BUNDLE_DIR.mkdir(parents=True, exist_ok=True)
     items = sorted(bundles.items())
     if not items:
@@ -343,94 +677,13 @@ def sync_bundles(cdn_base: str, bundles: dict[str, int], workers: int = MAX_WORK
                     fail += 1
                 progress.advance(task)
 
-        with ThreadPoolExecutor(max_workers=workers) as ex:
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
             futs = [ex.submit(one, n, s) for n, s in items]
             for f in as_completed(futs):
                 f.result()
 
     console.print(f"[green]bundles[/] ok={ok} fail={fail} dir={BUNDLE_DIR}")
 
-
-def maybe_extract_logical(logical: list[dict[str, Any]], limit: int = 0) -> None:
-    """可选：用 UnityPy 按逻辑 key 从依赖 bundle 抽出对象到 Assets/Logical/…"""
-    try:
-        import UnityPy
-        from UnityPy.enums import ClassIDType
-    except ImportError:
-        console.print("[yellow]未安装 UnityPy，跳过逻辑目录解包。pip install UnityPy[/]")
-        return
-
-    UnityPy.config.FALLBACK_UNITY_VERSION = "6000.0.59f2"
-    entries = logical if limit <= 0 else logical[:limit]
-    out_root = ASSETS_DIR / "Logical"
-    n = 0
-
-    with Progress(
-        SpinnerColumn(),
-        TextColumn("[progress.description]{task.description}"),
-        BarColumn(),
-        MofNCompleteColumn(),
-        console=console,
-    ) as progress:
-        task = progress.add_task("extract", total=len(entries))
-        for entry in entries:
-            key = entry["key"]
-            dest_dir = out_root / key
-            # 已有内容则跳过
-            if dest_dir.exists() and any(dest_dir.iterdir()):
-                progress.advance(task)
-                continue
-
-            loaded = False
-            for bname in entry.get("bundles") or []:
-                bpath = BUNDLE_DIR / bname
-                if not bpath.exists():
-                    continue
-                try:
-                    env = UnityPy.load(str(bpath))
-                except Exception:
-                    continue
-                for obj in env.objects:
-                    if obj.type in (
-                        ClassIDType.Texture2D,
-                        ClassIDType.Sprite,
-                        ClassIDType.TextAsset,
-                        ClassIDType.AudioClip,
-                        ClassIDType.GameObject,
-                    ):
-                        try:
-                            data = obj.read()
-                        except Exception:
-                            continue
-                        name = getattr(data, "name", None) or getattr(data, "m_Name", None) or str(obj.path_id)
-                        dest_dir.mkdir(parents=True, exist_ok=True)
-                        # ponytail: 粗暴按类型落盘，复杂 Prefab 仅存 JSON 壳；升级路径=按 Addressables internal_id 精确匹配
-                        if obj.type == ClassIDType.Texture2D:
-                            try:
-                                data.image.save(str(dest_dir / f"{name}.png"))
-                                loaded = True
-                            except Exception:
-                                pass
-                        elif obj.type == ClassIDType.TextAsset:
-                            raw = getattr(data, "script", None) or getattr(data, "m_Script", b"")
-                            if isinstance(raw, str):
-                                raw = raw.encode("utf-8", errors="surrogateescape")
-                            (dest_dir / f"{name}.txt").write_bytes(raw or b"")
-                            loaded = True
-                        elif obj.type == ClassIDType.AudioClip:
-                            # UnityPy 导出音频因版本而异，有则写
-                            samples = getattr(data, "samples", None)
-                            if isinstance(samples, dict):
-                                for fn, blob in samples.items():
-                                    (dest_dir / fn).write_bytes(blob)
-                                    loaded = True
-                if loaded:
-                    break
-            if loaded:
-                n += 1
-            progress.advance(task)
-
-    console.print(f"[green]Logical extract[/] wrote≈{n} → {out_root}")
 
 def _maybe_gunzip(data: bytes) -> bytes:
     if len(data) >= 2 and data[0] == 0x1F and data[1] == 0x8B:
@@ -443,7 +696,7 @@ def fetch_direct(url: str, dest: Path, *, quiet_404: bool = True) -> bool:
     if dest.exists() and dest.stat().st_size > 0:
         return True
     try:
-        r = SESSION.get(url, timeout=60, headers={**SESSION.headers, "Accept-Encoding": "identity"})
+        r = SESSION.get(url, timeout=60, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "identity"})
         if r.status_code == 404:
             if not quiet_404:
                 console.print(f"[dim]404[/] {url}")
@@ -456,8 +709,8 @@ def fetch_direct(url: str, dest: Path, *, quiet_404: bool = True) -> bool:
         return False
 
 
-def collect_direct_jobs(master_by_type: dict[str, list[dict]], astc: bool = True) -> list[tuple[str, str]]:
-    tex = "ASTC" if astc else "DDS"
+def collect_direct_jobs(master_by_type: dict[str, list[dict]]) -> list[tuple[str, str]]:
+    tex = "ASTC"
     jobs: list[tuple[str, str]] = []
     seen: set[str] = set()
 
@@ -507,7 +760,6 @@ def collect_direct_jobs(master_by_type: dict[str, list[dict]], astc: bool = True
                 continue
             rel = f"{tex}/{folder}{aid}.astc.gz"
             add(rel, f"{tex}/{folder}{aid}.astc")
-        # GachaBackgroundTypes.DirectAssetTexture = 4
         if row.get("BackgroundAssetType") in (4, "DirectAssetTexture") and row.get("BackgroundAssetId"):
             aid = row["BackgroundAssetId"]
             rel = f"{tex}/ImageFiles/Backgrounds/Gacha/{aid}.astc.gz"
@@ -522,7 +774,7 @@ def collect_direct_jobs(master_by_type: dict[str, list[dict]], astc: bool = True
     return jobs
 
 
-def sync_direct(cdn_base: str, jobs: list[tuple[str, str]], workers: int = MAX_WORKERS) -> None:
+def sync_direct(cdn_base: str, jobs: list[tuple[str, str]]) -> None:
     if not jobs:
         return
     ok = fail = 0
@@ -546,25 +798,29 @@ def sync_direct(cdn_base: str, jobs: list[tuple[str, str]], workers: int = MAX_W
                 fail += int(not good)
                 progress.advance(task)
 
-        with ThreadPoolExecutor(max_workers=workers) as ex:
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
             futs = [ex.submit(one, a, b) for a, b in jobs]
             for f in as_completed(futs):
                 f.result()
     console.print(f"[green]direct[/] ok={ok} fail={fail} (404 计入 fail，可忽略)")
 
 
-def fetch_master_manifest(token: str) -> dict[str, Any]:
-    headers = {
-        **DEFAULT_HEADERS,
-        "Accept": "application/vnd.msgpack",
-        "Authorization": f"Bearer {token}",
-    }
-    r = http_get(urljoin(API_BASE, MASTER_API_PATH), headers=headers)
-    objs = unpack_msgpack_root(r.content)
-    if isinstance(objs, list) and len(objs) >= 2:
-        data = objs[1]
-    else:
-        data = objs
+def fetch_master_manifest(
+    env: dict[str, Any],
+    channel: ChannelPreset,
+    token: str,
+    *,
+    language: Optional[str] = None,
+) -> dict[str, Any]:
+    api_base = (env.get("backendUrl") or channel.env_base).rstrip("/")
+    headers = make_api_headers(
+        channel,
+        language=language,
+        accept="application/vnd.msgpack",
+        token=token,
+    )
+    r = http_get(urljoin(api_base, MASTER_API_PATH), headers=headers)
+    data = extract_api_result(r.content)
     if not (isinstance(data, list) and len(data) >= 4):
         raise RuntimeError(f"unexpected master manifest: {data!r}")
     manifest = {
@@ -578,8 +834,11 @@ def fetch_master_manifest(token: str) -> dict[str, Any]:
 
 
 def download_master_bin(env: dict[str, Any], manifest: dict[str, Any], dest: Path) -> Path:
-    url = env["masterDataUrl"].rstrip("/") + "/" + manifest["Uri"] + manifest["SasToken"]
-    console.print(f"[cyan]master bin[/] {manifest['Uri']}")
+    base = normalize_url(env["masterDataUrl"].rstrip("/") + "/")
+    url = base + manifest["Uri"].lstrip("/") + manifest["SasToken"]
+    console.print(f"[cyan]master bin[/] {manifest['Uri']} (v{manifest['Version']})")
+    if dest.exists():
+        dest.unlink()
     if not download_file(url, dest):
         raise RuntimeError("masterdata download failed")
     return dest
@@ -609,8 +868,7 @@ def export_master_tables(records: list[Any], version: Any) -> dict[str, list[dic
         MASTER_DIR / "_package.json",
         {"version": version, "tables": sorted(by), "row_count": sum(len(v) for v in by.values()), "unknown": unknown},
     )
-    dump_json(ROOT / "MasterData.json", [records, version])
-    console.print(f"[green]MasterData[/] tables={len(by)} version={version} → {MASTER_DIR}")
+    console.print(f"[green]MasterData[/] tables={len(by)} version={version} unknown={unknown} → {MASTER_DIR}")
     return by
 
 
@@ -635,73 +893,253 @@ def process_master_bin(path: Path) -> dict[str, list[dict]]:
     return export_master_tables(restored[0], restored[1])
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser(description="MuvLuv Girls Garden X asset/master sync")
-    ap.add_argument("--token", default=os.environ.get("MLGGX_TOKEN", ""), help="Bearer JWT（拉 master 清单）")
-    ap.add_argument("--master-bin", type=Path, help="本地 masterdata.bin，跳过下载")
-    ap.add_argument("--rating", choices=("X", "N"), help="覆盖 X/N 目录")
-    ap.add_argument("--platform", default="Android", choices=("Android", "iOS"))
-    ap.add_argument("--catalogs", default=",".join(CATALOGS), help="逗号分隔 catalog 名")
-    ap.add_argument("--skip-bundles", action="store_true")
-    ap.add_argument("--skip-direct", action="store_true")
-    ap.add_argument("--skip-master", action="store_true")
-    ap.add_argument("--extract", action="store_true", help="UnityPy 按逻辑 key 解包（慢）")
-    ap.add_argument("--extract-limit", type=int, default=0, help="解包条数上限，0=全部")
-    ap.add_argument("--workers", type=int, default=MAX_WORKERS)
-    ap.add_argument("--dds", action="store_true", help="Direct 纹理用 DDS/ 而非 ASTC/")
-    args = ap.parse_args()
+def load_local_master_tables() -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = {}
+    if not MASTER_DIR.exists():
+        return out
+    for p in MASTER_DIR.glob("*.json"):
+        if p.name.startswith("_") or p.name == "EnvConfiguration.json":
+            continue
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+            if isinstance(data, list):
+                out[p.stem] = data
+        except Exception:
+            continue
+    return out
 
+
+def cmd_status(args: argparse.Namespace) -> None:
+    if args.all_channels:
+        table = Table(title="各渠道 EnvConfiguration & Catalog 状态（无需 JWT）")
+        table.add_column("Channel", style="cyan")
+        table.add_column("Guest", style="green")
+        table.add_column("Backend")
+        table.add_column("Bundle CDN")
+        table.add_column("catalog.hash")
+        for ch in CHANNELS.values():
+            try:
+                env = fetch_env(ch, save=False)
+                bbase = bundle_base(env, ch)
+                r = SESSION.get(f"{bbase}catalog.hash", timeout=10)
+                chash = r.text.strip()[:12] if r.status_code == 200 else f"HTTP {r.status_code}"
+                table.add_row(
+                    ch.name,
+                    "YES" if ch.supports_guest_auth else "NO",
+                    env.get("backendUrl") or "-",
+                    bbase,
+                    chash,
+                )
+            except Exception as e:
+                table.add_row(ch.name, "YES" if ch.supports_guest_auth else "NO", f"[red]{e}[/]", "-", "-")
+        console.print(table)
+        return
+
+    ch = CHANNELS[args.channel]
+    env = fetch_env(ch, language=args.lang, save=False)
+    bbase = bundle_base(env, ch, rating=args.rating, variant=args.variant, platform=args.platform)
+    dbase = direct_base(env, ch, rating=args.rating)
+
+    console.print(f"[bold cyan]渠道[/]: {ch.name} ({ch.note})")
+    console.print(f"  Backend   : {env.get('backendUrl')}")
+    console.print(f"  Bundle CDN: {bbase}")
+    console.print(f"  Direct CDN: {dbase}")
+    console.print(f"  Master CDN: {env.get('masterDataUrl')}")
+    console.print(f"  Guest Auth: {'支持（免手动 JWT）' if ch.supports_guest_auth else '不支持（需 --token）'}")
+
+    cat_table = Table(title="Catalog Hash 对比")
+    cat_table.add_column("Catalog")
+    cat_table.add_column("Local")
+    cat_table.add_column("Remote")
+    cat_table.add_column("Status")
+    for name in CATALOGS:
+        lp = CATALOG_DIR / f"{name}.hash"
+        lh = lp.read_text(encoding="utf-8").strip() if lp.exists() else "-"
+        try:
+            rh = http_get(f"{bbase}{name}.hash", timeout=15).text.strip()
+        except Exception as e:
+            rh = f"ERR: {e}"
+        status = "[green]最新[/]" if lh == rh else "[yellow]需更新[/]"
+        cat_table.add_row(name, lh, rh, status)
+    console.print(cat_table)
+
+    pkg_path = MASTER_DIR / "_package.json"
+    if pkg_path.exists():
+        pkg = json.loads(pkg_path.read_text(encoding="utf-8"))
+        console.print(
+            f"[blue]本地 MasterData[/]: version={pkg.get('version')} tables={len(pkg.get('tables', []))} rows={pkg.get('row_count')}"
+        )
+    else:
+        console.print("[yellow]本地 MasterData[/]: 尚未导出")
+
+    bundle_cnt = sum(1 for _ in BUNDLE_DIR.glob("*.bundle")) if BUNDLE_DIR.exists() else 0
+    console.print(f"[blue]本地 BundleAssets[/]: {bundle_cnt} 个文件 | Guest缓存: {'有' if GUEST_TOKEN_PATH.exists() else '无'}")
+
+
+def cmd_catalog(args: argparse.Namespace) -> tuple[dict[str, int], list[dict[str, Any]], str, dict[str, Any]]:
+    ch = CHANNELS[args.channel]
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     MASTER_DIR.mkdir(parents=True, exist_ok=True)
 
-    env = fetch_env()
-    rating = rating_folder(env, args.rating)
-    bbase = bundle_base(env, rating, args.platform)
-    dbase = direct_base(env, rating)
+    env = fetch_env(ch, language=args.lang, save=True)
+    bbase = bundle_base(env, ch, rating=args.rating, variant=args.variant, platform=args.platform)
     console.print(f"[blue]bundle CDN[/] {bbase}")
-    console.print(f"[blue]direct CDN[/] {dbase}")
-
-    master_by: dict[str, list[dict]] = {}
-    if not args.skip_master:
-        bin_path = args.master_bin
-        if bin_path is None:
-            bin_path = MASTER_DIR / "masterdata.bin"
-            if args.token:
-                manifest = fetch_master_manifest(args.token)
-                download_master_bin(env, manifest, bin_path)
-            elif bin_path.exists():
-                console.print(f"[yellow]使用已有[/] {bin_path}")
-            else:
-                man_path = MASTER_DIR / "_manifest.json"
-                if man_path.exists():
-                    manifest = json.loads(man_path.read_text(encoding="utf-8"))
-                    download_master_bin(env, manifest, bin_path)
-                else:
-                    console.print("[yellow]无 --token / --master-bin / _manifest.json，跳过 Master[/]")
-                    bin_path = None
-        if bin_path and bin_path.exists():
-            master_by = process_master_bin(bin_path)
 
     cat_names = [c.strip() for c in args.catalogs.split(",") if c.strip()]
     catalog_paths = sync_catalogs(bbase, cat_names)
     bundles, logical = collect_remote_bundles(catalog_paths)
     dump_json(LOGICAL_MAP_PATH, {"count": len(logical), "entries": logical})
     console.print(f"[green]logical keys[/] {len(logical)} remote bundles={len(bundles)}")
+    return bundles, logical, bbase, env
+
+
+def cmd_masterdata(args: argparse.Namespace) -> dict[str, list[dict]]:
+    ch = CHANNELS[args.channel]
+    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    MASTER_DIR.mkdir(parents=True, exist_ok=True)
+
+    if args.master_bin:
+        if not args.master_bin.exists():
+            raise FileNotFoundError(f"未找到本地 masterdata.bin: {args.master_bin}")
+        console.print(f"[cyan]离线解析[/] {args.master_bin}")
+        return process_master_bin(args.master_bin)
+
+    env = fetch_env(ch, language=args.lang, save=True)
+    token = (args.token or "").strip()
+
+    manifest: Optional[dict[str, Any]] = None
+    if token:
+        manifest = fetch_master_manifest(env, ch, token, language=args.lang)
+    elif ch.supports_guest_auth:
+        guest_token = obtain_guest_access_token(
+            env, ch, language=args.lang, reset_guest=args.reset_guest
+        )
+        manifest = fetch_master_manifest(env, ch, guest_token, language=args.lang)
+    else:
+        man_path = MASTER_DIR / "_manifest.json"
+        if man_path.exists():
+            console.print(f"[yellow]渠道 {ch.name} 不支持匿名 Guest，复用本地 _manifest.json[/]")
+            manifest = json.loads(man_path.read_text(encoding="utf-8"))
+        else:
+            raise RuntimeError(
+                f"渠道 {ch.name} 不支持匿名 Guest 登录，请传入 --token / 环境变量 MLGGX_TOKEN，或使用 --master-bin 离线解析"
+            )
+
+    pkg_path = MASTER_DIR / "_package.json"
+    if not args.force and pkg_path.exists():
+        pkg = json.loads(pkg_path.read_text(encoding="utf-8"))
+        if str(pkg.get("version")) == str(manifest.get("Version")):
+            console.print(f"[green]MasterData 已是最新[/] version={manifest['Version']}（加 --force 可强制重导）")
+            return load_local_master_tables()
+
+    bin_path = DEFAULT_MASTER_BIN_PATH
+    download_master_bin(env, manifest, bin_path)
+    return process_master_bin(bin_path)
+
+
+def cmd_assets(args: argparse.Namespace, *, master_by: Optional[dict[str, list[dict]]] = None) -> None:
+    ch = CHANNELS[args.channel]
+    bundles, _, bbase, env = cmd_catalog(args)
+    dbase = direct_base(env, ch, rating=args.rating)
+    console.print(f"[blue]direct CDN[/] {dbase}")
 
     if not args.skip_bundles:
-        sync_bundles(bbase, bundles, workers=args.workers)
-
-    if args.extract:
-        maybe_extract_logical(logical, limit=args.extract_limit)
+        sync_bundles(bbase, bundles)
 
     if not args.skip_direct:
-        if not master_by and (MASTER_DIR / "BannerMaster.json").exists():
-            for p in MASTER_DIR.glob("*.json"):
-                if p.name.startswith("_"):
-                    continue
-                master_by[p.stem] = json.loads(p.read_text(encoding="utf-8"))
-        jobs = collect_direct_jobs(master_by, astc=not args.dds)
-        sync_direct(dbase, jobs, workers=args.workers)
+        tables = master_by if master_by is not None else load_local_master_tables()
+        jobs = collect_direct_jobs(tables)
+        sync_direct(dbase, jobs)
+
+
+def cmd_schema(args: argparse.Namespace) -> None:
+    from GenerateMasterMap import generate
+
+    cs_path = Path(args.cs)
+    out_path = Path(args.out)
+    if not cs_path.exists():
+        raise FileNotFoundError(f"未找到 C# dump 文件: {cs_path}")
+    generate(cs_path, out_path)
+    console.print(f"[green]Schema 已生成[/] {cs_path} → {out_path}")
+
+
+def build_parser() -> argparse.ArgumentParser:
+    shared = argparse.ArgumentParser(add_help=False)
+    shared.add_argument(
+        "--channel",
+        default="dmm",
+        choices=tuple(CHANNELS.keys()),
+        help="渠道预设（默认 dmm；支持 erolabs-asia / erolabs-us / steam-asia / johren-asia / nutaku-us / googleplay / appstore）",
+    )
+    shared.add_argument("--rating", choices=("X", "N"), help="覆盖分级目录 (X / N)")
+    shared.add_argument("--variant", choices=("Default", "Light", "Guard"), help="覆盖 BundleAssets 变体目录")
+    shared.add_argument(
+        "--platform",
+        choices=("Android", "iOS", "StandaloneWindows64", "WebGL"),
+        help="覆盖 Unity 运行平台目录（默认随渠道预设）",
+    )
+    shared.add_argument("--lang", default=None, help="覆盖 X-Language 请求头（默认随渠道预设）")
+
+    parser = argparse.ArgumentParser(
+        description="《Muv-Luv Girls Garden》资产清单、热更资源与数据表同步工具"
+    )
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p_status = sub.add_parser("status", parents=[shared], help="查看远程环境配置、Catalog Hash 与本地导出状态（无需 JWT）")
+    p_status.add_argument("--all-channels", action="store_true", help="探测全部渠道的 EnvConfiguration 与 catalog.hash")
+
+    p_cat = sub.add_parser("catalog", parents=[shared], help="仅同步并解析 Addressables Catalog 到 Assets/Catalogs/（无需 JWT）")
+    p_cat.add_argument("--catalogs", default=",".join(CATALOGS), help="逗号分隔 catalog 名")
+
+    p_master = sub.add_parser(
+        "masterdata",
+        aliases=["data"],
+        parents=[shared],
+        help="拉取并反序列化数据表到 MasterData/（日服默认 Guest 免手动 JWT）",
+    )
+    p_master.add_argument("--token", default=os.environ.get("MLGGX_TOKEN", ""), help="可选：手动指定 Bearer JWT")
+    p_master.add_argument("--master-bin", type=Path, help="离线解析本地 masterdata.bin")
+    p_master.add_argument("--force", action="store_true", help="忽略本地版本缓存强制重新下载解析")
+    p_master.add_argument("--reset-guest", action="store_true", help="清除缓存的 Guest RefreshToken 并重新注册")
+
+    p_assets = sub.add_parser("assets", parents=[shared], help="同步 Catalog、BundleAssets 与 DirectAssets 到 Assets/（无需 JWT）")
+    p_assets.add_argument("--catalogs", default=",".join(CATALOGS), help="逗号分隔 catalog 名")
+    p_assets.add_argument("--skip-bundles", action="store_true", help="跳过下载 BundleAssets")
+    p_assets.add_argument("--skip-direct", action="store_true", help="跳过下载 DirectAssets")
+
+    p_schema = sub.add_parser("schema", help="从 cs/il2cpp.cs 重新生成 MasterMap.py")
+    p_schema.add_argument("--cs", default=str(ROOT / "cs" / "il2cpp.cs"), help="il2cpp.cs 路径")
+    p_schema.add_argument("--out", default=str(ROOT / "MasterMap.py"), help="输出 MasterMap.py 路径")
+
+    p_all = sub.add_parser("all", parents=[shared], help="依次执行 masterdata 与 assets")
+    p_all.add_argument("--token", default=os.environ.get("MLGGX_TOKEN", ""), help="可选：手动指定 Bearer JWT")
+    p_all.add_argument("--master-bin", type=Path, help="离线解析本地 masterdata.bin")
+    p_all.add_argument("--force", action="store_true", help="强制重新下载解析 MasterData")
+    p_all.add_argument("--reset-guest", action="store_true", help="清除缓存的 Guest RefreshToken 并重新注册")
+    p_all.add_argument("--catalogs", default=",".join(CATALOGS), help="逗号分隔 catalog 名")
+    p_all.add_argument("--skip-bundles", action="store_true", help="跳过下载 BundleAssets")
+    p_all.add_argument("--skip-direct", action="store_true", help="跳过下载 DirectAssets")
+
+    return parser
+
+
+def main() -> None:
+    parser = build_parser()
+    args = parser.parse_args()
+
+    if args.command == "status":
+        cmd_status(args)
+    elif args.command == "catalog":
+        cmd_catalog(args)
+    elif args.command in ("masterdata", "data"):
+        cmd_masterdata(args)
+    elif args.command == "assets":
+        cmd_assets(args)
+    elif args.command == "schema":
+        cmd_schema(args)
+    elif args.command == "all":
+        master_by = cmd_masterdata(args)
+        cmd_assets(args, master_by=master_by)
 
     console.print("[bold green]done[/]")
 

@@ -429,10 +429,23 @@
   {
     "Id": 10024,
     "Rarity": "Sr",
-    "Name": "重要指名手配犯「ダークドラッグ」",
-    "Description": "大賀「カリナ！こちらが似顔絵です！」 カリナ「...さすがいいんちょ～！」",
-    "AssetId": "10032",
-    "Highlights": [],
+    "Name": "何故上手くいかないのだ！",
+    "Description": "申してみよ！！　私が『小さい』から……\\n小さいから、迫力を出せぬ人間だと思っておったのか！！",
+    "AssetId": "10038",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 1,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400289,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
     "IsReleased": true
   },
   {
@@ -527,6 +540,94 @@
         "PartyPosition": 4,
         "CharacterType": "Unspecified",
         "SkillMasterId": 400230,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10030,
+    "Rarity": "Sr",
+    "Name": "コトハの居場所",
+    "Description": "仕方ないわね……\\nじゃあ、本当にひと口だけ味を見てあげる。",
+    "AssetId": "10035",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 4,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400257,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10031,
+    "Rarity": "Sr",
+    "Name": "ふしぎないろ",
+    "Description": "……ユウヤのいろ、ちょっとふしぎ。",
+    "AssetId": "10033",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 8,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400264,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10032,
+    "Rarity": "Sr",
+    "Name": "マジカル・ラブパワー！",
+    "Description": "翠蘭ちゃん特製、\\nとっておきのタコさんウィンナーをあげるね。",
+    "AssetId": "10036",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 32,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400277,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 10033,
+    "Rarity": "Sr",
+    "Name": "ナージャの椅子",
+    "Description": "えへへ、お父様のお膝の上……どんな椅子より魅力的です♪",
+    "AssetId": "10037",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Tank",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400283,
         "IsTargetingFriendlyParty": true
       }
     ],
@@ -2707,9 +2808,9 @@
   {
     "Id": 20071,
     "Rarity": "Ssr",
-    "Name": "裏アカ男子とツナガリタイ♡ver3",
-    "Description": "#大きい？ #大きくない？",
-    "AssetId": "20045",
+    "Name": "がんばるいいんちょ",
+    "Description": "いいんちょはいつもがんばってて、サボらないし……\\n委員長のことはウチがぜったいに助けるから―――",
+    "AssetId": "20044",
     "Highlights": [
       {
         "type": "MemoryHighlight",
@@ -2741,9 +2842,9 @@
   {
     "Id": 20072,
     "Rarity": "Ssr",
-    "Name": "さすがボクですね！マスター！",
-    "Description": "もうすぐ夏なのでスイカ割りなんていかがでしょうか！ 夏らしいアマネさん素敵ですね！",
-    "AssetId": "20046",
+    "Name": "暴力は突然に。",
+    "Description": "それは―――無慈悲な一撃だった。魅力は無限大。",
+    "AssetId": "20045",
     "Highlights": [
       {
         "type": "MemoryHighlight",
@@ -3290,7 +3391,7 @@
         "IsTargetingFriendlyParty": true
       }
     ],
-    "IsReleased": false
+    "IsReleased": true
   },
   {
     "Id": 20089,
@@ -3298,8 +3399,33 @@
     "Name": "父さんの、そして私の願い",
     "Description": "……さっき、父さんの話をしたでしょ。\nそうしたら、なんだか人恋しくなっちゃって。",
     "AssetId": "115302",
-    "Highlights": [],
-    "IsReleased": false
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": 115302,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400246,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": 115302,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400247,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
   },
   {
     "Id": 20090,
@@ -3307,8 +3433,439 @@
     "Name": "お守り",
     "Description": "わ、わわわっ！？\nおい！　急に何すんの、髪ぐっちゃぐちゃになるじゃんか！",
     "AssetId": "103303",
-    "Highlights": [],
-    "IsReleased": false
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 103,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400248,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20091,
+    "Rarity": "Ssr",
+    "Name": "今、この瞬間が全て",
+    "Description": "ニーナ「えっと……私は、ジーナがここ最近無理をしてると思ったんだ」 \\nジーナ「我はパイロットとして、戦士としての責務を果たしているだけだ」",
+    "AssetId": "147301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 147,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400250,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20092,
+    "Rarity": "Ssr",
+    "Name": "新たなる力",
+    "Description": "ナージャ「どんなに厳しい戦いだったとしても、必ず乗り越えられます……！」\\nオルガ「私もあなたを信頼しています。ふたりなら、きっと……」",
+    "AssetId": "500301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": 500301,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400255,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 18,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400256,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20093,
+    "Rarity": "Ssr",
+    "Name": "夜空に想いを馳せて",
+    "Description": "すみません……でも、その……\\n今のことは、あまり意識しないでください……",
+    "AssetId": "100303",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 100,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400000,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Shy",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400036,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20094,
+    "Rarity": "Ssr",
+    "Name": "ありがとう",
+    "Description": "……思ってたより、ちゃんと美味しいじゃない。",
+    "AssetId": "154302",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 154,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400140,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Shy",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400261,
+        "IsTargetingFriendlyParty": false
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20095,
+    "Rarity": "Ssr",
+    "Name": "このひと時を、３人で",
+    "Description": "イーニァ「ユウヤ、クリスカ……きょう、すごくたのしかった。」\nクリスカ「そうだね。イーニァが楽しかったのなら、良かったわ。」",
+    "AssetId": "501301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": 501301,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400265,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 12,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400266,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20096,
+    "Rarity": "Ssr",
+    "Name": "鈍感男への意趣返し",
+    "Description": "（どう調整して欲しいか、詳しい話をしたことはなかったのに……）\n……ムカつく。",
+    "AssetId": "152301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 152,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400267,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Cute",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400268,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20097,
+    "Rarity": "Ssr",
+    "Name": "静かな夜に、グラスを交わす",
+    "Description": "随分な思い上がりだ。\\nここで夜風に当たっていただけだ。",
+    "AssetId": "153301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 153,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400269,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400270,
+        "IsTargetingFriendlyParty": false
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20098,
+    "Rarity": "Ssr",
+    "Name": "わたしのしたいこと",
+    "Description": "ふぅ……いっぱい練習した。\\nどの競技も、少しできるようになった。",
+    "AssetId": "113303",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 113,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400278,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Aggressive",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400279,
+        "IsTargetingFriendlyParty": false
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20099,
+    "Rarity": "Ssr",
+    "Name": "ふたりきりになるコスト",
+    "Description": "中の出来事は……倉庫の中であったことは！\\n絶対絶対、絶対に！　誰にも言わないように！",
+    "AssetId": "117303",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 117,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400074,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20100,
+    "Rarity": "Ssr",
+    "Name": "いつもより綺麗ですね",
+    "Description": "この浴衣というものは、どう着るのが正しいのでしょうか。\\n袖は分かりますが、腕を通した後が分からず……",
+    "AssetId": "143302",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 143,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400174,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 143,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400284,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20101,
+    "Rarity": "Ssr",
+    "Name": "頑張り屋へのご褒美",
+    "Description": "えへへ、慣れちゃえば簡単だよ。\\nそんなに力もいらないし。",
+    "AssetId": "145302",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 145,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400285,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Aggressive",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400286,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20102,
+    "Rarity": "Ssr",
+    "Name": "聖女のお仕事",
+    "Description": "ひとりでも多くの方の力になれますように――\\n私はいつも、そう祈っています。",
+    "AssetId": "162301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 162,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400290,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Energy",
+        "SkillMasterId": 400291,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 20103,
+    "Rarity": "Ssr",
+    "Name": "アヤの完璧な計画",
+    "Description": "そこで見ていろ。\\nヤシマに伝わる型稽古を披露してやろう。",
+    "AssetId": "163301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 163,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400292,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 2,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400293,
+        "IsTargetingFriendlyParty": false
+      }
+    ],
+    "IsReleased": true
   },
   {
     "Id": 30001,
@@ -4080,11 +4637,36 @@
   {
     "Id": 30030,
     "Rarity": "Ur",
-    "Name": "仮",
-    "Description": "仮",
-    "AssetId": "30038",
-    "Highlights": [],
-    "IsReleased": false
+    "Name": "取り返した学園生活",
+    "Description": "もう、そろってからかわないでください～！",
+    "AssetId": "30043",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": 101,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400262,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 2,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400263,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
   },
   {
     "Id": 30031,
@@ -4256,7 +4838,252 @@
     "Name": "最大の幸運は",
     "Description": "うん……湯船に浸かってるだけで、\n身体がぽかぽかして、気持ちいい……",
     "AssetId": "30040",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Shy",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400253,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Cute",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400254,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30039,
+    "Rarity": "Ur",
+    "Name": "私らしく",
+    "Description": "ただ、そういう未来も……いいかもしれないと、そう思っただけだ。",
+    "AssetId": "30041",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 7,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400271,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 32,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400272,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30040,
+    "Rarity": "Ur",
+    "Name": "Красна",
+    "Description": "オルガをリーダーとするチーム。チームの連携力は、他チームを凌ぐと言われている。",
+    "AssetId": "30053",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": 601,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400252,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30041,
+    "Rarity": "Ur",
+    "Name": "サプライズ大作戦！？",
+    "Description": "シリウスシュガーを助けてくれて、ありがとう！！",
+    "AssetId": "30054",
     "Highlights": [],
-    "IsReleased": false
+    "IsReleased": true
+  },
+  {
+    "Id": 30042,
+    "Rarity": "Ur",
+    "Name": "小さくて、大きくて、大切な約束",
+    "Description": "これから先もずっと、\\nあなたの隣でたくさんの思い出を作らせてくださいね。",
+    "AssetId": "30055",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 7,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400258,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 56,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400259,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30043,
+    "Rarity": "Ur",
+    "Name": "紡いだ絆のカタチ",
+    "Description": "後輩クン、とびっきりいい写真にしてちょうだい！",
+    "AssetId": "30044",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400281,
+        "IsTargetingFriendlyParty": false
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Agility",
+        "SkillMasterId": 400282,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30044,
+    "Rarity": "Ur",
+    "Name": "参謀はいつも一枚上手",
+    "Description": "ほれ、こんなのはどうじゃ？",
+    "AssetId": "30045",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Tank",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400288,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30045,
+    "Rarity": "Ur",
+    "Name": "穏やかな日々",
+    "Description": "がんばる毎日の合間に訪れた、めるの無防備で愛らしいおやすみタイム。",
+    "AssetId": "30056",
+    "Highlights": [],
+    "IsReleased": true
+  },
+  {
+    "Id": 30046,
+    "Rarity": "Ur",
+    "Name": "足跡に感謝を、旅路に祝福を",
+    "Description": "これからも見せてくれるんでしょ？\\nあんたと一緒に掴み取った、『未来』ってやつを。",
+    "AssetId": "30058",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": 3,
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400260,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "Id": 30047,
+    "Rarity": "Ur",
+    "Name": "あたしを焦がさないで",
+    "Description": "あーもう……そうだよ。キミの言葉に、ホッとしたんだ。\nあの子たちにキミを取られるんじゃないかと思ってたから。",
+    "AssetId": "30046",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 56,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400294,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 7,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400295,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
   }
 ]

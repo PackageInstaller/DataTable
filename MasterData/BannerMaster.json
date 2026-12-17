@@ -2,133 +2,196 @@
   {
     "Id": 1,
     "Order": 100,
-    "ImageStaticPath": "1_004",
-    "StartDate": "2025-04-01T00:00:00+00:00",
+    "ImageStaticPath": "1_005",
+    "StartDate": [
+      "2025-04-01T00:00:00+00:00",
+      540
+    ],
     "EndDate": null,
     "JumpType": "Gacha",
     "JumpTargetId": 1,
     "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
+    "VisibleDeviceFlags": 65531
   },
   {
     "Id": 2,
-    "Order": 90,
+    "Order": 99,
     "ImageStaticPath": "subscription1",
-    "StartDate": "2025-04-01T00:00:00+00:00",
+    "StartDate": [
+      "2025-04-01T00:00:00+00:00",
+      540
+    ],
     "EndDate": null,
     "JumpType": "Subscription",
     "JumpTargetId": 1,
     "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
+    "VisibleDeviceFlags": 65531
   },
   {
     "Id": 3,
-    "Order": 90,
+    "Order": 99,
     "ImageStaticPath": "subscription2",
-    "StartDate": "2025-04-01T00:00:00+00:00",
+    "StartDate": [
+      "2025-04-01T00:00:00+00:00",
+      540
+    ],
     "EndDate": null,
     "JumpType": "Subscription",
     "JumpTargetId": 2,
     "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
+    "VisibleDeviceFlags": 65531
   },
   {
-    "Id": 4,
-    "Order": 100,
-    "ImageStaticPath": "1st_Anniv_pack",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-29T04:59:59+00:00",
-    "JumpType": "LimitedTimeShop",
-    "JumpTargetId": null,
-    "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
-  },
-  {
-    "Id": 1022,
+    "Id": 1008,
     "Order": 3,
-    "ImageStaticPath": "2018_01",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
+    "ImageStaticPath": "2007_01",
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
     "JumpType": "EventTop",
-    "JumpTargetId": 20,
+    "JumpTargetId": 7,
     "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
+    "VisibleDeviceFlags": 65531
   },
   {
-    "Id": 1044,
+    "Id": 1053,
+    "Order": 1,
+    "ImageStaticPath": "1009",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
+    "JumpType": "EventTop",
+    "JumpTargetId": 52,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 2009,
+    "Order": 90,
+    "ImageStaticPath": "30001_01",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
+    "JumpType": "Gacha",
+    "JumpTargetId": 30001,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 2010,
+    "Order": 90,
+    "ImageStaticPath": "30002_01",
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
+    "JumpType": "Gacha",
+    "JumpTargetId": 30002,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 2011,
+    "Order": 90,
+    "ImageStaticPath": "30003_01",
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
+    "JumpType": "Gacha",
+    "JumpTargetId": 30003,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 2074,
+    "Order": 74,
+    "ImageStaticPath": "20059",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
+    "JumpType": "Gacha",
+    "JumpTargetId": 20059,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 2075,
+    "Order": 73,
+    "ImageStaticPath": "20060",
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
+    "JumpType": "Gacha",
+    "JumpTargetId": 20060,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 3003,
     "Order": 2,
-    "ImageStaticPath": "2037",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
-    "JumpType": "EventTop",
-    "JumpTargetId": 42,
-    "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
-  },
-  {
-    "Id": 1045,
-    "Order": 1,
-    "ImageStaticPath": "1007",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-06T04:59:59+00:00",
-    "JumpType": "EventTop",
-    "JumpTargetId": 43,
-    "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
-  },
-  {
-    "Id": 2029,
-    "Order": 90,
-    "ImageStaticPath": "30006_01",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
-    "JumpType": "Gacha",
-    "JumpTargetId": 30006,
-    "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
-  },
-  {
-    "Id": 2058,
-    "Order": 90,
-    "ImageStaticPath": "20046",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
-    "JumpType": "Gacha",
-    "JumpTargetId": 20046,
-    "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
-  },
-  {
-    "Id": 2059,
-    "Order": 89,
-    "ImageStaticPath": "20047",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-15T04:59:59+00:00",
-    "JumpType": "Gacha",
-    "JumpTargetId": 20047,
-    "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
-  },
-  {
-    "Id": 2060,
-    "Order": 88,
-    "ImageStaticPath": "20048",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-15T04:59:59+00:00",
-    "JumpType": "Gacha",
-    "JumpTargetId": 20048,
-    "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
-  },
-  {
-    "Id": 3022,
-    "Order": 1,
-    "ImageStaticPath": "1022",
-    "StartDate": "2026-08-27T12:00:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
+    "ImageStaticPath": "1003_01",
+    "StartDate": [
+      "2026-12-03T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": "LimitedTimeShop",
-    "JumpTargetId": 289,
+    "JumpTargetId": 84,
     "VisibleRatingFlags": 3,
-    "VisibleDeviceFlags": 123
+    "VisibleDeviceFlags": 65531
+  },
+  {
+    "Id": 3028,
+    "Order": 1,
+    "ImageStaticPath": "1028",
+    "StartDate": [
+      "2026-12-10T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
+    "JumpType": "LimitedTimeShop",
+    "JumpTargetId": 366,
+    "VisibleRatingFlags": 3,
+    "VisibleDeviceFlags": 65531
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
     "Id": 100001,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストを[:param]回クリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -18,7 +18,7 @@
   },
   {
     "Id": 100002,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -35,7 +35,7 @@
   },
   {
     "Id": 100003,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -52,7 +52,7 @@
   },
   {
     "Id": 100004,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を実施する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -69,7 +69,7 @@
   },
   {
     "Id": 100005,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -86,7 +86,7 @@
   },
   {
     "Id": 100006,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターを[:param]回強化する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -103,7 +103,7 @@
   },
   {
     "Id": 100007,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの敵を[:param]体討伐する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -120,7 +120,7 @@
   },
   {
     "Id": 100008,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールの強化を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -137,7 +137,7 @@
   },
   {
     "Id": 100009,
-    "Title": null,
+    "Title": "",
     "Description": "学園スポットで[:param]回デートを行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -154,7 +154,7 @@
   },
   {
     "Id": 100010,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの交換所でアイテムを[:param]回交換する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -171,7 +171,7 @@
   },
   {
     "Id": 110001,
-    "Title": null,
+    "Title": "",
     "Description": "デイリーミッションポイントを[:param]獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -188,7 +188,7 @@
   },
   {
     "Id": 120001,
-    "Title": null,
+    "Title": "",
     "Description": "連続して3日間ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -205,7 +205,7 @@
   },
   {
     "Id": 120002,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -222,7 +222,7 @@
   },
   {
     "Id": 120003,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -239,7 +239,7 @@
   },
   {
     "Id": 120004,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -256,7 +256,7 @@
   },
   {
     "Id": 120005,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターを[:param]回強化する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -273,7 +273,7 @@
   },
   {
     "Id": 120006,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターの限界突破を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -290,7 +290,7 @@
   },
   {
     "Id": 120007,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのスキルを[:param]回強化する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -307,7 +307,7 @@
   },
   {
     "Id": 120008,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]回贈る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -324,7 +324,7 @@
   },
   {
     "Id": 120009,
-    "Title": null,
+    "Title": "",
     "Description": "学園スポットで[:param]回デートを行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -341,7 +341,7 @@
   },
   {
     "Id": 120010,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回実施する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -358,7 +358,7 @@
   },
   {
     "Id": 120011,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの交換所でアイテムを[:param]回交換する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -375,7 +375,7 @@
   },
   {
     "Id": 120012,
-    "Title": null,
+    "Title": "",
     "Description": "ギアカスタムを[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -392,7 +392,7 @@
   },
   {
     "Id": 130001,
-    "Title": null,
+    "Title": "",
     "Description": "ウィークリーミッションポイントを[:param]獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -409,7 +409,7 @@
   },
   {
     "Id": 140001,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに累計[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -426,7 +426,7 @@
   },
   {
     "Id": 140002,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレベルを[:param]にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -443,7 +443,7 @@
   },
   {
     "Id": 140003,
-    "Title": null,
+    "Title": "",
     "Description": "シリウスシュガー生徒たちの親愛度を合計で[:param]上げる",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -460,7 +460,7 @@
   },
   {
     "Id": 140004,
-    "Title": null,
+    "Title": "",
     "Description": "カラフルブーケ生徒たちの親愛度を合計で[:param]上げる",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -477,7 +477,7 @@
   },
   {
     "Id": 140005,
-    "Title": null,
+    "Title": "",
     "Description": "カオスメイデン生徒たちの親愛度を合計で[:param]上げる",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -494,7 +494,7 @@
   },
   {
     "Id": 140006,
-    "Title": null,
+    "Title": "",
     "Description": "ピクシス・マスール生徒たちの親愛度を合計で[:param]上げる",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -511,7 +511,7 @@
   },
   {
     "Id": 140007,
-    "Title": null,
+    "Title": "",
     "Description": "トレブルクインテット生徒たちの親愛度を合計で[:param]上げる",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -528,7 +528,7 @@
   },
   {
     "Id": 140008,
-    "Title": null,
+    "Title": "",
     "Description": "レベルリンクがレベル[:param]到達する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -545,7 +545,7 @@
   },
   {
     "Id": 140009,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレアリティをSSR+にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -562,7 +562,7 @@
   },
   {
     "Id": 140010,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレアリティをURにする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -579,7 +579,7 @@
   },
   {
     "Id": 140011,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレアリティをUR+にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -596,7 +596,7 @@
   },
   {
     "Id": 140012,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒を[:param]人レアリティをLRにする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -613,7 +613,7 @@
   },
   {
     "Id": 140013,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレアリティをLR+1にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -630,7 +630,7 @@
   },
   {
     "Id": 140014,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレアリティをLR+2にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -647,7 +647,7 @@
   },
   {
     "Id": 140015,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレアリティをLR+3にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -664,7 +664,7 @@
   },
   {
     "Id": 140016,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレアリティをLR+4にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -681,7 +681,7 @@
   },
   {
     "Id": 140017,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレアリティをLR+5にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -698,7 +698,7 @@
   },
   {
     "Id": 140018,
-    "Title": null,
+    "Title": "",
     "Description": "総戦力が[:param]に到達する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -715,7 +715,7 @@
   },
   {
     "Id": 140019,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -732,7 +732,7 @@
   },
   {
     "Id": 140020,
-    "Title": null,
+    "Title": "",
     "Description": "メインクエストNORMALをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -749,7 +749,7 @@
   },
   {
     "Id": 140021,
-    "Title": null,
+    "Title": "",
     "Description": "メインクエストHARDをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -766,7 +766,7 @@
   },
   {
     "Id": 140022,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索エリア[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -783,7 +783,7 @@
   },
   {
     "Id": 140023,
-    "Title": null,
+    "Title": "",
     "Description": "総合バトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -800,7 +800,7 @@
   },
   {
     "Id": 140024,
-    "Title": null,
+    "Title": "",
     "Description": "アグレッシブバトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -817,7 +817,7 @@
   },
   {
     "Id": 140025,
-    "Title": null,
+    "Title": "",
     "Description": "スマートバトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -834,7 +834,7 @@
   },
   {
     "Id": 140026,
-    "Title": null,
+    "Title": "",
     "Description": "シャイバトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -851,7 +851,7 @@
   },
   {
     "Id": 140027,
-    "Title": null,
+    "Title": "",
     "Description": "キュートバトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -868,7 +868,7 @@
   },
   {
     "Id": 140028,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -885,7 +885,7 @@
   },
   {
     "Id": 140029,
-    "Title": null,
+    "Title": "",
     "Description": "VIPランク[:param]に到達する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -902,7 +902,7 @@
   },
   {
     "Id": 140030,
-    "Title": null,
+    "Title": "",
     "Description": "公式MG競技のランク「ルーラー」でスコア[:param]を達成する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -919,7 +919,7 @@
   },
   {
     "Id": 140031,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -936,7 +936,7 @@
   },
   {
     "Id": 140032,
-    "Title": null,
+    "Title": "",
     "Description": "トリニティ・ジュエル生徒たちの親愛度を合計で[:param]上げる",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -953,12 +953,29 @@
   },
   {
     "Id": 140033,
-    "Title": null,
+    "Title": "",
     "Description": "風紀委員会生徒たちの親愛度を合計で[:param]上げる",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 37,
+    "Category": "Goal",
+    "ConditionType": "SpecificTeamReachedLevelAffectionLevelCount",
+    "StartDate": null,
+    "EndDate": null,
+    "JumpType": 26,
+    "TargetId": null,
+    "QuestPassMasterId": null,
+    "ReceiveEndDate": null
+  },
+  {
+    "Id": 140034,
+    "Title": "",
+    "Description": "クラスナ生徒たちの親愛度を合計で[:param]上げる",
+    "EventGroupMasterId": null,
+    "GradualMissionMasterId": null,
+    "GradualMissionGroupMasterId": null,
+    "Order": 38,
     "Category": "Goal",
     "ConditionType": "SpecificTeamReachedLevelAffectionLevelCount",
     "StartDate": null,
@@ -1004,7 +1021,7 @@
   },
   {
     "Id": 160001,
-    "Title": null,
+    "Title": "",
     "Description": "サークル画面に移動する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1021,7 +1038,7 @@
   },
   {
     "Id": 160003,
-    "Title": null,
+    "Title": "",
     "Description": "サークルガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1038,7 +1055,7 @@
   },
   {
     "Id": 160004,
-    "Title": null,
+    "Title": "",
     "Description": "サークル交換所でアイテムを[:param]回購入する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1055,7 +1072,7 @@
   },
   {
     "Id": 160005,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1072,7 +1089,7 @@
   },
   {
     "Id": 160006,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1080,7 +1097,10 @@
     "Order": 2,
     "Category": "CircleDaily",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-03-09T05:00:00+00:00",
+    "StartDate": [
+      "2026-03-09T05:00:00+00:00",
+      540
+    ],
     "EndDate": null,
     "JumpType": 9,
     "TargetId": null,
@@ -1089,7 +1109,7 @@
   },
   {
     "Id": 170002,
-    "Title": null,
+    "Title": "",
     "Description": "サークルガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1106,7 +1126,7 @@
   },
   {
     "Id": 170003,
-    "Title": null,
+    "Title": "",
     "Description": "サークル交換所でアイテムを[:param]回購入する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1123,7 +1143,7 @@
   },
   {
     "Id": 170004,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1140,7 +1160,7 @@
   },
   {
     "Id": 170005,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -1148,7 +1168,10 @@
     "Order": 1,
     "Category": "CircleWeekly",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-03-09T05:00:00+00:00",
+    "StartDate": [
+      "2026-03-09T05:00:00+00:00",
+      540
+    ],
     "EndDate": null,
     "JumpType": 9,
     "TargetId": null,
@@ -1157,7 +1180,7 @@
   },
   {
     "Id": 180010,
-    "Title": null,
+    "Title": "",
     "Description": "1日目の7Days初心者ミッションをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1174,7 +1197,7 @@
   },
   {
     "Id": 180011,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1191,7 +1214,7 @@
   },
   {
     "Id": 180012,
-    "Title": null,
+    "Title": "",
     "Description": "メインクエスト1章1節をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1208,7 +1231,7 @@
   },
   {
     "Id": 180013,
-    "Title": null,
+    "Title": "",
     "Description": "総合バトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1225,7 +1248,7 @@
   },
   {
     "Id": 180014,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのレベルを20にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1242,7 +1265,7 @@
   },
   {
     "Id": 180015,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索エリア[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1259,7 +1282,7 @@
   },
   {
     "Id": 180016,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1276,7 +1299,7 @@
   },
   {
     "Id": 180017,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを20回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1293,7 +1316,7 @@
   },
   {
     "Id": 180018,
-    "Title": null,
+    "Title": "",
     "Description": "お気に入りキャラクターを設定する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1310,7 +1333,7 @@
   },
   {
     "Id": 180019,
-    "Title": null,
+    "Title": "",
     "Description": "プロフィールアイコンを設定する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 11,
@@ -1327,7 +1350,7 @@
   },
   {
     "Id": 180020,
-    "Title": null,
+    "Title": "",
     "Description": "2日目の7Days初心者ミッションをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1344,7 +1367,7 @@
   },
   {
     "Id": 180021,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1361,7 +1384,7 @@
   },
   {
     "Id": 180022,
-    "Title": null,
+    "Title": "",
     "Description": "メインクエスト1章3節をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1378,7 +1401,7 @@
   },
   {
     "Id": 180023,
-    "Title": null,
+    "Title": "",
     "Description": "総合バトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1395,7 +1418,7 @@
   },
   {
     "Id": 180024,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのレベルを40にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1412,7 +1435,7 @@
   },
   {
     "Id": 180025,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索エリア[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1429,7 +1452,7 @@
   },
   {
     "Id": 180026,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1446,7 +1469,7 @@
   },
   {
     "Id": 180027,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを40回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1463,7 +1486,7 @@
   },
   {
     "Id": 180028,
-    "Title": null,
+    "Title": "",
     "Description": "学園スポットで3回デートを行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1480,7 +1503,7 @@
   },
   {
     "Id": 180029,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのスキルレベルを3にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 12,
@@ -1497,7 +1520,7 @@
   },
   {
     "Id": 180030,
-    "Title": null,
+    "Title": "",
     "Description": "3日目の7Days初心者ミッションをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1514,7 +1537,7 @@
   },
   {
     "Id": 180031,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1531,7 +1554,7 @@
   },
   {
     "Id": 180032,
-    "Title": null,
+    "Title": "",
     "Description": "メインクエスト2章1節をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1548,7 +1571,7 @@
   },
   {
     "Id": 180033,
-    "Title": null,
+    "Title": "",
     "Description": "総合バトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1565,7 +1588,7 @@
   },
   {
     "Id": 180034,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのレベルを60にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1582,7 +1605,7 @@
   },
   {
     "Id": 180035,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索エリア[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1599,7 +1622,7 @@
   },
   {
     "Id": 180036,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1616,7 +1639,7 @@
   },
   {
     "Id": 180037,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を1回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1633,7 +1656,7 @@
   },
   {
     "Id": 180038,
-    "Title": null,
+    "Title": "",
     "Description": "レベルリンクにキャラクターをセットする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1650,7 +1673,7 @@
   },
   {
     "Id": 180039,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのスキルレベルを5にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 13,
@@ -1667,7 +1690,7 @@
   },
   {
     "Id": 180040,
-    "Title": null,
+    "Title": "",
     "Description": "4日目の7Days初心者ミッションをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1684,7 +1707,7 @@
   },
   {
     "Id": 180041,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1701,7 +1724,7 @@
   },
   {
     "Id": 180042,
-    "Title": null,
+    "Title": "",
     "Description": "メインクエスト2章2節をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1718,7 +1741,7 @@
   },
   {
     "Id": 180043,
-    "Title": null,
+    "Title": "",
     "Description": "総合バトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1735,7 +1758,7 @@
   },
   {
     "Id": 180044,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのレベルを80にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1752,7 +1775,7 @@
   },
   {
     "Id": 180045,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索エリア[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1769,7 +1792,7 @@
   },
   {
     "Id": 180046,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1786,7 +1809,7 @@
   },
   {
     "Id": 180047,
-    "Title": null,
+    "Title": "",
     "Description": "サークルに所属する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1803,7 +1826,7 @@
   },
   {
     "Id": 180048,
-    "Title": null,
+    "Title": "",
     "Description": "サポートキャラクターを設定する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1820,7 +1843,7 @@
   },
   {
     "Id": 180049,
-    "Title": null,
+    "Title": "",
     "Description": "サークルメンバーにフレンド申請を送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 14,
@@ -1837,7 +1860,7 @@
   },
   {
     "Id": 180050,
-    "Title": null,
+    "Title": "",
     "Description": "5日目の7Days初心者ミッションをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1854,7 +1877,7 @@
   },
   {
     "Id": 180051,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1871,7 +1894,7 @@
   },
   {
     "Id": 180052,
-    "Title": null,
+    "Title": "",
     "Description": "メインクエスト2章3節をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1888,7 +1911,7 @@
   },
   {
     "Id": 180053,
-    "Title": null,
+    "Title": "",
     "Description": "総合バトルシミュレートSTAGE[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1905,7 +1928,7 @@
   },
   {
     "Id": 180054,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのレベルを90にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1922,7 +1945,7 @@
   },
   {
     "Id": 180055,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索エリア[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1939,7 +1962,7 @@
   },
   {
     "Id": 180056,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1956,7 +1979,7 @@
   },
   {
     "Id": 180057,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを70回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1973,7 +1996,7 @@
   },
   {
     "Id": 180058,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの属性シミュレート10をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -1990,7 +2013,7 @@
   },
   {
     "Id": 180059,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの戦術演習に3回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 15,
@@ -2007,7 +2030,7 @@
   },
   {
     "Id": 180060,
-    "Title": null,
+    "Title": "",
     "Description": "6日目の7Days初心者ミッションをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2024,7 +2047,7 @@
   },
   {
     "Id": 180061,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2041,7 +2064,7 @@
   },
   {
     "Id": 180062,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのレベルを100にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2058,7 +2081,7 @@
   },
   {
     "Id": 180063,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターのレアリティをSSR+にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2075,7 +2098,7 @@
   },
   {
     "Id": 180064,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索エリア20をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2092,7 +2115,7 @@
   },
   {
     "Id": 180065,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2109,7 +2132,7 @@
   },
   {
     "Id": 180066,
-    "Title": null,
+    "Title": "",
     "Description": "VIPランクウィークリー報酬を受け取る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2126,7 +2149,7 @@
   },
   {
     "Id": 180067,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールの強化を10回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2143,7 +2166,7 @@
   },
   {
     "Id": 180068,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールのランクアップを1回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2160,7 +2183,7 @@
   },
   {
     "Id": 180069,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの戦術演習に5回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 16,
@@ -2177,7 +2200,7 @@
   },
   {
     "Id": 180070,
-    "Title": null,
+    "Title": "",
     "Description": "7日目の7Days初心者ミッションをクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2194,7 +2217,7 @@
   },
   {
     "Id": 180071,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2211,7 +2234,7 @@
   },
   {
     "Id": 180072,
-    "Title": null,
+    "Title": "",
     "Description": "メモリーを3つ獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2228,7 +2251,7 @@
   },
   {
     "Id": 180073,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのタイプの学園レベルの強化を5回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2245,7 +2268,7 @@
   },
   {
     "Id": 180074,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの属性の学園レベルの強化を5回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2262,7 +2285,7 @@
   },
   {
     "Id": 180075,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの称号をセットする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2279,7 +2302,7 @@
   },
   {
     "Id": 180076,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールの強化を30回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2296,7 +2319,7 @@
   },
   {
     "Id": 180077,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールのランクアップを3回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2313,7 +2336,7 @@
   },
   {
     "Id": 180078,
-    "Title": null,
+    "Title": "",
     "Description": "サークルガチャを10回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2330,7 +2353,7 @@
   },
   {
     "Id": 180079,
-    "Title": null,
+    "Title": "",
     "Description": "サークル交換所でアイテムを5回購入する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 17,
@@ -2347,7 +2370,7 @@
   },
   {
     "Id": 180080,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 21,
@@ -2355,8 +2378,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2364,7 +2393,7 @@
   },
   {
     "Id": 180081,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 21,
@@ -2372,8 +2401,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2381,7 +2416,7 @@
   },
   {
     "Id": 180082,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 21,
@@ -2389,8 +2424,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2398,7 +2439,7 @@
   },
   {
     "Id": 180083,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 21,
@@ -2406,8 +2447,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2415,7 +2462,7 @@
   },
   {
     "Id": 180084,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 21,
@@ -2423,8 +2470,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2432,7 +2485,7 @@
   },
   {
     "Id": 180085,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「初夢に昇るソレイユ」のクエストを[:param]回クリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 21,
@@ -2440,8 +2493,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "SpecificClearedLocationCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2449,7 +2508,7 @@
   },
   {
     "Id": 180086,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 21,
@@ -2457,8 +2516,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2466,7 +2531,7 @@
   },
   {
     "Id": 180087,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「ラミちゃんのハァハァ初詣」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 21,
@@ -2474,8 +2539,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2483,7 +2554,7 @@
   },
   {
     "Id": 180088,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 22,
@@ -2491,8 +2562,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2500,7 +2577,7 @@
   },
   {
     "Id": 180089,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 22,
@@ -2508,8 +2585,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2517,7 +2600,7 @@
   },
   {
     "Id": 180090,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 22,
@@ -2525,8 +2608,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2534,7 +2623,7 @@
   },
   {
     "Id": 180091,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 22,
@@ -2542,8 +2631,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2551,7 +2646,7 @@
   },
   {
     "Id": 180092,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 22,
@@ -2559,8 +2654,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2568,7 +2669,7 @@
   },
   {
     "Id": 180093,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 22,
@@ -2576,8 +2677,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2585,7 +2692,7 @@
   },
   {
     "Id": 180094,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 22,
@@ -2593,8 +2700,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2602,7 +2715,7 @@
   },
   {
     "Id": 180095,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「ラミちゃんのハァハァ初詣」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 22,
@@ -2610,8 +2723,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2619,7 +2738,7 @@
   },
   {
     "Id": 180096,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 23,
@@ -2627,8 +2746,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2636,7 +2761,7 @@
   },
   {
     "Id": 180097,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 23,
@@ -2644,8 +2769,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2653,7 +2784,7 @@
   },
   {
     "Id": 180098,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 23,
@@ -2661,8 +2792,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2670,7 +2807,7 @@
   },
   {
     "Id": 180099,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 23,
@@ -2678,8 +2815,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2687,7 +2830,7 @@
   },
   {
     "Id": 180100,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「初夢に昇るソレイユ」前半HARD1-[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 23,
@@ -2695,8 +2838,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2704,7 +2853,7 @@
   },
   {
     "Id": 180101,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 23,
@@ -2712,8 +2861,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2721,7 +2876,7 @@
   },
   {
     "Id": 180102,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 23,
@@ -2729,8 +2884,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2738,7 +2899,7 @@
   },
   {
     "Id": 180103,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「ラミちゃんのハァハァ初詣」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 23,
@@ -2746,8 +2907,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2755,7 +2922,7 @@
   },
   {
     "Id": 180104,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 24,
@@ -2763,8 +2930,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2772,7 +2945,7 @@
   },
   {
     "Id": 180105,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 24,
@@ -2780,8 +2953,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2789,7 +2968,7 @@
   },
   {
     "Id": 180106,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 24,
@@ -2797,8 +2976,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2806,7 +2991,7 @@
   },
   {
     "Id": 180107,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 24,
@@ -2814,8 +2999,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2823,7 +3014,7 @@
   },
   {
     "Id": 180108,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 24,
@@ -2831,8 +3022,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2840,7 +3037,7 @@
   },
   {
     "Id": 180109,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「初夢に昇るソレイユ」前半HARD1-[:param]をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 24,
@@ -2848,8 +3045,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2857,7 +3060,7 @@
   },
   {
     "Id": 180110,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの学園レベルの強化を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 24,
@@ -2865,8 +3068,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "SchoolLevelEnhanceCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2874,7 +3083,7 @@
   },
   {
     "Id": 180111,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「ラミちゃんのハァハァ初詣」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 24,
@@ -2882,8 +3091,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2891,7 +3106,7 @@
   },
   {
     "Id": 180112,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 25,
@@ -2899,8 +3114,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2908,7 +3129,7 @@
   },
   {
     "Id": 180113,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 25,
@@ -2916,8 +3137,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2925,7 +3152,7 @@
   },
   {
     "Id": 180114,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 25,
@@ -2933,8 +3160,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2942,7 +3175,7 @@
   },
   {
     "Id": 180115,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 25,
@@ -2950,8 +3183,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2959,7 +3198,7 @@
   },
   {
     "Id": 180116,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 25,
@@ -2967,8 +3206,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2976,7 +3221,7 @@
   },
   {
     "Id": 180117,
-    "Title": null,
+    "Title": "",
     "Description": "イベントチャレンジ「大吉ハッピーニューイヤー」STAGE03をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 25,
@@ -2984,8 +3229,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -2993,7 +3244,7 @@
   },
   {
     "Id": 180118,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 25,
@@ -3001,8 +3252,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3010,7 +3267,7 @@
   },
   {
     "Id": 180119,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「ラミちゃんのハァハァ初詣」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 25,
@@ -3018,8 +3275,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3027,7 +3290,7 @@
   },
   {
     "Id": 180120,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 26,
@@ -3035,8 +3298,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3044,7 +3313,7 @@
   },
   {
     "Id": 180121,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 26,
@@ -3052,8 +3321,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3061,7 +3336,7 @@
   },
   {
     "Id": 180122,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 26,
@@ -3069,8 +3344,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3078,7 +3359,7 @@
   },
   {
     "Id": 180123,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 26,
@@ -3086,8 +3367,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3095,7 +3382,7 @@
   },
   {
     "Id": 180124,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターの限界突破を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 26,
@@ -3103,8 +3390,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "OverLimitCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3112,7 +3405,7 @@
   },
   {
     "Id": 180125,
-    "Title": null,
+    "Title": "",
     "Description": "イベントチャレンジ「大吉ハッピーニューイヤー」STAGE05をクリアする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 26,
@@ -3120,8 +3413,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3129,7 +3428,7 @@
   },
   {
     "Id": 180126,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールの強化を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 26,
@@ -3137,8 +3436,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "ModuleEnhanceCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3146,7 +3451,7 @@
   },
   {
     "Id": 180127,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「ラミちゃんのハァハァ初詣」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 26,
@@ -3154,8 +3459,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3163,7 +3474,7 @@
   },
   {
     "Id": 180128,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 27,
@@ -3171,8 +3482,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3180,7 +3497,7 @@
   },
   {
     "Id": 180129,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 27,
@@ -3188,8 +3505,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3197,7 +3520,7 @@
   },
   {
     "Id": 180130,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 27,
@@ -3205,8 +3528,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3214,7 +3543,7 @@
   },
   {
     "Id": 180131,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 27,
@@ -3222,8 +3551,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3231,7 +3566,7 @@
   },
   {
     "Id": 180132,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 27,
@@ -3239,8 +3574,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3248,7 +3589,7 @@
   },
   {
     "Id": 180133,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 27,
@@ -3256,8 +3597,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3265,7 +3612,7 @@
   },
   {
     "Id": 180134,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールのランクアップを[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 27,
@@ -3273,8 +3620,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "ModuleRankupCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3282,7 +3635,7 @@
   },
   {
     "Id": 180135,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「ラミちゃんのハァハァ初詣」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 27,
@@ -3290,8 +3643,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -3299,7 +3658,7 @@
   },
   {
     "Id": 180136,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 31,
@@ -3316,7 +3675,7 @@
   },
   {
     "Id": 180137,
-    "Title": null,
+    "Title": "",
     "Description": "学園スポットで3回デートを行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 31,
@@ -3333,7 +3692,7 @@
   },
   {
     "Id": 180138,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 31,
@@ -3350,7 +3709,7 @@
   },
   {
     "Id": 180139,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレベルを[:param]にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 31,
@@ -3367,7 +3726,7 @@
   },
   {
     "Id": 180140,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 31,
@@ -3384,7 +3743,7 @@
   },
   {
     "Id": 180141,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 31,
@@ -3401,7 +3760,7 @@
   },
   {
     "Id": 180142,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 32,
@@ -3418,7 +3777,7 @@
   },
   {
     "Id": 180143,
-    "Title": null,
+    "Title": "",
     "Description": "「SSR確定チケットガチャ」を引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 32,
@@ -3435,7 +3794,7 @@
   },
   {
     "Id": 180144,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 32,
@@ -3452,7 +3811,7 @@
   },
   {
     "Id": 180145,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 32,
@@ -3469,7 +3828,7 @@
   },
   {
     "Id": 180146,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 32,
@@ -3486,7 +3845,7 @@
   },
   {
     "Id": 180147,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 32,
@@ -3503,7 +3862,7 @@
   },
   {
     "Id": 180148,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 33,
@@ -3520,7 +3879,7 @@
   },
   {
     "Id": 180149,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 33,
@@ -3537,7 +3896,7 @@
   },
   {
     "Id": 180150,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 33,
@@ -3554,7 +3913,7 @@
   },
   {
     "Id": 180151,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 33,
@@ -3571,7 +3930,7 @@
   },
   {
     "Id": 180152,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 33,
@@ -3588,7 +3947,7 @@
   },
   {
     "Id": 180153,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 33,
@@ -3605,7 +3964,7 @@
   },
   {
     "Id": 180154,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 34,
@@ -3622,7 +3981,7 @@
   },
   {
     "Id": 180155,
-    "Title": null,
+    "Title": "",
     "Description": "学園スポットで10回デートを行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 34,
@@ -3639,7 +3998,7 @@
   },
   {
     "Id": 180156,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 34,
@@ -3656,7 +4015,7 @@
   },
   {
     "Id": 180157,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの学園レベルの強化を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 34,
@@ -3673,7 +4032,7 @@
   },
   {
     "Id": 180158,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 34,
@@ -3690,7 +4049,7 @@
   },
   {
     "Id": 180159,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 34,
@@ -3707,7 +4066,7 @@
   },
   {
     "Id": 180160,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 35,
@@ -3724,7 +4083,7 @@
   },
   {
     "Id": 180161,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 35,
@@ -3741,7 +4100,7 @@
   },
   {
     "Id": 180162,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 35,
@@ -3758,7 +4117,7 @@
   },
   {
     "Id": 180163,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレベルを[:param]にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 35,
@@ -3775,7 +4134,7 @@
   },
   {
     "Id": 180164,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 35,
@@ -3792,7 +4151,7 @@
   },
   {
     "Id": 180165,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 35,
@@ -3809,7 +4168,7 @@
   },
   {
     "Id": 180166,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 36,
@@ -3826,7 +4185,7 @@
   },
   {
     "Id": 180167,
-    "Title": null,
+    "Title": "",
     "Description": "学園スポットで15回デートを行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 36,
@@ -3843,7 +4202,7 @@
   },
   {
     "Id": 180168,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 36,
@@ -3860,7 +4219,7 @@
   },
   {
     "Id": 180169,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレベルを[:param]にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 36,
@@ -3877,7 +4236,7 @@
   },
   {
     "Id": 180170,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 36,
@@ -3894,7 +4253,7 @@
   },
   {
     "Id": 180171,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 36,
@@ -3911,7 +4270,7 @@
   },
   {
     "Id": 180172,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 37,
@@ -3928,7 +4287,7 @@
   },
   {
     "Id": 180173,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 37,
@@ -3945,7 +4304,7 @@
   },
   {
     "Id": 180174,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 37,
@@ -3962,7 +4321,7 @@
   },
   {
     "Id": 180175,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの生徒のレベルを[:param]にする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 37,
@@ -3979,7 +4338,7 @@
   },
   {
     "Id": 180176,
-    "Title": null,
+    "Title": "",
     "Description": "指揮官ランク[:param]を達成",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 37,
@@ -3996,7 +4355,7 @@
   },
   {
     "Id": 180177,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールのランクアップを[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 37,
@@ -4013,7 +4372,7 @@
   },
   {
     "Id": 180178,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 41,
@@ -4021,8 +4380,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4030,7 +4395,7 @@
   },
   {
     "Id": 180179,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 41,
@@ -4038,8 +4403,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4047,7 +4418,7 @@
   },
   {
     "Id": 180180,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 41,
@@ -4055,8 +4426,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4064,7 +4441,7 @@
   },
   {
     "Id": 180181,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 41,
@@ -4072,8 +4449,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4081,7 +4464,7 @@
   },
   {
     "Id": 180182,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 41,
@@ -4089,8 +4472,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4098,7 +4487,7 @@
   },
   {
     "Id": 180183,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 41,
@@ -4106,8 +4495,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4115,7 +4510,7 @@
   },
   {
     "Id": 180184,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 42,
@@ -4123,8 +4518,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4132,7 +4533,7 @@
   },
   {
     "Id": 180185,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 42,
@@ -4140,8 +4541,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4149,7 +4556,7 @@
   },
   {
     "Id": 180186,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 42,
@@ -4157,8 +4564,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4166,7 +4579,7 @@
   },
   {
     "Id": 180187,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 42,
@@ -4174,8 +4587,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4183,7 +4602,7 @@
   },
   {
     "Id": 180188,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 42,
@@ -4191,8 +4610,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4200,7 +4625,7 @@
   },
   {
     "Id": 180189,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 42,
@@ -4208,8 +4633,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4217,7 +4648,7 @@
   },
   {
     "Id": 180190,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 42,
@@ -4225,8 +4656,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4234,7 +4671,7 @@
   },
   {
     "Id": 180191,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 43,
@@ -4242,8 +4679,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4251,7 +4694,7 @@
   },
   {
     "Id": 180192,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 43,
@@ -4259,8 +4702,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4268,7 +4717,7 @@
   },
   {
     "Id": 180193,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 43,
@@ -4276,8 +4725,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4285,7 +4740,7 @@
   },
   {
     "Id": 180194,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 43,
@@ -4293,8 +4748,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4302,7 +4763,7 @@
   },
   {
     "Id": 180195,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 43,
@@ -4310,8 +4771,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4319,7 +4786,7 @@
   },
   {
     "Id": 180196,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 43,
@@ -4327,8 +4794,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4336,7 +4809,7 @@
   },
   {
     "Id": 180197,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 43,
@@ -4344,8 +4817,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4353,7 +4832,7 @@
   },
   {
     "Id": 180198,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 44,
@@ -4361,8 +4840,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4370,7 +4855,7 @@
   },
   {
     "Id": 180199,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 44,
@@ -4378,8 +4863,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4387,7 +4878,7 @@
   },
   {
     "Id": 180200,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 44,
@@ -4395,8 +4886,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4404,7 +4901,7 @@
   },
   {
     "Id": 180201,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 44,
@@ -4412,8 +4909,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4421,7 +4924,7 @@
   },
   {
     "Id": 180202,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 44,
@@ -4429,8 +4932,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4438,7 +4947,7 @@
   },
   {
     "Id": 180203,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 44,
@@ -4446,8 +4955,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4455,7 +4970,7 @@
   },
   {
     "Id": 180204,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 44,
@@ -4463,8 +4978,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4472,7 +4993,7 @@
   },
   {
     "Id": 180205,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 45,
@@ -4480,8 +5001,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4489,7 +5016,7 @@
   },
   {
     "Id": 180206,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 45,
@@ -4497,8 +5024,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4506,7 +5039,7 @@
   },
   {
     "Id": 180207,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 45,
@@ -4514,8 +5047,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4523,7 +5062,7 @@
   },
   {
     "Id": 180208,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 45,
@@ -4531,8 +5070,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4540,7 +5085,7 @@
   },
   {
     "Id": 180209,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 45,
@@ -4548,8 +5093,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4557,7 +5108,7 @@
   },
   {
     "Id": 180210,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 45,
@@ -4565,8 +5116,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4574,7 +5131,7 @@
   },
   {
     "Id": 180211,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 45,
@@ -4582,8 +5139,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4591,7 +5154,7 @@
   },
   {
     "Id": 180212,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 46,
@@ -4599,8 +5162,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4608,7 +5177,7 @@
   },
   {
     "Id": 180213,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 46,
@@ -4616,8 +5185,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4625,7 +5200,7 @@
   },
   {
     "Id": 180214,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 46,
@@ -4633,8 +5208,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4642,7 +5223,7 @@
   },
   {
     "Id": 180215,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 46,
@@ -4650,8 +5231,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4659,7 +5246,7 @@
   },
   {
     "Id": 180216,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 46,
@@ -4667,8 +5254,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4676,7 +5269,7 @@
   },
   {
     "Id": 180217,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 46,
@@ -4684,8 +5277,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4693,7 +5292,7 @@
   },
   {
     "Id": 180218,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールの強化を10回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 46,
@@ -4701,8 +5300,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "ModuleEnhanceCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4710,7 +5315,7 @@
   },
   {
     "Id": 180219,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 47,
@@ -4718,8 +5323,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4727,7 +5338,7 @@
   },
   {
     "Id": 180220,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 47,
@@ -4735,8 +5346,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4744,7 +5361,7 @@
   },
   {
     "Id": 180221,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 47,
@@ -4752,8 +5369,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4761,7 +5384,7 @@
   },
   {
     "Id": 180222,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 47,
@@ -4769,8 +5392,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4778,7 +5407,7 @@
   },
   {
     "Id": 180223,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 47,
@@ -4786,8 +5415,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4795,7 +5430,7 @@
   },
   {
     "Id": 180224,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 47,
@@ -4803,8 +5438,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4812,7 +5453,7 @@
   },
   {
     "Id": 180225,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールのランクアップを[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 47,
@@ -4820,8 +5461,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "ModuleRankupCount",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4829,7 +5476,7 @@
   },
   {
     "Id": 180226,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 51,
@@ -4837,8 +5484,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4846,7 +5499,7 @@
   },
   {
     "Id": 180227,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 51,
@@ -4854,8 +5507,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4863,7 +5522,7 @@
   },
   {
     "Id": 180228,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 51,
@@ -4871,8 +5530,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4880,7 +5545,7 @@
   },
   {
     "Id": 180229,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 51,
@@ -4888,8 +5553,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4897,7 +5568,7 @@
   },
   {
     "Id": 180231,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 51,
@@ -4905,8 +5576,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4914,7 +5591,7 @@
   },
   {
     "Id": 180232,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 51,
@@ -4922,8 +5599,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PlayedQuestCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 8,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4931,7 +5614,7 @@
   },
   {
     "Id": 180233,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 51,
@@ -4939,8 +5622,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4948,7 +5637,7 @@
   },
   {
     "Id": 180234,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「海岸何キロ走れますか？」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 51,
@@ -4956,8 +5645,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4965,7 +5660,7 @@
   },
   {
     "Id": 180235,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 52,
@@ -4973,8 +5668,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4982,7 +5683,7 @@
   },
   {
     "Id": 180236,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 52,
@@ -4990,8 +5691,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -4999,7 +5706,7 @@
   },
   {
     "Id": 180237,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 52,
@@ -5007,8 +5714,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5016,7 +5729,7 @@
   },
   {
     "Id": 180238,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 52,
@@ -5024,8 +5737,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5033,7 +5752,7 @@
   },
   {
     "Id": 180239,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 52,
@@ -5041,8 +5760,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5050,7 +5775,7 @@
   },
   {
     "Id": 180240,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 52,
@@ -5058,8 +5783,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5067,7 +5798,7 @@
   },
   {
     "Id": 180241,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 52,
@@ -5075,8 +5806,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5084,7 +5821,7 @@
   },
   {
     "Id": 180242,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「海岸何キロ走れますか？」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 52,
@@ -5092,8 +5829,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5101,7 +5844,7 @@
   },
   {
     "Id": 180243,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 53,
@@ -5109,8 +5852,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5118,7 +5867,7 @@
   },
   {
     "Id": 180244,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 53,
@@ -5126,8 +5875,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5135,7 +5890,7 @@
   },
   {
     "Id": 180245,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 53,
@@ -5143,8 +5898,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5152,7 +5913,7 @@
   },
   {
     "Id": 180246,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 53,
@@ -5160,8 +5921,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5169,7 +5936,7 @@
   },
   {
     "Id": 180248,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 53,
@@ -5177,8 +5944,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "PlayedQuestCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 8,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5186,7 +5959,7 @@
   },
   {
     "Id": 180249,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 53,
@@ -5194,8 +5967,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5203,7 +5982,7 @@
   },
   {
     "Id": 180250,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 53,
@@ -5211,8 +5990,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5220,7 +6005,7 @@
   },
   {
     "Id": 180251,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「海岸何キロ走れますか？」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 53,
@@ -5228,8 +6013,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5237,7 +6028,7 @@
   },
   {
     "Id": 180252,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 54,
@@ -5245,8 +6036,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5254,7 +6051,7 @@
   },
   {
     "Id": 180253,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 54,
@@ -5262,8 +6059,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5271,7 +6074,7 @@
   },
   {
     "Id": 180254,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 54,
@@ -5279,8 +6082,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5288,7 +6097,7 @@
   },
   {
     "Id": 180255,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 54,
@@ -5296,8 +6105,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5305,7 +6120,7 @@
   },
   {
     "Id": 180256,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 54,
@@ -5313,8 +6128,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5322,7 +6143,7 @@
   },
   {
     "Id": 180257,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 54,
@@ -5330,8 +6151,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PlayedQuestCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 8,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5339,7 +6166,7 @@
   },
   {
     "Id": 180258,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの学園レベルの強化を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 54,
@@ -5347,8 +6174,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "SchoolLevelEnhanceCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 20,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5356,7 +6189,7 @@
   },
   {
     "Id": 180259,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「海岸何キロ走れますか？」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 54,
@@ -5364,8 +6197,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5373,7 +6212,7 @@
   },
   {
     "Id": 180261,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 55,
@@ -5381,8 +6220,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5390,7 +6235,7 @@
   },
   {
     "Id": 180262,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 55,
@@ -5398,8 +6243,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5407,7 +6258,7 @@
   },
   {
     "Id": 180263,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 55,
@@ -5415,8 +6266,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5424,7 +6281,7 @@
   },
   {
     "Id": 180264,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 55,
@@ -5432,8 +6289,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5441,7 +6304,7 @@
   },
   {
     "Id": 180265,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 55,
@@ -5449,8 +6312,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5458,7 +6327,7 @@
   },
   {
     "Id": 180266,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 55,
@@ -5466,8 +6335,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PlayedQuestCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 8,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5475,7 +6350,7 @@
   },
   {
     "Id": 180267,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 55,
@@ -5483,8 +6358,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5492,7 +6373,7 @@
   },
   {
     "Id": 180268,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「海岸何キロ走れますか？」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 55,
@@ -5500,8 +6381,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5509,7 +6396,7 @@
   },
   {
     "Id": 180269,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 56,
@@ -5517,8 +6404,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5526,7 +6419,7 @@
   },
   {
     "Id": 180270,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 56,
@@ -5534,8 +6427,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5543,7 +6442,7 @@
   },
   {
     "Id": 180271,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 56,
@@ -5551,8 +6450,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5560,7 +6465,7 @@
   },
   {
     "Id": 180272,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 56,
@@ -5568,8 +6473,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5577,7 +6488,7 @@
   },
   {
     "Id": 180273,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターの限界突破を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 56,
@@ -5585,8 +6496,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "OverLimitCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5594,7 +6511,7 @@
   },
   {
     "Id": 180274,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのクエストに[:param]回出撃する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 56,
@@ -5602,8 +6519,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PlayedQuestCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 8,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5611,7 +6534,7 @@
   },
   {
     "Id": 180275,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールの強化を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 56,
@@ -5619,8 +6542,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "ModuleEnhanceCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5628,7 +6557,7 @@
   },
   {
     "Id": 180276,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「海岸何キロ走れますか？」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 56,
@@ -5636,8 +6565,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5645,7 +6580,7 @@
   },
   {
     "Id": 180277,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 57,
@@ -5653,8 +6588,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5662,7 +6603,7 @@
   },
   {
     "Id": 180278,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 57,
@@ -5670,8 +6611,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5679,7 +6626,7 @@
   },
   {
     "Id": 180279,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 57,
@@ -5687,8 +6634,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5696,7 +6649,7 @@
   },
   {
     "Id": 180280,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 57,
@@ -5704,8 +6657,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5713,7 +6672,7 @@
   },
   {
     "Id": 180281,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 57,
@@ -5721,8 +6680,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5730,7 +6695,7 @@
   },
   {
     "Id": 180282,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 57,
@@ -5738,8 +6703,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5747,7 +6718,7 @@
   },
   {
     "Id": 180283,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールのランクアップを[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 57,
@@ -5755,8 +6726,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "ModuleRankupCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5764,7 +6741,7 @@
   },
   {
     "Id": 180284,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム「海岸何キロ走れますか？」を[:param]回チャレンジする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 57,
@@ -5772,8 +6749,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedMiniGameCount",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5781,7 +6764,7 @@
   },
   {
     "Id": 180291,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 61,
@@ -5789,8 +6772,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5798,7 +6787,7 @@
   },
   {
     "Id": 180292,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 61,
@@ -5806,8 +6795,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5815,7 +6810,7 @@
   },
   {
     "Id": 180293,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 61,
@@ -5823,8 +6818,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5832,7 +6833,7 @@
   },
   {
     "Id": 180294,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 61,
@@ -5840,8 +6841,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5849,7 +6856,7 @@
   },
   {
     "Id": 180295,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 61,
@@ -5857,8 +6864,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5866,7 +6879,7 @@
   },
   {
     "Id": 180296,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 61,
@@ -5874,8 +6887,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5883,7 +6902,7 @@
   },
   {
     "Id": 180297,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 61,
@@ -5891,8 +6910,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5900,7 +6925,7 @@
   },
   {
     "Id": 180298,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「自由への意志」に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 61,
@@ -5908,8 +6933,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 36,
     "TargetId": 43,
     "QuestPassMasterId": null,
@@ -5917,7 +6948,7 @@
   },
   {
     "Id": 180301,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 62,
@@ -5925,8 +6956,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5934,7 +6971,7 @@
   },
   {
     "Id": 180302,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 62,
@@ -5942,8 +6979,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5951,7 +6994,7 @@
   },
   {
     "Id": 180303,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 62,
@@ -5959,8 +7002,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5968,7 +7017,7 @@
   },
   {
     "Id": 180304,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 62,
@@ -5976,8 +7025,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -5985,7 +7040,7 @@
   },
   {
     "Id": 180305,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 62,
@@ -5993,8 +7048,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6002,7 +7063,7 @@
   },
   {
     "Id": 180306,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 62,
@@ -6010,8 +7071,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6019,7 +7086,7 @@
   },
   {
     "Id": 180307,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 62,
@@ -6027,8 +7094,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6036,7 +7109,7 @@
   },
   {
     "Id": 180308,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「自由への意志」に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 62,
@@ -6044,8 +7117,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 36,
     "TargetId": 43,
     "QuestPassMasterId": null,
@@ -6053,7 +7132,7 @@
   },
   {
     "Id": 180311,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 63,
@@ -6061,8 +7140,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6070,7 +7155,7 @@
   },
   {
     "Id": 180312,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 63,
@@ -6078,8 +7163,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6087,7 +7178,7 @@
   },
   {
     "Id": 180313,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 63,
@@ -6095,8 +7186,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6104,7 +7201,7 @@
   },
   {
     "Id": 180314,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 63,
@@ -6112,8 +7209,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6121,7 +7224,7 @@
   },
   {
     "Id": 180315,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 63,
@@ -6129,8 +7232,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6138,7 +7247,7 @@
   },
   {
     "Id": 180316,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 63,
@@ -6146,8 +7255,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6155,7 +7270,7 @@
   },
   {
     "Id": 180317,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 63,
@@ -6163,8 +7278,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6172,7 +7293,7 @@
   },
   {
     "Id": 180318,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「自由への意志」に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 63,
@@ -6180,8 +7301,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 36,
     "TargetId": 43,
     "QuestPassMasterId": null,
@@ -6189,7 +7316,7 @@
   },
   {
     "Id": 180321,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 64,
@@ -6197,8 +7324,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6206,7 +7339,7 @@
   },
   {
     "Id": 180322,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 64,
@@ -6214,8 +7347,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6223,7 +7362,7 @@
   },
   {
     "Id": 180323,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 64,
@@ -6231,8 +7370,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6240,7 +7385,7 @@
   },
   {
     "Id": 180324,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 64,
@@ -6248,8 +7393,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6257,7 +7408,7 @@
   },
   {
     "Id": 180325,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 64,
@@ -6265,8 +7416,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6274,7 +7431,7 @@
   },
   {
     "Id": 180326,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「自由への意志」に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 64,
@@ -6282,8 +7439,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 36,
     "TargetId": 43,
     "QuestPassMasterId": null,
@@ -6291,7 +7454,7 @@
   },
   {
     "Id": 180327,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかの学園レベルの強化を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 64,
@@ -6299,8 +7462,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "SchoolLevelEnhanceCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 20,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6308,7 +7477,7 @@
   },
   {
     "Id": 180328,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「ザルトゥーム総力戦」に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 64,
@@ -6316,16 +7485,22 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedEventGroupCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
-    "JumpType": 40,
-    "TargetId": 44,
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
+    "JumpType": null,
+    "TargetId": null,
     "QuestPassMasterId": null,
     "ReceiveEndDate": null
   },
   {
     "Id": 180331,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 65,
@@ -6333,8 +7508,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6342,7 +7523,7 @@
   },
   {
     "Id": 180332,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 65,
@@ -6350,8 +7531,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6359,7 +7546,7 @@
   },
   {
     "Id": 180333,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 65,
@@ -6367,8 +7554,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6376,7 +7569,7 @@
   },
   {
     "Id": 180334,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 65,
@@ -6384,8 +7577,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6393,7 +7592,7 @@
   },
   {
     "Id": 180335,
-    "Title": null,
+    "Title": "",
     "Description": "課外活動を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 65,
@@ -6401,8 +7600,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "VolunteerCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 17,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6410,7 +7615,7 @@
   },
   {
     "Id": 180336,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 65,
@@ -6418,8 +7623,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6427,7 +7638,7 @@
   },
   {
     "Id": 180337,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 65,
@@ -6435,8 +7646,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6444,7 +7661,7 @@
   },
   {
     "Id": 180338,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「ザルトゥーム総力戦」に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 65,
@@ -6452,8 +7669,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedEventGroupCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 40,
     "TargetId": 44,
     "QuestPassMasterId": null,
@@ -6461,7 +7684,7 @@
   },
   {
     "Id": 180341,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 66,
@@ -6469,8 +7692,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6478,7 +7707,7 @@
   },
   {
     "Id": 180342,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 66,
@@ -6486,8 +7715,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6495,7 +7730,7 @@
   },
   {
     "Id": 180343,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 66,
@@ -6503,8 +7738,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6512,7 +7753,7 @@
   },
   {
     "Id": 180344,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 66,
@@ -6520,8 +7761,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6529,7 +7776,7 @@
   },
   {
     "Id": 180345,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「ザルトゥーム総力戦」に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 66,
@@ -6537,8 +7784,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedEventGroupCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 40,
     "TargetId": 44,
     "QuestPassMasterId": null,
@@ -6546,7 +7799,7 @@
   },
   {
     "Id": 180346,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールの強化を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 66,
@@ -6554,8 +7807,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "ModuleEnhanceCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6563,7 +7822,7 @@
   },
   {
     "Id": 180347,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールのランクアップを[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 66,
@@ -6571,8 +7830,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "ModuleRankupCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6580,7 +7845,7 @@
   },
   {
     "Id": 180348,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターの限界突破を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 66,
@@ -6588,8 +7853,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "OverLimitCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6597,7 +7868,7 @@
   },
   {
     "Id": 180351,
-    "Title": null,
+    "Title": "",
     "Description": "ゲームに[:param]日ログインする",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 67,
@@ -6605,8 +7876,14 @@
     "Order": 1,
     "Category": "Gradual",
     "ConditionType": "LoggedInDaysCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6614,7 +7891,7 @@
   },
   {
     "Id": 180352,
-    "Title": null,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 67,
@@ -6622,8 +7899,14 @@
     "Order": 2,
     "Category": "Gradual",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6631,7 +7914,7 @@
   },
   {
     "Id": 180353,
-    "Title": null,
+    "Title": "",
     "Description": "採掘で[:param]分の報酬を獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 67,
@@ -6639,8 +7922,14 @@
     "Order": 3,
     "Category": "Gradual",
     "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 18,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6648,7 +7937,7 @@
   },
   {
     "Id": 180354,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのガチャを[:param]回引く",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 67,
@@ -6656,8 +7945,14 @@
     "Order": 4,
     "Category": "Gradual",
     "ConditionType": "GachaCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 2,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6665,7 +7960,7 @@
   },
   {
     "Id": 180355,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのキャラクターにプレゼントを[:param]個送る",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 67,
@@ -6673,8 +7968,14 @@
     "Order": 5,
     "Category": "Gradual",
     "ConditionType": "PresentForCharacterCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 26,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6682,7 +7983,7 @@
   },
   {
     "Id": 180356,
-    "Title": null,
+    "Title": "",
     "Description": "戦術演習に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 67,
@@ -6690,8 +7991,14 @@
     "Order": 6,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6699,7 +8006,7 @@
   },
   {
     "Id": 180357,
-    "Title": null,
+    "Title": "",
     "Description": "イベント「ザルトゥーム総力戦」に[:param]回挑戦する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 67,
@@ -6707,8 +8014,14 @@
     "Order": 7,
     "Category": "Gradual",
     "ConditionType": "SpecificPlayedEventGroupCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 40,
     "TargetId": 44,
     "QuestPassMasterId": null,
@@ -6716,7 +8029,7 @@
   },
   {
     "Id": 180358,
-    "Title": null,
+    "Title": "",
     "Description": "いずれかのモジュールのランクアップを[:param]回行う",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": 67,
@@ -6724,8 +8037,14 @@
     "Order": 8,
     "Category": "Gradual",
     "ConditionType": "ModuleRankupCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": 7,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6733,7 +8052,7 @@
   },
   {
     "Id": 190001,
-    "Title": null,
+    "Title": "",
     "Description": "初心者ミッションポイントを[:param]獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -6750,7 +8069,7 @@
   },
   {
     "Id": 190002,
-    "Title": null,
+    "Title": "",
     "Description": "謹賀新年ミッションポイントを[:param]獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -6758,8 +8077,14 @@
     "Order": 1,
     "Category": "GradualMissionPoint",
     "ConditionType": "MissionPoint",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6767,7 +8092,7 @@
   },
   {
     "Id": 190003,
-    "Title": null,
+    "Title": "",
     "Description": "モリモリブートキャンプミッションポイントを[:param]獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -6784,7 +8109,7 @@
   },
   {
     "Id": 190004,
-    "Title": null,
+    "Title": "",
     "Description": "GW7DAYSミッションポイントを[:param]獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -6792,8 +8117,14 @@
     "Order": 1,
     "Category": "GradualMissionPoint",
     "ConditionType": "MissionPoint",
-    "StartDate": "2026-05-02T05:00:00+00:00",
-    "EndDate": "2026-05-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-02T05:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-16T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6801,7 +8132,7 @@
   },
   {
     "Id": 190005,
-    "Title": null,
+    "Title": "",
     "Description": "ミニゲーム7DAYSミッションポイントを[:param]獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -6809,8 +8140,14 @@
     "Order": 1,
     "Category": "GradualMissionPoint",
     "ConditionType": "MissionPoint",
-    "StartDate": "2026-07-21T12:00:00+00:00",
-    "EndDate": "2026-08-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-21T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-11T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
@@ -6818,7 +8155,7 @@
   },
   {
     "Id": 190006,
-    "Title": null,
+    "Title": "",
     "Description": "1st ANIV.7DAYSミッションポイントを[:param]獲得する",
     "EventGroupMasterId": null,
     "GradualMissionMasterId": null,
@@ -6826,385 +8163,485 @@
     "Order": 1,
     "Category": "GradualMissionPoint",
     "ConditionType": "MissionPoint",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-01T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
     "ReceiveEndDate": null
   },
   {
-    "Id": 210036,
-    "Title": null,
+    "Id": 200015,
+    "Title": "",
+    "Description": "サークル対抗制圧戦[前半]を[:param]回クリアする",
+    "EventGroupMasterId": 53,
+    "GradualMissionMasterId": null,
+    "GradualMissionGroupMasterId": null,
+    "Order": 1,
+    "Category": "EventGoal",
+    "ConditionType": "SpecificClearedLocationCount",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-11T04:59:59+00:00",
+      540
+    ],
+    "JumpType": null,
+    "TargetId": null,
+    "QuestPassMasterId": null,
+    "ReceiveEndDate": [
+      "2026-12-18T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 200016,
+    "Title": "",
+    "Description": "サークル対抗制圧戦[後半]を[:param]回挑戦する",
+    "EventGroupMasterId": 53,
+    "GradualMissionMasterId": null,
+    "GradualMissionGroupMasterId": null,
+    "Order": 1,
+    "Category": "EventGoal",
+    "ConditionType": "SpecificPlayedLocationCount",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-11T04:59:59+00:00",
+      540
+    ],
+    "JumpType": null,
+    "TargetId": null,
+    "QuestPassMasterId": null,
+    "ReceiveEndDate": [
+      "2026-12-18T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 210046,
+    "Title": "",
     "Description": "メイズ探索を[:param]回行う",
-    "EventGroupMasterId": 43,
+    "EventGroupMasterId": 52,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 1,
     "Category": "EventDaily",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-29T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-10-06T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 210037,
-    "Title": null,
-    "Description": "戦術演習に[:param]回挑戦する",
-    "EventGroupMasterId": 43,
+    "Id": 210047,
+    "Title": "",
+    "Description": "サークル対抗制圧戦に[:param]回参加する",
+    "EventGroupMasterId": 52,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 2,
     "Category": "EventDaily",
-    "ConditionType": "SpecificPlayedLocationCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-29T04:59:59+00:00",
-    "JumpType": 10,
+    "ConditionType": "SpecificPlayedEventCount",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-11T04:59:59+00:00",
+      540
+    ],
+    "JumpType": 30,
     "TargetId": null,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-10-06T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-18T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 210038,
-    "Title": null,
-    "Description": "採掘で[:param]分の報酬を獲得する",
-    "EventGroupMasterId": 43,
+    "Id": 210048,
+    "Title": "",
+    "Description": "戦術演習に[:param]回挑戦する",
+    "EventGroupMasterId": 52,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 3,
     "Category": "EventDaily",
-    "ConditionType": "LeavingTimeCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-29T04:59:59+00:00",
-    "JumpType": 18,
+    "ConditionType": "SpecificPlayedLocationCount",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
+    "JumpType": 10,
     "TargetId": null,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-10-06T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 210039,
-    "Title": null,
-    "Description": "いずれかのクエストに[:param]回挑戦する",
-    "EventGroupMasterId": 43,
+    "Id": 210049,
+    "Title": "",
+    "Description": "採掘で[:param]分の報酬を獲得する",
+    "EventGroupMasterId": 52,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 4,
     "Category": "EventDaily",
+    "ConditionType": "LeavingTimeCount",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
+    "JumpType": 18,
+    "TargetId": null,
+    "QuestPassMasterId": null,
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 210050,
+    "Title": "",
+    "Description": "いずれかのクエストに[:param]回挑戦する",
+    "EventGroupMasterId": 52,
+    "GradualMissionMasterId": null,
+    "GradualMissionGroupMasterId": null,
+    "Order": 5,
+    "Category": "EventDaily",
     "ConditionType": "PlayedQuestCount",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-29T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-10-06T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220074,
-    "Title": null,
-    "Description": "イベント「STRANGERS Ⅱ」NORMAL1-[:param]をクリアする",
-    "EventGroupMasterId": 20,
+    "Id": 220027,
+    "Title": "",
+    "Description": "イベント「STRANGERS Ⅰ」NORMAL1-[:param]をクリアする",
+    "EventGroupMasterId": 7,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 1,
     "Category": "EventGoal",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 31,
-    "TargetId": 1016,
+    "TargetId": 1006,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220075,
-    "Title": null,
-    "Description": "イベント「STRANGERS Ⅱ」HARD1-[:param]をクリアする",
-    "EventGroupMasterId": 20,
+    "Id": 220028,
+    "Title": "",
+    "Description": "イベント「STRANGERS Ⅰ」HARD1-[:param]をクリアする",
+    "EventGroupMasterId": 7,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 2,
     "Category": "EventGoal",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 31,
-    "TargetId": 1016,
+    "TargetId": 1006,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220076,
-    "Title": null,
-    "Description": "イベント「STRANGERS Ⅱ」NORMAL2-[:param]をクリアする",
-    "EventGroupMasterId": 20,
-    "GradualMissionMasterId": null,
-    "GradualMissionGroupMasterId": null,
-    "Order": 1,
-    "Category": "EventGoal",
-    "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
-    "JumpType": 31,
-    "TargetId": 1017,
-    "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
-  },
-  {
-    "Id": 220077,
-    "Title": null,
-    "Description": "イベント「STRANGERS Ⅱ」HARD2-[:param]をクリアする",
-    "EventGroupMasterId": 20,
-    "GradualMissionMasterId": null,
-    "GradualMissionGroupMasterId": null,
-    "Order": 2,
-    "Category": "EventGoal",
-    "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
-    "JumpType": 31,
-    "TargetId": 1017,
-    "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
-  },
-  {
-    "Id": 220078,
-    "Title": null,
-    "Description": "イベント「STRANGERS Ⅱ」NORMAL3-[:param]をクリアする",
-    "EventGroupMasterId": 20,
+    "Id": 220029,
+    "Title": "",
+    "Description": "イベント「STRANGERS Ⅰ」NORMAL2-[:param]をクリアする",
+    "EventGroupMasterId": 7,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 4,
     "Category": "EventGoal",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 31,
-    "TargetId": 1018,
+    "TargetId": 1007,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220079,
-    "Title": null,
-    "Description": "イベント「STRANGERS Ⅱ」HARD3-[:param]をクリアする",
-    "EventGroupMasterId": 20,
+    "Id": 220030,
+    "Title": "",
+    "Description": "イベント「STRANGERS Ⅰ」HARD2-[:param]をクリアする",
+    "EventGroupMasterId": 7,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 5,
     "Category": "EventGoal",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 31,
-    "TargetId": 1018,
+    "TargetId": 1007,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220082,
-    "Title": null,
-    "Description": "イベント「STRANGERS Ⅱ」チャレンジ後半",
-    "EventGroupMasterId": 20,
+    "Id": 220031,
+    "Title": "",
+    "Description": "イベント「STRANGERS Ⅰ」チャレンジ前半",
+    "EventGroupMasterId": 7,
+    "GradualMissionMasterId": null,
+    "GradualMissionGroupMasterId": null,
+    "Order": 3,
+    "Category": "EventGoal",
+    "ConditionType": "SpecificLocationStageClear",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-08T04:59:59+00:00",
+      540
+    ],
+    "JumpType": 31,
+    "TargetId": 2006,
+    "QuestPassMasterId": null,
+    "ReceiveEndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 220032,
+    "Title": "",
+    "Description": "イベント「STRANGERS Ⅰ」チャレンジ後半",
+    "EventGroupMasterId": 7,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 6,
     "Category": "EventGoal",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 31,
-    "TargetId": 2019,
+    "TargetId": 2007,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220083,
-    "Title": null,
-    "Description": "イベント期間中にメイズ探索を[:param]回行う",
-    "EventGroupMasterId": 20,
-    "GradualMissionMasterId": null,
-    "GradualMissionGroupMasterId": null,
-    "Order": 7,
-    "Category": "EventGoal",
-    "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
-    "JumpType": 9,
-    "TargetId": null,
-    "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
-  },
-  {
-    "Id": 220084,
-    "Title": null,
-    "Description": "イベント期間中にゲームに[:param]日ログインする",
-    "EventGroupMasterId": 20,
-    "GradualMissionMasterId": null,
-    "GradualMissionGroupMasterId": null,
-    "Order": 8,
-    "Category": "EventGoal",
-    "ConditionType": "LoggedInOnceDay",
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
-    "JumpType": null,
-    "TargetId": null,
-    "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
-  },
-  {
-    "Id": 220167,
-    "Title": null,
-    "Description": "イベント「WORKING!!!!」NORMAL1-[:param]をクリアする",
-    "EventGroupMasterId": 42,
-    "GradualMissionMasterId": null,
-    "GradualMissionGroupMasterId": null,
-    "Order": 1,
-    "Category": "EventGoal",
-    "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
-    "JumpType": 31,
-    "TargetId": 1036,
-    "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
-  },
-  {
-    "Id": 220168,
-    "Title": null,
-    "Description": "イベント「WORKING!!!!」HARD1-[:param]をクリアする",
-    "EventGroupMasterId": 42,
-    "GradualMissionMasterId": null,
-    "GradualMissionGroupMasterId": null,
-    "Order": 2,
-    "Category": "EventGoal",
-    "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
-    "JumpType": 31,
-    "TargetId": 1036,
-    "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
-  },
-  {
-    "Id": 220169,
-    "Title": null,
-    "Description": "イベント「WORKING!!!!」NORMAL2-[:param]をクリアする",
-    "EventGroupMasterId": 42,
-    "GradualMissionMasterId": null,
-    "GradualMissionGroupMasterId": null,
-    "Order": 4,
-    "Category": "EventGoal",
-    "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
-    "JumpType": 31,
-    "TargetId": 1037,
-    "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
-  },
-  {
-    "Id": 220170,
-    "Title": null,
-    "Description": "イベント「WORKING!!!!」HARD2-[:param]をクリアする",
-    "EventGroupMasterId": 42,
-    "GradualMissionMasterId": null,
-    "GradualMissionGroupMasterId": null,
-    "Order": 5,
-    "Category": "EventGoal",
-    "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
-    "JumpType": 31,
-    "TargetId": 1037,
-    "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
-  },
-  {
-    "Id": 220172,
-    "Title": null,
-    "Description": "イベント「WORKING!!!!」チャレンジ後半",
-    "EventGroupMasterId": 42,
+    "Id": 220033,
+    "Title": "",
+    "Description": "イベント「STRANGERS Ⅰ」チャレンジ後半",
+    "EventGroupMasterId": 7,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 6,
     "Category": "EventGoal",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-08-25T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 31,
-    "TargetId": 2040,
+    "TargetId": 2008,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220173,
-    "Title": null,
+    "Id": 220034,
+    "Title": "",
     "Description": "イベント期間中にメイズ探索を[:param]回行う",
-    "EventGroupMasterId": 42,
+    "EventGroupMasterId": 7,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 7,
     "Category": "EventGoal",
     "ConditionType": "MazeSearchCount",
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 9,
     "TargetId": null,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220174,
-    "Title": null,
+    "Id": 220035,
+    "Title": "",
     "Description": "イベント期間中にゲームに[:param]日ログインする",
-    "EventGroupMasterId": 42,
+    "EventGroupMasterId": 7,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 8,
     "Category": "EventGoal",
     "ConditionType": "LoggedInOnceDay",
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-09-08T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220175,
-    "Title": null,
+    "Id": 220209,
+    "Title": "",
     "Description": "イベント期間中にゲームに[:param]日ログインする",
-    "EventGroupMasterId": 43,
+    "EventGroupMasterId": 52,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 2,
     "Category": "EventGoal",
     "ConditionType": "LoggedInOnceDay",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-29T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": null,
     "TargetId": null,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-10-06T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
-    "Id": 220176,
-    "Title": null,
+    "Id": 220210,
+    "Title": "",
     "Description": "1節1話をクリアしよう",
-    "EventGroupMasterId": 43,
+    "EventGroupMasterId": 52,
     "GradualMissionMasterId": null,
     "GradualMissionGroupMasterId": null,
     "Order": 1,
     "Category": "EventGoal",
     "ConditionType": "SpecificLocationStageClear",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-09-29T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
     "JumpType": 31,
-    "TargetId": 3007,
+    "TargetId": 3009,
     "QuestPassMasterId": null,
-    "ReceiveEndDate": "2026-10-06T04:59:59+00:00"
+    "ReceiveEndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   }
 ]

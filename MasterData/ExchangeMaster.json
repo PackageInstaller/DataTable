@@ -104,6 +104,25 @@
     "ResetTiming": "Monthly"
   },
   {
+    "Id": 1012,
+    "Name": "コラボイベント",
+    "Type": "Event",
+    "EventGroupMasterId": 7,
+    "Order": 1,
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": "None"
+  },
+  {
     "Id": 1014,
     "Name": "SDキャラクター",
     "Type": "SdCharacter",
@@ -111,19 +130,6 @@
     "Order": 1,
     "StartDate": null,
     "EndDate": null,
-    "CanManualReset": false,
-    "ManualResetGem": null,
-    "AssetId": null,
-    "ResetTiming": "None"
-  },
-  {
-    "Id": 1021,
-    "Name": "新イベント",
-    "Type": "Event",
-    "EventGroupMasterId": 20,
-    "Order": 1,
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
     "CanManualReset": false,
     "ManualResetGem": null,
     "AssetId": null,
@@ -143,26 +149,19 @@
     "ResetTiming": "None"
   },
   {
-    "Id": 1035,
-    "Name": "新イベント",
-    "Type": "Event",
-    "EventGroupMasterId": 42,
-    "Order": 1,
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
-    "CanManualReset": false,
-    "ManualResetGem": null,
-    "AssetId": null,
-    "ResetTiming": "None"
-  },
-  {
-    "Id": 1036,
+    "Id": 1041,
     "Name": "エピソード公開イベント",
     "Type": "Event",
-    "EventGroupMasterId": 43,
+    "EventGroupMasterId": 52,
     "Order": 1,
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-06T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
     "CanManualReset": false,
     "ManualResetGem": null,
     "AssetId": null,
@@ -174,7 +173,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 1,
     "Order": 1,
-    "StartDate": "2025-11-25T12:30:00+00:00",
+    "StartDate": [
+      "2025-11-25T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -187,7 +189,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 3,
     "Order": 2,
-    "StartDate": "2025-11-25T12:30:00+00:00",
+    "StartDate": [
+      "2025-11-25T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -200,7 +205,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 5,
     "Order": 3,
-    "StartDate": "2025-11-25T12:30:00+00:00",
+    "StartDate": [
+      "2025-11-25T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -213,7 +221,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 10,
     "Order": 4,
-    "StartDate": "2025-12-16T12:30:00+00:00",
+    "StartDate": [
+      "2025-12-16T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -226,7 +237,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 11,
     "Order": 5,
-    "StartDate": "2025-12-30T05:00:00+00:00",
+    "StartDate": [
+      "2025-12-30T05:00:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -239,7 +253,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 15,
     "Order": 6,
-    "StartDate": "2026-01-20T12:30:00+00:00",
+    "StartDate": [
+      "2026-01-20T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -252,7 +269,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 16,
     "Order": 7,
-    "StartDate": "2026-02-03T12:30:00+00:00",
+    "StartDate": [
+      "2026-02-03T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -265,7 +285,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 23,
     "Order": 8,
-    "StartDate": "2026-04-14T12:30:00+00:00",
+    "StartDate": [
+      "2026-04-14T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -278,7 +301,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 25,
     "Order": 9,
-    "StartDate": "2026-04-28T12:30:00+00:00",
+    "StartDate": [
+      "2026-04-28T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -291,7 +317,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 27,
     "Order": 10,
-    "StartDate": "2026-05-12T12:30:00+00:00",
+    "StartDate": [
+      "2026-05-12T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -304,7 +333,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 30,
     "Order": 11,
-    "StartDate": "2026-06-09T12:30:00+00:00",
+    "StartDate": [
+      "2026-06-09T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -317,7 +349,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 34,
     "Order": 12,
-    "StartDate": "2026-07-07T12:30:00+00:00",
+    "StartDate": [
+      "2026-07-07T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -330,7 +365,10 @@
     "Type": "Episode",
     "EventGroupMasterId": 38,
     "Order": 13,
-    "StartDate": "2026-08-04T12:30:00+00:00",
+    "StartDate": [
+      "2026-08-04T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,
@@ -343,7 +381,58 @@
     "Type": "Episode",
     "EventGroupMasterId": 39,
     "Order": 14,
-    "StartDate": "2026-08-18T12:30:00+00:00",
+    "StartDate": [
+      "2026-08-18T12:30:00+00:00",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": "None"
+  },
+  {
+    "Id": 5015,
+    "Name": "WORKING!!!!",
+    "Type": "Episode",
+    "EventGroupMasterId": 42,
+    "Order": 15,
+    "StartDate": [
+      "2026-09-08T12:30:00+00:00",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": "None"
+  },
+  {
+    "Id": 5016,
+    "Name": "MashupWars!!　～校舎合同球技大会～",
+    "Type": "Episode",
+    "EventGroupMasterId": 48,
+    "Order": 16,
+    "StartDate": [
+      "2026-11-26T05:00:00+00:00",
+      540
+    ],
+    "EndDate": null,
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": "None"
+  },
+  {
+    "Id": 5017,
+    "Name": "ココロオドル！湯けむり温泉",
+    "Type": "Episode",
+    "EventGroupMasterId": 51,
+    "Order": 17,
+    "StartDate": [
+      "2026-12-08T12:30:00+00:00",
+      540
+    ],
     "EndDate": null,
     "CanManualReset": false,
     "ManualResetGem": null,

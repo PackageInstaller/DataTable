@@ -2,6 +2,7 @@
   {
     "Id": 1001,
     "GrandPrixPhaseRewardGroupMasterId": 100,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GroupStage1",
     "VictoryRewardPackageMasterId": 50015,
     "DefeatRewardPackageMasterId": 50016
@@ -9,6 +10,7 @@
   {
     "Id": 1002,
     "GrandPrixPhaseRewardGroupMasterId": 100,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GroupStage2",
     "VictoryRewardPackageMasterId": 50003,
     "DefeatRewardPackageMasterId": 50004
@@ -16,6 +18,7 @@
   {
     "Id": 1003,
     "GrandPrixPhaseRewardGroupMasterId": 100,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GroupStage3",
     "VictoryRewardPackageMasterId": 50005,
     "DefeatRewardPackageMasterId": 50006
@@ -23,6 +26,7 @@
   {
     "Id": 1004,
     "GrandPrixPhaseRewardGroupMasterId": 100,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GroupStage4",
     "VictoryRewardPackageMasterId": 50007,
     "DefeatRewardPackageMasterId": 50008
@@ -30,6 +34,7 @@
   {
     "Id": 1005,
     "GrandPrixPhaseRewardGroupMasterId": 100,
+    "EntryCategory": "Champion",
     "TournamentPhase": "QuarterFinals",
     "VictoryRewardPackageMasterId": 50009,
     "DefeatRewardPackageMasterId": 50010
@@ -37,6 +42,7 @@
   {
     "Id": 1006,
     "GrandPrixPhaseRewardGroupMasterId": 100,
+    "EntryCategory": "Champion",
     "TournamentPhase": "SemiFinals",
     "VictoryRewardPackageMasterId": 50011,
     "DefeatRewardPackageMasterId": null
@@ -44,6 +50,7 @@
   {
     "Id": 1007,
     "GrandPrixPhaseRewardGroupMasterId": 100,
+    "EntryCategory": "Champion",
     "TournamentPhase": "Finals",
     "VictoryRewardPackageMasterId": 50011,
     "DefeatRewardPackageMasterId": 50012
@@ -51,6 +58,7 @@
   {
     "Id": 1008,
     "GrandPrixPhaseRewardGroupMasterId": 100,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GrandFinal",
     "VictoryRewardPackageMasterId": 50013,
     "DefeatRewardPackageMasterId": 50014
@@ -58,6 +66,7 @@
   {
     "Id": 1011,
     "GrandPrixPhaseRewardGroupMasterId": 101,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GroupStage1",
     "VictoryRewardPackageMasterId": 50018,
     "DefeatRewardPackageMasterId": 50019
@@ -65,6 +74,7 @@
   {
     "Id": 1012,
     "GrandPrixPhaseRewardGroupMasterId": 101,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GroupStage2",
     "VictoryRewardPackageMasterId": 50003,
     "DefeatRewardPackageMasterId": 50004
@@ -72,6 +82,7 @@
   {
     "Id": 1013,
     "GrandPrixPhaseRewardGroupMasterId": 101,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GroupStage3",
     "VictoryRewardPackageMasterId": 50005,
     "DefeatRewardPackageMasterId": 50006
@@ -79,6 +90,7 @@
   {
     "Id": 1014,
     "GrandPrixPhaseRewardGroupMasterId": 101,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GroupStage4",
     "VictoryRewardPackageMasterId": 50020,
     "DefeatRewardPackageMasterId": 50008
@@ -86,6 +98,7 @@
   {
     "Id": 1015,
     "GrandPrixPhaseRewardGroupMasterId": 101,
+    "EntryCategory": "Champion",
     "TournamentPhase": "QuarterFinals",
     "VictoryRewardPackageMasterId": 50009,
     "DefeatRewardPackageMasterId": 50010
@@ -93,6 +106,7 @@
   {
     "Id": 1016,
     "GrandPrixPhaseRewardGroupMasterId": 101,
+    "EntryCategory": "Champion",
     "TournamentPhase": "SemiFinals",
     "VictoryRewardPackageMasterId": 50011,
     "DefeatRewardPackageMasterId": null
@@ -100,6 +114,7 @@
   {
     "Id": 1017,
     "GrandPrixPhaseRewardGroupMasterId": 101,
+    "EntryCategory": "Champion",
     "TournamentPhase": "Finals",
     "VictoryRewardPackageMasterId": 50011,
     "DefeatRewardPackageMasterId": 50021
@@ -107,8 +122,201 @@
   {
     "Id": 1018,
     "GrandPrixPhaseRewardGroupMasterId": 101,
+    "EntryCategory": "Champion",
     "TournamentPhase": "GrandFinal",
     "VictoryRewardPackageMasterId": 50022,
     "DefeatRewardPackageMasterId": 50023
+  },
+  {
+    "Id": 1021,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Champion",
+    "TournamentPhase": "GroupStage1",
+    "VictoryRewardPackageMasterId": 50024,
+    "DefeatRewardPackageMasterId": 50031
+  },
+  {
+    "Id": 1022,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Champion",
+    "TournamentPhase": "GroupStage2",
+    "VictoryRewardPackageMasterId": 50025,
+    "DefeatRewardPackageMasterId": 50032
+  },
+  {
+    "Id": 1023,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Champion",
+    "TournamentPhase": "GroupStage3",
+    "VictoryRewardPackageMasterId": 50026,
+    "DefeatRewardPackageMasterId": 50033
+  },
+  {
+    "Id": 1024,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Champion",
+    "TournamentPhase": "GroupStage4",
+    "VictoryRewardPackageMasterId": 50027,
+    "DefeatRewardPackageMasterId": 50034
+  },
+  {
+    "Id": 1025,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Champion",
+    "TournamentPhase": "QuarterFinals",
+    "VictoryRewardPackageMasterId": 50028,
+    "DefeatRewardPackageMasterId": 50035
+  },
+  {
+    "Id": 1026,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Champion",
+    "TournamentPhase": "SemiFinals",
+    "VictoryRewardPackageMasterId": 50029,
+    "DefeatRewardPackageMasterId": 50036
+  },
+  {
+    "Id": 1027,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Champion",
+    "TournamentPhase": "Finals",
+    "VictoryRewardPackageMasterId": 50029,
+    "DefeatRewardPackageMasterId": 50037
+  },
+  {
+    "Id": 1028,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Champion",
+    "TournamentPhase": "GrandFinal",
+    "VictoryRewardPackageMasterId": 50030,
+    "DefeatRewardPackageMasterId": 50038
+  },
+  {
+    "Id": 1029,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Advanced",
+    "TournamentPhase": "GroupStage1",
+    "VictoryRewardPackageMasterId": 50039,
+    "DefeatRewardPackageMasterId": 50046
+  },
+  {
+    "Id": 10210,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Advanced",
+    "TournamentPhase": "GroupStage2",
+    "VictoryRewardPackageMasterId": 50040,
+    "DefeatRewardPackageMasterId": 50047
+  },
+  {
+    "Id": 10211,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Advanced",
+    "TournamentPhase": "GroupStage3",
+    "VictoryRewardPackageMasterId": 50041,
+    "DefeatRewardPackageMasterId": 50048
+  },
+  {
+    "Id": 10212,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Advanced",
+    "TournamentPhase": "GroupStage4",
+    "VictoryRewardPackageMasterId": 50042,
+    "DefeatRewardPackageMasterId": 50049
+  },
+  {
+    "Id": 10213,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Advanced",
+    "TournamentPhase": "QuarterFinals",
+    "VictoryRewardPackageMasterId": 50043,
+    "DefeatRewardPackageMasterId": 50050
+  },
+  {
+    "Id": 10214,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Advanced",
+    "TournamentPhase": "SemiFinals",
+    "VictoryRewardPackageMasterId": 50044,
+    "DefeatRewardPackageMasterId": 50051
+  },
+  {
+    "Id": 10215,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Advanced",
+    "TournamentPhase": "Finals",
+    "VictoryRewardPackageMasterId": 50044,
+    "DefeatRewardPackageMasterId": 50052
+  },
+  {
+    "Id": 10216,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Advanced",
+    "TournamentPhase": "GrandFinal",
+    "VictoryRewardPackageMasterId": 50045,
+    "DefeatRewardPackageMasterId": 50053
+  },
+  {
+    "Id": 10217,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Beginner",
+    "TournamentPhase": "GroupStage1",
+    "VictoryRewardPackageMasterId": 50054,
+    "DefeatRewardPackageMasterId": 50061
+  },
+  {
+    "Id": 10218,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Beginner",
+    "TournamentPhase": "GroupStage2",
+    "VictoryRewardPackageMasterId": 50055,
+    "DefeatRewardPackageMasterId": 50062
+  },
+  {
+    "Id": 10219,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Beginner",
+    "TournamentPhase": "GroupStage3",
+    "VictoryRewardPackageMasterId": 50056,
+    "DefeatRewardPackageMasterId": 50063
+  },
+  {
+    "Id": 10220,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Beginner",
+    "TournamentPhase": "GroupStage4",
+    "VictoryRewardPackageMasterId": 50057,
+    "DefeatRewardPackageMasterId": 50064
+  },
+  {
+    "Id": 10221,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Beginner",
+    "TournamentPhase": "QuarterFinals",
+    "VictoryRewardPackageMasterId": 50058,
+    "DefeatRewardPackageMasterId": 50065
+  },
+  {
+    "Id": 10222,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Beginner",
+    "TournamentPhase": "SemiFinals",
+    "VictoryRewardPackageMasterId": 50059,
+    "DefeatRewardPackageMasterId": 50066
+  },
+  {
+    "Id": 10223,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Beginner",
+    "TournamentPhase": "Finals",
+    "VictoryRewardPackageMasterId": 50059,
+    "DefeatRewardPackageMasterId": 50067
+  },
+  {
+    "Id": 10224,
+    "GrandPrixPhaseRewardGroupMasterId": 102,
+    "EntryCategory": "Beginner",
+    "TournamentPhase": "GrandFinal",
+    "VictoryRewardPackageMasterId": 50060,
+    "DefeatRewardPackageMasterId": 50068
   }
 ]

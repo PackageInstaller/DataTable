@@ -531,7 +531,7 @@
     "Category": "AffectionLevelUp",
     "Rarity": "Ssr",
     "Name": "ピコお面",
-    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\nTGSブース来場者報酬。",
+    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\nTGS2026のブース来場者報酬。",
     "MaxStock": 999999999,
     "Consumable": false,
     "ExpireDays": null,
@@ -540,6 +540,125 @@
     "AssetId": "20023",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 323,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 20024,
+    "Category": "AffectionLevelUp",
+    "Rarity": "Ssr",
+    "Name": "里芋唐揚げ",
+    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\n♡ルナ♡の里芋唐揚げ",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "20024",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 323,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 20025,
+    "Category": "AffectionLevelUp",
+    "Rarity": "Ssr",
+    "Name": "ミルクプリン",
+    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\n♡フルート♡のミルクプリン",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "20025",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 324,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 20026,
+    "Category": "AffectionLevelUp",
+    "Rarity": "Ssr",
+    "Name": "トリプル・チーズお好み焼き",
+    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\n♡ユリア♡のトリプル・チーズお好み焼き",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "20026",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 325,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 20027,
+    "Category": "AffectionLevelUp",
+    "Rarity": "Ssr",
+    "Name": "味噌カツ",
+    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\n♡真桜♡の味噌カツ",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "20027",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 326,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 20028,
+    "Category": "AffectionLevelUp",
+    "Rarity": "Ssr",
+    "Name": "栃尾揚げ",
+    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\n♡める♡の栃尾揚げ",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "20028",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 327,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 20029,
+    "Category": "AffectionLevelUp",
+    "Rarity": "Ssr",
+    "Name": "鶏唐揚げガーリックマヨ",
+    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\n♡舞亜♡の鶏唐揚げガーリックマヨ",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "20029",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 328,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 20030,
+    "Category": "AffectionLevelUp",
+    "Rarity": "Ssr",
+    "Name": "きのこのホイル焼き",
+    "Description": "生徒の親愛度を大きく上昇させるアイテム。\\n♡クラウディア♡の3種のきのこのホイル焼き",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "20030",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 329,
     "StartDate": null,
     "EndDate": null
   },
@@ -2125,6 +2244,261 @@
     "EndDate": null
   },
   {
+    "Id": 40092,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "榊野ヒイロ[疾走する自由の孤狼]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40092",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1091,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40093,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "朽葉ラミ[穹を駆ける不屈の翼]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40093",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1092,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40094,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "ニーナ／ジーナ・ミーシナ[双翼のフロントランナー]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40094",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1093,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40095,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "オルガ＆ナージャ[繋がり合う母娘の絆]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40095",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1094,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40096,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "桃園める[隣歩む想い]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40096",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1095,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40097,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "コトハ[歩む先に新たな日常を]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40097",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1096,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40098,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "イーニァ＆クリスカ[スカーレット・ツイン]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40098",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1097,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40099,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "崔亦菲[暴風小隊長]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40099",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1098,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40100,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "フィカーツィア・ラトロワ[氷の魔女]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40100",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1099,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40101,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "フィー・ドレーゼ[心弾む運営委員]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40101",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1100,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40102,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "エヴィ・レーナルト[理想求める運営委員]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40102",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1101,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40103,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "オルガ・ヴォルコワ[湯けむりの慈母]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40103",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1102,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40104,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "エレーナ・パステルコワ[ととのう頑張り屋]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40104",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1103,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40105,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "リーリヤ・オリエンス[聖導神国の聖女]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40105",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1104,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 40106,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "アヤ・モノヴェ[辺境軍国の武人]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40106",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1105,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
     "Id": 50001,
     "Category": "SkillLevelUp",
     "Rarity": "R",
@@ -2469,7 +2843,7 @@
     "Category": "GearCustom",
     "Rarity": "Ssr",
     "Name": "カスタムギアⅣ",
-    "Description": "モジュールのギアカスタムに必要なアイテム。\\nAランク以上の効果を付与させることができる。\\n連結型アタッチメントを使用した高い効果上昇が見込める。",
+    "Description": "モジュールのギアカスタムに必要なアイテム。\\nAランク以上の効果を付与させることができる。\\n<color=#0096ff>※抽選確率：A 60% / SSR 40%</color>\\n連結型アタッチメントを使用した高い効果上昇が見込める。",
     "MaxStock": 999999999,
     "Consumable": false,
     "ExpireDays": null,
@@ -2478,6 +2852,23 @@
     "AssetId": "70004",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 54,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 70005,
+    "Category": "GearCustom",
+    "Rarity": "Ssr",
+    "Name": "カスタムギアⅤ",
+    "Description": "モジュールのギアカスタムに必要なアイテム。\\nAランク以上の効果を付与させることができる。\\n<color=#0096ff>※抽選確率：A 30% / SSR 70%</color>\\n連結型アタッチメントを使用した高い効果上昇が見込める限定品。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "70005",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 55,
     "StartDate": null,
     "EndDate": null
   },
@@ -2631,8 +3022,14 @@
     "AssetId": "90007",
     "ItemAcquisitionLocationGroupMasterId": 1,
     "Order": 16,
-    "StartDate": "2026-03-03T12:30:00+00:00",
-    "EndDate": "2026-03-31T04:59:59+00:00"
+    "StartDate": [
+      "2026-03-03T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-03-31T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 90008,
@@ -2648,8 +3045,14 @@
     "AssetId": "90006",
     "ItemAcquisitionLocationGroupMasterId": 1,
     "Order": 15,
-    "StartDate": "2026-07-14T12:30:00+00:00",
-    "EndDate": "2026-08-18T04:59:59+00:00"
+    "StartDate": [
+      "2026-07-14T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-18T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 90009,
@@ -2665,8 +3068,14 @@
     "AssetId": "90007",
     "ItemAcquisitionLocationGroupMasterId": 1,
     "Order": 16,
-    "StartDate": "2026-07-14T12:30:00+00:00",
-    "EndDate": "2026-08-18T04:59:59+00:00"
+    "StartDate": [
+      "2026-07-14T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-18T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 90010,
@@ -2682,8 +3091,14 @@
     "AssetId": "90007",
     "ItemAcquisitionLocationGroupMasterId": 1,
     "Order": 16,
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "EndDate": "2026-10-06T04:59:59+00:00"
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-06T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 100001,
@@ -3026,6 +3441,23 @@
     "EndDate": null
   },
   {
+    "Id": 100021,
+    "Category": "Consume",
+    "Rarity": "Sr",
+    "Name": "リカバリーランダムプレゼントボックス",
+    "Description": "使用するとランダムにアイテムが獲得できる。",
+    "MaxStock": 999999999,
+    "Consumable": true,
+    "ExpireDays": null,
+    "ConsumeType": "RandomBox",
+    "ConsumeRequiredQuantity": 1,
+    "AssetId": "100021",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 201,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
     "Id": 110001,
     "Category": "Exchange",
     "Rarity": "R",
@@ -3073,8 +3505,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2025-09-05T12:00:00+00:00",
-    "EndDate": "2025-09-22T04:59:59+00:00"
+    "StartDate": [
+      "2025-09-05T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-09-22T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110004,
@@ -3090,8 +3528,14 @@
     "AssetId": "eventPoint_green",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 211,
-    "StartDate": "2025-09-16T12:30:00+00:00",
-    "EndDate": "2025-10-07T04:59:59+00:00"
+    "StartDate": [
+      "2025-09-16T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-10-07T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110005,
@@ -3158,8 +3602,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2025-09-30T12:30:00+00:00",
-    "EndDate": "2025-10-20T04:59:59+00:00"
+    "StartDate": [
+      "2025-09-30T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-10-20T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110009,
@@ -3175,8 +3625,14 @@
     "AssetId": "eventPoint_purple",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 211,
-    "StartDate": "2025-10-14T12:30:00+00:00",
-    "EndDate": "2025-11-04T04:59:59+00:00"
+    "StartDate": [
+      "2025-10-14T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-11-04T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110010,
@@ -3192,8 +3648,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-04-14T12:30:00+00:00",
-    "EndDate": "2026-05-05T04:59:59+00:00"
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110011,
@@ -3209,8 +3671,14 @@
     "AssetId": "eventPoint_green",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 211,
-    "StartDate": "2025-11-11T12:30:00+00:00",
-    "EndDate": "2025-12-02T04:59:59+00:00"
+    "StartDate": [
+      "2025-11-11T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-12-02T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110012,
@@ -3226,8 +3694,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2025-11-25T12:30:00+00:00",
-    "EndDate": "2025-12-16T04:59:59+00:00"
+    "StartDate": [
+      "2025-11-25T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-12-16T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110013,
@@ -3243,8 +3717,14 @@
     "AssetId": "eventPoint_yellow",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 211,
-    "StartDate": "2025-12-09T12:30:00+00:00",
-    "EndDate": "2025-12-30T04:59:59+00:00"
+    "StartDate": [
+      "2025-12-09T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-12-30T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110014,
@@ -3260,8 +3740,14 @@
     "AssetId": "eventPoint_green",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2025-12-23T12:30:00+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00"
+    "StartDate": [
+      "2025-12-23T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110015,
@@ -3277,8 +3763,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "EndDate": "2026-01-20T04:59:59+00:00"
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-20T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110016,
@@ -3294,8 +3786,14 @@
     "AssetId": "eventPoint_pink",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 209,
-    "StartDate": "2026-01-13T12:30:00+00:00",
-    "EndDate": "2026-02-03T04:59:59+00:00"
+    "StartDate": [
+      "2026-01-13T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-02-03T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110017,
@@ -3311,8 +3809,14 @@
     "AssetId": "eventPoint_green",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-01-27T12:30:00+00:00",
-    "EndDate": "2026-02-17T04:59:59+00:00"
+    "StartDate": [
+      "2026-01-27T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-02-17T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110018,
@@ -3328,8 +3832,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00"
+    "StartDate": [
+      "2026-08-10T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110019,
@@ -3345,8 +3855,14 @@
     "AssetId": "eventPoint_green",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-03-03T12:30:00+00:00",
-    "EndDate": "2026-03-31T04:59:59+00:00"
+    "StartDate": [
+      "2026-03-03T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-03-31T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110020,
@@ -3362,8 +3878,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-03-24T12:30:00+00:00",
-    "EndDate": "2026-04-14T04:59:59+00:00"
+    "StartDate": [
+      "2026-03-24T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-04-14T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110021,
@@ -3379,8 +3901,14 @@
     "AssetId": "eventPoint_yellow",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-04-07T12:30:00+00:00",
-    "EndDate": "2026-04-28T04:59:59+00:00"
+    "StartDate": [
+      "2026-04-07T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-04-28T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110022,
@@ -3413,8 +3941,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 209,
-    "StartDate": "2026-04-21T12:30:00+00:00",
-    "EndDate": "2026-05-12T04:59:59+00:00"
+    "StartDate": [
+      "2026-04-21T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-12T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110024,
@@ -3430,8 +3964,14 @@
     "AssetId": "eventPoint_green",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-05-05T12:00:00+00:00",
-    "EndDate": "2026-05-26T04:59:59+00:00"
+    "StartDate": [
+      "2026-05-05T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-26T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110025,
@@ -3447,8 +3987,14 @@
     "AssetId": "eventPoint_pink",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 209,
-    "StartDate": "2026-05-19T12:30:00+00:00",
-    "EndDate": "2026-06-09T04:59:59+00:00"
+    "StartDate": [
+      "2026-05-19T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-06-09T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110026,
@@ -3464,8 +4010,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-06-02T12:30:00+00:00",
-    "EndDate": "2026-06-23T04:59:59+00:00"
+    "StartDate": [
+      "2026-06-02T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-06-23T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110027,
@@ -3481,8 +4033,14 @@
     "AssetId": "eventPoint_yellow",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 209,
-    "StartDate": "2026-06-16T12:30:00+00:00",
-    "EndDate": "2026-07-07T04:59:59+00:00"
+    "StartDate": [
+      "2026-06-16T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-07-07T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110028,
@@ -3498,8 +4056,14 @@
     "AssetId": "eventPoint_green",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 209,
-    "StartDate": "2026-06-30T12:00:00+00:00",
-    "EndDate": "2026-07-21T04:59:59+00:00"
+    "StartDate": [
+      "2026-06-30T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-07-21T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110029,
@@ -3515,8 +4079,14 @@
     "AssetId": "eventPoint_pink",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-07-14T12:30:00+00:00",
-    "EndDate": "2026-08-04T04:59:59+00:00"
+    "StartDate": [
+      "2026-07-14T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-04T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110030,
@@ -3532,8 +4102,14 @@
     "AssetId": "eventPoint_yellow",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-07-28T12:30:00+00:00",
-    "EndDate": "2026-08-17T04:59:59+00:00"
+    "StartDate": [
+      "2026-07-28T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-17T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110031,
@@ -3549,8 +4125,14 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00"
+    "StartDate": [
+      "2026-08-10T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-09-01T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110032,
@@ -3566,8 +4148,14 @@
     "AssetId": "eventPoint_purple",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 209,
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00"
+    "StartDate": [
+      "2026-08-18T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 110033,
@@ -3583,8 +4171,146 @@
     "AssetId": "eventPoint_green",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 209,
-    "StartDate": "2026-09-01T12:00:00+00:00",
-    "EndDate": "2026-10-06T04:59:59+00:00"
+    "StartDate": [
+      "2026-09-01T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-06T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 110034,
+    "Category": "Exchange",
+    "Rarity": "R",
+    "Name": "イベントポイント",
+    "Description": "新章イベント「あなたの隣を歩けたら」で獲得できる交換アイテム。\\n何かが記録された媒体。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "eventPoint_green",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 209,
+    "StartDate": [
+      "2026-10-06T12:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-27T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 110035,
+    "Category": "Exchange",
+    "Rarity": "R",
+    "Name": "イベントポイント",
+    "Description": "イベント「New World, New Dawn」で獲得できる交換アイテム。\\n何かが記録された媒体。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "eventPoint_orange",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 210,
+    "StartDate": [
+      "2026-10-20T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-11-10T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 110036,
+    "Category": "Exchange",
+    "Rarity": "R",
+    "Name": "イベントポイント",
+    "Description": "イベント「MashupWars!!　～校舎合同球技大会～」で獲得できる交換アイテム。\\n何かが記録された媒体。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "eventPoint_pink",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 210,
+    "StartDate": [
+      "2026-11-02T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-11-24T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 110037,
+    "Category": "Exchange",
+    "Rarity": "R",
+    "Name": "イベントポイント",
+    "Description": "イベント「ココロオドル！湯けむり温泉」で獲得できる交換アイテム。\\n何かが記録された媒体。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "eventPoint_yellow",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 209,
+    "StartDate": [
+      "2026-11-17T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-08T04:59:59+00:00",
+      540
+    ]
+  },
+  {
+    "Id": 110038,
+    "Category": "Exchange",
+    "Rarity": "Ssr",
+    "Name": "P-1レアメダル",
+    "Description": "P-1グランプリで獲得できる交換アイテム。\\n高レートな賭け事に使用される貴重なメダル。\\n所持できる上限は300個",
+    "MaxStock": 300,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "110038",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 206,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "Id": 110039,
+    "Category": "Exchange",
+    "Rarity": "R",
+    "Name": "イベントポイント",
+    "Description": "新章イベント「渡界邂逅」で獲得できる交換アイテム。\\n何かが記録された媒体。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "eventPoint_green",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 209,
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ]
   },
   {
     "Id": 120001,

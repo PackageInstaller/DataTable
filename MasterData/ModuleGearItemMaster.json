@@ -409,5 +409,77 @@
         ]
       }
     ]
+  },
+  {
+    "Id": 5,
+    "ItemMasterId": 70005,
+    "Quantity": 1,
+    "Money": 0,
+    "LossRate": 0.0,
+    "ModuleGearRates": [
+      {
+        "type": "ModuleGearRate",
+        "ModuleGearMasterId": 1,
+        "Rate": 0.18571428954601288,
+        "PossibleRanks": [
+          "S",
+          "A"
+        ]
+      },
+      {
+        "type": "ModuleGearRate",
+        "ModuleGearMasterId": 2,
+        "Rate": 0.11428571492433548,
+        "PossibleRanks": [
+          "S",
+          "A"
+        ]
+      },
+      {
+        "type": "ModuleGearRate",
+        "ModuleGearMasterId": 3,
+        "Rate": 0.11428571492433548,
+        "PossibleRanks": [
+          "S",
+          "A"
+        ]
+      },
+      {
+        "type": "ModuleGearRate",
+        "ModuleGearMasterId": 4,
+        "Rate": 0.11428571492433548,
+        "PossibleRanks": [
+          "S",
+          "A"
+        ]
+      },
+      {
+        "type": "ModuleGearRate",
+        "ModuleGearMasterId": 5,
+        "Rate": 0.1428571492433548,
+        "PossibleRanks": [
+          "S",
+          "A"
+        ]
+      },
+      {
+        "type": "ModuleGearRate",
+        "ModuleGearMasterId": 6,
+        "Rate": 0.1428571492433548,
+        "PossibleRanks": [
+          "S",
+          "A"
+        ]
+      },
+      {
+        "type": "ModuleGearRate",
+        "ModuleGearMasterId": 7,
+        "Rate": 0.18571428954601288,
+        "PossibleRanks": [
+          "S",
+          "A"
+        ]
+      }
+    ]
   }
 ]

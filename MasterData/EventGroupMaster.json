@@ -3,9 +3,18 @@
     "Id": 1,
     "Name": "どこか欠けた星たちと",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-09-05T12:00:00+00:00",
-    "QuestCloseDate": "2025-09-16T04:59:59+00:00",
-    "EndDate": "2025-09-22T04:59:59+00:00",
+    "StartDate": [
+      "2025-09-05T12:00:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-16T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-09-22T04:59:59+00:00",
+      540
+    ],
     "Order": 1,
     "LogoAssetId": "1",
     "LogoFrameAssetId": "100",
@@ -16,9 +25,18 @@
     "Id": 2,
     "Name": "新たなる光と忍び寄る闇",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-09-16T12:30:00+00:00",
-    "QuestCloseDate": "2025-09-30T04:59:59+00:00",
-    "EndDate": "2025-10-07T04:59:59+00:00",
+    "StartDate": [
+      "2025-09-16T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-30T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-10-07T04:59:59+00:00",
+      540
+    ],
     "Order": 2,
     "LogoAssetId": "2",
     "LogoFrameAssetId": "newstory_100",
@@ -29,9 +47,18 @@
     "Id": 3,
     "Name": "LET'S GO FOR IT!!",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-09-30T12:30:00+00:00",
-    "QuestCloseDate": "2025-10-14T04:59:59+00:00",
-    "EndDate": "2025-10-20T04:59:59+00:00",
+    "StartDate": [
+      "2025-09-30T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-14T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-10-20T04:59:59+00:00",
+      540
+    ],
     "Order": 3,
     "LogoAssetId": "3",
     "LogoFrameAssetId": "100",
@@ -42,9 +69,18 @@
     "Id": 4,
     "Name": "サークル対抗戦",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-09-16T12:30:00+00:00",
-    "QuestCloseDate": "2025-09-26T04:59:59+00:00",
-    "EndDate": "2025-10-03T04:59:59+00:00",
+    "StartDate": [
+      "2025-09-16T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-09-26T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-10-03T04:59:59+00:00",
+      540
+    ],
     "Order": 4,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -55,9 +91,18 @@
     "Id": 5,
     "Name": "Halloween Carnival",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-10-14T12:30:00+00:00",
-    "QuestCloseDate": "2025-10-28T04:59:59+00:00",
-    "EndDate": "2025-11-04T04:59:59+00:00",
+    "StartDate": [
+      "2025-10-14T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-10-28T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-11-04T04:59:59+00:00",
+      540
+    ],
     "Order": 5,
     "LogoAssetId": "4",
     "LogoFrameAssetId": "100",
@@ -68,9 +113,18 @@
     "Id": 6,
     "Name": "公式MG競技",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-10-20T12:30:00+00:00",
-    "QuestCloseDate": "2025-11-03T04:59:59+00:00",
-    "EndDate": "2025-11-10T04:59:59+00:00",
+    "StartDate": [
+      "2025-10-20T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-11-03T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-11-10T04:59:59+00:00",
+      540
+    ],
     "Order": 6,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -81,9 +135,18 @@
     "Id": 7,
     "Name": "STRANGERS Ⅰ",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-04-14T12:30:00+00:00",
-    "QuestCloseDate": "2026-04-28T04:59:59+00:00",
-    "EndDate": "2026-05-05T04:59:59+00:00",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
     "Order": 7,
     "LogoAssetId": "5",
     "LogoFrameAssetId": "100",
@@ -94,9 +157,18 @@
     "Id": 8,
     "Name": "ブランディング・オーバードライブ",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-11-11T12:30:00+00:00",
-    "QuestCloseDate": "2025-11-25T04:59:59+00:00",
-    "EndDate": "2025-12-02T04:59:59+00:00",
+    "StartDate": [
+      "2025-11-11T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-11-25T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-12-02T04:59:59+00:00",
+      540
+    ],
     "Order": 8,
     "LogoAssetId": "6",
     "LogoFrameAssetId": "newstory_100",
@@ -107,9 +179,18 @@
     "Id": 9,
     "Name": "サークル対抗戦",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-11-11T12:30:00+00:00",
-    "QuestCloseDate": "2025-11-21T04:59:59+00:00",
-    "EndDate": "2025-11-28T04:59:59+00:00",
+    "StartDate": [
+      "2025-11-11T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-11-21T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-11-28T04:59:59+00:00",
+      540
+    ],
     "Order": 9,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -120,9 +201,18 @@
     "Id": 10,
     "Name": "アマツ混沌温泉物語",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-11-25T12:30:00+00:00",
-    "QuestCloseDate": "2025-12-09T04:59:59+00:00",
-    "EndDate": "2025-12-16T04:59:59+00:00",
+    "StartDate": [
+      "2025-11-25T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-09T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-12-16T04:59:59+00:00",
+      540
+    ],
     "Order": 10,
     "LogoAssetId": "7",
     "LogoFrameAssetId": "100",
@@ -133,9 +223,18 @@
     "Id": 11,
     "Name": "Show in the Snow",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-12-09T12:30:00+00:00",
-    "QuestCloseDate": "2025-12-23T04:59:59+00:00",
-    "EndDate": "2025-12-30T04:59:59+00:00",
+    "StartDate": [
+      "2025-12-09T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-23T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-12-30T04:59:59+00:00",
+      540
+    ],
     "Order": 11,
     "LogoAssetId": "8",
     "LogoFrameAssetId": "100",
@@ -146,9 +245,18 @@
     "Id": 12,
     "Name": "公式MG競技",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-12-16T12:30:00+00:00",
-    "QuestCloseDate": "2025-12-29T04:59:59+00:00",
-    "EndDate": "2026-01-05T04:59:59+00:00",
+    "StartDate": [
+      "2025-12-16T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-29T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-05T04:59:59+00:00",
+      540
+    ],
     "Order": 12,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -159,9 +267,18 @@
     "Id": 13,
     "Name": "混沌のパラディグマ",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-12-23T12:30:00+00:00",
-    "QuestCloseDate": "2026-01-06T04:59:59+00:00",
-    "EndDate": "2026-01-13T04:59:59+00:00",
+    "StartDate": [
+      "2025-12-23T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-06T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
     "Order": 13,
     "LogoAssetId": "9",
     "LogoFrameAssetId": "newstory_100",
@@ -172,9 +289,18 @@
     "Id": 14,
     "Name": "サークル対抗戦",
     "ActivateType": "EventGroup",
-    "StartDate": "2025-12-23T12:30:00+00:00",
-    "QuestCloseDate": "2025-12-31T23:59:59+00:00",
-    "EndDate": "2026-01-07T23:59:59+00:00",
+    "StartDate": [
+      "2025-12-23T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-12-31T23:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-07T23:59:59+00:00",
+      540
+    ],
     "Order": 9,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -185,9 +311,18 @@
     "Id": 15,
     "Name": "初夢に昇るソレイユ",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-01-01T00:00:00+00:00",
-    "QuestCloseDate": "2026-01-13T04:59:59+00:00",
-    "EndDate": "2026-01-20T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-01T00:00:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-13T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-01-20T04:59:59+00:00",
+      540
+    ],
     "Order": 14,
     "LogoAssetId": "10",
     "LogoFrameAssetId": "100",
@@ -198,9 +333,18 @@
     "Id": 16,
     "Name": "ホワイトアウト・エスケープ",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-01-13T12:30:00+00:00",
-    "QuestCloseDate": "2026-01-27T04:59:59+00:00",
-    "EndDate": "2026-02-03T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-13T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-01-27T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-02-03T04:59:59+00:00",
+      540
+    ],
     "Order": 15,
     "LogoAssetId": "11",
     "LogoFrameAssetId": "100",
@@ -211,9 +355,18 @@
     "Id": 17,
     "Name": "公式MG競技",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-01-20T12:30:00+00:00",
-    "QuestCloseDate": "2026-02-03T04:59:59+00:00",
-    "EndDate": "2026-02-10T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-20T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-02-03T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-02-10T04:59:59+00:00",
+      540
+    ],
     "Order": 17,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -224,9 +377,18 @@
     "Id": 18,
     "Name": "月下に咲くは白百合の旗",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-01-27T12:30:00+00:00",
-    "QuestCloseDate": "2026-02-10T04:59:59+00:00",
-    "EndDate": "2026-02-17T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-27T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-02-10T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-02-17T04:59:59+00:00",
+      540
+    ],
     "Order": 18,
     "LogoAssetId": "12",
     "LogoFrameAssetId": "newstory_100",
@@ -237,9 +399,18 @@
     "Id": 19,
     "Name": "サークル対抗戦",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-01-27T12:30:00+00:00",
-    "QuestCloseDate": "2026-02-06T04:59:59+00:00",
-    "EndDate": "2026-02-13T04:59:59+00:00",
+    "StartDate": [
+      "2026-01-27T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-02-06T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-02-13T04:59:59+00:00",
+      540
+    ],
     "Order": 19,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -250,9 +421,18 @@
     "Id": 20,
     "Name": "STRANGERS Ⅱ",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "QuestCloseDate": "2026-09-01T04:59:59+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
+    "StartDate": [
+      "2026-08-10T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59+00:00",
+      540
+    ],
     "Order": 20,
     "LogoAssetId": "13",
     "LogoFrameAssetId": "100",
@@ -263,9 +443,18 @@
     "Id": 21,
     "Name": "学園総力戦",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-03-06T12:30:00+00:00",
-    "QuestCloseDate": "2026-03-17T04:59:59+00:00",
-    "EndDate": "2026-03-24T04:59:59+00:00",
+    "StartDate": [
+      "2026-03-06T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-17T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-03-24T04:59:59+00:00",
+      540
+    ],
     "Order": 21,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -276,9 +465,18 @@
     "Id": 22,
     "Name": "刻まれしアナムネーシス",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-03-03T12:30:00+00:00",
-    "QuestCloseDate": "2026-03-24T04:59:59+00:00",
-    "EndDate": "2026-03-31T04:59:59+00:00",
+    "StartDate": [
+      "2026-03-03T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-03-24T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-03-31T04:59:59+00:00",
+      540
+    ],
     "Order": 22,
     "LogoAssetId": "14",
     "LogoFrameAssetId": "newstory_100",
@@ -289,9 +487,18 @@
     "Id": 23,
     "Name": "Daybreak Frontier",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-03-24T12:30:00+00:00",
-    "QuestCloseDate": "2026-04-07T04:59:59+00:00",
-    "EndDate": "2026-04-14T04:59:59+00:00",
+    "StartDate": [
+      "2026-03-24T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-07T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-04-14T04:59:59+00:00",
+      540
+    ],
     "Order": 23,
     "LogoAssetId": "15",
     "LogoFrameAssetId": "100",
@@ -302,9 +509,18 @@
     "Id": 24,
     "Name": "公式MG競技",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-03-31T12:30:00+00:00",
-    "QuestCloseDate": "2026-04-14T04:59:59+00:00",
-    "EndDate": "2026-04-21T04:59:59+00:00",
+    "StartDate": [
+      "2026-03-31T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-14T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-04-21T04:59:59+00:00",
+      540
+    ],
     "Order": 24,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -315,9 +531,18 @@
     "Id": 25,
     "Name": "巡回日和",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-04-07T12:30:00+00:00",
-    "QuestCloseDate": "2026-04-21T04:59:59+00:00",
-    "EndDate": "2026-04-28T04:59:59+00:00",
+    "StartDate": [
+      "2026-04-07T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-04-21T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-04-28T04:59:59+00:00",
+      540
+    ],
     "Order": 25,
     "LogoAssetId": "16",
     "LogoFrameAssetId": "100",
@@ -328,9 +553,18 @@
     "Id": 26,
     "Name": "P-1グランプリ",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-04-21T12:30:00+00:00",
-    "QuestCloseDate": "2026-05-03T19:00:00+00:00",
-    "EndDate": "2026-05-10T04:59:59+00:00",
+    "StartDate": [
+      "2026-04-21T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-03T19:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-10T04:59:59+00:00",
+      540
+    ],
     "Order": 26,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -341,9 +575,18 @@
     "Id": 27,
     "Name": "Chaos in Casino",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-04-21T12:30:00+00:00",
-    "QuestCloseDate": "2026-05-05T04:59:59+00:00",
-    "EndDate": "2026-05-12T04:59:59+00:00",
+    "StartDate": [
+      "2026-04-21T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-05T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-12T04:59:59+00:00",
+      540
+    ],
     "Order": 27,
     "LogoAssetId": "17",
     "LogoFrameAssetId": "100",
@@ -354,9 +597,18 @@
     "Id": 28,
     "Name": "サークル対抗戦",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-05-05T12:30:00+00:00",
-    "QuestCloseDate": "2026-05-15T04:59:59+00:00",
-    "EndDate": "2026-05-22T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-05T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-15T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-22T04:59:59+00:00",
+      540
+    ],
     "Order": 28,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -367,9 +619,18 @@
     "Id": 29,
     "Name": "欺かれし星の記憶",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-05-05T12:30:00+00:00",
-    "QuestCloseDate": "2026-05-19T04:59:59+00:00",
-    "EndDate": "2026-05-26T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-05T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-05-19T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-05-26T04:59:59+00:00",
+      540
+    ],
     "Order": 29,
     "LogoAssetId": "18",
     "LogoFrameAssetId": "newstory_100",
@@ -380,9 +641,18 @@
     "Id": 30,
     "Name": "きらりん☆レイヤーズフェス",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-05-19T12:30:00+00:00",
-    "QuestCloseDate": "2026-06-02T04:59:59+00:00",
-    "EndDate": "2026-06-09T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-19T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-02T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-06-09T04:59:59+00:00",
+      540
+    ],
     "Order": 30,
     "LogoAssetId": "19",
     "LogoFrameAssetId": "100",
@@ -393,9 +663,18 @@
     "Id": 31,
     "Name": "公式MG競技",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-05-26T12:30:00+00:00",
-    "QuestCloseDate": "2026-06-09T04:59:59+00:00",
-    "EndDate": "2026-06-16T04:59:59+00:00",
+    "StartDate": [
+      "2026-05-26T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-09T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-06-16T04:59:59+00:00",
+      540
+    ],
     "Order": 31,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -406,9 +685,18 @@
     "Id": 32,
     "Name": "P-1グランプリ",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-06-09T12:30:00+00:00",
-    "QuestCloseDate": "2026-06-21T19:00:00+00:00",
-    "EndDate": "2026-06-29T04:59:59+00:00",
+    "StartDate": [
+      "2026-06-09T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-21T19:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-06-29T04:59:59+00:00",
+      540
+    ],
     "Order": 32,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -419,9 +707,18 @@
     "Id": 33,
     "Name": "The Manor's Favor",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-06-02T12:30:00+00:00",
-    "QuestCloseDate": "2026-06-16T04:59:59+00:00",
-    "EndDate": "2026-06-23T04:59:59+00:00",
+    "StartDate": [
+      "2026-06-02T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-16T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-06-23T04:59:59+00:00",
+      540
+    ],
     "Order": 33,
     "LogoAssetId": "20",
     "LogoFrameAssetId": "100",
@@ -432,9 +729,18 @@
     "Id": 34,
     "Name": "花束と喜遊曲",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-06-16T12:30:00+00:00",
-    "QuestCloseDate": "2026-06-30T04:59:59+00:00",
-    "EndDate": "2026-07-07T04:59:59+00:00",
+    "StartDate": [
+      "2026-06-16T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-06-30T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-07-07T04:59:59+00:00",
+      540
+    ],
     "Order": 34,
     "LogoAssetId": "21",
     "LogoFrameAssetId": "100",
@@ -445,9 +751,18 @@
     "Id": 35,
     "Name": "複合戦術演習",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-06-23T12:30:00+00:00",
-    "QuestCloseDate": "2026-07-04T04:59:59+00:00",
-    "EndDate": "2026-07-11T04:59:59+00:00",
+    "StartDate": [
+      "2026-06-23T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-04T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-07-11T04:59:59+00:00",
+      540
+    ],
     "Order": 99,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -458,9 +773,18 @@
     "Id": 36,
     "Name": "天鎖封祀",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-06-30T12:30:00+00:00",
-    "QuestCloseDate": "2026-07-14T04:59:59+00:00",
-    "EndDate": "2026-07-21T04:59:59+00:00",
+    "StartDate": [
+      "2026-06-30T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-14T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-07-21T04:59:59+00:00",
+      540
+    ],
     "Order": 36,
     "LogoAssetId": "22",
     "LogoFrameAssetId": "newstory_100",
@@ -471,9 +795,18 @@
     "Id": 37,
     "Name": "サークル対抗戦",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-06-30T12:30:00+00:00",
-    "QuestCloseDate": "2026-07-10T04:59:59+00:00",
-    "EndDate": "2026-07-17T04:59:59+00:00",
+    "StartDate": [
+      "2026-06-30T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-10T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-07-17T04:59:59+00:00",
+      540
+    ],
     "Order": 37,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -484,9 +817,18 @@
     "Id": 38,
     "Name": "風紀紊乱れぴゅてーしょん",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-07-14T12:30:00+00:00",
-    "QuestCloseDate": "2026-07-28T04:59:59+00:00",
-    "EndDate": "2026-08-04T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-14T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-07-28T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-04T04:59:59+00:00",
+      540
+    ],
     "Order": 38,
     "LogoAssetId": "23",
     "LogoFrameAssetId": "100",
@@ -497,9 +839,18 @@
     "Id": 39,
     "Name": "ポロリ！水上スポーツ大会",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-07-28T12:30:00+00:00",
-    "QuestCloseDate": "2026-08-10T04:59:59+00:00",
-    "EndDate": "2026-08-17T04:59:59+00:00",
+    "StartDate": [
+      "2026-07-28T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-10T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-08-17T04:59:59+00:00",
+      540
+    ],
     "Order": 39,
     "LogoAssetId": "24",
     "LogoFrameAssetId": "100",
@@ -510,9 +861,18 @@
     "Id": 40,
     "Name": "ひとりでおよげるもん",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "QuestCloseDate": "2026-08-25T04:59:59+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-08-10T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-25T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-09-01T04:59:59+00:00",
+      540
+    ],
     "Order": 40,
     "LogoAssetId": "25",
     "LogoFrameAssetId": "100",
@@ -523,9 +883,18 @@
     "Id": 41,
     "Name": "公式MG競技",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-08-10T12:30:00+00:00",
-    "QuestCloseDate": "2026-08-25T04:59:59+00:00",
-    "EndDate": "2026-09-01T04:59:59+00:00",
+    "StartDate": [
+      "2026-08-10T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-08-25T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-09-01T04:59:59+00:00",
+      540
+    ],
     "Order": 41,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
@@ -536,9 +905,18 @@
     "Id": 42,
     "Name": "WORKING!!!!",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-08-18T12:30:00+00:00",
-    "QuestCloseDate": "2026-09-01T04:59:59+00:00",
-    "EndDate": "2026-09-08T04:59:59+00:00",
+    "StartDate": [
+      "2026-08-18T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-01T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-09-08T04:59:59+00:00",
+      540
+    ],
     "Order": 42,
     "LogoAssetId": "26",
     "LogoFrameAssetId": "100",
@@ -549,9 +927,18 @@
     "Id": 43,
     "Name": "自由への意志",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-09-01T12:30:00+00:00",
-    "QuestCloseDate": "2026-09-29T04:59:59+00:00",
-    "EndDate": "2026-10-06T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-01T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-29T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-06T04:59:59+00:00",
+      540
+    ],
     "Order": 43,
     "LogoAssetId": "27",
     "LogoFrameAssetId": "newstory_100",
@@ -562,10 +949,217 @@
     "Id": 44,
     "Name": "ザルトゥーム総力戦",
     "ActivateType": "EventGroup",
-    "StartDate": "2026-09-05T12:00:00+00:00",
-    "QuestCloseDate": "2026-09-28T04:59:59+00:00",
-    "EndDate": "2026-10-06T04:59:59+00:00",
+    "StartDate": [
+      "2026-09-05T12:00:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-09-28T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-06T04:59:59+00:00",
+      540
+    ],
     "Order": 44,
+    "LogoAssetId": null,
+    "LogoFrameAssetId": null,
+    "MovieAssetId": null,
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 45,
+    "Name": "あなたの隣を歩けたら",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2026-10-06T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-10-20T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-27T04:59:59+00:00",
+      540
+    ],
+    "Order": 45,
+    "LogoAssetId": "28",
+    "LogoFrameAssetId": "newstory_100",
+    "MovieAssetId": "20028",
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 46,
+    "Name": "サークル対抗戦",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2026-10-06T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-10-16T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-10-23T04:59:59+00:00",
+      540
+    ],
+    "Order": 46,
+    "LogoAssetId": null,
+    "LogoFrameAssetId": null,
+    "MovieAssetId": null,
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 47,
+    "Name": "New World, New Dawn",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2026-10-20T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-11-04T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-11-11T04:59:59+00:00",
+      540
+    ],
+    "Order": 47,
+    "LogoAssetId": "29",
+    "LogoFrameAssetId": "100",
+    "MovieAssetId": "20029",
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 48,
+    "Name": "MashupWars!!　～校舎合同球技大会～",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2026-11-02T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-11-19T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-11-26T04:59:59+00:00",
+      540
+    ],
+    "Order": 48,
+    "LogoAssetId": "30",
+    "LogoFrameAssetId": "100",
+    "MovieAssetId": "20030",
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 49,
+    "Name": "公式MG競技",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2026-11-02T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-11-17T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-11-24T04:59:59+00:00",
+      540
+    ],
+    "Order": 49,
+    "LogoAssetId": null,
+    "LogoFrameAssetId": null,
+    "MovieAssetId": null,
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 50,
+    "Name": "P-1グランプリ",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2025-11-17T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2025-11-29T19:00:00+00:00",
+      540
+    ],
+    "EndDate": [
+      "2025-12-07T04:59:59+00:00",
+      540
+    ],
+    "Order": 50,
+    "LogoAssetId": null,
+    "LogoFrameAssetId": null,
+    "MovieAssetId": null,
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 51,
+    "Name": "ココロオドル！湯けむり温泉",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2026-11-17T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-01T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-08T04:59:59+00:00",
+      540
+    ],
+    "Order": 51,
+    "LogoAssetId": "31",
+    "LogoFrameAssetId": "100",
+    "MovieAssetId": "20031",
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 52,
+    "Name": "渡界邂逅",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-15T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-22T04:59:59+00:00",
+      540
+    ],
+    "Order": 52,
+    "LogoAssetId": "32",
+    "LogoFrameAssetId": "newstory_100",
+    "MovieAssetId": "20032",
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "Id": 53,
+    "Name": "サークル対抗戦",
+    "ActivateType": "EventGroup",
+    "StartDate": [
+      "2026-12-01T12:30:00+00:00",
+      540
+    ],
+    "QuestCloseDate": [
+      "2026-12-11T04:59:59+00:00",
+      540
+    ],
+    "EndDate": [
+      "2026-12-18T04:59:59+00:00",
+      540
+    ],
+    "Order": 53,
     "LogoAssetId": null,
     "LogoFrameAssetId": null,
     "MovieAssetId": null,

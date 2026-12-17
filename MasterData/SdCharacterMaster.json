@@ -56,10 +56,37 @@
   {
     "Id": 7,
     "Order": 7,
-    "Name": "？？？",
+    "Name": "四王天神楽",
     "AssetId": "mn10002",
     "IsDefault": false,
     "JumpType": null,
     "JumpTargetId": null
+  },
+  {
+    "Id": 8,
+    "Order": 8,
+    "Name": "イザナミ",
+    "AssetId": "mn10058",
+    "IsDefault": false,
+    "JumpType": null,
+    "JumpTargetId": null
+  },
+  {
+    "Id": 9,
+    "Order": 9,
+    "Name": "ピコ【ピコ太郎】",
+    "AssetId": "mn10070",
+    "IsDefault": false,
+    "JumpType": null,
+    "JumpTargetId": null
+  },
+  {
+    "Id": 10,
+    "Order": 10,
+    "Name": "アマネ",
+    "AssetId": "mn10004",
+    "IsDefault": false,
+    "JumpType": 15,
+    "JumpTargetId": 1025
   }
 ]

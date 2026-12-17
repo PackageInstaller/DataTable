@@ -538,5 +538,185 @@
     "MinRankingPercent": 0.8100000023841858,
     "MaxRankingPercent": 1.0,
     "RewardPackageMasterId": 2080009
+  },
+  {
+    "Id": 55,
+    "CircleBattleMasterId": 7,
+    "Order": 1,
+    "MinRanking": 1,
+    "MaxRanking": 10,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080025
+  },
+  {
+    "Id": 56,
+    "CircleBattleMasterId": 7,
+    "Order": 2,
+    "MinRanking": 11,
+    "MaxRanking": 50,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080026
+  },
+  {
+    "Id": 57,
+    "CircleBattleMasterId": 7,
+    "Order": 3,
+    "MinRanking": 51,
+    "MaxRanking": 100,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080027
+  },
+  {
+    "Id": 58,
+    "CircleBattleMasterId": 7,
+    "Order": 4,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.0,
+    "MaxRankingPercent": 0.10000000149011612,
+    "RewardPackageMasterId": 2080004
+  },
+  {
+    "Id": 59,
+    "CircleBattleMasterId": 7,
+    "Order": 5,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.10999999940395355,
+    "MaxRankingPercent": 0.20000000298023224,
+    "RewardPackageMasterId": 2080005
+  },
+  {
+    "Id": 60,
+    "CircleBattleMasterId": 7,
+    "Order": 6,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.20999999344348907,
+    "MaxRankingPercent": 0.30000001192092896,
+    "RewardPackageMasterId": 2080006
+  },
+  {
+    "Id": 61,
+    "CircleBattleMasterId": 7,
+    "Order": 7,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.3100000023841858,
+    "MaxRankingPercent": 0.5,
+    "RewardPackageMasterId": 2080007
+  },
+  {
+    "Id": 62,
+    "CircleBattleMasterId": 7,
+    "Order": 8,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.5099999904632568,
+    "MaxRankingPercent": 0.800000011920929,
+    "RewardPackageMasterId": 2080008
+  },
+  {
+    "Id": 63,
+    "CircleBattleMasterId": 7,
+    "Order": 9,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.8100000023841858,
+    "MaxRankingPercent": 1.0,
+    "RewardPackageMasterId": 2080009
+  },
+  {
+    "Id": 64,
+    "CircleBattleMasterId": 8,
+    "Order": 1,
+    "MinRanking": 1,
+    "MaxRanking": 10,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080028
+  },
+  {
+    "Id": 65,
+    "CircleBattleMasterId": 8,
+    "Order": 2,
+    "MinRanking": 11,
+    "MaxRanking": 50,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080029
+  },
+  {
+    "Id": 66,
+    "CircleBattleMasterId": 8,
+    "Order": 3,
+    "MinRanking": 51,
+    "MaxRanking": 100,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080030
+  },
+  {
+    "Id": 67,
+    "CircleBattleMasterId": 8,
+    "Order": 4,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.0,
+    "MaxRankingPercent": 0.10000000149011612,
+    "RewardPackageMasterId": 2080004
+  },
+  {
+    "Id": 68,
+    "CircleBattleMasterId": 8,
+    "Order": 5,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.10999999940395355,
+    "MaxRankingPercent": 0.20000000298023224,
+    "RewardPackageMasterId": 2080005
+  },
+  {
+    "Id": 69,
+    "CircleBattleMasterId": 8,
+    "Order": 6,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.20999999344348907,
+    "MaxRankingPercent": 0.30000001192092896,
+    "RewardPackageMasterId": 2080006
+  },
+  {
+    "Id": 70,
+    "CircleBattleMasterId": 8,
+    "Order": 7,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.3100000023841858,
+    "MaxRankingPercent": 0.5,
+    "RewardPackageMasterId": 2080007
+  },
+  {
+    "Id": 71,
+    "CircleBattleMasterId": 8,
+    "Order": 8,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.5099999904632568,
+    "MaxRankingPercent": 0.800000011920929,
+    "RewardPackageMasterId": 2080008
+  },
+  {
+    "Id": 72,
+    "CircleBattleMasterId": 8,
+    "Order": 9,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.8100000023841858,
+    "MaxRankingPercent": 1.0,
+    "RewardPackageMasterId": 2080009
   }
 ]

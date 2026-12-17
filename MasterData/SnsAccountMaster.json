@@ -56,6 +56,30 @@
     "CharacterMasterId": null
   },
   {
+    "Id": 8,
+    "Type": "Character",
+    "DisplayName": "双頭の斧下っ端１",
+    "Name": "@Wakana",
+    "AssetId": "n20001",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 9,
+    "Type": "Character",
+    "DisplayName": "双頭の斧下っ端２",
+    "Name": "@Choco",
+    "AssetId": "n20002",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 10,
+    "Type": "Character",
+    "DisplayName": "ナスターシャ・イヴァノワ",
+    "Name": "@Nastassia_I",
+    "AssetId": "n10065",
+    "CharacterMasterId": null
+  },
+  {
     "Id": 100001,
     "Type": "Character",
     "DisplayName": "桃園める",
@@ -86,6 +110,14 @@
     "Name": "@Meru_M",
     "AssetId": "100302",
     "CharacterMasterId": 100302
+  },
+  {
+    "Id": 100303,
+    "Type": "Character",
+    "DisplayName": "桃園める「隣歩む想い」",
+    "Name": "@Meru_M",
+    "AssetId": "100303",
+    "CharacterMasterId": 100303
   },
   {
     "Id": 101001,
@@ -178,10 +210,10 @@
   {
     "Id": 103303,
     "Type": "Character",
-    "DisplayName": "朽葉ラミ",
+    "DisplayName": "朽葉ラミ「穹を駆ける不屈の翼」",
     "Name": "@Rami_K",
-    "AssetId": "103303s",
-    "CharacterMasterId": null
+    "AssetId": "103303",
+    "CharacterMasterId": 103303
   },
   {
     "Id": 104001,
@@ -432,6 +464,14 @@
     "CharacterMasterId": 113302
   },
   {
+    "Id": 113304,
+    "Type": "Character",
+    "DisplayName": "フィー・ドレーゼ「心弾む運営委員」",
+    "Name": "@Fee_D",
+    "AssetId": "113303",
+    "CharacterMasterId": 113303
+  },
+  {
     "Id": 114001,
     "Type": "Character",
     "DisplayName": "アニス・ベネット",
@@ -472,6 +512,14 @@
     "CharacterMasterId": 115301
   },
   {
+    "Id": 115302,
+    "Type": "Character",
+    "DisplayName": "榊野ヒイロ「疾走する自由の孤狼」",
+    "Name": "@Hiiro_S",
+    "AssetId": "115302",
+    "CharacterMasterId": 115302
+  },
+  {
     "Id": 116301,
     "Type": "Character",
     "DisplayName": "フルート・メルヴィル「ギャルインフルエンサー」",
@@ -510,6 +558,14 @@
     "Name": "@Evi_L",
     "AssetId": "117001c",
     "CharacterMasterId": null
+  },
+  {
+    "Id": 117304,
+    "Type": "Character",
+    "DisplayName": "エヴィ・レーナルト「理想求める運営委員」",
+    "Name": "@Evi_L",
+    "AssetId": "117303",
+    "CharacterMasterId": 117303
   },
   {
     "Id": 118301,
@@ -960,6 +1016,14 @@
     "CharacterMasterId": 143301
   },
   {
+    "Id": 143302,
+    "Type": "Character",
+    "DisplayName": "オルガ・ヴォルコワ「湯けむりの慈母」",
+    "Name": "@Olga_V",
+    "AssetId": "143302",
+    "CharacterMasterId": 143302
+  },
+  {
     "Id": 144301,
     "Type": "Character",
     "DisplayName": "ナージャ・ヴォルコワ「輝ける次代の娘」",
@@ -976,6 +1040,14 @@
     "CharacterMasterId": 145301
   },
   {
+    "Id": 145302,
+    "Type": "Character",
+    "DisplayName": "エレーナ・パステルコワ「ととのう頑張り屋」",
+    "Name": "@Elena_P",
+    "AssetId": "145302",
+    "CharacterMasterId": 145302
+  },
+  {
     "Id": 146301,
     "Type": "Character",
     "DisplayName": "タチアナ・ドロズドヴァ「理解深き老成の智者」",
@@ -986,10 +1058,10 @@
   {
     "Id": 147301,
     "Type": "Character",
-    "DisplayName": "ニーナ・ミーシナ",
+    "DisplayName": "ニーナ・ミーシナ「双翼のフロントランナー」",
     "Name": "@Nina_M",
     "AssetId": "147301s",
-    "CharacterMasterId": null
+    "CharacterMasterId": 147301
   },
   {
     "Id": 148301,
@@ -1016,11 +1088,115 @@
     "CharacterMasterId": 150301
   },
   {
+    "Id": 152301,
+    "Type": "Character",
+    "DisplayName": "崔亦菲「暴風小隊長」",
+    "Name": "@C_Yifei",
+    "AssetId": "152301",
+    "CharacterMasterId": 152301
+  },
+  {
+    "Id": 153301,
+    "Type": "Character",
+    "DisplayName": "フィカーツィア・ラトロワ「氷の魔女」",
+    "Name": "@Ficarzia_R",
+    "AssetId": "153301",
+    "CharacterMasterId": 153301
+  },
+  {
     "Id": 154301,
     "Type": "Character",
     "DisplayName": "コトハ「世界への反逆者」",
     "Name": "@Kotoha",
     "AssetId": "154301",
     "CharacterMasterId": 154301
+  },
+  {
+    "Id": 154302,
+    "Type": "Character",
+    "DisplayName": "コトハ「歩む先に新たな日常を」",
+    "Name": "@Kotoha",
+    "AssetId": "154302",
+    "CharacterMasterId": 154302
+  },
+  {
+    "Id": 160301,
+    "Type": "Character",
+    "DisplayName": "ヴェラ・イスクロヴァ",
+    "Name": "@Vera_I",
+    "AssetId": "160301s",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 161301,
+    "Type": "Character",
+    "DisplayName": "イゾルデ・ファルケンラート",
+    "Name": "@Isolde_F",
+    "AssetId": "161301s",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 162301,
+    "Type": "Character",
+    "DisplayName": "リーリヤ・オリエンス「聖導神国の聖女」",
+    "Name": "@Liliya_O",
+    "AssetId": "162301",
+    "CharacterMasterId": 162301
+  },
+  {
+    "Id": 163301,
+    "Type": "Character",
+    "DisplayName": "アヤ・モノヴェ「辺境軍国の武人」",
+    "Name": "@Aya_M",
+    "AssetId": "163301",
+    "CharacterMasterId": 163301
+  },
+  {
+    "Id": 164301,
+    "Type": "Character",
+    "DisplayName": "エヴァ・プリマ",
+    "Name": "@Eva_P",
+    "AssetId": "164301s",
+    "CharacterMasterId": null
+  },
+  {
+    "Id": 500301,
+    "Type": "Character",
+    "DisplayName": "オルガ・ヴォルコワ＆ナージャ・ヴォルコワ「繋がり合う母娘の絆」",
+    "Name": "@Olga_V @Nadja_V",
+    "AssetId": "500301",
+    "CharacterMasterId": 500301
+  },
+  {
+    "Id": 500302,
+    "Type": "Character",
+    "DisplayName": "オルガ・ヴォルコワ「繋がり合う母娘の絆」",
+    "Name": "@Olga_V",
+    "AssetId": "500302",
+    "CharacterMasterId": 500301
+  },
+  {
+    "Id": 500303,
+    "Type": "Character",
+    "DisplayName": "ナージャ・ヴォルコワ「繋がり合う母娘の絆」",
+    "Name": "@Nadja_V",
+    "AssetId": "500303",
+    "CharacterMasterId": 500301
+  },
+  {
+    "Id": 501302,
+    "Type": "Character",
+    "DisplayName": "イーニァ・シェスチナ「スカーレット・ツイン」",
+    "Name": "@Inia_S",
+    "AssetId": "501302",
+    "CharacterMasterId": 501301
+  },
+  {
+    "Id": 501303,
+    "Type": "Character",
+    "DisplayName": "クリスカ・ビャーチェノワ「スカーレット・ツイン」",
+    "Name": "@Cryska_B",
+    "AssetId": "501303",
+    "CharacterMasterId": 501301
   }
 ]
