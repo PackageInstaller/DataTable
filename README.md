@@ -49,7 +49,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/IMYSR`                     | IMYSR                     | 爱丽丝圣礼                                            |
 | `game/IllusionConnect`           | IllusionConnect           | 梦境链接                                              |
 | `game/IronSaga`                  | IronSaga                  | 机动战队大作战                                        |
-| `game/KaleidoRider` | KaleidoRider |
+| `game/KaleidoRider`              | KaleidoRider              | 追逐卡蕾多                                            |
 | `game/KalpaOfUniverse`           | KalpaOfUniverse           | 天地劫                                                |
 | `game/LeapOverTheRainbow`        | LeapOverTheRainbow        | 飞跃虹境                                              |
 | `game/LegendOfAoqi`              | LegendOfAoqi              | 奥奇传说                                              |
@@ -74,7 +74,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/OtogiFrontierR`            | OtogiFrontierR            | 村人                                                  |
 | `game/OverRush`                  | OverRush                  | OverRush                                              |
 | `game/PathToNowhere`             | PathToNowhere             | 无期迷途                                              |
-| `game/RelecolleX` | RelecolleX |
+| `game/RelecolleX`                | RelecolleX                | 天使链接2                                             |
 | `game/Resonance`                 | Resonance                 | 雷索纳斯                                              |
 | `game/Reverse1999`               | Reverse1999               | 重返未来1999                                          |
 | `game/ReverseBlue`               | ReverseBlue               | 反向蓝                                                |
