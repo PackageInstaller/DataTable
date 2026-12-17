@@ -21,6 +21,7 @@ GAME_TITLE = "芙娅之魂 / FyorasSouls"
 SCRIPT_DIR = Path(__file__).resolve().parent
 ASSETS_DIR = SCRIPT_DIR / "Assets"
 MASTER_DIR = SCRIPT_DIR / "MasterData"
+MAPS_DIR = SCRIPT_DIR / "Maps"
 ASSETS_MANIFEST_PATH = ASSETS_DIR / ".manifest.json"
 RESPACK_STATE_PATH = ASSETS_DIR / ".respack_state.json"
 MASTER_STATE_PATH = MASTER_DIR / ".masterdata_state.json"

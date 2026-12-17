@@ -19,11 +19,13 @@ from FyorasSoulsCommon import (
     DEFAULT_OS,
     DEFAULT_PLATFORM,
     GAME_TITLE,
+    MAPS_DIR,
     MASTER_DIR,
     console,
     fmt_bytes,
     load_json_safe,
 )
+from FyorasSoulsMap import add_map_arguments, run_map
 from FyorasSoulsMasterData import (
     add_masterdata_arguments,
     parse_cfg_entries,
@@ -109,6 +111,8 @@ def cmd_status(args: argparse.Namespace) -> int:
     local_tbl.add_row("MasterData/mapJsons (*.json)", f"{_count(MASTER_DIR / 'mapJsons', '*.json'):,}")
     local_tbl.add_row("MasterData/manifests (*.json)", f"{_count(MASTER_DIR / 'manifests', '*.json'):,}")
     local_tbl.add_row("MasterData/ 清单版本", str(md_state.get("build_in_version") or "无"))
+    local_tbl.add_row("Maps/regions (*.png)", f"{_count(MAPS_DIR / 'regions', '*.png'):,}")
+    local_tbl.add_row("Maps/world (*.png)", f"{_count(MAPS_DIR / 'world', '*.png'):,}")
     console.print(local_tbl)
     return 0
 
@@ -145,6 +149,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_rest.add_argument("target", help="包含 cc.config.json 的 bundle 目录或其父目录 (如 apk assets/assets)")
     p_rest.add_argument("-o", "--output", default=None, help="还原输出根目录 (默认 <bundle>_restored)")
     p_rest.set_defaults(func=run_restore)
+
+    p_map = sub.add_parser("map", help="解码 ASTC 地图瓦片，拼接各区域 1:1 完整 PNG 与缩放总地图")
+    add_map_arguments(p_map)
+    p_map.set_defaults(func=run_map)
 
     p_all = sub.add_parser("all", help="依次执行 assets 与 masterdata")
     add_assets_arguments(p_all)
