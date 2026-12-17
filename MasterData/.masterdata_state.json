@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:45:47",
+  "updated_at": "2026-12-17 17:17:32",
   "env": "prod",
   "platform": "auto",
   "pc_region": "global",
@@ -9,6 +9,24 @@
   "locres": 17,
   "protobuf": 2,
   "csv": 27,
+  "fingerprint": {
+    "source": "tuap",
+    "env": "prod",
+    "pc_dir": "",
+    "lang": "zh-CN",
+    "keep_loc_obj": false,
+    "app_version": "1.21057.101.0",
+    "res_version": "1.21057.101.1",
+    "patch_puffer_version": "1.21057.111.5",
+    "patch_puffer_md5": "90020700e15969c5991f3fec28ab0783",
+    "patch_p4_version": "1546659",
+    "patch_last": [
+      "pakchunk0-Android_ASTC_12_p.pak"
+    ],
+    "chunk_puffer_version": "1.21057.101.1",
+    "chunk_puffer_md5": "bafebea00453f27ea1c8fe773b264b8d",
+    "chunk_content_version": "1541379"
+  },
   "remote": {
     "pc_repo": {
       "region": "global",
@@ -44,8 +62,15 @@
       "predownload": "false"
     },
     "patch_puffer_version": "1.21057.111.5",
+    "patch_puffer_md5": "90020700e15969c5991f3fec28ab0783",
+    "patch_p4_version": "1546659",
+    "patch_last": [
+      "pakchunk0-Android_ASTC_12_p.pak"
+    ],
     "patch_puffer_url": "http://download.projectsmg.com/dolphin/925012801/775957350/dyncures/1.21057.111.5/925012801_775957350_1.21057.111.5_20261217115107_1518875776_dyncures.ifs",
     "chunk_puffer_version": "1.21057.101.1",
+    "chunk_puffer_md5": "bafebea00453f27ea1c8fe773b264b8d",
+    "chunk_content_version": "1541379",
     "chunk_puffer_url": "http://download.projectsmg.com/dolphin/925012801/477856322/dyncures/154.13.79.0/925012801_477856322_154.13.79.0_20261207162851_1800525361_dyncures.ifs",
     "appdiff_puffer_version": "1.21057.101.1",
     "appdiff_puffer_url": "http://download.projectsmg.com/dolphin/925012801/1694847189/dyncures/154.13.79.0/925012801_1694847189_154.13.79.0_20261207163900_2083840647_dyncures.ifs"

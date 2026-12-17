@@ -1,3 +1,4 @@
+[0.012s][warning][perf,memops] Cannot use file /tmp/hsperfdata_rikka/929536 because it is locked by another process (errno = 11)
 return {
   count = 27,
   rows = {

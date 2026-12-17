@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import configparser
+import hashlib
+import io
 import json
 import os
 import shutil
@@ -15,6 +17,8 @@ from typing import Any, Callable, Dict, List, Optional, Tuple
 
 import requests
 from google.protobuf.descriptor_pb2 import DescriptorProto, EnumDescriptorProto, FieldDescriptorProto, FileDescriptorSet
+from rich.progress import BarColumn, Progress, SpinnerColumn, TextColumn, TimeRemainingColumn
+
 from KaleidoRiderCommon import (
     ASSETS_DIR,
     DEFAULT_ENV,
@@ -29,6 +33,7 @@ from KaleidoRiderCommon import (
     console,
     load_json_safe,
     normalize_pak_relpath,
+    update_version_state,
     write_bytes_atomic,
     write_json_atomic,
 )
@@ -43,15 +48,11 @@ from KaleidoRiderPak import (
 )
 
 
-UASSET_MAGIC = 0x9E2A83C1
+# ==============================================================================
+# 1. UE4 .locres Localization Parser
+# ==============================================================================
+
 LOCRES_MAGIC = bytes.fromhex("0e147475674a03fc4a15909dc3377f1b")
-_PB_TYPE_MAP = {
-    1: "double", 2: "float", 3: "int64", 4: "uint64", 5: "int32",
-    6: "fixed64", 7: "fixed32", 8: "bool", 9: "string", 10: "group",
-    11: "message", 12: "bytes", 13: "uint32", 14: "enum", 15: "sfixed32",
-    16: "sfixed64", 17: "sint32", 18: "sint64",
-}
-_PB_LABEL_MAP = {1: "optional", 2: "required", 3: "repeated"}
 
 
 def parse_locres(data: bytes) -> Dict[str, Any]:
@@ -95,6 +96,11 @@ def parse_locres(data: bytes) -> Dict[str, Any]:
     return {"version": ver, "string_count": len(strings), "namespaces": namespaces}
 
 
+# ==============================================================================
+# 2. UE4.26 UAsset + UExp Reader (DataTable / StringTable / CurveFloat / DataAsset)
+# ==============================================================================
+
+UASSET_MAGIC = 0x9E2A83C1
 
 
 class UAssetReader:
@@ -494,14 +500,27 @@ class UAssetReader:
 # ==============================================================================
 
 
-def _find_unluac_bin() -> str:
+def _find_unluac_cmd() -> List[str]:
     env_bin = os.environ.get("UNLUAC_BIN", "").strip()
-    if env_bin and Path(env_bin).is_file():
-        return env_bin
-    for cand in ("/usr/bin/unluac", shutil.which("unluac") or ""):
-        if cand and Path(cand).is_file():
-            return cand
-    raise FileNotFoundError("未找到支持 Lua 5.4 的 unluac（请安装 /usr/bin/unluac 或设置 UNLUAC_BIN）")
+    cands = [env_bin] if env_bin else []
+    cands.extend(["/usr/bin/unluac", shutil.which("unluac") or ""])
+    unluac_bin = next((c for c in cands if c and Path(c).is_file()), "")
+    if not unluac_bin:
+        raise FileNotFoundError("未找到支持 Lua 5.4 的 unluac（请安装 /usr/bin/unluac 或设置 UNLUAC_BIN）")
+
+    # 优先拆出 jar 并加 -XX:-UsePerfData，彻底禁用 /tmp/hsperfdata_* 锁文件避免多进程并发告警
+    java_bin = shutil.which("java")
+    if java_bin and not unluac_bin.endswith(".jar"):
+        try:
+            head = Path(unluac_bin).read_bytes()[:512].decode("utf-8", "ignore")
+            for tok in head.replace('"', " ").replace("'", " ").split():
+                if tok.endswith(".jar") and Path(tok).is_file():
+                    return [java_bin, "-XX:-UsePerfData", "-jar", tok]
+        except Exception:
+            pass
+    elif java_bin and unluac_bin.endswith(".jar"):
+        return [java_bin, "-XX:-UsePerfData", "-jar", unluac_bin]
+    return [unluac_bin]
 
 
 def _decompile_lua_configs(
@@ -527,27 +546,28 @@ def _decompile_lua_configs(
     if not bytecode_items:
         return results, errors, 0, plain_cnt
 
-    unluac_bin = _find_unluac_bin()
+    base_cmd = _find_unluac_cmd()
     decomp_cnt = 0
     with tempfile.TemporaryDirectory(prefix="kr_unluac_") as td:
         td_path = Path(td)
-        job_specs: List[Tuple[str, Path]] = []
+        job_specs: List[Tuple[str, Path, Path]] = []
         for idx, (name, raw) in enumerate(bytecode_items):
             luac_p = td_path / f"f_{idx}.luac"
+            out_p = td_path / f"f_{idx}.lua"
             luac_p.write_bytes(raw)
-            job_specs.append((name, luac_p))
+            job_specs.append((name, luac_p, out_p))
 
-        def _one(spec: Tuple[str, Path]) -> Tuple[str, Optional[bytes], Optional[str]]:
-            nm, lp = spec
+        def _one(spec: Tuple[str, Path, Path]) -> Tuple[str, Optional[bytes], Optional[str]]:
+            nm, lp, op = spec
             proc = subprocess.run(
-                [unluac_bin, "--rawstring", str(lp)],
+                [*base_cmd, "--rawstring", "--output", str(op), str(lp)],
                 capture_output=True,
                 check=False,
             )
-            if proc.returncode != 0 or not proc.stdout:
+            if proc.returncode != 0 or not op.is_file() or op.stat().st_size == 0:
                 err_txt = proc.stderr.decode("utf-8", "replace").strip() if proc.stderr else f"exit={proc.returncode}"
                 return nm, None, err_txt
-            out_b = proc.stdout
+            out_b = op.read_bytes()
             if not out_b.endswith(b"\n"):
                 out_b += b"\n"
             return nm, out_b, None
@@ -564,6 +584,17 @@ def _decompile_lua_configs(
     return results, errors, decomp_cnt, plain_cnt
 
 
+# ==============================================================================
+# 4. Protobuf FileDescriptorSet -> JSON & .proto 文本还原
+# ==============================================================================
+
+_PB_TYPE_MAP = {
+    1: "double", 2: "float", 3: "int64", 4: "uint64", 5: "int32",
+    6: "fixed64", 7: "fixed32", 8: "bool", 9: "string", 10: "group",
+    11: "message", 12: "bytes", 13: "uint32", 14: "enum", 15: "sfixed32",
+    16: "sfixed64", 17: "sint32", 18: "sint64",
+}
+_PB_LABEL_MAP = {1: "optional", 2: "required", 3: "repeated"}
 
 
 def parse_pb_descriptor(raw: bytes) -> Tuple[Dict[str, Any], str]:
@@ -635,6 +666,9 @@ def parse_pb_descriptor(raw: bytes) -> Tuple[Dict[str, Any], str]:
     return {"files": schema_files}, "\n".join(proto_lines) + "\n"
 
 
+# ==============================================================================
+# 5. INI / XML 转 JSON 辅助
+# ==============================================================================
 
 
 def parse_ini_bytes(raw: bytes) -> Dict[str, Any]:
@@ -672,6 +706,10 @@ def parse_xml_bytes(raw: bytes) -> Dict[str, Any]:
     root = ET.fromstring(raw.decode("utf-8-sig", "replace"))
     return {root.tag: _xml_to_obj(root)}
 
+
+# ==============================================================================
+# 6. MasterData 主收集与导出入口
+# ==============================================================================
 
 
 def _is_master_path(norm_path: str) -> bool:
@@ -719,9 +757,36 @@ def _collect_from_pak(
     return len(matched)
 
 
+def _masterdata_outputs_present(master_dir: Path) -> bool:
+    return (
+        any((master_dir / "LuaConfigs").glob("*.lua"))
+        and any((master_dir / "DataTables").rglob("*.json"))
+        and any((master_dir / "NonAsset/CSV").rglob("*.csv"))
+        and any((master_dir / "Localization").rglob("*.json"))
+    )
+
+
+def _snapshot_master_files(master_dir: Path) -> Dict[str, str]:
+    snap: Dict[str, str] = {}
+    for sub_name in ("LuaConfigs", "DataTables", "Localization", "NonAsset", "Network", "Config"):
+        sub = master_dir / sub_name
+        if not sub.is_dir():
+            continue
+        for fp in sub.rglob("*"):
+            if not fp.is_file() or fp.name.startswith("."):
+                continue
+            rel = fp.relative_to(master_dir).as_posix()
+            # 跳过每次运行都会更新时间戳/清单的元数据文件，仅对比真实数据表内容
+            if rel in ("Config/VersionInfo.json",) or rel.startswith("Config/PakFileList_"):
+                continue
+            snap[rel] = hashlib.md5(fp.read_bytes()).hexdigest()
+    return snap
+
+
 def run_masterdata(args) -> int:
     started = time.time()
     env = getattr(args, "env", DEFAULT_ENV) or DEFAULT_ENV
+    app_version_arg = str(getattr(args, "app_version", "") or "").strip() or None
     platform = str(getattr(args, "platform", DEFAULT_PLATFORM) or DEFAULT_PLATFORM).lower()
     pc_region = str(getattr(args, "pc_region", DEFAULT_PC_REGION) or DEFAULT_PC_REGION).lower()
     pc_dir_arg = str(getattr(args, "pc_dir", "") or "").strip()
@@ -730,16 +795,167 @@ def run_masterdata(args) -> int:
     jobs = max(1, int(getattr(args, "jobs", DEFAULT_JOBS) or DEFAULT_JOBS))
     keep_loc_obj = bool(getattr(args, "keep_loc_obj", False))
     no_download = bool(getattr(args, "no_download", False))
+    fresh = bool(getattr(args, "fresh", False))
     assets_dir = Path(getattr(args, "assets_dir", "") or ASSETS_DIR).resolve()
     master_dir = Path(getattr(args, "master", "") or MASTER_DIR).resolve()
     obb_apk = Path(getattr(args, "obb", "") or DEFAULT_OBB_APK).resolve()
 
     master_dir.mkdir(parents=True, exist_ok=True)
+    state_path = MASTER_STATE_PATH if master_dir == MASTER_DIR else master_dir / ".masterdata_state.json"
+    prev_md_state = load_json_safe(state_path, {}) or {}
+    prev_fp = prev_md_state.get("fingerprint") or {}
+
     console.print(f"[bold cyan]=== 提取并反序列化《追逐卡蕾多》数据表与配置到 {master_dir} (platform={platform}) ===[/bold cyan]")
 
-    vfs: Dict[str, Tuple[int, bytes]] = {}
+    sess = requests.Session()
     remote_versions: Dict[str, Any] = {}
     pak_file_lists: Dict[str, Any] = {}
+    pc_ver = None
+    used_pc_repo = False
+    state = None
+    chunk_arc: Optional[NifsRemoteArchive] = None
+    chunk_pfl: Dict[str, Any] = {}
+    patch_arc: Optional[NifsRemoteArchive] = None
+    patch_pfl: Dict[str, Any] = {}
+    cur_fp: Dict[str, Any] = {}
+
+    # 先轻量化探测云端版本号（PC RepoSVC / Dolphin + Puffer + PakFileList 元信息），若完全未更新则秒跳过
+    if not no_download:
+        if platform in ("pc", "auto"):
+            pc_ver = query_repo_version(pc_region=pc_region, target="game", cookie=cookie, session=sess)
+            remote_versions["pc_repo"] = {
+                "region": pc_region,
+                "game_id": pc_ver.game_id,
+                "branch_id": pc_ver.branch_id,
+                "region_id": pc_ver.region_id,
+                "error_code": pc_ver.error_code,
+                "error_msg": pc_ver.error_msg,
+                "version_id": pc_ver.version_id,
+                "version_name": pc_ver.version_name,
+            }
+            if pc_ver.error_code == 0 and pc_ver.cos_repos:
+                used_pc_repo = True
+                console.print(f"[green]✓ PC Depot ({pc_region}, GameId={pc_ver.game_id}):[/green] {pc_ver.version_id} ({pc_ver.version_name})")
+                cur_fp = {
+                    "source": f"pc_{pc_region}",
+                    "env": env,
+                    "platform": platform,
+                    "pc_region": pc_region,
+                    "pc_dir": pc_dir_arg,
+                    "lang": lang,
+                    "keep_loc_obj": keep_loc_obj,
+                    "pc_version_id": pc_ver.version_id,
+                    "pc_build_id": pc_ver.build_id,
+                }
+            else:
+                msg = f"PC Depot ({pc_region}, GameId={pc_ver.game_id}, branch={pc_ver.branch_id}, region={pc_ver.region_id}) 返回 error_code={pc_ver.error_code} ({pc_ver.error_msg})"
+                if platform == "pc" and not pc_dir_arg:
+                    console.print(f"[red]✗ {msg}[/red]")
+                    console.print("[yellow]提示: PC 游戏主仓库当前需要测试白名单 Cookie (--cookie 或 KALEIDORIDER_PC_COOKIE)，或通过 --pc-dir 指定本地 PC 客户端目录。[/yellow]")
+                    return 1
+                if not pc_dir_arg:
+                    console.print(f"[yellow]! {msg} -> auto 模式回退至 TUAP 通道[/yellow]")
+
+        if not used_pc_repo and not (platform == "pc" and pc_dir_arg):
+            state = fetch_remote_state(env=env, app_version=app_version_arg, session=sess)
+            if state.chunk_puffer and state.chunk_puffer.url:
+                try:
+                    chunk_arc = NifsRemoteArchive(state.chunk_puffer.url, session=sess)
+                    chunk_pfl = json.loads(chunk_arc.read_file("PakFileList.json").decode("utf-8"))
+                    pak_file_lists["ChunkPuffer"] = chunk_pfl
+                except Exception as exc:
+                    console.print(f"[yellow]! ChunkPuffer 清单读取警告: {exc}[/yellow]")
+            if state.patch_puffer and state.patch_puffer.url:
+                try:
+                    patch_arc = NifsRemoteArchive(state.patch_puffer.url, session=sess)
+                    patch_pfl = json.loads(patch_arc.read_file("PakFileList.json").decode("utf-8"))
+                    pak_file_lists["PatchPuffer"] = patch_pfl
+                except Exception as exc:
+                    console.print(f"[yellow]! PatchPuffer 清单读取警告: {exc}[/yellow]")
+
+            patch_p4 = str(patch_pfl.get("p4_version") or "")
+            patch_last = [str(p.get("last") or "") for p in (patch_pfl.get("patch") or []) if p.get("last")]
+            remote_versions.update(
+                {
+                    "env": state.env,
+                    "app_version": state.app_version,
+                    "res_version": state.res_version,
+                    "dolphin_version": state.dolphin.version if state.dolphin else "",
+                    "dolphin_url": state.dolphin.url if state.dolphin else "",
+                    "apkupdate": state.dolphin.apkupdate_json if state.dolphin else {},
+                    "patch_puffer_version": state.patch_puffer.version if state.patch_puffer else "",
+                    "patch_puffer_md5": state.patch_puffer.md5 if state.patch_puffer else "",
+                    "patch_p4_version": patch_p4,
+                    "patch_last": patch_last,
+                    "patch_puffer_url": state.patch_puffer.url if state.patch_puffer else "",
+                    "chunk_puffer_version": state.chunk_puffer.version if state.chunk_puffer else "",
+                    "chunk_puffer_md5": state.chunk_puffer.md5 if state.chunk_puffer else "",
+                    "chunk_content_version": str(chunk_pfl.get("content_version") or ""),
+                    "chunk_puffer_url": state.chunk_puffer.url if state.chunk_puffer else "",
+                    "appdiff_puffer_version": state.appdiff_puffer.version if state.appdiff_puffer else "",
+                    "appdiff_puffer_url": state.appdiff_puffer.url if state.appdiff_puffer else "",
+                }
+            )
+            console.print(
+                f"[green]✓ 云端自动发现版本:[/green] App={state.app_version}  "
+                f"BaseRes={state.res_version}  PatchPuffer={remote_versions['patch_puffer_version'] or '-'}"
+                + (f" (p4={patch_p4})" if patch_p4 else "")
+            )
+            cur_fp = {
+                "source": "tuap",
+                "env": env,
+                "pc_dir": pc_dir_arg,
+                "lang": lang,
+                "keep_loc_obj": keep_loc_obj,
+                "app_version": state.app_version,
+                "res_version": state.res_version,
+                "patch_puffer_version": remote_versions["patch_puffer_version"],
+                "patch_puffer_md5": remote_versions["patch_puffer_md5"],
+                "patch_p4_version": patch_p4,
+                "patch_last": patch_last,
+                "chunk_puffer_version": remote_versions["chunk_puffer_version"],
+                "chunk_puffer_md5": remote_versions["chunk_puffer_md5"],
+                "chunk_content_version": remote_versions["chunk_content_version"],
+            }
+
+        # 更新发现状态快照，并在指纹一致时跳过重复提取
+        if cur_fp and master_dir == MASTER_DIR:
+            update_version_state(
+                env,
+                {
+                    "discovered": {
+                        "checked_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+                        "app_version": remote_versions.get("app_version", ""),
+                        "res_version": remote_versions.get("res_version", ""),
+                        "patch_puffer_version": remote_versions.get("patch_puffer_version", ""),
+                        "patch_puffer_md5": remote_versions.get("patch_puffer_md5", ""),
+                        "patch_p4_version": remote_versions.get("patch_p4_version", ""),
+                        "chunk_puffer_version": remote_versions.get("chunk_puffer_version", ""),
+                        "chunk_puffer_md5": remote_versions.get("chunk_puffer_md5", ""),
+                    }
+                },
+            )
+
+        if not fresh and prev_fp == cur_fp and cur_fp and _masterdata_outputs_present(master_dir):
+            console.print(
+                f"[bold green]✓ MasterData 已处于最新版本"
+                f"（App={cur_fp.get('app_version') or cur_fp.get('pc_version_id')}, "
+                f"PatchPuffer={cur_fp.get('patch_puffer_version', '-')}），跳过重复解析！[/bold green]"
+                f"（耗时 {time.time() - started:.2f}s，加 --fresh 可强制重导）"
+            )
+            return 0
+
+        if prev_fp and prev_fp != cur_fp:
+            diffs = [
+                f"{k}: {prev_fp.get(k) or '-'} -> {cur_fp.get(k) or '-'}"
+                for k in ("app_version", "patch_puffer_version", "patch_p4_version", "chunk_puffer_version", "pc_version_id")
+                if prev_fp.get(k) != cur_fp.get(k)
+            ]
+            if diffs:
+                console.print("[cyan]↻ 检测到版本变更，正在增量拉取更新数据表:[/cyan] " + ", ".join(diffs))
+
+    before_snap = _snapshot_master_files(master_dir)
+    vfs: Dict[str, Tuple[int, bytes]] = {}
 
     # Priority 1: 本地已解压 Assets/ 与本地 PC 客户端目录 / OBB APK
     if assets_dir.is_dir():
@@ -773,48 +989,23 @@ def run_masterdata(args) -> int:
                 remote_versions["pc_dir"] = str(pc_dir)
                 console.print(f"[green]✓ 本地 PC 客户端目录读取 MasterData 文件:[/green] {pc_cnt} 个")
 
-    sess = requests.Session()
-    used_pc_repo = False
-
-    # Priority 2 & 4 (PC): 查询 Level Infinite PC RepoSVC 并按需流式提取 WindowsNoEditor 核心配置包
-    if platform in ("pc", "auto") and not no_download:
-        pc_ver = query_repo_version(pc_region=pc_region, target="game", cookie=cookie, session=sess)
-        remote_versions["pc_repo"] = {
-            "region": pc_region,
-            "game_id": pc_ver.game_id,
-            "branch_id": pc_ver.branch_id,
-            "region_id": pc_ver.region_id,
-            "error_code": pc_ver.error_code,
-            "error_msg": pc_ver.error_msg,
-            "version_id": pc_ver.version_id,
-            "version_name": pc_ver.version_name,
-        }
-        if pc_ver.error_code == 0 and pc_ver.cos_repos:
-            used_pc_repo = True
-            console.print(f"[green]✓ PC Depot ({pc_region}, GameId={pc_ver.game_id}):[/green] {pc_ver.version_id} ({pc_ver.version_name})")
-            repo_entries = fetch_repo_files(pc_ver, session=sess)
-            master_pak_names = {f"pakchunk{cid}" for cid in MASTER_CHUNK_IDS} | {"pakchunk0"}
-            for cdn_root, ent in repo_entries:
-                low = ent.path.lower()
-                if not low.endswith(".pak"):
-                    continue
-                stem = Path(ent.path).stem.lower()
-                base_chunk = stem.split("-", 1)[0]
-                is_patch_pak = stem.endswith("_p")
-                if is_patch_pak or base_chunk in master_pak_names:
-                    prio = 4 if is_patch_pak else 2
-                    stream = RepoRemoteFileStream(cdn_root, ent, session=sess)
-                    pak = PakArchive(stream)
-                    c_cnt = _collect_from_pak(pak, vfs, prio, ent.path)
-                    console.print(f"  [green]✓ PC {ent.path}:[/green] 提取 {c_cnt} 个 MasterData 文件")
-        else:
-            msg = f"PC Depot ({pc_region}, GameId={pc_ver.game_id}, branch={pc_ver.branch_id}, region={pc_ver.region_id}) 返回 error_code={pc_ver.error_code} ({pc_ver.error_msg})"
-            if platform == "pc" and not used_pc_local:
-                console.print(f"[red]✗ {msg}[/red]")
-                console.print("[yellow]提示: PC 游戏主仓库当前需要测试白名单 Cookie (--cookie 或 KALEIDORIDER_PC_COOKIE)，或通过 --pc-dir 指定本地 PC 客户端目录。[/yellow]")
-                return 1
-            if not used_pc_local:
-                console.print(f"[yellow]! {msg} -> auto 模式回退至 TUAP 通道[/yellow]")
+    # Priority 2 & 4 (PC): 从已验证开放的 PC RepoSVC 提取 WindowsNoEditor 核心配置包
+    if used_pc_repo and pc_ver is not None:
+        repo_entries = fetch_repo_files(pc_ver, session=sess)
+        master_pak_names = {f"pakchunk{cid}" for cid in MASTER_CHUNK_IDS} | {"pakchunk0"}
+        for cdn_root, ent in repo_entries:
+            low = ent.path.lower()
+            if not low.endswith(".pak"):
+                continue
+            stem = Path(ent.path).stem.lower()
+            base_chunk = stem.split("-", 1)[0]
+            is_patch_pak = stem.endswith("_p")
+            if is_patch_pak or base_chunk in master_pak_names:
+                prio = 4 if is_patch_pak else 2
+                stream = RepoRemoteFileStream(cdn_root, ent, session=sess)
+                pak = PakArchive(stream)
+                c_cnt = _collect_from_pak(pak, vfs, prio, ent.path)
+                console.print(f"  [green]✓ PC {ent.path}:[/green] 提取 {c_cnt} 个 MasterData 文件")
 
     if not used_pc_local and not used_pc_repo and obb_apk.is_file():
         obb_cnt = 0
@@ -829,31 +1020,9 @@ def run_masterdata(args) -> int:
             console.print(f"[green]✓ 本地 OBB 补充读取 MasterData 文件:[/green] {obb_cnt} 个")
 
     # TUAP 远端 ChunkPuffer (Config DataAssets) & PatchPuffer (最新热更表/Lua/Locres/PB)
-    if not no_download and not used_pc_repo:
-        state = fetch_remote_state(env=env, session=sess)
-        remote_versions.update(
-            {
-                "env": state.env,
-                "app_version": state.app_version,
-                "res_version": state.res_version,
-                "dolphin_version": state.dolphin.version if state.dolphin else "",
-                "dolphin_url": state.dolphin.url if state.dolphin else "",
-                "apkupdate": state.dolphin.apkupdate_json if state.dolphin else {},
-                "patch_puffer_version": state.patch_puffer.version if state.patch_puffer else "",
-                "patch_puffer_url": state.patch_puffer.url if state.patch_puffer else "",
-                "chunk_puffer_version": state.chunk_puffer.version if state.chunk_puffer else "",
-                "chunk_puffer_url": state.chunk_puffer.url if state.chunk_puffer else "",
-                "appdiff_puffer_version": state.appdiff_puffer.version if state.appdiff_puffer else "",
-                "appdiff_puffer_url": state.appdiff_puffer.url if state.appdiff_puffer else "",
-            }
-        )
-
-        # ChunkPuffer 内仅对包含 SMG/Configs/* 的包做按需流式读取（pakchunk1 / 6 / 400），免下载 14GB
-        if state.chunk_puffer and state.chunk_puffer.url:
-            console.print(f"[cyan]正在按需扫描 ChunkPuffer ({state.chunk_puffer.version}) 配置资产...[/cyan]")
-            chunk_arc = NifsRemoteArchive(state.chunk_puffer.url, session=sess)
-            pfl = json.loads(chunk_arc.read_file("PakFileList.json").decode("utf-8"))
-            pak_file_lists["ChunkPuffer"] = pfl
+    if not no_download and not used_pc_repo and state is not None:
+        if chunk_arc is not None:
+            console.print(f"[cyan]正在按需扫描 ChunkPuffer ({state.chunk_puffer.version if state.chunk_puffer else ''}) 配置资产...[/cyan]")
             for cid in MASTER_CHUNK_IDS:
                 target_pak = f"Paks/pakchunk{cid}-Android_ASTC.pak"
                 ent = chunk_arc.files_by_name.get(target_pak) or chunk_arc.lookup_entry(target_pak)
@@ -871,12 +1040,9 @@ def run_masterdata(args) -> int:
                 pass
 
         # PatchPuffer（最高优先级 prio=4）：覆盖同路径热更 LuaConfigs / Locres / DataTables / PB
-        if state.patch_puffer and state.patch_puffer.url:
-            console.print(f"[cyan]正在拉取 PatchPuffer ({state.patch_puffer.version}) 最新热更数据表...[/cyan]")
-            patch_arc = NifsRemoteArchive(state.patch_puffer.url, session=sess)
-            pfl = json.loads(patch_arc.read_file("PakFileList.json").decode("utf-8"))
-            pak_file_lists["PatchPuffer"] = pfl
-            for pitem in pfl.get("patch") or []:
+        if patch_arc is not None and patch_pfl:
+            console.print(f"[cyan]正在拉取 PatchPuffer ({state.patch_puffer.version if state.patch_puffer else ''}) 最新热更数据表...[/cyan]")
+            for pitem in patch_pfl.get("patch") or []:
                 cid = pitem.get("chunkid", "")
                 last_pak = pitem.get("last", "")
                 if not last_pak:
@@ -1093,10 +1259,22 @@ def run_masterdata(args) -> int:
         f"[green]✓ 其他配置与协议:[/green] Protobuf={pb_cnt}, CSV={csv_cnt}, Wwise={wwise_cnt}, INI/Config={cfg_cnt}"
     )
 
+    after_snap = _snapshot_master_files(master_dir)
+    if before_snap:
+        added_files = sorted(k for k in after_snap if k not in before_snap)
+        updated_files = sorted(k for k, h in after_snap.items() if k in before_snap and before_snap[k] != h)
+        console.print(f"[green]✓ 数据表内容比对:[/green] 新增 {len(added_files)} 个, 变更 {len(updated_files)} 个")
+        for chg in (added_files + updated_files)[:15]:
+            tag = "[新增]" if chg not in before_snap else "[变更]"
+            console.print(f"  [dim]{tag} {chg}[/dim]")
+        if len(added_files) + len(updated_files) > 15:
+            console.print(f"  [dim]... 其余 {len(added_files) + len(updated_files) - 15} 个文件已省略[/dim]")
+
+    now_ts = time.strftime("%Y-%m-%d %H:%M:%S")
     write_json_atomic(
-        MASTER_STATE_PATH if master_dir == MASTER_DIR else master_dir / ".masterdata_state.json",
+        state_path,
         {
-            "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+            "updated_at": now_ts,
             "env": env,
             "platform": platform,
             "pc_region": pc_region,
@@ -1106,8 +1284,24 @@ def run_masterdata(args) -> int:
             "locres": loc_exported,
             "protobuf": pb_cnt,
             "csv": csv_cnt,
+            "fingerprint": cur_fp,
             "remote": remote_versions,
         },
     )
+    if cur_fp and master_dir == MASTER_DIR:
+        update_version_state(
+            env,
+            {
+                "masterdata": {
+                    "updated_at": now_ts,
+                    "app_version": remote_versions.get("app_version", ""),
+                    "res_version": remote_versions.get("res_version", ""),
+                    "patch_puffer_version": remote_versions.get("patch_puffer_version", ""),
+                    "patch_p4_version": remote_versions.get("patch_p4_version", ""),
+                    "chunk_puffer_version": remote_versions.get("chunk_puffer_version", ""),
+                    "pc_version_id": cur_fp.get("pc_version_id", ""),
+                }
+            },
+        )
     console.print(f"[bold green]✓ MasterData 全部导出完成！耗时 {time.time() - started:.2f}s -> {master_dir}[/bold green]")
     return 0

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import queue
 import threading
 import time
@@ -26,10 +27,13 @@ from KaleidoRiderCommon import (
     DEFAULT_OBB_APK,
     DEFAULT_PC_REGION,
     DEFAULT_PLATFORM,
+    MANIFEST_PATH,
+    PAKS_CACHE_DIR,
     console,
     fmt_bytes,
     load_json_safe,
     normalize_pak_relpath,
+    update_version_state,
     write_bytes_atomic,
     write_json_atomic,
 )
@@ -328,6 +332,7 @@ def _plan_pc_repo_tasks(
 def run_assets(args) -> int:
     started = time.time()
     env = getattr(args, "env", DEFAULT_ENV) or DEFAULT_ENV
+    app_version_arg = str(getattr(args, "app_version", "") or "").strip() or None
     platform = str(getattr(args, "platform", DEFAULT_PLATFORM) or DEFAULT_PLATFORM).lower()
     pc_region = str(getattr(args, "pc_region", DEFAULT_PC_REGION) or DEFAULT_PC_REGION).lower()
     pc_dir_arg = str(getattr(args, "pc_dir", "") or "").strip()
@@ -409,7 +414,23 @@ def run_assets(args) -> int:
                     return 1
             else:
                 console.print(f"[bold green]✓ 全部 PC 资产已处于最新状态！耗时 {time.time() - started:.1f}s[/bold green]")
+            manifest["versions"][f"PC_{pc_region}_build_id"] = pc_ver.build_id
             write_json_atomic(manifest_path, manifest)
+            update_version_state(
+                env,
+                {
+                    "discovered": {
+                        "checked_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+                        f"pc_{pc_region}": {"version_id": pc_ver.version_id, "build_id": pc_ver.build_id},
+                    },
+                    "assets": {
+                        "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+                        "source": f"PC_{pc_region}",
+                        "pc_version_id": pc_ver.version_id,
+                        "pc_build_id": pc_ver.build_id,
+                    },
+                },
+            )
             return 0
 
         msg = f"PC Depot ({pc_region}, GameId={pc_ver.game_id}, branch={pc_ver.branch_id}, region={pc_ver.region_id}) 返回 error_code={pc_ver.error_code} ({pc_ver.error_msg})"
@@ -442,31 +463,46 @@ def run_assets(args) -> int:
         console.print("[yellow]已指定 --no-remote，跳过云端 Puffer / Patch 拉取。[/yellow]")
         return 0
 
-    # 3. 拉取 TUAP 远端 NIFS 清单（PatchPuffer + ChunkPuffer + AppDiffPuffer）
-    state: RemoteUpdateState = fetch_remote_state(env=env, session=sess)
-    console.print(f"[green]✓ 环境:[/green] {state.env_label}  [green]基础版本:[/green] {state.app_version} / {state.res_version}")
+    # 3. 自动获取最新版本号并拉取 TUAP 远端 NIFS 清单（PatchPuffer + ChunkPuffer + AppDiffPuffer）
+    state: RemoteUpdateState = fetch_remote_state(env=env, app_version=app_version_arg, session=sess)
+    prev_vers = dict(manifest.get("versions") or {})
+    prev_av = str(prev_vers.get("app_version") or "")
+    prev_pv = str(prev_vers.get("PatchPuffer") or "")
+    console.print(
+        f"[green]✓ 环境:[/green] {state.env_label}  "
+        f"[green]自动发现基线:[/green] App={state.app_version}"
+        + (f"（原 {prev_av}）" if prev_av and prev_av != state.app_version else "")
+        + f" / BaseRes={state.res_version}"
+    )
 
     tuap_todo: List[Tuple[int, str, str, int, str, bool, Path, Callable[[Callable[[int], None]], None]]] = []
     skipped_cnt = 0
     skipped_bytes = 0
+    active_patch_keys: Set[str] = set()
+    patch_p4_ver = ""
+    patch_last_paks: List[str] = []
 
     def _collect_nifs(prio: int, group: str, url: str) -> None:
-        nonlocal skipped_cnt, skipped_bytes
+        nonlocal skipped_cnt, skipped_bytes, patch_p4_ver
         if not url:
             return
         arc = NifsRemoteArchive(url, session=sess)
         pfl = json.loads(arc.read_file("PakFileList.json").decode("utf-8"))
         selected: List[Tuple[str, dict, bool]] = []
         if group == "PatchPuffer":
+            patch_p4_ver = str(pfl.get("p4_version") or "")
             for pitem in pfl.get("patch") or []:
                 cid = pitem.get("chunkid", "")
                 last_pak = pitem.get("last", "")
                 if last_pak:
+                    patch_last_paks.append(last_pak)
                     rel = f"{cid}/{last_pak}" if cid else last_pak
+                    active_patch_keys.add(f"{group}/{rel}")
                     ent = arc.files_by_name.get(rel) or arc.lookup_entry(rel)
                     if ent:
                         selected.append((rel, ent, True))
             for out_rel in pfl.get("outpak_content") or []:
+                active_patch_keys.add(f"{group}/{out_rel}")
                 ent = arc.files_by_name.get(out_rel) or arc.lookup_entry(out_rel)
                 if ent:
                     selected.append((out_rel, ent, False))
@@ -505,19 +541,55 @@ def run_assets(args) -> int:
         console.print(f"[cyan]正在解析 ChunkPuffer ({state.chunk_puffer.version})...[/cyan]")
         _collect_nifs(2, "ChunkPuffer", state.chunk_puffer.url)
         manifest["versions"]["ChunkPuffer"] = state.chunk_puffer.version
+        manifest["versions"]["chunk_md5"] = state.chunk_puffer.md5
     if not patch_only and state.appdiff_puffer and state.appdiff_puffer.url:
         _collect_nifs(3, "AppDiffPuffer", state.appdiff_puffer.url)
         manifest["versions"]["AppDiffPuffer"] = state.appdiff_puffer.version
     if state.patch_puffer and state.patch_puffer.url:
-        console.print(f"[cyan]正在解析 PatchPuffer ({state.patch_puffer.version})...[/cyan]")
+        diff_note = f"（原 {prev_pv} -> 发现更新!）" if prev_pv and prev_pv != state.patch_puffer.version else ""
+        console.print(f"[cyan]正在解析 PatchPuffer ({state.patch_puffer.version})...[/cyan]{diff_note}")
         _collect_nifs(4, "PatchPuffer", state.patch_puffer.url)
         manifest["versions"]["PatchPuffer"] = state.patch_puffer.version
+        manifest["versions"]["patch_md5"] = state.patch_puffer.md5
+        if patch_p4_ver:
+            manifest["versions"]["patch_p4_version"] = patch_p4_ver
+
+    manifest["versions"]["app_version"] = state.app_version
+    manifest["versions"]["res_version"] = state.res_version
+
+    def _save_versions_and_prune() -> None:
+        if active_patch_keys:
+            for old_k in [k for k in list((manifest.get("paks") or {}).keys()) if k.startswith("PatchPuffer/") and k not in active_patch_keys]:
+                manifest["paks"].pop(old_k, None)
+        write_json_atomic(manifest_path, manifest)
+        now_ts = time.strftime("%Y-%m-%d %H:%M:%S")
+        discovered_rec = {
+            "checked_at": now_ts,
+            "app_version": state.app_version,
+            "res_version": state.res_version,
+            "patch_puffer_version": state.patch_puffer.version if state.patch_puffer else "",
+            "patch_puffer_md5": state.patch_puffer.md5 if state.patch_puffer else "",
+            "patch_p4_version": patch_p4_ver,
+            "patch_last_paks": patch_last_paks,
+            "chunk_puffer_version": state.chunk_puffer.version if state.chunk_puffer else "",
+            "chunk_puffer_md5": state.chunk_puffer.md5 if state.chunk_puffer else "",
+            "appdiff_puffer_version": state.appdiff_puffer.version if state.appdiff_puffer else "",
+        }
+        assets_rec = {
+            "updated_at": now_ts,
+            "app_version": state.app_version,
+            "res_version": state.res_version,
+            "patch_puffer_version": manifest["versions"].get("PatchPuffer", ""),
+            "patch_p4_version": manifest["versions"].get("patch_p4_version", ""),
+            "chunk_puffer_version": manifest["versions"].get("ChunkPuffer", ""),
+        }
+        update_version_state(env, {"discovered": discovered_rec, "assets": assets_rec})
 
     if skipped_cnt:
         console.print(f"[green]✓ 本地已最新且校验通过:[/green] {skipped_cnt} 项 ({fmt_bytes(skipped_bytes)})，直接跳过")
     if not tuap_todo:
+        _save_versions_and_prune()
         console.print(f"[bold green]✓ 全部资产已处于最新状态！耗时 {time.time() - started:.1f}s[/bold green]")
-        write_json_atomic(manifest_path, manifest)
         return 0
 
     tuap_todo.sort(key=lambda x: (x[0], x[3]))
@@ -529,6 +601,6 @@ def run_assets(args) -> int:
             console.print(f"[red]✗ {err}[/red]")
         return 1
 
-    write_json_atomic(manifest_path, manifest)
+    _save_versions_and_prune()
     console.print(f"[bold green]✓ 资产同步与解包完成！耗时 {time.time() - started:.1f}s -> {assets_dir}[/bold green]")
     return 0

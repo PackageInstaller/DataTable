@@ -30,10 +30,16 @@ from KaleidoRiderCommon import (
     PC_REPO_REFERER,
     PUFFER_CHANNEL,
     TEA_DELTA,
+    VERSION_STATE_PATH,
+    load_json_safe,
+    pick_max_version,
     u64_to_ver_str,
     ver_str_to_u64,
 )
 
+# ==============================================================================
+# 轻量无依赖 Protobuf Wire Encoder / Decoder (依据 libgcloud.so Descriptor)
+# ==============================================================================
 
 
 def _pb_varint(n: int) -> bytes:
@@ -129,10 +135,15 @@ def _pb_get_bytes(fm: Dict[int, List[Tuple[int, Any]]], fn: int) -> bytes:
     vals = fm.get(fn)
     if not vals:
         return b""
-    wt, v = vals[-1]
-    return v if wt == 2 else b""
+    for wt, v in reversed(vals):
+        if wt == 2:
+            return v
+    return b""
 
 
+# ==============================================================================
+# Alidns DoH + TUAP Binary Framing (libgcloud.so 0x183b80 / 0x185d70 / 0x188184)
+# ==============================================================================
 
 
 def resolve_host_direct(host: str, env: str = DEFAULT_ENV, timeout: int = 10) -> List[str]:
@@ -229,6 +240,11 @@ def _tuap_send_rpc(host: str, port: int, service_id: int, unit_id: int, proto_pa
     raise RuntimeError(f"TUAP RPC 失败 ({host}): {last_err}")
 
 
+# ==============================================================================
+# Dolphin & Puffer 高层查询接口
+# ==============================================================================
+
+
 @dataclass
 class DolphinResult:
     product_id: int
@@ -295,8 +311,9 @@ def query_dolphin(
         ep["dolphin_host"], ep["port"], ep["dolphin_service"], ep["dolphin_unit"], req_pb, env=env, timeout=12
     )
     top = _pb_decode_map(rsp_pb)
-    res_code = _pb_get_int(top, 1, -1)
-    uinfo = _pb_decode_map(_pb_get_bytes(top, 3))
+    uinfo_raw = _pb_get_bytes(top, 3)
+    res_code = _pb_get_int(top, 1, 0 if uinfo_raw else -1)
+    uinfo = _pb_decode_map(uinfo_raw)
     pkg = _pb_decode_map(_pb_get_bytes(uinfo, 1))
     ver_u64 = _pb_get_int(pkg, 1, 0)
     url = _pb_get_str(pkg, 10) or _pb_get_str(pkg, 4)
@@ -353,8 +370,9 @@ def query_puffer(
         ep["puffer_host"], ep["port"], ep["puffer_service"], ep["puffer_unit"], req_pb, env=env, timeout=12
     )
     top = _pb_decode_map(rsp_pb)
-    res_code = _pb_get_int(top, 1, -1)
-    uinfo = _pb_decode_map(_pb_get_bytes(top, 3))
+    uinfo_raw = _pb_get_bytes(top, 3)
+    res_code = _pb_get_int(top, 1, 0 if uinfo_raw else -1)
+    uinfo = _pb_decode_map(uinfo_raw)
     ver_u64 = _pb_get_int(uinfo, 5, 0)
     return PufferResult(
         channel_name=channel_name,
@@ -369,29 +387,70 @@ def query_puffer(
     )
 
 
+def discover_latest_app_version(
+    env: str = DEFAULT_ENV,
+    seed_app_version: Optional[str] = None,
+    session: Optional[requests.Session] = None,
+) -> Tuple[str, Optional[DolphinResult]]:
+    """通过 Dolphin 探测通道探测云端当前活跃 AppVersion（失败或 0.0.0.0 时回退至本地种子/基线）。"""
+    ep = ENV_ENDPOINTS[env]
+    dl_id = int(ep.get("dolphin_channel", DOLPHIN_CHANNEL))
+    vstate = load_json_safe(VERSION_STATE_PATH, {}) or {}
+    saved_av = str((((vstate.get("envs") or {}).get(env) or {}).get("discovered") or {}).get("app_version") or "")
+    fallback_av = seed_app_version or saved_av or str(ep.get("app_version", DEFAULT_APP_VERSION))
+
+    sess = session or requests.Session()
+    dolphin: Optional[DolphinResult] = None
+    try:
+        # 实测向 Dolphin 传 "0.0.0.1" 即可直接返回当前区服活跃的最新 AppVersion
+        dolphin = query_dolphin(env=env, app_version="0.0.0.1", product_id=dl_id, session=sess)
+        apk_full_to = str(((dolphin.apkupdate_json or {}).get("full") or {}).get("toversion") or "")
+        live_av = pick_max_version(dolphin.version, apk_full_to)
+        if live_av != "0.0.0.0":
+            return live_av, dolphin
+    except Exception:
+        pass
+    return fallback_av, dolphin
+
+
 def fetch_remote_state(
     env: str = DEFAULT_ENV,
     app_version: Optional[str] = None,
     res_version: Optional[str] = None,
     session: Optional[requests.Session] = None,
+    auto_discover: bool = True,
 ) -> RemoteUpdateState:
     ep = ENV_ENDPOINTS[env]
-    av_str = app_version or str(ep.get("app_version", DEFAULT_APP_VERSION))
-    rv_str = res_version or str(ep.get("res_version", DEFAULT_RES_VERSION))
     dl_id = int(ep.get("dolphin_channel", DOLPHIN_CHANNEL))
     patch_id = int(ep.get("patch_puffer_channel", PATCH_PUFFER_CHANNEL))
     chunk_id = int(ep.get("puffer_channel", PUFFER_CHANNEL))
     appdiff_id = int(ep.get("appdiff_puffer_channel", APPDIFF_PUFFER_CHANNEL))
     sess = session or requests.Session()
-    dolphin = query_dolphin(env=env, app_version=av_str, product_id=dl_id, session=sess)
-    patch = query_puffer("PatchPuffer", patch_id, env=env, app_version=av_str, res_version=rv_str, dolphin_channel=dl_id)
-    chunk = query_puffer("ChunkPuffer", chunk_id, env=env, app_version=av_str, res_version=rv_str, dolphin_channel=dl_id)
-    appdiff = query_puffer("AppDiffPuffer", appdiff_id, env=env, app_version=av_str, res_version=rv_str, dolphin_channel=dl_id)
+
+    if app_version:
+        av_str = app_version
+        dolphin = query_dolphin(env=env, app_version=av_str, product_id=dl_id, session=sess)
+    elif auto_discover:
+        av_str, dolphin = discover_latest_app_version(env=env, session=sess)
+    else:
+        av_str = str(ep.get("app_version", DEFAULT_APP_VERSION))
+        dolphin = query_dolphin(env=env, app_version=av_str, product_id=dl_id, session=sess)
+
+    query_rv = res_version or "0.0.0.0"
+    patch = query_puffer("PatchPuffer", patch_id, env=env, app_version=av_str, res_version=query_rv, dolphin_channel=dl_id)
+    chunk = query_puffer("ChunkPuffer", chunk_id, env=env, app_version=av_str, res_version=query_rv, dolphin_channel=dl_id)
+    appdiff = query_puffer("AppDiffPuffer", appdiff_id, env=env, app_version=av_str, res_version=query_rv, dolphin_channel=dl_id)
+
+    effective_rv = (
+        res_version
+        or (chunk.version if chunk and chunk.version not in ("", "0.0.0.0") else "")
+        or str(ep.get("res_version", DEFAULT_RES_VERSION))
+    )
     return RemoteUpdateState(
         env=env,
         env_label=ep["label"],
         app_version=av_str,
-        res_version=rv_str,
+        res_version=effective_rv,
         dolphin=dolphin,
         patch_puffer=patch,
         chunk_puffer=chunk,

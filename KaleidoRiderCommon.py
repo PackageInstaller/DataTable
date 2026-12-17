@@ -16,6 +16,7 @@ MASTER_DIR = ROOT_DIR / "MasterData"
 PAKS_CACHE_DIR = ASSETS_DIR / ".paks_cache"
 MANIFEST_PATH = ASSETS_DIR / ".manifest.json"
 MASTER_STATE_PATH = MASTER_DIR / ".masterdata_state.json"
+VERSION_STATE_PATH = ROOT_DIR / "version_state.json"
 
 DEFAULT_OBB_APK = ROOT_DIR / "split_obbassets.apk"
 OBB_INNER_NAME = "assets/main.obb.png"
@@ -223,3 +224,37 @@ def u64_to_ver_str(val: int) -> str:
         f"{(val >> 16) & 0xFFFF}."
         f"{val & 0xFFFF}"
     )
+
+
+def parse_ver_tuple(ver: str) -> Tuple[int, ...]:
+    parts: List[int] = []
+    for p in str(ver or "").strip().split("."):
+        try:
+            parts.append(int(p))
+        except ValueError:
+            parts.append(0)
+    while len(parts) < 4:
+        parts.append(0)
+    return tuple(parts)
+
+
+def pick_max_version(*versions: str) -> str:
+    cands = [str(v).strip() for v in versions if str(v or "").strip() and str(v).strip() != "0.0.0.0"]
+    if not cands:
+        return "0.0.0.0"
+    return max(cands, key=parse_ver_tuple)
+
+
+def update_version_state(env: str, updates: Dict[str, Any], path: Path = VERSION_STATE_PATH) -> Dict[str, Any]:
+    state = load_json_safe(path, {})
+    if not isinstance(state, dict):
+        state = {}
+    envs = state.setdefault("envs", {})
+    cur_env = envs.setdefault(env, {})
+    for k, v in updates.items():
+        if isinstance(v, dict) and isinstance(cur_env.get(k), dict):
+            cur_env[k].update(v)
+        else:
+            cur_env[k] = v
+    write_json_atomic(path, state)
+    return state
